@@ -92,19 +92,15 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-11-28T18:43:00Z",
- "bu_calismada_yapilanlar": [
-  "ciplak_kaya_ve_kum: eğitim sürüyor (TRAINING)",
-  "kentsel_park: eğitim sürüyor (TRAINING)"
- ],
+ "son_calisma": "2026-11-28T22:14:49Z",
+ "bu_calismada_yapilanlar": [],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 34,
  "kalan_tarif": 7,
  "durum_sayilari": {
-  "zayif": 17,
+  "zayif": 19,
   "yayimlandi": 3,
   "hata": 5,
-  "egitimde": 2,
   "bekliyor": 7
  }
 }

@@ -1,6 +1,20 @@
 {
  "mesajlar": [
   {
+   "id": "2026-11-28T22:14:36Z-zayif-ciplak_kaya_ve_kum",
+   "zaman": "2026-11-28T22:14:36Z",
+   "tur": "zayif",
+   "tarif": "ciplak_kaya_ve_kum",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Çıplak Kaya ve Kum Alanı Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.090 < 0.50)."
+  },
+  {
+   "id": "2026-11-28T22:14:49Z-zayif-kentsel_park",
+   "zaman": "2026-11-28T22:14:49Z",
+   "tur": "zayif",
+   "tarif": "kentsel_park",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Kentsel Park Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.321 < 0.50)."
+  },
+  {
    "id": "2026-11-28T18:41:57Z-zayif-universite_kampusu",
    "zaman": "2026-11-28T18:41:57Z",
    "tur": "zayif",
@@ -701,6 +715,20 @@
    "tur": "zayif",
    "tarif": "hayvancilik_tesisi",
    "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Hayvancılık Tesisi (Çiftlik Avlusu) Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.333 < 0.50)."
+  },
+  {
+   "id": "2026-11-28T22:14:36Z-zayif-ciplak_kaya_ve_kum",
+   "zaman": "2026-11-28T22:14:36Z",
+   "tur": "zayif",
+   "tarif": "ciplak_kaya_ve_kum",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Çıplak Kaya ve Kum Alanı Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.090 < 0.50)."
+  },
+  {
+   "id": "2026-11-28T22:14:49Z-zayif-kentsel_park",
+   "zaman": "2026-11-28T22:14:49Z",
+   "tur": "zayif",
+   "tarif": "kentsel_park",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Kentsel Park Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.321 < 0.50)."
   }
  ]
 }

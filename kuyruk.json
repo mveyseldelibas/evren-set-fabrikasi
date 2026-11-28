@@ -1967,7 +1967,7 @@
   },
   {
    "id": "ciplak_kaya_ve_kum",
-   "durum": "egitimde",
+   "durum": "zayif",
    "set_id": "01a22353-236d-7253-a8d9-c975aba80953",
    "set_slug": "turkiye-ciplak-kaya-ve-kum-alani-segmentasyonu-sentinel-2-cok-zamanli-osm",
    "veri_ozeti": {
@@ -2047,7 +2047,8 @@
    "zamanlar": {
     "yuklendi": "2026-11-28T18:05:26Z",
     "hata": "2026-11-28T18:05:31Z",
-    "egitimde": "2026-11-28T18:34:45Z"
+    "egitimde": "2026-11-28T18:34:45Z",
+    "zayif": "2026-11-28T22:14:36Z"
    },
    "surum_id": "01a22355-58b4-7103-8ea5-5f80baf4da9c",
    "item_sayisi": 2835,
@@ -2058,14 +2059,25 @@
     "unassigned": 0
    },
    "proje_id": "01a22355-60cd-7613-b019-6e7ba23bdab2",
-   "neden": null,
+   "neden": "başarı ölçüsü 0.090 < 0.50",
    "is_id": "01a22370-45e1-7a71-92c6-5a4d744beb57",
    "epok": 60,
-   "tahmin_cr": 0.23
+   "tahmin_cr": 0.23,
+   "model_id": "01a2237d-ed1a-7051-b616-3c6800f64845",
+   "metrik": {
+    "mAP50": 0.18251,
+    "mask_mAP50": 0.09007,
+    "mAP50_95": 0.08478,
+    "mask_mAP50_95": 0.03242,
+    "precision": 0.24301,
+    "recall": 0.22439,
+    "kapi_olcusu": 0.09007
+   },
+   "cr_gercek": "2.47"
   },
   {
    "id": "kentsel_park",
-   "durum": "egitimde",
+   "durum": "zayif",
    "set_id": "01a22355-8d49-70a0-9485-b700a94a4295",
    "set_slug": "turkiye-kentsel-park-segmentasyonu-sentinel-2-cok-zamanli-osm",
    "veri_ozeti": {
@@ -2138,7 +2150,8 @@
    "zamanlar": {
     "yuklendi": "2026-11-28T18:08:37Z",
     "hata": "2026-11-28T18:08:46Z",
-    "egitimde": "2026-11-28T18:34:45Z"
+    "egitimde": "2026-11-28T18:34:45Z",
+    "zayif": "2026-11-28T22:14:49Z"
    },
    "surum_id": "01a22358-4747-7e11-8843-25f92492c721",
    "item_sayisi": 2697,
@@ -2149,10 +2162,21 @@
     "unassigned": 0
    },
    "proje_id": "01a22358-5954-7ed0-b2bc-689828a2e477",
-   "neden": null,
+   "neden": "başarı ölçüsü 0.321 < 0.50",
    "is_id": "01a22370-4af0-7861-8bfe-bada42569535",
    "epok": 60,
-   "tahmin_cr": 0.22
+   "tahmin_cr": 0.22,
+   "model_id": "01a2237e-28ca-7683-ab96-a54798fbd677",
+   "metrik": {
+    "mAP50": 0.36913,
+    "mask_mAP50": 0.32053,
+    "mAP50_95": 0.15174,
+    "mask_mAP50_95": 0.09885,
+    "precision": 0.50893,
+    "recall": 0.35701,
+    "kapi_olcusu": 0.32053
+   },
+   "cr_gercek": "2.51"
   },
   {
    "id": "ic_su_yuzeyleri",

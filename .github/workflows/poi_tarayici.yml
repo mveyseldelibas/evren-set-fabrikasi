@@ -1,0 +1,25 @@
+name: poi-tarayici
+# İşletme adı → tür modelini tarayıcı biçimine aktarır (budama + int8); sonuç yapıt.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  aktar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      PYTHONIOENCODING: utf-8
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install "scikit-learn==1.9.1" joblib numpy scipy huggingface_hub pandas pyarrow
+      - run: python araclar/poi_tarayici_aktar.py cikti
+      - uses: actions/upload-artifact@v4
+        with:
+          name: poi-tarayici
+          path: cikti
+          retention-days: 14

@@ -2581,7 +2581,7 @@
   },
   {
    "id": "kumsal",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "set_id": "01a22900-86e6-70a2-8b1b-afcc14267109",
    "set_slug": "turkiye-kumsal-plaj-segmentasyonu-sentinel-2-cok-zamanli-osm",
    "veri_ozeti": {
@@ -2651,7 +2651,8 @@
     "uretim_zamani": "2026-11-29T16:08Z"
    },
    "zamanlar": {
-    "yuklendi": "2026-11-29T20:32:18Z"
+    "yuklendi": "2026-11-29T20:32:18Z",
+    "egitimde": "2026-11-29T20:32:21Z"
    },
    "surum_id": "01a22902-2bd5-7d42-8e2a-ca4435d56564",
    "item_sayisi": 1794,
@@ -2660,7 +2661,11 @@
     "val": 363,
     "test": 186,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a22902-334a-72b1-a228-cdc626e5b58f",
+   "is_id": "01a22902-3847-7f81-8f80-a290ccadbbae",
+   "epok": 60,
+   "tahmin_cr": 0.15
   },
   {
    "id": "atiksu_aritma",

@@ -2938,7 +2938,7 @@
   },
   {
    "id": "ulasim_enerji_altyapisi",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "set_id": "01a22908-9ff0-7220-a175-11155b02c54f",
    "set_slug": "turkiye-havalimani-demiryolu-ve-enerji-tesisi-segmentasyonu-sentinel-2-cok-zamanli-osm",
    "veri_ozeti": {
@@ -3034,7 +3034,8 @@
     "uretim_zamani": "2026-11-29T16:49Z"
    },
    "zamanlar": {
-    "yuklendi": "2026-11-29T20:41:46Z"
+    "yuklendi": "2026-11-29T20:41:46Z",
+    "egitimde": "2026-11-29T20:41:53Z"
    },
    "surum_id": "01a2290a-d9d7-7f42-9e2f-8efb1f59983c",
    "item_sayisi": 2073,
@@ -3043,7 +3044,11 @@
     "val": 408,
     "test": 213,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a2290a-e131-7f51-9fee-17edcd99b2a4",
+   "is_id": "01a2290a-f0f3-7dd0-81bf-8da1a7172096",
+   "epok": 60,
+   "tahmin_cr": 0.16
   },
   {
    "id": "akdeniz_sera",

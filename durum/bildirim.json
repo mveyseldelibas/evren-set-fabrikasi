@@ -1,6 +1,27 @@
 {
  "mesajlar": [
   {
+   "id": "2026-11-29T22:15:03Z-zayif-kumsal",
+   "zaman": "2026-11-29T22:15:03Z",
+   "tur": "zayif",
+   "tarif": "kumsal",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Kumsal (Plaj) Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.190 < 0.50)."
+  },
+  {
+   "id": "2026-11-29T22:15:38Z-zayif-buyuk_otopark",
+   "zaman": "2026-11-29T22:15:38Z",
+   "tur": "zayif",
+   "tarif": "buyuk_otopark",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Büyük Otopark Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.334 < 0.50)."
+  },
+  {
+   "id": "2026-11-29T22:15:46Z-zayif-ulasim_enerji_altyapisi",
+   "zaman": "2026-11-29T22:15:46Z",
+   "tur": "zayif",
+   "tarif": "ulasim_enerji_altyapisi",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Havalimanı, Demiryolu ve Enerji Tesisi Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.382 < 0.50)."
+  },
+  {
    "id": "2026-11-29T20:50:33Z-zayif-ticari_alan",
    "zaman": "2026-11-29T20:50:33Z",
    "tur": "zayif",
@@ -451,27 +472,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-11-27T16:06:07Z-hata-hobi_bahcesi",
-   "zaman": "2026-11-27T16:06:07Z",
-   "tur": "hata",
-   "tarif": "hobi_bahcesi",
-   "mesaj": "Tarif başarısız: hobi_bahcesi (RuntimeError: yeterli görüntü üretilemedi: 219 < 1000)."
-  },
-  {
-   "id": "2026-11-27T16:06:45Z-hata-balik_ciftligi",
-   "zaman": "2026-11-27T16:06:45Z",
-   "tur": "hata",
-   "tarif": "balik_ciftligi",
-   "mesaj": "Tarif başarısız: balik_ciftligi (RuntimeError: yeterli görüntü üretilemedi: 57 < 1000)."
-  },
-  {
-   "id": "2026-11-27T16:08:10Z-hata-liman_marina",
-   "zaman": "2026-11-27T16:08:10Z",
-   "tur": "hata",
-   "tarif": "liman_marina",
-   "mesaj": "Tarif başarısız: liman_marina (RuntimeError: yeterli görüntü üretilemedi: 198 < 1000)."
-  },
-  {
    "id": "2026-11-27T16:38:27Z-hata-universite_kampusu",
    "zaman": "2026-11-27T16:38:27Z",
    "tur": "hata",
@@ -869,6 +869,27 @@
    "tur": "zayif",
    "tarif": "cop_depolama",
    "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Katı Atık Depolama (Çöp Sahası) Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.328 < 0.50)."
+  },
+  {
+   "id": "2026-11-29T22:15:03Z-zayif-kumsal",
+   "zaman": "2026-11-29T22:15:03Z",
+   "tur": "zayif",
+   "tarif": "kumsal",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Kumsal (Plaj) Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.190 < 0.50)."
+  },
+  {
+   "id": "2026-11-29T22:15:38Z-zayif-buyuk_otopark",
+   "zaman": "2026-11-29T22:15:38Z",
+   "tur": "zayif",
+   "tarif": "buyuk_otopark",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Büyük Otopark Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.334 < 0.50)."
+  },
+  {
+   "id": "2026-11-29T22:15:46Z-zayif-ulasim_enerji_altyapisi",
+   "zaman": "2026-11-29T22:15:46Z",
+   "tur": "zayif",
+   "tarif": "ulasim_enerji_altyapisi",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Havalimanı, Demiryolu ve Enerji Tesisi Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.382 < 0.50)."
   }
  ]
 }

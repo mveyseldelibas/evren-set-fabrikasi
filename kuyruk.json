@@ -2526,12 +2526,22 @@
    "cr_gercek": "1.76",
    "neden": "başarı ölçüsü 0.423 < 0.50",
    "iyi": {
-    "durum": "egitimde",
+    "durum": "zayif",
     "is_id": "01a22913-4f1d-7e12-957e-42191c55e300",
     "mimari": "yolo11m-seg",
     "model_adi": "tr-ticari-alan-seg-sentinel2-yolo11m-seg",
     "onceki_olcu": 0.42261,
-    "zaman": "2026-11-29T20:51:01Z"
+    "zaman": "2026-11-29T20:51:01Z",
+    "model_id": "01a2292c-b7bf-7cb1-b937-bebb06f7701a",
+    "metrik": {
+     "mAP50": 0.47713,
+     "mask_mAP50": 0.41682,
+     "mAP50_95": 0.17872,
+     "mask_mAP50_95": 0.14259,
+     "precision": 0.62351,
+     "recall": 0.50799,
+     "kapi_olcusu": 0.41682
+    }
    }
   },
   {
@@ -2643,7 +2653,7 @@
   },
   {
    "id": "kumsal",
-   "durum": "egitimde",
+   "durum": "zayif",
    "set_id": "01a22900-86e6-70a2-8b1b-afcc14267109",
    "set_slug": "turkiye-kumsal-plaj-segmentasyonu-sentinel-2-cok-zamanli-osm",
    "veri_ozeti": {
@@ -2714,7 +2724,8 @@
    },
    "zamanlar": {
     "yuklendi": "2026-11-29T20:32:18Z",
-    "egitimde": "2026-11-29T20:32:21Z"
+    "egitimde": "2026-11-29T20:32:21Z",
+    "zayif": "2026-11-29T22:15:03Z"
    },
    "surum_id": "01a22902-2bd5-7d42-8e2a-ca4435d56564",
    "item_sayisi": 1794,
@@ -2727,7 +2738,19 @@
    "proje_id": "01a22902-334a-72b1-a228-cdc626e5b58f",
    "is_id": "01a22902-3847-7f81-8f80-a290ccadbbae",
    "epok": 60,
-   "tahmin_cr": 0.15
+   "tahmin_cr": 0.15,
+   "model_id": "01a22913-627b-71a2-8d44-6a7332a501e7",
+   "metrik": {
+    "mAP50": 0.3781,
+    "mask_mAP50": 0.19004,
+    "mAP50_95": 0.1738,
+    "mask_mAP50_95": 0.04561,
+    "precision": 0.47415,
+    "recall": 0.42693,
+    "kapi_olcusu": 0.19004
+   },
+   "cr_gercek": "1.68",
+   "neden": "başarı ölçüsü 0.190 < 0.50"
   },
   {
    "id": "atiksu_aritma",
@@ -2815,11 +2838,23 @@
    "proje_id": "01a22904-0572-7192-8d66-160b54e52b00",
    "is_id": "01a22904-140c-75d3-bd9b-367cf5836682",
    "epok": 60,
-   "tahmin_cr": 0.14
+   "tahmin_cr": 0.14,
+   "model_id": "01a2291a-79e7-7cc1-bd94-2cf935c0f8d9",
+   "metrik": {
+    "mAP50": 0.6893,
+    "mask_mAP50": 0.66161,
+    "mAP50_95": 0.27001,
+    "mask_mAP50_95": 0.23329,
+    "precision": 0.70289,
+    "recall": 0.67029,
+    "kapi_olcusu": 0.66161
+   },
+   "cr_gercek": "1.44",
+   "yayina_hazir": true
   },
   {
    "id": "buyuk_otopark",
-   "durum": "egitimde",
+   "durum": "zayif",
    "set_id": "01a22904-3194-7c42-b2f8-c97dc765b29c",
    "set_slug": "turkiye-buyuk-otopark-segmentasyonu-sentinel-2-cok-zamanli-osm",
    "veri_ozeti": {
@@ -2890,7 +2925,8 @@
    },
    "zamanlar": {
     "yuklendi": "2026-11-29T20:36:08Z",
-    "egitimde": "2026-11-29T20:36:14Z"
+    "egitimde": "2026-11-29T20:36:14Z",
+    "zayif": "2026-11-29T22:15:38Z"
    },
    "surum_id": "01a22905-b010-7320-afeb-4a3939557f5a",
    "item_sayisi": 1413,
@@ -2903,7 +2939,19 @@
    "proje_id": "01a22905-b774-7ec1-9f04-f8937499efe3",
    "is_id": "01a22905-c79c-7992-94c2-6fc9dc6f869e",
    "epok": 60,
-   "tahmin_cr": 0.14
+   "tahmin_cr": 0.14,
+   "model_id": "01a2291b-5761-7f51-aeb8-a6648ae29bdd",
+   "metrik": {
+    "mAP50": 0.38577,
+    "mask_mAP50": 0.33449,
+    "mAP50_95": 0.13845,
+    "mask_mAP50_95": 0.10187,
+    "precision": 0.6105,
+    "recall": 0.39598,
+    "kapi_olcusu": 0.33449
+   },
+   "cr_gercek": "1.43",
+   "neden": "başarı ölçüsü 0.334 < 0.50"
   },
   {
    "id": "saglik_egitim_yerleskesi",
@@ -3000,7 +3048,7 @@
   },
   {
    "id": "ulasim_enerji_altyapisi",
-   "durum": "egitimde",
+   "durum": "zayif",
    "set_id": "01a22908-9ff0-7220-a175-11155b02c54f",
    "set_slug": "turkiye-havalimani-demiryolu-ve-enerji-tesisi-segmentasyonu-sentinel-2-cok-zamanli-osm",
    "veri_ozeti": {
@@ -3097,7 +3145,8 @@
    },
    "zamanlar": {
     "yuklendi": "2026-11-29T20:41:46Z",
-    "egitimde": "2026-11-29T20:41:53Z"
+    "egitimde": "2026-11-29T20:41:53Z",
+    "zayif": "2026-11-29T22:15:46Z"
    },
    "surum_id": "01a2290a-d9d7-7f42-9e2f-8efb1f59983c",
    "item_sayisi": 2073,
@@ -3110,7 +3159,19 @@
    "proje_id": "01a2290a-e131-7f51-9fee-17edcd99b2a4",
    "is_id": "01a2290a-f0f3-7dd0-81bf-8da1a7172096",
    "epok": 60,
-   "tahmin_cr": 0.16
+   "tahmin_cr": 0.16,
+   "model_id": "01a22927-c0b6-79e2-9508-0f7e19565565",
+   "metrik": {
+    "mAP50": 0.42771,
+    "mask_mAP50": 0.38238,
+    "mAP50_95": 0.23547,
+    "mask_mAP50_95": 0.17917,
+    "precision": 0.51735,
+    "recall": 0.45922,
+    "kapi_olcusu": 0.38238
+   },
+   "cr_gercek": "2.01",
+   "neden": "başarı ölçüsü 0.382 < 0.50"
   },
   {
    "id": "akdeniz_sera",
@@ -3389,6 +3450,14 @@
   },
   {
    "id": "urun_turu_siniflandirma",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "naip_yuzme_havuzu",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "naip_tenis_kortu",
    "durum": "bekliyor"
   }
  ]

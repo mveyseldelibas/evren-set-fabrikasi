@@ -97,22 +97,19 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-11-29T20:51:02Z",
+ "son_calisma": "2026-11-29T22:15:54Z",
  "bu_calismada_yapilanlar": [
-  "kumsal: eğitim sürüyor (TRAINING)",
-  "atiksu_aritma: eğitim sürüyor (TRAINING)",
-  "buyuk_otopark: eğitim sürüyor (QUEUED)",
-  "ulasim_enerji_altyapisi: eğitim sürüyor (QUEUED)",
-  "ticari_alan: iyileştirme eğitimi başladı (yolo11m-seg, önceki ölçü %42.3)"
+  "atiksu_aritma: kapılar geçildi, yayım penceresini bekliyor",
+  "ticari_alan: iyileştirme de zayıf (%41.7)"
  ],
  "bu_calismada_hatalar": [],
- "kuyruk_uzunlugu": 40,
+ "kuyruk_uzunlugu": 42,
  "kalan_tarif": 5,
  "durum_sayilari": {
-  "zayif": 21,
+  "zayif": 24,
   "yayimlandi": 3,
-  "hata": 7,
-  "egitimde": 4,
+  "hata": 9,
+  "egitimde": 1,
   "bekliyor": 5
  }
 }

@@ -3139,7 +3139,7 @@
   },
   {
    "id": "akdeniz_zeytinlik",
-   "durum": "yuklendi",
+   "durum": "hata",
    "set_id": "01a2290d-4187-7c91-9484-097440df727e",
    "set_slug": "akdeniz-zeytinlik-segmentasyonu-turkiye-ve-akdeniz-komsulari-sentinel-2-cok-zamanli-osm",
    "veri_ozeti": {
@@ -3208,7 +3208,8 @@
     "uretim_zamani": "2026-11-29T17:30Z"
    },
    "zamanlar": {
-    "yuklendi": "2026-11-29T20:47:14Z"
+    "yuklendi": "2026-11-29T20:47:14Z",
+    "hata": "2026-11-29T20:47:24Z"
    },
    "surum_id": "01a2290f-d8cc-7141-a4d8-8d9b9fdf4dc2",
    "item_sayisi": 2400,
@@ -3217,7 +3218,9 @@
     "val": 480,
     "test": 240,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a2290f-ec3d-76d3-a807-621cef624f37",
+   "neden": "RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz"
   },
   {
    "id": "akdeniz_liman_marina",

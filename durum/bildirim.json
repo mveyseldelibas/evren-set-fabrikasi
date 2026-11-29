@@ -57,6 +57,13 @@
    "mesaj": "Tarif başarısız: akdeniz_sera (RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz)."
   },
   {
+   "id": "2026-11-29T20:47:24Z-hata-akdeniz_zeytinlik",
+   "zaman": "2026-11-29T20:47:24Z",
+   "tur": "hata",
+   "tarif": "akdeniz_zeytinlik",
+   "mesaj": "Tarif başarısız: akdeniz_zeytinlik (RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz)."
+  },
+  {
    "id": "2026-11-28T22:14:36Z-zayif-ciplak_kaya_ve_kum",
    "zaman": "2026-11-28T22:14:36Z",
    "tur": "zayif",
@@ -415,13 +422,6 @@
   }
  ],
  "gecmis": [
-  {
-   "id": "2026-11-25T00:32:23Z-hata-sanayi_bolgesi",
-   "zaman": "2026-11-25T00:32:23Z",
-   "tur": "hata",
-   "tarif": "sanayi_bolgesi",
-   "mesaj": "Tarif başarısız: sanayi_bolgesi (RuntimeError: yükleme eksik: val yerel 540, platform 0)."
-  },
   {
    "id": "2026-11-25T00:34:37Z-basladi-sanayi_bolgesi",
    "zaman": "2026-11-25T00:34:37Z",
@@ -834,6 +834,13 @@
    "tur": "hata",
    "tarif": "akdeniz_sera",
    "mesaj": "Tarif başarısız: akdeniz_sera (RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz)."
+  },
+  {
+   "id": "2026-11-29T20:47:24Z-hata-akdeniz_zeytinlik",
+   "zaman": "2026-11-29T20:47:24Z",
+   "tur": "hata",
+   "tarif": "akdeniz_zeytinlik",
+   "mesaj": "Tarif başarısız: akdeniz_zeytinlik (RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz)."
   }
  ]
 }

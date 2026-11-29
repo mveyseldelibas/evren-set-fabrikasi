@@ -2757,7 +2757,86 @@
   },
   {
    "id": "buyuk_otopark",
-   "durum": "bekliyor"
+   "durum": "yuklendi",
+   "set_id": "01a22904-3194-7c42-b2f8-c97dc765b29c",
+   "set_slug": "turkiye-buyuk-otopark-segmentasyonu-sentinel-2-cok-zamanli-osm",
+   "veri_ozeti": {
+    "tarif": "buyuk_otopark",
+    "siniflar": [
+     "otopark"
+    ],
+    "goruntu_bolum": {
+     "train": 985,
+     "val": 287,
+     "test": 141
+    },
+    "goruntu_toplam": 1413,
+    "pencere_bolum": {
+     "train": 329,
+     "val": 96,
+     "test": 47
+    },
+    "pencere_toplam": 472,
+    "etiket_satiri_bolum_sinif": {
+     "train": {
+      "otopark": 1479
+     },
+     "val": {
+      "otopark": 475
+     },
+     "test": {
+      "otopark": 198
+     }
+    },
+    "goruntu_sayisi_sinifi_iceren": {
+     "train": {
+      "otopark": 985
+     },
+     "val": {
+      "otopark": 287
+     },
+     "test": {
+      "otopark": 141
+     }
+    },
+    "osm_kullanilabilir_cokgen": {
+     "otopark": 707
+    },
+    "osm_dokum_tarihi": "2026-11-24",
+    "yil_dagilimi": {
+     "2019": 116,
+     "2020": 100,
+     "2021": 86,
+     "2022": 312,
+     "2023": 180,
+     "2024": 180,
+     "2025": 233,
+     "2026": 206
+    },
+    "mevsim_dagilimi": {
+     "yaz": 474,
+     "sonbahar": 472,
+     "ilkbahar": 467
+    },
+    "atlanan_ve_sayaclar": {
+     "bulutKarBos": 474,
+     "yazilan_pencere": 472,
+     "goruntu": 1413,
+     "bosPiksel": 1
+    },
+    "uretim_zamani": "2026-11-29T16:23Z"
+   },
+   "zamanlar": {
+    "yuklendi": "2026-11-29T20:36:08Z"
+   },
+   "surum_id": "01a22905-b010-7320-afeb-4a3939557f5a",
+   "item_sayisi": 1413,
+   "bolum_ayari": {
+    "train": 985,
+    "val": 287,
+    "test": 141,
+    "unassigned": 0
+   }
   },
   {
    "id": "saglik_egitim_yerleskesi",

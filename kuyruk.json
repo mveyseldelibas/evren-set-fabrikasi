@@ -2669,7 +2669,86 @@
   },
   {
    "id": "atiksu_aritma",
-   "durum": "bekliyor"
+   "durum": "yuklendi",
+   "set_id": "01a22902-46a6-76a2-b84a-f248e7e00839",
+   "set_slug": "turkiye-atik-su-aritma-tesisi-segmentasyonu-sentinel-2-cok-zamanli-osm",
+   "veri_ozeti": {
+    "tarif": "atiksu_aritma",
+    "siniflar": [
+     "atiksu_aritma"
+    ],
+    "goruntu_bolum": {
+     "test": 144,
+     "train": 990,
+     "val": 285
+    },
+    "goruntu_toplam": 1419,
+    "pencere_bolum": {
+     "test": 48,
+     "train": 330,
+     "val": 95
+    },
+    "pencere_toplam": 473,
+    "etiket_satiri_bolum_sinif": {
+     "train": {
+      "atiksu_aritma": 1002
+     },
+     "val": {
+      "atiksu_aritma": 300
+     },
+     "test": {
+      "atiksu_aritma": 153
+     }
+    },
+    "goruntu_sayisi_sinifi_iceren": {
+     "train": {
+      "atiksu_aritma": 990
+     },
+     "val": {
+      "atiksu_aritma": 285
+     },
+     "test": {
+      "atiksu_aritma": 144
+     }
+    },
+    "osm_kullanilabilir_cokgen": {
+     "atiksu_aritma": 498
+    },
+    "osm_dokum_tarihi": "2026-11-24",
+    "yil_dagilimi": {
+     "2019": 128,
+     "2020": 157,
+     "2021": 96,
+     "2022": 278,
+     "2023": 176,
+     "2024": 164,
+     "2025": 227,
+     "2026": 193
+    },
+    "mevsim_dagilimi": {
+     "ilkbahar": 472,
+     "yaz": 475,
+     "sonbahar": 472
+    },
+    "atlanan_ve_sayaclar": {
+     "bulutKarBos": 309,
+     "yazilan_pencere": 473,
+     "goruntu": 1419,
+     "etiket_az": 1
+    },
+    "uretim_zamani": "2026-11-29T16:16Z"
+   },
+   "zamanlar": {
+    "yuklendi": "2026-11-29T20:34:14Z"
+   },
+   "surum_id": "01a22903-f2a2-7913-9027-a1420c78eaba",
+   "item_sayisi": 1419,
+   "bolum_ayari": {
+    "train": 990,
+    "val": 285,
+    "test": 144,
+    "unassigned": 0
+   }
   },
   {
    "id": "buyuk_otopark",

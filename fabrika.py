@@ -377,7 +377,7 @@ def _metrik_ozeti(gorev, m: dict) -> dict:
 def kuru_calistir(pilot: int, tarif_id: str | None) -> int:
     """Ağda hiçbir yazma yapmaz: ilk tarifin küçük bir pilotunu kurar, nelerin yükleneceğini yazdırır."""
     import tarifler
-    from cekirdek.evren_api import zip_parca
+    from cekirdek.evren_api import zip_parca, zip_parca_sinif
     k = kq.yukle(KOK / "kuyruk.json")
     kq.esitle(k, tarifler.SIRA)
     o = kq.bul(k, tarif_id) if tarif_id else (kq.sirada_bekleyen(k) or k["ogeler"][0])
@@ -391,12 +391,13 @@ def kuru_calistir(pilot: int, tarif_id: str | None) -> int:
     for b in ("train", "val", "test"):
         g = sorted((dizin / "images" / b).rglob("*.jpg"))
         parca = [len(g[i:i + BOY]) for i in range(0, len(g), BOY)]
-        boyut = sum(len(zip_parca(dizin, b, g[i:i + BOY])) for i in range(0, len(g), BOY)) / 1e6 if g else 0
+        zp = (lambda x: zip_parca_sinif(b, x)) if tarif["gorev"] == "classify" else (lambda x: zip_parca(dizin, b, x))
+        boyut = sum(len(zp(g[i:i + BOY])) for i in range(0, len(g), BOY)) / 1e6 if g else 0
         print(f"[kuru] YÜKLENİRDİ: set '{tarif['ad']}' (özel, lisans {tarif['lisans']}) bölüm {b}: {len(g)} görüntü, "
               f"ZIP parçaları {parca}, ~{boyut:.1f} MB")
     print(f"[kuru] YÜKLENİRDİ: sürüm v1.0, proje, eğitim {tarif['mimari']} {tarif['imgsz']} px {tarif['epok']} epok (kuru koşu >30 CR ise iptal)")
     print(f"[kuru] README uzunluğu {len(readme)} karakter; ilk satırlar:\n" + "\n".join(readme.splitlines()[:8]))
-    print(f"[kuru] örnek dosyalar: {[p.name for p in sorted((dizin / 'images' / 'train').glob('*.jpg'))[:3]]}")
+    print(f"[kuru] örnek dosyalar: {[p.name for p in sorted((dizin / 'images' / 'train').rglob('*.jpg'))[:3]]}")
     if os.environ.get("KURU_TEMIZLE", "1") == "1":
         shutil.rmtree(dizin, ignore_errors=True)
     return 0

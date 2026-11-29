@@ -2845,7 +2845,93 @@
   },
   {
    "id": "saglik_egitim_yerleskesi",
-   "durum": "bekliyor"
+   "durum": "yuklendi",
+   "set_id": "01a22905-e23a-73e2-a849-4ac96e64d13f",
+   "set_slug": "turkiye-hastane-ve-okul-yerleskesi-segmentasyonu-sentinel-2-cok-zamanli-osm",
+   "veri_ozeti": {
+    "tarif": "saglik_egitim_yerleskesi",
+    "siniflar": [
+     "hastane",
+     "okul"
+    ],
+    "goruntu_bolum": {
+     "val": 534,
+     "train": 1899,
+     "test": 267
+    },
+    "goruntu_toplam": 2700,
+    "pencere_bolum": {
+     "val": 178,
+     "train": 633,
+     "test": 89
+    },
+    "pencere_toplam": 900,
+    "etiket_satiri_bolum_sinif": {
+     "train": {
+      "hastane": 1272,
+      "okul": 2484
+     },
+     "val": {
+      "hastane": 387,
+      "okul": 768
+     },
+     "test": {
+      "hastane": 213,
+      "okul": 378
+     }
+    },
+    "goruntu_sayisi_sinifi_iceren": {
+     "train": {
+      "hastane": 1104,
+      "okul": 1323
+     },
+     "val": {
+      "hastane": 333,
+      "okul": 375
+     },
+     "test": {
+      "hastane": 168,
+      "okul": 177
+     }
+    },
+    "osm_kullanilabilir_cokgen": {
+     "okul": 2444,
+     "hastane": 685
+    },
+    "osm_dokum_tarihi": "2026-11-24",
+    "yil_dagilimi": {
+     "2019": 269,
+     "2020": 296,
+     "2021": 170,
+     "2022": 512,
+     "2023": 345,
+     "2024": 307,
+     "2025": 442,
+     "2026": 359
+    },
+    "mevsim_dagilimi": {
+     "ilkbahar": 894,
+     "yaz": 903,
+     "sonbahar": 903
+    },
+    "atlanan_ve_sayaclar": {
+     "bulutKarBos": 604,
+     "yazilan_pencere": 900,
+     "goruntu": 2700
+    },
+    "uretim_zamani": "2026-11-29T16:37Z"
+   },
+   "zamanlar": {
+    "yuklendi": "2026-11-29T20:39:07Z"
+   },
+   "surum_id": "01a22908-6943-7282-b940-6340a9550e68",
+   "item_sayisi": 2700,
+   "bolum_ayari": {
+    "train": 1899,
+    "val": 534,
+    "test": 267,
+    "unassigned": 0
+   }
   },
   {
    "id": "ulasim_enerji_altyapisi",

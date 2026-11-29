@@ -3224,7 +3224,95 @@
   },
   {
    "id": "akdeniz_liman_marina",
-   "durum": "bekliyor"
+   "durum": "yuklendi",
+   "set_id": "01a22910-0a67-7663-8727-e72d8ec9bb70",
+   "set_slug": "akdeniz-liman-ve-marina-segmentasyonu-turkiye-ve-akdeniz-komsulari-sentinel-2-cok-zamanli-osm",
+   "veri_ozeti": {
+    "tarif": "akdeniz_liman_marina",
+    "siniflar": [
+     "liman",
+     "marina"
+    ],
+    "goruntu_bolum": {
+     "train": 1495,
+     "val": 430,
+     "test": 216
+    },
+    "goruntu_toplam": 2141,
+    "pencere_bolum": {
+     "train": 499,
+     "val": 144,
+     "test": 72
+    },
+    "pencere_toplam": 715,
+    "etiket_satiri_bolum_sinif": {
+     "train": {
+      "liman": 207,
+      "marina": 1711
+     },
+     "val": {
+      "liman": 64,
+      "marina": 483
+     },
+     "test": {
+      "marina": 243,
+      "liman": 42
+     }
+    },
+    "goruntu_sayisi_sinifi_iceren": {
+     "train": {
+      "liman": 168,
+      "marina": 1369
+     },
+     "val": {
+      "liman": 55,
+      "marina": 408
+     },
+     "test": {
+      "marina": 201,
+      "liman": 30
+     }
+    },
+    "osm_kullanilabilir_cokgen": {
+     "marina": 896,
+     "liman": 118
+    },
+    "osm_dokum_tarihi": "2026-11-24",
+    "yil_dagilimi": {
+     "2019": 196,
+     "2020": 207,
+     "2021": 149,
+     "2022": 367,
+     "2023": 343,
+     "2024": 207,
+     "2025": 327,
+     "2026": 345
+    },
+    "mevsim_dagilimi": {
+     "ilkbahar": 717,
+     "yaz": 713,
+     "sonbahar": 711
+    },
+    "atlanan_ve_sayaclar": {
+     "bulutKarBos": 503,
+     "yazilan_pencere": 715,
+     "goruntu": 2141,
+     "okumaHatasi": 2,
+     "etiket_az": 2
+    },
+    "uretim_zamani": "2026-11-29T17:44Z"
+   },
+   "zamanlar": {
+    "yuklendi": "2026-11-29T20:49:37Z"
+   },
+   "surum_id": "01a22912-0670-7db1-86e2-99e08c17f663",
+   "item_sayisi": 2141,
+   "bolum_ayari": {
+    "train": 1495,
+    "val": 430,
+    "test": 216,
+    "unassigned": 0
+   }
   },
   {
    "id": "akdeniz_balik_ciftligi",

@@ -618,7 +618,9 @@ Kümeler sınıfa göre katmanlandı, yaklaşık 70/20/10 (train/val/test), sabi
 
 BOLGE_ADI = {"europe/turkey": "Türkiye", "europe/greece": "Yunanistan", "europe/cyprus": "Kıbrıs", "europe/italy": "İtalya",
              "europe/spain": "İspanya", "europe/croatia": "Hırvatistan", "europe/portugal": "Portekiz",
-             "europe/france": "Fransa", "africa/morocco": "Fas", "africa/tunisia": "Tunus"}
+             "europe/france": "Fransa", "africa/morocco": "Fas", "africa/tunisia": "Tunus",
+             "north-america/us/florida": "Florida (ABD)", "north-america/us/arizona": "Arizona (ABD)",
+             "north-america/us/georgia": "Georgia (ABD)", "north-america/us/texas": "Teksas (ABD)"}
 
 
 def tarif_olustur(id, ad, aciklama, siniflar, model_adi, sinirlar, hedef_pencere=900, imgsz=320, epok=60,

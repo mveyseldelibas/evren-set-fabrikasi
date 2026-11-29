@@ -121,18 +121,18 @@ Kapı ölçüsü: **{_yuzde(deger)}** (eşik %50).
 
 ## Sınırlar
 
-{sinirlar}{ek}- Yalnız {tarif.get('bolge_metni', 'Türkiye')} bölgesindeki Sentinel-2 L2A (10 m, kış dışı) görüntüleri için eğitildi; başka sensör, çözünürlük ya da bölgede sonuç güvenilir değildir.
+{sinirlar}{ek}- Yalnız {tarif.get('bolge_metni', 'Türkiye')} bölgesindeki {tarif.get('goruntu_metni', 'Sentinel-2 L2A (10 m, kış dışı)')} görüntüleri için eğitildi; başka sensör, çözünürlük ya da bölgede sonuç güvenilir değildir.
 - {tarif.get('etiket_notu', "Etiketler OpenStreetMap'ten gelir ve eksiktir; doğrulama ölçüsü bu yüzden iyimser ya da kötümser olabilir.")}
 - Araştırma amaçlıdır; resmî karar için tek başına kullanılmamalıdır.
 
 ## Veri, lisans ve atıf
 
 - Eğitim verisi: {tarif['ad']} veri seti. Kaynaklar: {kaynaklar}.
-- Görüntü: Contains modified Copernicus Sentinel data. Etiket: {tarif.get('etiket_atfi', '© OpenStreetMap katkıcıları (ODbL 1.0)')}.
+- Görüntü: {tarif.get('goruntu_atfi', 'Contains modified Copernicus Sentinel data.')} Etiket: {tarif.get('etiket_atfi', '© OpenStreetMap katkıcıları (ODbL 1.0)')}.
 - Mimari: {tarif['mimari']}, Ultralytics YOLO ile eğitildi (AGPL-3.0).
 """
 
 
 def atif_metni(tarif: dict) -> str:
-    return (f"Contains modified Copernicus Sentinel data. {tarif.get('etiket_atfi_en', '© OpenStreetMap contributors, ODbL 1.0.')} "
+    return (f"{tarif.get('goruntu_atfi_en', 'Contains modified Copernicus Sentinel data.')} {tarif.get('etiket_atfi_en', '© OpenStreetMap contributors, ODbL 1.0.')} "
             f"{tarif['ad']}.")

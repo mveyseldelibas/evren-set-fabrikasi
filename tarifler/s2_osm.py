@@ -526,7 +526,7 @@ def hazirla(tarif: dict, cikti: Path, pilot: int | None = None, is_parcacigi: in
     for b in BOLUM_ORAN:
         (cikti / "images" / b).mkdir(parents=True, exist_ok=True)
         (cikti / "labels" / b).mkdir(parents=True, exist_ok=True)
-    cokgenler, pbf_bilgi = osm_cikar.cikar_onbellekli(tarif["id"], siniflar, cikti / "_osm", log)
+    cokgenler, pbf_bilgi = osm_cikar.cikar_onbellekli(tarif["id"], siniflar, cikti / "_osm", log, tarif.get("bolgeler"))
     sayim_cokgen = Counter(siniflar[c["sinif"]]["ad"] for c in cokgenler)
     log(f"OSM kullanılabilir çokgen: {dict(sayim_cokgen)}")
     hedef = tarif.get("hedef_pencere", 900)
@@ -602,7 +602,7 @@ def ozet_yaz(tarif, u: Uretici, sayim_cokgen, pbf_bilgi, cikti: Path) -> dict:
 
 def yontem_metni(tarif: dict, ozet: dict) -> str:
     """README içindeki 'Yöntem' bölümü (motorun ne yaptığını açık yazar)."""
-    return f"""1. Konum adayları: OpenStreetMap (Geofabrik Türkiye dökümü, {ozet['osm_dokum_tarihi']}) içinden aşağıdaki etiket kurallarına uyan çokgenler alındı; \
+    return f"""1. Konum adayları: OpenStreetMap ({tarif.get('osm_kaynak_metni', 'Geofabrik Türkiye dökümü')}, {ozet['osm_dokum_tarihi']}) içinden aşağıdaki etiket kurallarına uyan çokgenler alındı; \
 çok küçük ve çok büyük olanlar elendi, askerî ve hassas nesneler dışlandı.
 2. Her çokgen için 224x224 piksellik (10 m çözünürlük, yaklaşık 2,24 km) bir pencere planlandı; büyük çokgenlerde en çok 3 pencere. \
 Pencere merkezleri birbirine en az 1,5 km uzaktır. Sınıf başına bir tavan uygulandı ki baskın sınıf diğerlerini ezmesin.
@@ -616,13 +616,27 @@ Kümeler sınıfa göre katmanlandı, yaklaşık 70/20/10 (train/val/test), sabi
 6. Etiketsiz (hedef nesnesi olmayan) pencere yoktur."""
 
 
+BOLGE_ADI = {"europe/turkey": "Türkiye", "europe/greece": "Yunanistan", "europe/cyprus": "Kıbrıs", "europe/italy": "İtalya",
+             "europe/spain": "İspanya", "europe/croatia": "Hırvatistan", "europe/portugal": "Portekiz",
+             "europe/france": "Fransa", "africa/morocco": "Fas", "africa/tunisia": "Tunus"}
+
+
 def tarif_olustur(id, ad, aciklama, siniflar, model_adi, sinirlar, hedef_pencere=900, imgsz=320, epok=60,
-                  sinif_tavani=None) -> dict:
-    """Sentinel-2 + OSM konu tarifi için standart TARIF sözlüğü."""
+                  sinif_tavani=None, bolgeler=None) -> dict:
+    """Sentinel-2 + OSM konu tarifi için standart TARIF sözlüğü. bolgeler: Geofabrik yolları (varsayılan yalnız Türkiye)."""
+    if bolgeler:
+        adlar = ", ".join(BOLGE_ADI.get(b, b) for b in bolgeler)
+        osm_metin = f"Geofabrik dökümleri: {adlar}"
+        osm_kaynak = {"ad": f"OpenStreetMap katkıcıları (Geofabrik: {adlar})", "url": "https://download.geofabrik.de/", "lisans": "ODbL-1.0"}
+        bolge_metni = adlar
+    else:
+        osm_metin, bolge_metni = "Geofabrik Türkiye dökümü", "Türkiye"
+        osm_kaynak = {"ad": "OpenStreetMap katkıcıları (Geofabrik Türkiye dökümü)", "url": "https://download.geofabrik.de/europe/turkey.html", "lisans": "ODbL-1.0"}
     return {
         "id": id, "ad": ad, "aciklama": aciklama, "gorev": "segment", "siniflar": siniflar,
+        "bolgeler": bolgeler, "bolge_metni": bolge_metni, "osm_kaynak_metni": osm_metin,
         "kaynaklar": [
-            {"ad": "OpenStreetMap katkıcıları (Geofabrik Türkiye dökümü)", "url": "https://download.geofabrik.de/europe/turkey.html", "lisans": "ODbL-1.0"},
+            osm_kaynak,
             {"ad": "Copernicus Sentinel-2 L2A (Microsoft Planetary Computer)", "url": "https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a", "lisans": "Copernicus açık veri koşulları (CC-BY-4.0 ile uyumlu)"},
         ],
         "lisans": "ODbL-1.0", "lisans_gorunen": "ODbL 1.0 (OpenStreetMap'ten türetilmiş veri tabanı; görüntü: Copernicus Sentinel)",

@@ -119,7 +119,7 @@ Kapı ölçüsü: **{_yuzde(deger)}** (eşik %50).
 
 ## Sınırlar
 
-{sinirlar}{ek}- Yalnız Türkiye'deki Sentinel-2 L2A (10 m, kış dışı) görüntüleri için eğitildi; başka sensör, çözünürlük ya da bölgede sonuç güvenilir değildir.
+{sinirlar}{ek}- Yalnız {tarif.get('bolge_metni', 'Türkiye')} bölgesindeki Sentinel-2 L2A (10 m, kış dışı) görüntüleri için eğitildi; başka sensör, çözünürlük ya da bölgede sonuç güvenilir değildir.
 - Etiketler OpenStreetMap'ten gelir ve eksiktir; doğrulama ölçüsü bu yüzden iyimser ya da kötümser olabilir.
 - Araştırma amaçlıdır; resmî karar için tek başına kullanılmamalıdır.
 

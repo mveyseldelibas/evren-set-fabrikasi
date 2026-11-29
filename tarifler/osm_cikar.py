@@ -161,8 +161,45 @@ def _imza(siniflar, pbf: Path) -> str:
     return hashlib.sha1(f"{ham}|{st.st_size}|{int(st.st_mtime)}".encode()).hexdigest()[:12]
 
 
-def cikar_onbellekli(tarif_id: str, siniflar, calisma_dizini: Path, log=print) -> tuple[list[dict], dict]:
-    """Aynı PBF ve aynı kurallar için sonucu veri/onbellek altında saklar (yerel denemeleri hızlandırır)."""
+def bolge_pbf(bolge: str, log=print) -> Path:
+    """Geofabrik bölge yolu (ör. "europe/greece") için döküm dosyası; Türkiye varsayılan dökümdür, diğerleri indirilir."""
+    if bolge in ("europe/turkey", "turkey"):
+        return pbf_yolu()
+    ad = bolge.rstrip("/").split("/")[-1]
+    p = KOK / "veri" / f"{ad}-latest.osm.pbf"
+    if not p.exists():
+        p.parent.mkdir(parents=True, exist_ok=True)
+        url = f"https://download.geofabrik.de/{bolge}-latest.osm.pbf"
+        t0 = time.time()
+        subprocess.run(["curl", "-fsSL", "--retry", "5", "--retry-delay", "10", "-o", str(p), url], check=True)
+        log(f"OSM dökümü indirildi: {ad} {p.stat().st_size / 1e6:.0f} MB, {time.time() - t0:.0f} sn")
+    return p
+
+
+def cikar_onbellekli(tarif_id: str, siniflar, calisma_dizini: Path, log=print, bolgeler=None) -> tuple[list[dict], dict]:
+    """Aynı PBF ve aynı kurallar için sonucu veri/onbellek altında saklar (yerel denemeleri hızlandırır).
+    bolgeler verilirse (Geofabrik yolları) her dökümden ayrı çıkarılıp birleştirilir; her çokgene 'bolge' yazılır."""
+    if bolgeler:
+        hepsi, tarihler, boyut = [], [], 0
+        for b in bolgeler:
+            ad = b.rstrip("/").split("/")[-1]
+            pbf = bolge_pbf(b, log)
+            imza = _imza(siniflar, pbf)
+            yol = KOK / "veri" / "onbellek" / f"osm_{tarif_id}_{ad}_{imza}.pkl"
+            if yol.exists():
+                parca = pickle.loads(yol.read_bytes())
+            else:
+                parca = cikar(pbf, siniflar, Path(calisma_dizini) / ad, log)
+                yol.parent.mkdir(parents=True, exist_ok=True)
+                yol.write_bytes(pickle.dumps(parca))
+            for h in parca:
+                h["bolge"] = ad
+                h["id"] = f"{ad}:{h['id']}"
+            log(f"OSM bölge {ad}: {len(parca)} çokgen")
+            hepsi += parca
+            boyut += pbf.stat().st_size
+            tarihler.append(time.strftime("%Y-%m-%d", time.gmtime(pbf.stat().st_mtime)))
+        return hepsi, {"pbf_boyut": boyut, "pbf_tarih": min(tarihler)}
     pbf = pbf_yolu()
     if not pbf.exists():
         raise FileNotFoundError(f"OSM dökümü yok: {pbf}")

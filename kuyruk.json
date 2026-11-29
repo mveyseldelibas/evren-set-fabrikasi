@@ -2405,7 +2405,85 @@
   },
   {
    "id": "ticari_alan",
-   "durum": "bekliyor"
+   "durum": "yuklendi",
+   "set_id": "01a228fb-9f46-7af3-a785-a913a07efc73",
+   "set_slug": "turkiye-ticari-alan-ve-alisveris-merkezi-segmentasyonu-sentinel-2-cok-zamanli-osm",
+   "veri_ozeti": {
+    "tarif": "ticari_alan",
+    "siniflar": [
+     "ticari_alan"
+    ],
+    "goruntu_bolum": {
+     "train": 1455,
+     "val": 402,
+     "test": 201
+    },
+    "goruntu_toplam": 2058,
+    "pencere_bolum": {
+     "train": 485,
+     "val": 134,
+     "test": 67
+    },
+    "pencere_toplam": 686,
+    "etiket_satiri_bolum_sinif": {
+     "train": {
+      "ticari_alan": 2856
+     },
+     "val": {
+      "ticari_alan": 564
+     },
+     "test": {
+      "ticari_alan": 291
+     }
+    },
+    "goruntu_sayisi_sinifi_iceren": {
+     "train": {
+      "ticari_alan": 1455
+     },
+     "val": {
+      "ticari_alan": 402
+     },
+     "test": {
+      "ticari_alan": 201
+     }
+    },
+    "osm_kullanilabilir_cokgen": {
+     "ticari_alan": 1351
+    },
+    "osm_dokum_tarihi": "2026-11-24",
+    "yil_dagilimi": {
+     "2019": 186,
+     "2020": 189,
+     "2021": 110,
+     "2022": 376,
+     "2023": 282,
+     "2024": 251,
+     "2025": 374,
+     "2026": 290
+    },
+    "mevsim_dagilimi": {
+     "sonbahar": 689,
+     "ilkbahar": 683,
+     "yaz": 686
+    },
+    "atlanan_ve_sayaclar": {
+     "bulutKarBos": 601,
+     "yazilan_pencere": 686,
+     "goruntu": 2058
+    },
+    "uretim_zamani": "2026-11-29T15:47Z"
+   },
+   "zamanlar": {
+    "yuklendi": "2026-11-29T20:27:30Z"
+   },
+   "surum_id": "01a228fd-c86d-7bb1-8085-326b1b0f5636",
+   "item_sayisi": 2058,
+   "bolum_ayari": {
+    "train": 1455,
+    "val": 402,
+    "test": 201,
+    "unassigned": 0
+   }
   },
   {
    "id": "cop_depolama",

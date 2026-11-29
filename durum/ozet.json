@@ -97,7 +97,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-11-29T20:27:34Z",
+ "son_calisma": "2026-11-29T20:30:17Z",
  "bu_calismada_yapilanlar": [
   "ticari_alan: veri kuruluyor",
   "cop_depolama: veri kuruluyor",
@@ -266,16 +266,20 @@
   "ticari_alan: set oluşturuldu (özel)",
   "ticari_alan: ZIP yükleme bitti",
   "yükleme doğrulandı: platform {'train': 1455, 'validation': 402, 'test': 201}, yerel {'train': 1455, 'val': 402, 'test': 201}, etiketsiz 0",
-  "ticari_alan: kuru koşu epok=60 tahmin=0.16 CR (x2.4=0.4)"
+  "ticari_alan: kuru koşu epok=60 tahmin=0.16 CR (x2.4=0.4)",
+  "cop_depolama: set oluşturuldu (özel)",
+  "cop_depolama: ZIP yükleme bitti",
+  "yükleme doğrulandı: platform {'train': 1614, 'validation': 465, 'test': 231}, yerel {'train': 1614, 'val': 465, 'test': 231}, etiketsiz 0"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 38,
- "kalan_tarif": 10,
+ "kalan_tarif": 9,
  "durum_sayilari": {
   "zayif": 19,
   "yayimlandi": 3,
   "hata": 5,
   "egitimde": 1,
-  "bekliyor": 10
+  "yuklendi": 1,
+  "bekliyor": 9
  }
 }

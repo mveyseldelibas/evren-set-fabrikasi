@@ -2492,7 +2492,87 @@
   },
   {
    "id": "cop_depolama",
-   "durum": "bekliyor"
+   "durum": "yuklendi",
+   "set_id": "01a228fd-ecb5-74b1-aaea-308da312e1e3",
+   "set_slug": "turkiye-kati-atik-depolama-cop-sahasi-segmentasyonu-sentinel-2-cok-zamanli-osm",
+   "veri_ozeti": {
+    "tarif": "cop_depolama",
+    "siniflar": [
+     "cop_depolama"
+    ],
+    "goruntu_bolum": {
+     "val": 465,
+     "train": 1614,
+     "test": 231
+    },
+    "goruntu_toplam": 2310,
+    "pencere_bolum": {
+     "val": 155,
+     "train": 538,
+     "test": 77
+    },
+    "pencere_toplam": 770,
+    "etiket_satiri_bolum_sinif": {
+     "train": {
+      "cop_depolama": 2319
+     },
+     "val": {
+      "cop_depolama": 597
+     },
+     "test": {
+      "cop_depolama": 327
+     }
+    },
+    "goruntu_sayisi_sinifi_iceren": {
+     "train": {
+      "cop_depolama": 1614
+     },
+     "val": {
+      "cop_depolama": 465
+     },
+     "test": {
+      "cop_depolama": 231
+     }
+    },
+    "osm_kullanilabilir_cokgen": {
+     "cop_depolama": 1062
+    },
+    "osm_dokum_tarihi": "2026-11-24",
+    "yil_dagilimi": {
+     "2019": 232,
+     "2020": 221,
+     "2021": 216,
+     "2022": 451,
+     "2023": 313,
+     "2024": 236,
+     "2025": 370,
+     "2026": 271
+    },
+    "mevsim_dagilimi": {
+     "ilkbahar": 764,
+     "yaz": 775,
+     "sonbahar": 771
+    },
+    "atlanan_ve_sayaclar": {
+     "bulutKarBos": 572,
+     "yazilan_pencere": 770,
+     "goruntu": 2310,
+     "gecerli_tarih_yok": 2,
+     "okumaHatasi": 3
+    },
+    "uretim_zamani": "2026-11-29T16:00Z"
+   },
+   "zamanlar": {
+    "yuklendi": "2026-11-29T20:30:17Z"
+   },
+   "surum_id": "01a22900-53aa-76c2-a7e7-b406d03278ef",
+   "item_sayisi": 2310,
+   "bolum_ayari": {
+    "train": 1614,
+    "val": 465,
+    "test": 231,
+    "unassigned": 0
+   }
   },
   {
    "id": "kumsal",

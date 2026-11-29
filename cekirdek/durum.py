@@ -83,7 +83,7 @@ def ozet_birlestir(bizim: dict, uzak: dict) -> dict:
     for gun, d in bizim.get("gunluk", {}).items():
         h = g.setdefault(gun, {})
         for k, v in d.items():
-            h[k] = max(v, h.get(k, 0))
+            h[k] = max(v, h.get(k, 0)) if isinstance(v, (int, float)) and isinstance(h.get(k, 0), (int, float)) else v
     yay = {y["tarif"]: y for y in uzak.get("yayinlananlar", [])}
     yay.update({y["tarif"]: y for y in bizim.get("yayinlananlar", [])})
     return {**uzak, **bizim, "gunluk": dict(sorted(g.items())), "yayinlananlar": list(yay.values())}

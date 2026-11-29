@@ -28,7 +28,8 @@ def gonder_gerekirse(api, f) -> None:
         return
     puan = s.get("tier_points")
     tsi = datetime.now(timezone.utc) + timedelta(hours=3)
-    gun = f.d.ozet["gunluk"].setdefault(tsi.date().isoformat(), {"yeni_yukleme": 0, "set_yayin": 0, "model_yayin": 0})
+    sayac = f.d.ozet["gunluk"].get(tsi.date().isoformat(), {})
+    gun = f.d.ozet.setdefault("telegram_gunluk", {}).setdefault(tsi.date().isoformat(), {})   # sayılar dışı alanlar ayrı
     gun.setdefault("puan_ilk", puan)
     if tsi.hour < 23 or gun.get("telegram"):
         f.gonder()
@@ -42,7 +43,7 @@ def gonder_gerekirse(api, f) -> None:
         f"EVREN günlük özet ({tsi.date().isoformat()})",
         f"Puan: {puan}" + (f" (bugün {fark:+})" if fark is not None else ""),
         f"Eğitim: bugün {bugun}/20 başladı, şu an {calisan} çalışıyor; iyileştirme {len(iyi)}",
-        f"Yayım: set {gun.get('set_yayin', 0)}/10, model {gun.get('model_yayin', 0)}/10",
+        f"Yayım: set {sayac.get('set_yayin', 0)}/10, model {sayac.get('model_yayin', 0)}/10",
         f"Etiket kaydı: {s.get('today_annotation_count')} · CR bugün {s.get('today_earned_cr')}",
         f"Kuyrukta bekleyen tarif: {bekleyen}" + (f" · iyileştirmesi geçen: {', '.join(gecen)}" if gecen else ""),
     ])

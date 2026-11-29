@@ -3052,7 +3052,87 @@
   },
   {
    "id": "akdeniz_sera",
-   "durum": "bekliyor"
+   "durum": "yuklendi",
+   "set_id": "01a2290b-067c-7df1-9bab-ccff407c6d41",
+   "set_slug": "akdeniz-sera-alani-segmentasyonu-turkiye-ve-akdeniz-komsulari-sentinel-2-cok-zamanli-osm",
+   "veri_ozeti": {
+    "tarif": "akdeniz_sera",
+    "siniflar": [
+     "sera"
+    ],
+    "goruntu_bolum": {
+     "train": 1579,
+     "val": 462,
+     "test": 228
+    },
+    "goruntu_toplam": 2269,
+    "pencere_bolum": {
+     "train": 527,
+     "val": 154,
+     "test": 76
+    },
+    "pencere_toplam": 757,
+    "etiket_satiri_bolum_sinif": {
+     "train": {
+      "sera": 13170
+     },
+     "val": {
+      "sera": 4929
+     },
+     "test": {
+      "sera": 1941
+     }
+    },
+    "goruntu_sayisi_sinifi_iceren": {
+     "train": {
+      "sera": 1579
+     },
+     "val": {
+      "sera": 462
+     },
+     "test": {
+      "sera": 228
+     }
+    },
+    "osm_kullanilabilir_cokgen": {
+     "sera": 14820
+    },
+    "osm_dokum_tarihi": "2026-11-24",
+    "yil_dagilimi": {
+     "2019": 220,
+     "2020": 223,
+     "2021": 154,
+     "2022": 396,
+     "2023": 356,
+     "2024": 193,
+     "2025": 340,
+     "2026": 387
+    },
+    "mevsim_dagilimi": {
+     "ilkbahar": 756,
+     "yaz": 756,
+     "sonbahar": 757
+    },
+    "atlanan_ve_sayaclar": {
+     "bulutKarBos": 546,
+     "yazilan_pencere": 757,
+     "goruntu": 2269,
+     "etiket_az": 43,
+     "okumaHatasi": 2
+    },
+    "uretim_zamani": "2026-11-29T17:17Z"
+   },
+   "zamanlar": {
+    "yuklendi": "2026-11-29T20:44:18Z"
+   },
+   "surum_id": "01a2290d-27d3-76a3-a06f-2c87547f14ed",
+   "item_sayisi": 2269,
+   "bolum_ayari": {
+    "train": 1579,
+    "val": 462,
+    "test": 228,
+    "unassigned": 0
+   }
   },
   {
    "id": "akdeniz_zeytinlik",

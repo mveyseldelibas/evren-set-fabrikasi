@@ -14,7 +14,8 @@ GECISLER = {
     "bekliyor": {"yuklendi", "hata"},
     "yuklendi": {"egitimde", "hata"},
     "egitimde": {"yayimlandi", "zayif", "hata"},
-    "yayimlandi": set(), "zayif": set(), "hata": {"bekliyor"},   # hata -> bekliyor: elle yeniden deneme
+    "yayimlandi": set(), "zayif": {"yayimlandi"}, "hata": {"bekliyor"},   # zayif -> yayimlandi: iyileştirme kapıyı geçerse
+      # hata -> bekliyor: elle yeniden deneme
 }
 # birleştirmede ilerlik sırası (uçtaki durumlar: hata < zayıf < yayımlandı)
 SIRA = {"bekliyor": 0, "yuklendi": 1, "egitimde": 2, "hata": 3, "zayif": 4, "yayimlandi": 5}

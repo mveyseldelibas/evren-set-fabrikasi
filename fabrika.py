@@ -108,7 +108,8 @@ class Fabrika:
         self.d.eylem(f"{o['id']}: kapılar geçildi, yayım penceresini bekliyor")
 
     def yayimla_hazirlar(self, bekle: bool = True) -> None:
-        hazir = [o for o in self.d.kuyruk["ogeler"] if o["durum"] == "egitimde" and o.get("yayina_hazir")]
+        hazir = [o for o in self.d.kuyruk["ogeler"] if o.get("yayina_hazir") and (o["durum"] == "egitimde" or (
+            o["durum"] == "zayif" and (o.get("iyi") or {}).get("durum") == "gecti"))]
         if not hazir:
             return
         if not self.pencere_izni(bekle):
@@ -408,6 +409,7 @@ def main(argv=None) -> int:
     ap.add_argument("--kuru", action="store_true", help="ağda yazma yok; ilk tarifin pilotunu kur ve yazdır")
     ap.add_argument("--pilot", type=int, default=12)
     ap.add_argument("--tarif", help="yalnız bu tarifi başlat (bekliyor olmalı)")
+    ap.add_argument("--doldur", action="store_true", help="gün içi: izle, boş eğitim haklarını iyileştirmeyle doldur, yayımla, özet")
     a = ap.parse_args(argv)
     if a.kuru:
         return kuru_calistir(a.pilot, a.tarif)
@@ -419,10 +421,22 @@ def main(argv=None) -> int:
                 yayim=os.environ.get("YAYIM", "1") != "0",
                 gunluk_yeni=int(os.environ.get("GUNLUK_YENI", "1") or 1))
     kq.esitle(f.d.kuyruk, tarifler.SIRA)
+    from cekirdek import iyilestir
+    if a.doldur:            # 29.11: gün içi doldurma koşusu (izle, iyileştirme, pencere açıksa yayım, özet)
+        f.izle()
+        iyilestir.izle(f)
+        iyilestir.baslat(f)
+        f.yayimla_hazirlar(bekle=False)
+        f.bitir()
+        from cekirdek import ozet_bildir
+        ozet_bildir.gonder_gerekirse(api, f)
+        return 0
     f.izle()
+    iyilestir.izle(f)
     f.devam_et()
     f.gonder()
     f.yeni_baslat(a.tarif)
+    iyilestir.baslat(f)
     f.yayimla_hazirlar()
     f.bitir()
     return 1 if f.d.hatalar and not f.d.eylemler else 0

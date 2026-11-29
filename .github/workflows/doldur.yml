@@ -1,0 +1,43 @@
+name: doldur
+# Gün içi doldurma (29.11): eğitimleri izler, boş günlük eğitim haklarını gerekçeli iyileştirmeyle doldurur,
+# yayım penceresindeyse kapıyı geçenleri yayımlar, 23:35 TSİ koşusunda Telegram'a günlük özet gönderir.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "15 0 * * *"    # 03:15 TSİ
+    - cron: "15 6 * * *"    # 09:15 TSİ
+    - cron: "15 12 * * *"   # 15:15 TSİ
+    - cron: "35 20 * * *"   # 23:35 TSİ (yayım penceresi + günlük özet)
+
+concurrency:
+  group: fabrika
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  doldur:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      PYTHONIOENCODING: utf-8
+      CI: "true"
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Git kimliği (yalnız durum dosyaları için)
+        run: |
+          git config user.name "set-fabrikasi-bot"
+          git config user.email "set-fabrikasi-bot@users.noreply.github.com"
+      - name: Doldur
+        env:
+          EVREN_PLATFORM_KEY: ${{ secrets.EVREN_PLATFORM_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python -P fabrika.py --doldur

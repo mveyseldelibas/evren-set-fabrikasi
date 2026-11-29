@@ -41,7 +41,7 @@ class YamaUretici(s2_raster.RasterUretici):
         return k
 
 
-def yamala(tarif: dict, u: YamaUretici, cikti: Path, log=print) -> Counter:
+def yamala(tarif: dict, u: YamaUretici, cikti: Path, log=print, pilot=None) -> Counter:
     """Pencere görüntülerinden saf yamaları keser, sınıf başına tavanla dengeler, ImageFolder'a yazar."""
     import cv2
     import numpy as np
@@ -85,7 +85,8 @@ def yamala(tarif: dict, u: YamaUretici, cikti: Path, log=print) -> Counter:
         say[(b, d)] += 1
         yazilan.append((b, d, kid))
     # az örnekli sınıfı çıkar: eğitimde en az `en_az_sinif` yaması olmalı
-    dusur = {d for d in range(len(siniflar)) if say[("train", d)] < y.get("en_az_sinif", 150)}
+    en_az = 1 if pilot else y.get("en_az_sinif", 150)
+    dusur = {d for d in range(len(siniflar)) if say[("train", d)] < en_az}
     for d in dusur:
         log(f"sınıf düşürüldü (az örnek): {siniflar[d]} train={say[('train', d)]}")
         for b in BOLUM_ORAN:
@@ -125,7 +126,7 @@ def hazirla(tarif: dict, cikti: Path, pilot: int | None = None, is_parcacigi: in
                 log(f"  {min(b + is_parcacigi * 4, len(penceler))}/{len(penceler)} aday | {dict(u.say)} | {time.time() - t0:.0f} sn")
     finally:
         u.kaynak.kapat()
-    say = yamala(tarif, u, cikti, log)
+    say = yamala(tarif, u, cikti, log, pilot)
     siniflar = [s["ad"] for s in tarif["siniflar"]]
     bol_img, bol_pen, yil, mev = Counter(), Counter(), Counter(), Counter()
     sinif_bolum = {b: Counter() for b in BOLUM_ORAN}

@@ -244,34 +244,21 @@ class PencereTesti(unittest.TestCase):
         return fabrika.Fabrika(api, d, bugun=BUGUN, tarifler_kaydi=lambda i: modul, bekle=bekle, log=lambda *a: None,
                                simdi=lambda: t["an"])
 
-    def test_pencere_disi_yayim_ertelenir(self):
+    def test_tavan_dolmadiysa_her_saatte_yayimlar(self):        # 29.11: yayım puanı için tavan dolmadan yayımla
         with tempfile.TemporaryDirectory() as d:
             api = SahteApi({})
-            f = self._fabrika(api, self.U(10, 0), d)          # 13:00 TSİ, pencereye 10 saat var (> azami 4 saat)
-            f.yayimla_hazirlar()
-            self.assertEqual(f.d.kuyruk["ogeler"][0]["durum"], "egitimde")
-            self.assertFalse(any(c[0] == "set_gorunurluk" for c in api.cagrilar))
-
-    def test_pencereye_yakinsa_bekler_ve_yayimlar(self):
-        with tempfile.TemporaryDirectory() as d:
-            api = SahteApi({})
-            f = self._fabrika(api, self.U(19, 0), d)          # 22:00 TSİ: pencereye 85 dk
+            f = self._fabrika(api, self.U(10, 0), d)          # 13:00 TSİ, CR düşük
             f.yayimla_hazirlar()
             self.assertEqual(f.d.kuyruk["ogeler"][0]["durum"], "yayimlandi")
 
-    def test_tavan_doluysa_her_an_yayimlar(self):
+    def test_tavan_doluysa_yayim_ertelenir(self):
         with tempfile.TemporaryDirectory() as d:
             api = SahteApi({})
             api.kazanc_ozeti = lambda: {"today_earned_cr": 100}
-            f = self._fabrika(api, self.U(10, 0), d)
-            f.yayimla_hazirlar()
-            self.assertEqual(f.d.kuyruk["ogeler"][0]["durum"], "yayimlandi")
-
-    def test_pencere_kacti(self):
-        with tempfile.TemporaryDirectory() as d:
-            f = self._fabrika(SahteApi({}), self.U(20, 59), d)
+            f = self._fabrika(api, self.U(20, 30), d)
             f.yayimla_hazirlar()
             self.assertEqual(f.d.kuyruk["ogeler"][0]["durum"], "egitimde")
+            self.assertFalse(any(c[0] == "set_gorunurluk" for c in api.cagrilar))
 
     def test_yukleme_pencere_disinda_ertelenir(self):
         with tempfile.TemporaryDirectory() as d:

@@ -29,6 +29,7 @@ from datetime import datetime, timezone  # noqa: E402
 from cekirdek import kuyruk as kq           # noqa: E402
 
 BOY = 300                    # ZIP parçası başına görüntü
+YAYIM_CR_SINIRI = 95          # bunun üstünde yayım puanı tavana takılır (29.11)
 KAZANC_CR_ESIK, KAZANC_ETIKET_ESIK = 60, 300   # platform günlük etiket sayacı 300'de durur (27.11)
 EN_AZ_DISK_GB = 3.0
 BITIS_DURUMLARI = ("COMPLETED", "SUCCEEDED")
@@ -112,8 +113,11 @@ class Fabrika:
             o["durum"] == "zayif" and (o.get("iyi") or {}).get("durum") == "gecti"))]
         if not hazir:
             return
-        if not self.pencere_izni(bekle):
-            self.d.eylem(f"yayım ertelendi (CR penceresi): {[o['id'] for o in hazir]}")
+        # 29.11: günlük 100 CR dolunca yayım puan getirmez. Yayımın CR'si küçük (set 3/gün, model 2/gün) olduğu için
+        # tavan dolmadan, günün herhangi bir saatinde yayımla; tavan doluysa ertesi güne bırak.
+        cr = self._bugun_cr()
+        if cr is None or cr >= YAYIM_CR_SINIRI:
+            self.d.eylem(f"yayım ertelendi (bugün CR {cr}; tavan dolu ya da okunamadı): {[o['id'] for o in hazir]}")
             return
         for o in hazir:
             if not (self.d.hakki_var("set_yayin") and self.d.hakki_var("model_yayin")):

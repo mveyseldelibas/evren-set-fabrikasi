@@ -3139,7 +3139,85 @@
   },
   {
    "id": "akdeniz_zeytinlik",
-   "durum": "bekliyor"
+   "durum": "yuklendi",
+   "set_id": "01a2290d-4187-7c91-9484-097440df727e",
+   "set_slug": "akdeniz-zeytinlik-segmentasyonu-turkiye-ve-akdeniz-komsulari-sentinel-2-cok-zamanli-osm",
+   "veri_ozeti": {
+    "tarif": "akdeniz_zeytinlik",
+    "siniflar": [
+     "zeytinlik"
+    ],
+    "goruntu_bolum": {
+     "test": 240,
+     "train": 1680,
+     "val": 480
+    },
+    "goruntu_toplam": 2400,
+    "pencere_bolum": {
+     "test": 80,
+     "train": 560,
+     "val": 160
+    },
+    "pencere_toplam": 800,
+    "etiket_satiri_bolum_sinif": {
+     "train": {
+      "zeytinlik": 13311
+     },
+     "val": {
+      "zeytinlik": 3060
+     },
+     "test": {
+      "zeytinlik": 1359
+     }
+    },
+    "goruntu_sayisi_sinifi_iceren": {
+     "train": {
+      "zeytinlik": 1680
+     },
+     "val": {
+      "zeytinlik": 480
+     },
+     "test": {
+      "zeytinlik": 240
+     }
+    },
+    "osm_kullanilabilir_cokgen": {
+     "zeytinlik": 31014
+    },
+    "osm_dokum_tarihi": "2026-11-24",
+    "yil_dagilimi": {
+     "2019": 243,
+     "2020": 232,
+     "2021": 223,
+     "2022": 447,
+     "2023": 367,
+     "2024": 187,
+     "2025": 342,
+     "2026": 359
+    },
+    "mevsim_dagilimi": {
+     "ilkbahar": 800,
+     "yaz": 801,
+     "sonbahar": 799
+    },
+    "atlanan_ve_sayaclar": {
+     "bulutKarBos": 386,
+     "yazilan_pencere": 800,
+     "goruntu": 2400
+    },
+    "uretim_zamani": "2026-11-29T17:30Z"
+   },
+   "zamanlar": {
+    "yuklendi": "2026-11-29T20:47:14Z"
+   },
+   "surum_id": "01a2290f-d8cc-7141-a4d8-8d9b9fdf4dc2",
+   "item_sayisi": 2400,
+   "bolum_ayari": {
+    "train": 1680,
+    "val": 480,
+    "test": 240,
+    "unassigned": 0
+   }
   },
   {
    "id": "akdeniz_liman_marina",

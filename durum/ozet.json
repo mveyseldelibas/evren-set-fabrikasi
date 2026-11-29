@@ -97,7 +97,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-11-29T20:44:21Z",
+ "son_calisma": "2026-11-29T20:47:14Z",
  "bu_calismada_yapilanlar": [
   "ticari_alan: veri kuruluyor",
   "cop_depolama: veri kuruluyor",
@@ -296,19 +296,23 @@
   "akdeniz_sera: ZIP yükleme bitti",
   "yükleme doğrulandı: platform {'train': 1579, 'validation': 462, 'test': 228}, yerel {'train': 1579, 'val': 462, 'test': 228}, etiketsiz 0",
   "akdeniz_sera: kuru koşu epok=60 tahmin=0.00 CR (x2.4=0.0)",
-  "akdeniz_sera: kuru koşu epok=36 tahmin=0.00 CR (x2.4=0.0)"
+  "akdeniz_sera: kuru koşu epok=36 tahmin=0.00 CR (x2.4=0.0)",
+  "akdeniz_zeytinlik: set oluşturuldu (özel)",
+  "akdeniz_zeytinlik: ZIP yükleme bitti",
+  "yükleme doğrulandı: platform {'train': 1680, 'validation': 480, 'test': 240}, yerel {'train': 1680, 'val': 480, 'test': 240}, etiketsiz 0"
  ],
  "bu_calismada_hatalar": [
   "saglik_egitim_yerleskesi: RuntimeError eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz",
   "akdeniz_sera: RuntimeError eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz"
  ],
  "kuyruk_uzunlugu": 38,
- "kalan_tarif": 3,
+ "kalan_tarif": 2,
  "durum_sayilari": {
   "zayif": 19,
   "yayimlandi": 3,
   "hata": 7,
   "egitimde": 6,
-  "bekliyor": 3
+  "yuklendi": 1,
+  "bekliyor": 2
  }
 }

@@ -24,6 +24,11 @@
    "yeni_yukleme": 10,
    "set_yayin": 2,
    "model_yayin": 2
+  },
+  "2026-11-29": {
+   "yeni_yukleme": 0,
+   "set_yayin": 0,
+   "model_yayin": 0
   }
  },
  "yayinlananlar": [
@@ -92,15 +97,15 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-11-28T22:14:51Z",
+ "son_calisma": "2026-11-29T15:36:59Z",
  "bu_calismada_yapilanlar": [],
  "bu_calismada_hatalar": [],
- "kuyruk_uzunlugu": 34,
- "kalan_tarif": 7,
+ "kuyruk_uzunlugu": 38,
+ "kalan_tarif": 11,
  "durum_sayilari": {
   "zayif": 19,
   "yayimlandi": 3,
   "hata": 5,
-  "bekliyor": 7
+  "bekliyor": 11
  }
 }

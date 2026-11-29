@@ -2430,6 +2430,22 @@
   {
    "id": "ulasim_enerji_altyapisi",
    "durum": "bekliyor"
+  },
+  {
+   "id": "akdeniz_sera",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "akdeniz_zeytinlik",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "akdeniz_liman_marina",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "akdeniz_balik_ciftligi",
+   "durum": "bekliyor"
   }
  ]
 }

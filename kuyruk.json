@@ -3052,7 +3052,7 @@
   },
   {
    "id": "akdeniz_sera",
-   "durum": "yuklendi",
+   "durum": "hata",
    "set_id": "01a2290b-067c-7df1-9bab-ccff407c6d41",
    "set_slug": "akdeniz-sera-alani-segmentasyonu-turkiye-ve-akdeniz-komsulari-sentinel-2-cok-zamanli-osm",
    "veri_ozeti": {
@@ -3123,7 +3123,8 @@
     "uretim_zamani": "2026-11-29T17:17Z"
    },
    "zamanlar": {
-    "yuklendi": "2026-11-29T20:44:18Z"
+    "yuklendi": "2026-11-29T20:44:18Z",
+    "hata": "2026-11-29T20:44:21Z"
    },
    "surum_id": "01a2290d-27d3-76a3-a06f-2c87547f14ed",
    "item_sayisi": 2269,
@@ -3132,7 +3133,9 @@
     "val": 462,
     "test": 228,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a2290d-30f5-7790-9b68-04810c5643e0",
+   "neden": "RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz"
   },
   {
    "id": "akdeniz_zeytinlik",

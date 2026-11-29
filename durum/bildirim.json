@@ -50,6 +50,13 @@
    "mesaj": "Eğitim başladı: Türkiye Havalimanı, Demiryolu ve Enerji Tesisi Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (2073 öğe, ~0 CR)."
   },
   {
+   "id": "2026-11-29T20:44:21Z-hata-akdeniz_sera",
+   "zaman": "2026-11-29T20:44:21Z",
+   "tur": "hata",
+   "tarif": "akdeniz_sera",
+   "mesaj": "Tarif başarısız: akdeniz_sera (RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz)."
+  },
+  {
    "id": "2026-11-28T22:14:36Z-zayif-ciplak_kaya_ve_kum",
    "zaman": "2026-11-28T22:14:36Z",
    "tur": "zayif",
@@ -408,13 +415,6 @@
   }
  ],
  "gecmis": [
-  {
-   "id": "2026-11-25T00:03:45Z-hata-sanayi_bolgesi",
-   "zaman": "2026-11-25T00:03:45Z",
-   "tur": "hata",
-   "tarif": "sanayi_bolgesi",
-   "mesaj": "Tarif başarısız: sanayi_bolgesi (ApiHata: set oluşturma: HTTP 422 {\"success\":false,\"error\":{\"code\":\"VALIDATION_ERROR\",\"message\":\"license: 'MIT', 'Apache-2.0', 'CC)."
-  },
   {
    "id": "2026-11-25T00:32:23Z-hata-sanayi_bolgesi",
    "zaman": "2026-11-25T00:32:23Z",
@@ -827,6 +827,13 @@
    "tur": "basladi",
    "tarif": "ulasim_enerji_altyapisi",
    "mesaj": "Eğitim başladı: Türkiye Havalimanı, Demiryolu ve Enerji Tesisi Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (2073 öğe, ~0 CR)."
+  },
+  {
+   "id": "2026-11-29T20:44:21Z-hata-akdeniz_sera",
+   "zaman": "2026-11-29T20:44:21Z",
+   "tur": "hata",
+   "tarif": "akdeniz_sera",
+   "mesaj": "Tarif başarısız: akdeniz_sera (RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz)."
   }
  ]
 }

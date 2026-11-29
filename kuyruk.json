@@ -2969,12 +2969,22 @@
    "cr_gercek": "1.43",
    "neden": "başarı ölçüsü 0.334 < 0.50",
    "iyi": {
-    "durum": "egitimde",
+    "durum": "zayif",
     "is_id": "01a22961-3b4b-7123-bd2f-aa37d55d3fec",
     "mimari": "yolo11m-seg",
     "model_adi": "tr-buyuk-otopark-seg-sentinel2-yolo11m-seg",
     "onceki_olcu": 0.33449,
-    "zaman": "2026-11-29T22:16:08Z"
+    "zaman": "2026-11-29T22:16:08Z",
+    "model_id": "01a22972-e642-70e0-8f61-63022d06f14e",
+    "metrik": {
+     "mAP50": 0.40974,
+     "mask_mAP50": 0.37083,
+     "mAP50_95": 0.15525,
+     "mask_mAP50_95": 0.11632,
+     "precision": 0.58213,
+     "recall": 0.4,
+     "kapi_olcusu": 0.37083
+    }
    }
   },
   {
@@ -3197,12 +3207,22 @@
    "cr_gercek": "2.01",
    "neden": "başarı ölçüsü 0.382 < 0.50",
    "iyi": {
-    "durum": "egitimde",
+    "durum": "zayif",
     "is_id": "01a22961-27e6-7d72-b3b1-e2f4ab7ce0d5",
     "mimari": "yolo11m-seg",
     "model_adi": "tr-ulasim-enerji-seg-sentinel2-yolo11m-seg",
     "onceki_olcu": 0.38238,
-    "zaman": "2026-11-29T22:16:03Z"
+    "zaman": "2026-11-29T22:16:03Z",
+    "model_id": "01a2296e-a18a-7291-82d0-2a12512f8b62",
+    "metrik": {
+     "mAP50": 0.45653,
+     "mask_mAP50": 0.39083,
+     "mAP50_95": 0.25448,
+     "mask_mAP50_95": 0.17732,
+     "precision": 0.53159,
+     "recall": 0.45814,
+     "kapi_olcusu": 0.39083
+    }
    }
   },
   {

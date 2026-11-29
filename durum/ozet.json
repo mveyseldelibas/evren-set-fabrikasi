@@ -118,15 +118,10 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-11-29T22:16:54Z",
+ "son_calisma": "2026-11-29T22:39:17Z",
  "bu_calismada_yapilanlar": [
-  "atiksu_aritma: kapılar geçildi, yayım penceresini bekliyor",
-  "ticari_alan: iyileştirme de zayıf (%41.7)",
-  "ulasim_enerji_altyapisi: iyileştirme eğitimi başladı (yolo11m-seg, önceki ölçü %38.2)",
-  "buyuk_otopark: iyileştirme eğitimi başladı (yolo11m-seg, önceki ölçü %33.4)",
-  "maden_ocagi: iyileştirme eğitimi başladı (yolo11m-seg, önceki ölçü %28.0)",
-  "tarim_arazisi: iyileştirme eğitimi başladı (yolo11m-seg, önceki ölçü %22.8)",
-  "atiksu_aritma: yayımlandı"
+  "buyuk_otopark: iyileştirme de zayıf (%37.1)",
+  "ulasim_enerji_altyapisi: iyileştirme de zayıf (%39.1)"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 42,

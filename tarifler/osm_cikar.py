@@ -163,10 +163,8 @@ def _imza(siniflar, pbf: Path) -> str:
 
 def bolge_pbf(bolge: str, log=print) -> Path:
     """Geofabrik bölge yolu (ör. "europe/greece") için döküm dosyası; Türkiye varsayılan dökümdür, diğerleri indirilir."""
-    if bolge in ("europe/turkey", "turkey"):
-        return pbf_yolu()
     ad = bolge.rstrip("/").split("/")[-1]
-    p = KOK / "veri" / f"{ad}-latest.osm.pbf"
+    p = pbf_yolu() if ad == "turkey" else KOK / "veri" / f"{ad}-latest.osm.pbf"
     if not p.exists():
         p.parent.mkdir(parents=True, exist_ok=True)
         url = f"https://download.geofabrik.de/{bolge}-latest.osm.pbf"

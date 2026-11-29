@@ -97,7 +97,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-11-29T20:27:30Z",
+ "son_calisma": "2026-11-29T20:27:34Z",
  "bu_calismada_yapilanlar": [
   "ticari_alan: veri kuruluyor",
   "cop_depolama: veri kuruluyor",
@@ -265,7 +265,8 @@
   "pencere dışı (23:24 TSİ) ve bugünkü kazanç 19.5 < 100; pencereye 0 dk var, bekleniyor",
   "ticari_alan: set oluşturuldu (özel)",
   "ticari_alan: ZIP yükleme bitti",
-  "yükleme doğrulandı: platform {'train': 1455, 'validation': 402, 'test': 201}, yerel {'train': 1455, 'val': 402, 'test': 201}, etiketsiz 0"
+  "yükleme doğrulandı: platform {'train': 1455, 'validation': 402, 'test': 201}, yerel {'train': 1455, 'val': 402, 'test': 201}, etiketsiz 0",
+  "ticari_alan: kuru koşu epok=60 tahmin=0.16 CR (x2.4=0.4)"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 38,
@@ -274,7 +275,7 @@
   "zayif": 19,
   "yayimlandi": 3,
   "hata": 5,
-  "yuklendi": 1,
+  "egitimde": 1,
   "bekliyor": 10
  }
 }

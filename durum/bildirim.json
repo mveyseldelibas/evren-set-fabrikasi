@@ -71,6 +71,13 @@
    "mesaj": "Tarif başarısız: akdeniz_liman_marina (RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz)."
   },
   {
+   "id": "2026-11-29T20:49:55Z-kuyruk-",
+   "zaman": "2026-11-29T20:49:55Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 1 tarif kaldı; yenilerini ekleyin."
+  },
+  {
    "id": "2026-11-28T22:14:36Z-zayif-ciplak_kaya_ve_kum",
    "zaman": "2026-11-28T22:14:36Z",
    "tur": "zayif",
@@ -429,13 +436,6 @@
   }
  ],
  "gecmis": [
-  {
-   "id": "2026-11-25T19:12:05Z-zayif-sanayi_bolgesi",
-   "zaman": "2026-11-25T19:12:05Z",
-   "tur": "zayif",
-   "tarif": "sanayi_bolgesi",
-   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Sanayi Bölgesi Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.392 < 0.50)."
-  },
   {
    "id": "2026-11-25T19:45:03Z-basladi-mezarlik",
    "zaman": "2026-11-25T19:45:03Z",
@@ -848,6 +848,13 @@
    "tur": "hata",
    "tarif": "akdeniz_liman_marina",
    "mesaj": "Tarif başarısız: akdeniz_liman_marina (RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz)."
+  },
+  {
+   "id": "2026-11-29T20:49:55Z-kuyruk-",
+   "zaman": "2026-11-29T20:49:55Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 1 tarif kaldı; yenilerini ekleyin."
   }
  ]
 }

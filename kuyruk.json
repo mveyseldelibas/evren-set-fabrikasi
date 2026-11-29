@@ -2581,7 +2581,86 @@
   },
   {
    "id": "kumsal",
-   "durum": "bekliyor"
+   "durum": "yuklendi",
+   "set_id": "01a22900-86e6-70a2-8b1b-afcc14267109",
+   "set_slug": "turkiye-kumsal-plaj-segmentasyonu-sentinel-2-cok-zamanli-osm",
+   "veri_ozeti": {
+    "tarif": "kumsal",
+    "siniflar": [
+     "kumsal"
+    ],
+    "goruntu_bolum": {
+     "test": 186,
+     "train": 1245,
+     "val": 363
+    },
+    "goruntu_toplam": 1794,
+    "pencere_bolum": {
+     "test": 62,
+     "train": 415,
+     "val": 121
+    },
+    "pencere_toplam": 598,
+    "etiket_satiri_bolum_sinif": {
+     "train": {
+      "kumsal": 1929
+     },
+     "val": {
+      "kumsal": 528
+     },
+     "test": {
+      "kumsal": 288
+     }
+    },
+    "goruntu_sayisi_sinifi_iceren": {
+     "train": {
+      "kumsal": 1245
+     },
+     "val": {
+      "kumsal": 363
+     },
+     "test": {
+      "kumsal": 186
+     }
+    },
+    "osm_kullanilabilir_cokgen": {
+     "kumsal": 854
+    },
+    "osm_dokum_tarihi": "2026-11-24",
+    "yil_dagilimi": {
+     "2019": 176,
+     "2020": 188,
+     "2021": 155,
+     "2022": 313,
+     "2023": 230,
+     "2024": 191,
+     "2025": 270,
+     "2026": 271
+    },
+    "mevsim_dagilimi": {
+     "sonbahar": 595,
+     "ilkbahar": 600,
+     "yaz": 599
+    },
+    "atlanan_ve_sayaclar": {
+     "bulutKarBos": 290,
+     "yazilan_pencere": 598,
+     "goruntu": 1794,
+     "etiket_az": 2
+    },
+    "uretim_zamani": "2026-11-29T16:08Z"
+   },
+   "zamanlar": {
+    "yuklendi": "2026-11-29T20:32:18Z"
+   },
+   "surum_id": "01a22902-2bd5-7d42-8e2a-ca4435d56564",
+   "item_sayisi": 1794,
+   "bolum_ayari": {
+    "train": 1245,
+    "val": 363,
+    "test": 186,
+    "unassigned": 0
+   }
   },
   {
    "id": "atiksu_aritma",

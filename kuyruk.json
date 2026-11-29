@@ -2938,7 +2938,112 @@
   },
   {
    "id": "ulasim_enerji_altyapisi",
-   "durum": "bekliyor"
+   "durum": "yuklendi",
+   "set_id": "01a22908-9ff0-7220-a175-11155b02c54f",
+   "set_slug": "turkiye-havalimani-demiryolu-ve-enerji-tesisi-segmentasyonu-sentinel-2-cok-zamanli-osm",
+   "veri_ozeti": {
+    "tarif": "ulasim_enerji_altyapisi",
+    "siniflar": [
+     "havalimani",
+     "demiryolu_alani",
+     "trafo_merkezi",
+     "termik_santral"
+    ],
+    "goruntu_bolum": {
+     "train": 1452,
+     "val": 408,
+     "test": 213
+    },
+    "goruntu_toplam": 2073,
+    "pencere_bolum": {
+     "train": 484,
+     "val": 136,
+     "test": 71
+    },
+    "pencere_toplam": 691,
+    "etiket_satiri_bolum_sinif": {
+     "train": {
+      "havalimani": 267,
+      "trafo_merkezi": 954,
+      "termik_santral": 186,
+      "demiryolu_alani": 402
+     },
+     "val": {
+      "trafo_merkezi": 258,
+      "termik_santral": 51,
+      "havalimani": 81,
+      "demiryolu_alani": 129
+     },
+     "test": {
+      "havalimani": 36,
+      "trafo_merkezi": 135,
+      "termik_santral": 24,
+      "demiryolu_alani": 60
+     }
+    },
+    "goruntu_sayisi_sinifi_iceren": {
+     "train": {
+      "havalimani": 255,
+      "trafo_merkezi": 858,
+      "termik_santral": 162,
+      "demiryolu_alani": 363
+     },
+     "val": {
+      "trafo_merkezi": 225,
+      "termik_santral": 48,
+      "havalimani": 72,
+      "demiryolu_alani": 99
+     },
+     "test": {
+      "havalimani": 36,
+      "trafo_merkezi": 123,
+      "termik_santral": 21,
+      "demiryolu_alani": 54
+     }
+    },
+    "osm_kullanilabilir_cokgen": {
+     "trafo_merkezi": 632,
+     "termik_santral": 83,
+     "havalimani": 74,
+     "demiryolu_alani": 185
+    },
+    "osm_dokum_tarihi": "2026-11-24",
+    "yil_dagilimi": {
+     "2019": 183,
+     "2020": 168,
+     "2021": 160,
+     "2022": 421,
+     "2023": 274,
+     "2024": 233,
+     "2025": 350,
+     "2026": 284
+    },
+    "mevsim_dagilimi": {
+     "sonbahar": 696,
+     "yaz": 691,
+     "ilkbahar": 686
+    },
+    "atlanan_ve_sayaclar": {
+     "bulutKarBos": 570,
+     "yazilan_pencere": 691,
+     "goruntu": 2073,
+     "etiket_az": 8,
+     "okumaHatasi": 3,
+     "gecerli_tarih_yok": 1
+    },
+    "uretim_zamani": "2026-11-29T16:49Z"
+   },
+   "zamanlar": {
+    "yuklendi": "2026-11-29T20:41:46Z"
+   },
+   "surum_id": "01a2290a-d9d7-7f42-9e2f-8efb1f59983c",
+   "item_sayisi": 2073,
+   "bolum_ayari": {
+    "train": 1452,
+    "val": 408,
+    "test": 213,
+    "unassigned": 0
+   }
   },
   {
    "id": "akdeniz_sera",

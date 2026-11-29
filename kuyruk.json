@@ -100,7 +100,10 @@
     "kapi_olcusu": 0.39209
    },
    "cr_gercek": "2.37",
-   "neden": "başarı ölçüsü 0.392 < 0.50"
+   "neden": "başarı ölçüsü 0.392 < 0.50",
+   "iyi": {
+    "durum": "onceden_denendi"
+   }
   },
   {
    "id": "mezarlik",
@@ -746,7 +749,10 @@
     "recall": 0.58052,
     "kapi_olcusu": 0.48739
    },
-   "cr_gercek": "1.39"
+   "cr_gercek": "1.39",
+   "iyi": {
+    "durum": "onceden_denendi"
+   }
   },
   {
    "id": "sera",
@@ -1551,7 +1557,10 @@
     "kapi_olcusu": 0.29182
    },
    "cr_gercek": "2.95",
-   "neden": "başarı ölçüsü 0.292 < 0.50"
+   "neden": "başarı ölçüsü 0.292 < 0.50",
+   "iyi": {
+    "durum": "onceden_denendi"
+   }
   },
   {
    "id": "tarim_arazisi",
@@ -1754,7 +1763,10 @@
     "kapi_olcusu": 0.39824
    },
    "cr_gercek": "2.81",
-   "neden": "başarı ölçüsü 0.398 < 0.50"
+   "neden": "başarı ölçüsü 0.398 < 0.50",
+   "iyi": {
+    "durum": "onceden_denendi"
+   }
   },
   {
    "id": "calilik_ve_funda",
@@ -2176,7 +2188,12 @@
     "recall": 0.35701,
     "kapi_olcusu": 0.32053
    },
-   "cr_gercek": "2.51"
+   "cr_gercek": "2.51",
+   "iyi": {
+    "durum": "atlandi",
+    "neden": "kuru koşu geçersiz ya da pahalı (0.0 CR)",
+    "zaman": "2026-11-29T20:51:02Z"
+   }
   },
   {
    "id": "ic_su_yuzeyleri",
@@ -2300,7 +2317,10 @@
     "kapi_olcusu": 0.32739
    },
    "cr_gercek": "2.90",
-   "neden": "başarı ölçüsü 0.327 < 0.50"
+   "neden": "başarı ölçüsü 0.327 < 0.50",
+   "iyi": {
+    "durum": "onceden_denendi"
+   }
   },
   {
    "id": "hayvancilik_tesisi",
@@ -2401,11 +2421,14 @@
     "kapi_olcusu": 0.33274
    },
    "cr_gercek": "2.33",
-   "neden": "başarı ölçüsü 0.333 < 0.50"
+   "neden": "başarı ölçüsü 0.333 < 0.50",
+   "iyi": {
+    "durum": "onceden_denendi"
+   }
   },
   {
    "id": "ticari_alan",
-   "durum": "egitimde",
+   "durum": "zayif",
    "set_id": "01a228fb-9f46-7af3-a785-a913a07efc73",
    "set_slug": "turkiye-ticari-alan-ve-alisveris-merkezi-segmentasyonu-sentinel-2-cok-zamanli-osm",
    "veri_ozeti": {
@@ -2475,7 +2498,8 @@
    },
    "zamanlar": {
     "yuklendi": "2026-11-29T20:27:30Z",
-    "egitimde": "2026-11-29T20:27:34Z"
+    "egitimde": "2026-11-29T20:27:34Z",
+    "zayif": "2026-11-29T20:50:33Z"
    },
    "surum_id": "01a228fd-c86d-7bb1-8085-326b1b0f5636",
    "item_sayisi": 2058,
@@ -2488,11 +2512,31 @@
    "proje_id": "01a228fd-d11a-7891-89e8-88a0dca06673",
    "is_id": "01a228fd-d61b-7132-b0f5-05ff6b685593",
    "epok": 60,
-   "tahmin_cr": 0.16
+   "tahmin_cr": 0.16,
+   "model_id": "01a2290a-05a9-7593-bc05-f0536190dde7",
+   "metrik": {
+    "mAP50": 0.45612,
+    "mask_mAP50": 0.42261,
+    "mAP50_95": 0.17126,
+    "mask_mAP50_95": 0.13945,
+    "precision": 0.64842,
+    "recall": 0.448,
+    "kapi_olcusu": 0.42261
+   },
+   "cr_gercek": "1.76",
+   "neden": "başarı ölçüsü 0.423 < 0.50",
+   "iyi": {
+    "durum": "egitimde",
+    "is_id": "01a22913-4f1d-7e12-957e-42191c55e300",
+    "mimari": "yolo11m-seg",
+    "model_adi": "tr-ticari-alan-seg-sentinel2-yolo11m-seg",
+    "onceki_olcu": 0.42261,
+    "zaman": "2026-11-29T20:51:01Z"
+   }
   },
   {
    "id": "cop_depolama",
-   "durum": "egitimde",
+   "durum": "zayif",
    "set_id": "01a228fd-ecb5-74b1-aaea-308da312e1e3",
    "set_slug": "turkiye-kati-atik-depolama-cop-sahasi-segmentasyonu-sentinel-2-cok-zamanli-osm",
    "veri_ozeti": {
@@ -2564,7 +2608,8 @@
    },
    "zamanlar": {
     "yuklendi": "2026-11-29T20:30:17Z",
-    "egitimde": "2026-11-29T20:30:22Z"
+    "egitimde": "2026-11-29T20:30:22Z",
+    "zayif": "2026-11-29T20:50:42Z"
    },
    "surum_id": "01a22900-53aa-76c2-a7e7-b406d03278ef",
    "item_sayisi": 2310,
@@ -2577,7 +2622,24 @@
    "proje_id": "01a22900-5b68-71b0-b947-c9b9c30dfd93",
    "is_id": "01a22900-67ae-7530-9165-ff7ab4105a07",
    "epok": 60,
-   "tahmin_cr": 0.17
+   "tahmin_cr": 0.17,
+   "model_id": "01a22912-7856-7713-8dcf-31dd41b99e1e",
+   "metrik": {
+    "mAP50": 0.38231,
+    "mask_mAP50": 0.32817,
+    "mAP50_95": 0.12884,
+    "mask_mAP50_95": 0.09813,
+    "precision": 0.53306,
+    "recall": 0.39965,
+    "kapi_olcusu": 0.32817
+   },
+   "cr_gercek": "2.06",
+   "neden": "başarı ölçüsü 0.328 < 0.50",
+   "iyi": {
+    "durum": "atlandi",
+    "neden": "kuru koşu geçersiz ya da pahalı (0.0 CR)",
+    "zaman": "2026-11-29T20:51:02Z"
+   }
   },
   {
    "id": "kumsal",
@@ -3319,6 +3381,14 @@
   },
   {
    "id": "akdeniz_balik_ciftligi",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "arazi_ortusu_siniflandirma",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "urun_turu_siniflandirma",
    "durum": "bekliyor"
   }
  ]

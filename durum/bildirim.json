@@ -1,6 +1,20 @@
 {
  "mesajlar": [
   {
+   "id": "2026-11-29T20:50:33Z-zayif-ticari_alan",
+   "zaman": "2026-11-29T20:50:33Z",
+   "tur": "zayif",
+   "tarif": "ticari_alan",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Ticari Alan ve Alışveriş Merkezi Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.423 < 0.50)."
+  },
+  {
+   "id": "2026-11-29T20:50:42Z-zayif-cop_depolama",
+   "zaman": "2026-11-29T20:50:42Z",
+   "tur": "zayif",
+   "tarif": "cop_depolama",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Katı Atık Depolama (Çöp Sahası) Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.328 < 0.50)."
+  },
+  {
    "id": "2026-11-29T20:27:34Z-basladi-ticari_alan",
    "zaman": "2026-11-29T20:27:34Z",
    "tur": "basladi",
@@ -437,27 +451,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-11-25T19:45:03Z-basladi-mezarlik",
-   "zaman": "2026-11-25T19:45:03Z",
-   "tur": "basladi",
-   "tarif": "mezarlik",
-   "mesaj": "Eğitim başladı: Türkiye Mezarlık Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (2699 öğe, ~0 CR)."
-  },
-  {
-   "id": "2026-11-26T20:26:16Z-yayimlandi-mezarlik",
-   "zaman": "2026-11-26T20:26:16Z",
-   "tur": "yayimlandi",
-   "tarif": "mezarlik",
-   "mesaj": "Yayımlandı: Türkiye Mezarlık Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (ölçü %68.1, 2699 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-mezarlik-seg-sentinel2-yolo11s-seg"
-  },
-  {
-   "id": "2026-11-27T16:04:45Z-hata-zeytinlik",
-   "zaman": "2026-11-27T16:04:45Z",
-   "tur": "hata",
-   "tarif": "zeytinlik",
-   "mesaj": "Tarif başarısız: zeytinlik (RuntimeError: yeterli görüntü üretilemedi: 240 < 1000)."
-  },
-  {
    "id": "2026-11-27T16:06:07Z-hata-hobi_bahcesi",
    "zaman": "2026-11-27T16:06:07Z",
    "tur": "hata",
@@ -855,6 +848,27 @@
    "tur": "kuyruk",
    "tarif": "",
    "mesaj": "Kuyrukta yalnız 1 tarif kaldı; yenilerini ekleyin."
+  },
+  {
+   "id": "2026-11-25T19:12:05Z-zayif-sanayi_bolgesi",
+   "zaman": "2026-11-25T19:12:05Z",
+   "tur": "zayif",
+   "tarif": "sanayi_bolgesi",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Sanayi Bölgesi Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.392 < 0.50)."
+  },
+  {
+   "id": "2026-11-29T20:50:33Z-zayif-ticari_alan",
+   "zaman": "2026-11-29T20:50:33Z",
+   "tur": "zayif",
+   "tarif": "ticari_alan",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Ticari Alan ve Alışveriş Merkezi Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.423 < 0.50)."
+  },
+  {
+   "id": "2026-11-29T20:50:42Z-zayif-cop_depolama",
+   "zaman": "2026-11-29T20:50:42Z",
+   "tur": "zayif",
+   "tarif": "cop_depolama",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Katı Atık Depolama (Çöp Sahası) Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.328 < 0.50)."
   }
  ]
 }

@@ -27,8 +27,8 @@
   },
   "2026-11-29": {
    "yeni_yukleme": 10,
-   "set_yayin": 0,
-   "model_yayin": 0
+   "set_yayin": 1,
+   "model_yayin": 1
   }
  },
  "yayinlananlar": [
@@ -94,22 +94,47 @@
    "zaman": "2026-11-28T17:46:26Z",
    "set_url": "https://evren.ssyz.org.tr/datasets/u43bd0650c87e/turkiye-gunes-enerjisi-santrali-segmentasyonu-sentinel-2-cok-zamanli-osm",
    "model_url": "https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-gunes-santrali-seg-sentinel2-yolo11s-seg"
+  },
+  {
+   "tarif": "atiksu_aritma",
+   "ad": "Türkiye Atık Su Arıtma Tesisi Segmentasyonu - Sentinel-2 çok zamanlı (OSM)",
+   "set_id": "01a22902-46a6-76a2-b84a-f248e7e00839",
+   "set_slug": "turkiye-atik-su-aritma-tesisi-segmentasyonu-sentinel-2-cok-zamanli-osm",
+   "model_adi": "tr-atiksu-aritma-seg-sentinel2-yolo11s-seg",
+   "model_id": "01a2291a-79e7-7cc1-bd94-2cf935c0f8d9",
+   "model_slug": "tr-atiksu-aritma-seg-sentinel2-yolo11s-seg",
+   "metrik": {
+    "mAP50": 0.6893,
+    "mask_mAP50": 0.66161,
+    "mAP50_95": 0.27001,
+    "mask_mAP50_95": 0.23329,
+    "precision": 0.70289,
+    "recall": 0.67029,
+    "kapi_olcusu": 0.66161
+   },
+   "zaman": "2026-11-29T22:16:54Z",
+   "set_url": "https://evren.ssyz.org.tr/datasets/u43bd0650c87e/turkiye-atik-su-aritma-tesisi-segmentasyonu-sentinel-2-cok-zamanli-osm",
+   "model_url": "https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-atiksu-aritma-seg-sentinel2-yolo11s-seg"
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-11-29T22:15:54Z",
+ "son_calisma": "2026-11-29T22:16:54Z",
  "bu_calismada_yapilanlar": [
   "atiksu_aritma: kapılar geçildi, yayım penceresini bekliyor",
-  "ticari_alan: iyileştirme de zayıf (%41.7)"
+  "ticari_alan: iyileştirme de zayıf (%41.7)",
+  "ulasim_enerji_altyapisi: iyileştirme eğitimi başladı (yolo11m-seg, önceki ölçü %38.2)",
+  "buyuk_otopark: iyileştirme eğitimi başladı (yolo11m-seg, önceki ölçü %33.4)",
+  "maden_ocagi: iyileştirme eğitimi başladı (yolo11m-seg, önceki ölçü %28.0)",
+  "tarim_arazisi: iyileştirme eğitimi başladı (yolo11m-seg, önceki ölçü %22.8)",
+  "atiksu_aritma: yayımlandı"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 42,
  "kalan_tarif": 5,
  "durum_sayilari": {
   "zayif": 24,
-  "yayimlandi": 3,
+  "yayimlandi": 4,
   "hata": 9,
-  "egitimde": 1,
   "bekliyor": 5
  }
 }

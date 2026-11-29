@@ -963,7 +963,15 @@
     "recall": 0.40881,
     "kapi_olcusu": 0.28028
    },
-   "cr_gercek": "1.35"
+   "cr_gercek": "1.35",
+   "iyi": {
+    "durum": "egitimde",
+    "is_id": "01a22961-4153-7941-9dfe-e7ca65b76df7",
+    "mimari": "yolo11m-seg",
+    "model_adi": "tr-maden-ocagi-seg-sentinel2-yolo11m-seg",
+    "onceki_olcu": 0.28028,
+    "zaman": "2026-11-29T22:16:09Z"
+   }
   },
   {
    "id": "arazi_ortusu_worldcover",
@@ -1660,7 +1668,15 @@
     "kapi_olcusu": 0.22774
    },
    "cr_gercek": "2.82",
-   "neden": "başarı ölçüsü 0.228 < 0.50"
+   "neden": "başarı ölçüsü 0.228 < 0.50",
+   "iyi": {
+    "durum": "egitimde",
+    "is_id": "01a22961-4715-7ef1-85f0-b4be068c6d4c",
+    "mimari": "yolo11m-seg",
+    "model_adi": "tr-tarla-seg-sentinel2-yolo11m-seg",
+    "onceki_olcu": 0.22774,
+    "zaman": "2026-11-29T22:16:11Z"
+   }
   },
   {
    "id": "konut_alani",
@@ -2754,7 +2770,7 @@
   },
   {
    "id": "atiksu_aritma",
-   "durum": "egitimde",
+   "durum": "yayimlandi",
    "set_id": "01a22902-46a6-76a2-b84a-f248e7e00839",
    "set_slug": "turkiye-atik-su-aritma-tesisi-segmentasyonu-sentinel-2-cok-zamanli-osm",
    "veri_ozeti": {
@@ -2825,7 +2841,8 @@
    },
    "zamanlar": {
     "yuklendi": "2026-11-29T20:34:14Z",
-    "egitimde": "2026-11-29T20:34:23Z"
+    "egitimde": "2026-11-29T20:34:23Z",
+    "yayimlandi": "2026-11-29T22:16:54Z"
    },
    "surum_id": "01a22903-f2a2-7913-9027-a1420c78eaba",
    "item_sayisi": 1419,
@@ -2849,8 +2866,7 @@
     "recall": 0.67029,
     "kapi_olcusu": 0.66161
    },
-   "cr_gercek": "1.44",
-   "yayina_hazir": true
+   "cr_gercek": "1.44"
   },
   {
    "id": "buyuk_otopark",
@@ -2951,7 +2967,15 @@
     "kapi_olcusu": 0.33449
    },
    "cr_gercek": "1.43",
-   "neden": "başarı ölçüsü 0.334 < 0.50"
+   "neden": "başarı ölçüsü 0.334 < 0.50",
+   "iyi": {
+    "durum": "egitimde",
+    "is_id": "01a22961-3b4b-7123-bd2f-aa37d55d3fec",
+    "mimari": "yolo11m-seg",
+    "model_adi": "tr-buyuk-otopark-seg-sentinel2-yolo11m-seg",
+    "onceki_olcu": 0.33449,
+    "zaman": "2026-11-29T22:16:08Z"
+   }
   },
   {
    "id": "saglik_egitim_yerleskesi",
@@ -3171,7 +3195,15 @@
     "kapi_olcusu": 0.38238
    },
    "cr_gercek": "2.01",
-   "neden": "başarı ölçüsü 0.382 < 0.50"
+   "neden": "başarı ölçüsü 0.382 < 0.50",
+   "iyi": {
+    "durum": "egitimde",
+    "is_id": "01a22961-27e6-7d72-b3b1-e2f4ab7ce0d5",
+    "mimari": "yolo11m-seg",
+    "model_adi": "tr-ulasim-enerji-seg-sentinel2-yolo11m-seg",
+    "onceki_olcu": 0.38238,
+    "zaman": "2026-11-29T22:16:03Z"
+   }
   },
   {
    "id": "akdeniz_sera",

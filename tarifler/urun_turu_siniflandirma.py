@@ -6,7 +6,7 @@ from tarifler.urun_turu_worldcereal import RASTER as _R, SINIFLAR as _S
 
 SINIFLAR = [dict(s) for s in _S]
 RASTER = dict(_R)
-RASTER.update({"tek_sinif_atla": False, "en_az_kapsama": 0.3, "aday_carpani": 1.8})
+RASTER.update({"tek_sinif_atla": False, "en_az_kapsama": 0.3, "aday_carpani": 1.5})
 YAMA = {"saflik": 0.80, "sinif_tavani": 2400, "en_az_sinif": 150}
 
 TARIF = s2_yama.tarif_olustur(
@@ -25,7 +25,7 @@ TARIF = s2_yama.tarif_olustur(
                 "url": "https://zenodo.org/records/7875105",
                 "lisans": "CC-BY-4.0; atıf: ESA WorldCereal consortium, Van Tricht vd. 2023, ESSD 15, 5491-5515"}],
     lisans="CC-BY-4.0", lisans_gorunen="CC BY 4.0 (ESA WorldCereal'den türetilmiş etiket; görüntü: Copernicus Sentinel)",
-    hedef_pencere=700,
+    hedef_pencere=1600,
 )
 TARIF["etiket_notu"] = "Etiketler ESA WorldCereal 2021 haritalarından gelir (model ürünü); doğrulama ölçüsü bu hatayı da içerir."
 TARIF["etiket_atfi"] = "ESA WorldCereal 2021 (CC BY 4.0), Van Tricht vd. 2023"

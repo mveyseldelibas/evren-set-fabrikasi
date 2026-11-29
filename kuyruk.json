@@ -2845,7 +2845,7 @@
   },
   {
    "id": "saglik_egitim_yerleskesi",
-   "durum": "yuklendi",
+   "durum": "hata",
    "set_id": "01a22905-e23a-73e2-a849-4ac96e64d13f",
    "set_slug": "turkiye-hastane-ve-okul-yerleskesi-segmentasyonu-sentinel-2-cok-zamanli-osm",
    "veri_ozeti": {
@@ -2922,7 +2922,8 @@
     "uretim_zamani": "2026-11-29T16:37Z"
    },
    "zamanlar": {
-    "yuklendi": "2026-11-29T20:39:07Z"
+    "yuklendi": "2026-11-29T20:39:07Z",
+    "hata": "2026-11-29T20:39:12Z"
    },
    "surum_id": "01a22908-6943-7282-b940-6340a9550e68",
    "item_sayisi": 2700,
@@ -2931,7 +2932,9 @@
     "val": 534,
     "test": 267,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a22908-713f-7ab3-9c94-861099e2fc80",
+   "neden": "RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz"
   },
   {
    "id": "ulasim_enerji_altyapisi",

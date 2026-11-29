@@ -70,7 +70,7 @@ def yamala(tarif: dict, u: YamaUretici, cikti: Path, log=print, pilot=None) -> C
     for b in BOLUM_ORAN:
         for s in siniflar:
             (cikti / "_yama" / b / s).mkdir(parents=True, exist_ok=True)
-    yazilan = []
+    yazilan, ozetler = [], {}
     for b, d, kid, ad, ox, oy in aday:
         if say[(b, d)] >= tavan[b]:
             continue
@@ -83,6 +83,14 @@ def yamala(tarif: dict, u: YamaUretici, cikti: Path, log=print, pilot=None) -> C
         if float((yama.min(axis=2) > 235).mean()) > 0.3:     # doymuş beyaz (tuz gölü, pus): sınıf görüntüden okunamaz
             u.say["yama_doymus"] += 1
             continue
+        # platform neredeyse aynı görüntüleri eliyor (ör. tek renk su): sınıf içinde dHash farkı <= 6 bit olanı alma
+        gri = cv2.resize(cv2.cvtColor(yama, cv2.COLOR_BGR2GRAY), (9, 8), interpolation=cv2.INTER_AREA)
+        h = np.packbits((gri[:, 1:] > gri[:, :-1]).reshape(-1))
+        onceki = ozetler.setdefault(d, [])
+        if onceki and int(np.unpackbits(np.bitwise_xor(np.stack(onceki), h), axis=1).sum(axis=1).min()) <= 6:
+            u.say["yama_benzer"] += 1
+            continue
+        onceki.append(h)
         hedef = cikti / "_yama" / b / siniflar[d] / f"{ad}_y{ox:03d}{oy:03d}.jpg"
         cv2.imwrite(str(hedef), yama, [cv2.IMWRITE_JPEG_QUALITY, 95])
         say[(b, d)] += 1

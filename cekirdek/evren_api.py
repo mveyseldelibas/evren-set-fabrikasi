@@ -114,7 +114,8 @@ class EvrenApi:
         self._tamam(self._iste("PATCH", f"/datasets/{set_id}", headers=self.hj, json={"readme": metin}), "set readme")
 
     def set_gorunurluk(self, set_id, gorunurluk) -> None:
-        self._tamam(self._iste("PATCH", f"/datasets/{set_id}", headers=self.hj, json={"visibility": gorunurluk}),
+        self._tamam(self._iste("PATCH", f"/datasets/{set_id}", headers=self.hj,
+                                    json={"visibility": gorunurluk, **({"contributions_enabled": True} if gorunurluk == "public" else {})}),
                     "set görünürlüğü")
 
     # -- eğitim --------------------------------------------------------------------------

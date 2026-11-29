@@ -27,9 +27,9 @@ YAMA = {"saflik": 0.80, "sinif_tavani": 1800, "en_az_sinif": 150}
 
 TARIF = s2_yama.tarif_olustur(
     id="arazi_ortusu_siniflandirma",
-    ad="Türkiye Arazi Örtüsü Sınıflandırma (EuroSAT tarzı, 8 sınıf) - Sentinel-2 2021 + ESA WorldCover",
+    ad="Türkiye Arazi Örtüsü Sınıflandırma (EuroSAT tarzı) - Sentinel-2 2021 + ESA WorldCover",
     aciklama="Türkiye genelinde Sentinel-2 L2A (10 m, 2021) görüntülerinden kesilmiş 64x64 px'lik (640 m) yamalar ve her yama için tek arazi örtüsü "
-             "sınıfı (ağaç, çalılık, çayır, tarım, yapılaşmış alan, çıplak alan, su, sulak alan). Etiket ESA WorldCover 2021'den; yalnız tek sınıfın "
+             "sınıfı (ağaç, çayır, tarım, yapılaşmış alan, su, sulak alan; çalılık ve çıplak alan yeterli saf yama verirse). Etiket ESA WorldCover 2021'den; yalnız tek sınıfın "
              "en az %80'ini kapladığı yamalar alındı. EuroSAT'ın Türkiye'yi kapsamadığı yerde, aynı biçimde bir Türkiye seti.",
     siniflar=SINIFLAR, model_adi="tr-arazi-ortusu-cls-sentinel2-yolo11s-cls",
     sinirlar=["Etiket, ESA'nın bir model ile ürettiği haritadır (yaklaşık %75-80 genel doğruluk); el ile denetlenmedi.",

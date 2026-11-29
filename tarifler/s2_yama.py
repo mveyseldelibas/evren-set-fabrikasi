@@ -80,6 +80,9 @@ def yamala(tarif: dict, u: YamaUretici, cikti: Path, log=print, pilot=None) -> C
         yama = img[oy:oy + YAMA, ox:ox + YAMA]
         if float((yama.max(axis=2) < 8).mean()) > 0.01:     # boş/kara piksel
             continue
+        if float((yama.min(axis=2) > 235).mean()) > 0.3:     # doymuş beyaz (tuz gölü, pus): sınıf görüntüden okunamaz
+            u.say["yama_doymus"] += 1
+            continue
         hedef = cikti / "_yama" / b / siniflar[d] / f"{ad}_y{ox:03d}{oy:03d}.jpg"
         cv2.imwrite(str(hedef), yama, [cv2.IMWRITE_JPEG_QUALITY, 95])
         say[(b, d)] += 1
@@ -142,6 +145,9 @@ def hazirla(tarif: dict, cikti: Path, pilot: int | None = None, is_parcacigi: in
     with open(cikti / "meta.jsonl", "w", encoding="utf-8") as f:
         for m in sorted(u.meta, key=lambda m: m["konum_id"]):
             f.write(json.dumps({a: v for a, v in m.items() if a != "_maske"}, ensure_ascii=False) + "\n")
+    kalan = [s for s in siniflar if s not in tarif.get("_dusen_siniflar", [])]
+    (cikti / "data.yaml").write_text("path: .\ntrain: images/train\nval: images/val\ntest: images/test\nnames:\n"
+                                     + "".join(f"  {i}: {s}\n" for i, s in enumerate(kalan)), encoding="utf-8")
     ozet = {
         "tarif": tarif["id"], "siniflar": [s for s in siniflar if s not in tarif.get("_dusen_siniflar", [])],
         "dusen_siniflar": tarif.get("_dusen_siniflar", []),
@@ -201,7 +207,8 @@ def set_readme(tarif: dict, ozet: dict, yontem: str) -> str:
 
 ## Sınırlar
 
-{sinirlar}- Yalnız saf yamalar alındığı için karışık arazi (kent kenarı, tarla-orman sınırı) sette az temsil edilir; gerçek kullanımda karışık yamalarda doğruluk düşer.
+{sinirlar}- Tuz Gölü gibi aşırı parlak (doymuş beyaz) yamalar, sınıf görüntüden okunamadığı için çıkarıldı.
+- Yalnız saf yamalar alındığı için karışık arazi (kent kenarı, tarla-orman sınırı) sette az temsil edilir; gerçek kullanımda karışık yamalarda doğruluk düşer.
 - Bu bir tarama veri setidir; resmî arazi kullanım kararı için tek başına kullanılmamalıdır.
 
 ## Veri kaynakları, lisans ve atıf

@@ -2492,7 +2492,7 @@
   },
   {
    "id": "cop_depolama",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "set_id": "01a228fd-ecb5-74b1-aaea-308da312e1e3",
    "set_slug": "turkiye-kati-atik-depolama-cop-sahasi-segmentasyonu-sentinel-2-cok-zamanli-osm",
    "veri_ozeti": {
@@ -2563,7 +2563,8 @@
     "uretim_zamani": "2026-11-29T16:00Z"
    },
    "zamanlar": {
-    "yuklendi": "2026-11-29T20:30:17Z"
+    "yuklendi": "2026-11-29T20:30:17Z",
+    "egitimde": "2026-11-29T20:30:22Z"
    },
    "surum_id": "01a22900-53aa-76c2-a7e7-b406d03278ef",
    "item_sayisi": 2310,
@@ -2572,7 +2573,11 @@
     "val": 465,
     "test": 231,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a22900-5b68-71b0-b947-c9b9c30dfd93",
+   "is_id": "01a22900-67ae-7530-9165-ff7ab4105a07",
+   "epok": 60,
+   "tahmin_cr": 0.17
   },
   {
    "id": "kumsal",

@@ -224,7 +224,7 @@ class RasterUretici(Uretici):
             self.say["etiket_bos"] += 1
             return [], Counter()
         baskin, n = dagilim.most_common(1)[0]
-        if self.r.get("hedefli") and n > KARO * KARO * 0.97:
+        if self.r.get("hedefli") and self.r.get("tek_sinif_atla", True) and n > KARO * KARO * 0.97:
             self.say["tamamen_tek_sinif"] += 1        # ör. göl içi: tarihler neredeyse aynı, platform tekrar sayıp eliyor
             return [], Counter()
         if n / toplam > YAYGIN_ESIK and baskin in self.yaygin:
@@ -232,6 +232,9 @@ class RasterUretici(Uretici):
             if rng.random() < self.r.get("seyreltme", 0.6):
                 self.say["tek_sinif_seyreltildi"] += 1
                 return [], Counter()
+        if getattr(self, "maske_sakla", False):          # s2_yama: pencere maskesinden yama etiketi çıkarılır
+            with self.kilit:
+                self.maskeler[(epsg, tuple(sinirlar))] = maske
         satir, piksel = [], Counter()
         for sn in sorted(dagilim):
             ik = (maske == sn).astype(np.uint8)

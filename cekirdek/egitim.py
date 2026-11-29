@@ -21,6 +21,8 @@ def govde(tarif: dict, surum_id: str, epok: int) -> dict:
     hp = copy.deepcopy(HIPER_TABAN)
     hp.update(run_name=tarif["model_adi"], epochs=epok, imgsz=tarif["imgsz"], task=tarif["gorev"],
               tags=[tarif["model_adi"], tarif["mimari"], "sentinel2", "turkiye"])
+    if tarif["gorev"] == "classify":
+        hp.update(batch=64, mosaic=0, patience=15, close_mosaic=0, degrees=0)
     return {"dataset_version_id": surum_id, "architecture": tarif["mimari"], "hyperparams": hp}
 
 

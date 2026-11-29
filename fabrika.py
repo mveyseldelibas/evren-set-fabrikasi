@@ -298,14 +298,16 @@ class Fabrika:
         self._egitim_baslat(o, tarif)
 
     def _zip_yukle(self, tarif_id, set_id, dizin: Path) -> None:
-        from cekirdek.evren_api import zip_parca
+        from cekirdek.evren_api import zip_parca, zip_parca_sinif
         import random
+        sinif = self.tarif_yukle(tarif_id).TARIF["gorev"] == "classify"
         for b in ("train", "val", "test"):
-            g = sorted((dizin / "images" / b).glob("*.jpg"))
+            g = sorted((dizin / "images" / b).rglob("*.jpg"))
             random.Random(0).shuffle(g)
             for i in range(0, len(g), BOY):
                 ad = f"{b}-{i:05d}"
-                if not self.api.zip_yukle(set_id, ad, zip_parca(dizin, b, g[i:i + BOY])):
+                icerik = zip_parca_sinif(b, g[i:i + BOY]) if sinif else zip_parca(dizin, b, g[i:i + BOY])
+                if not self.api.zip_yukle(set_id, ad, icerik):
                     raise RuntimeError(f"{ad} yüklenemedi")
                 self.bekle(3)
         self.d.eylem(f"{tarif_id}: ZIP yükleme bitti")
@@ -315,7 +317,7 @@ class Fabrika:
         sayim = {}
         for x in ogeler:
             sayim[x.get("split")] = sayim.get(x.get("split"), 0) + 1
-        yerel = {b: len(list((dizin / "images" / b).glob("*.jpg"))) for b in ("train", "val", "test")}
+        yerel = {b: len(list((dizin / "images" / b).rglob("*.jpg"))) for b in ("train", "val", "test")}
         etiketsiz = sum(1 for x in ogeler if not x.get("annotation_count"))
         for b, n in yerel.items():
             pn = sayim.get(b, 0) + (sayim.get("validation", 0) if b == "val" else 0)  # platform 'val' bölümünü 'validation' adlandırıyor
@@ -387,7 +389,7 @@ def kuru_calistir(pilot: int, tarif_id: str | None) -> int:
     print(f"[kuru] özet: görüntü {ozet['goruntu_toplam']} pencere {ozet['pencere_toplam']} bölüm {ozet['goruntu_bolum']}")
     print(f"[kuru] sınıf etiketleri: {ozet['etiket_satiri_bolum_sinif']}")
     for b in ("train", "val", "test"):
-        g = sorted((dizin / "images" / b).glob("*.jpg"))
+        g = sorted((dizin / "images" / b).rglob("*.jpg"))
         parca = [len(g[i:i + BOY]) for i in range(0, len(g), BOY)]
         boyut = sum(len(zip_parca(dizin, b, g[i:i + BOY])) for i in range(0, len(g), BOY)) / 1e6 if g else 0
         print(f"[kuru] YÜKLENİRDİ: set '{tarif['ad']}' (özel, lisans {tarif['lisans']}) bölüm {b}: {len(g)} görüntü, "

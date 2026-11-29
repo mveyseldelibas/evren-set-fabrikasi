@@ -176,3 +176,12 @@ def zip_parca(set_dizini: Path, bolum: str, dosyalar: list[Path]) -> bytes:
             z.write(f, f"images/{bolum}/{f.name}")
             z.write(set_dizini / "labels" / bolum / f"{f.stem}.txt", f"labels/{bolum}/{f.stem}.txt")
     return tampon.getvalue()
+
+
+def zip_parca_sinif(bolum: str, dosyalar: list[Path]) -> bytes:
+    """Sınıflandırma ZIP parçası (ImageFolder): <bolum>/<sinif>/<dosya>.jpg; sınıf = dosyanın üst klasörü."""
+    tampon = io.BytesIO()
+    with zipfile.ZipFile(tampon, "w", zipfile.ZIP_STORED) as z:
+        for f in dosyalar:
+            z.write(f, f"{bolum}/{f.parent.name}/{f.name}")
+    return tampon.getvalue()

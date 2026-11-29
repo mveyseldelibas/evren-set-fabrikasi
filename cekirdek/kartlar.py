@@ -33,6 +33,8 @@ def _sinif_tablosu(ozet: dict) -> str:
 
 
 def set_readme(tarif: dict, ozet: dict, yontem: str) -> str:
+    if tarif.get("readme"):          # motorun kendi README biçimi (ör. s2_yama sınıflandırma)
+        return tarif["readme"](tarif, ozet, yontem)
     kaynaklar = "".join(f"- {k['ad']}: {k['url']} ({k['lisans']})\n" for k in tarif["kaynaklar"])
     kurallar = "".join(f"- `{s['ad']}`: " + (" veya ".join(
         "+".join(f"{k}={v}" for k, v in kural.items()) for kural in s["kurallar"]) if "kurallar" in s
@@ -108,7 +110,7 @@ def model_karti(tarif: dict, ozet: dict, m: dict, is_bilgi: dict) -> str:
     kaynaklar = "; ".join(f"{k['ad']} ({k['lisans']})" for k in tarif["kaynaklar"])
     return f"""# {tarif['ad']} modeli ({tarif['mimari']})
 
-{tarif['aciklama']} Model her nesne için hem kutu hem maske üretir. Sınıflar: {', '.join(ozet['siniflar'])}.
+{tarif['aciklama']} {'Model her yama için tek bir sınıf ve olasılık verir.' if gorev == 'classify' else 'Model her nesne için hem kutu hem maske üretir.'} Sınıflar: {', '.join(ozet['siniflar'])}.
 
 ## Ölçüm (platform doğrulama bölümü, {_n(ozet['goruntu_bolum'].get('val', 0))} görüntü)
 
@@ -120,17 +122,17 @@ Kapı ölçüsü: **{_yuzde(deger)}** (eşik %50).
 ## Sınırlar
 
 {sinirlar}{ek}- Yalnız {tarif.get('bolge_metni', 'Türkiye')} bölgesindeki Sentinel-2 L2A (10 m, kış dışı) görüntüleri için eğitildi; başka sensör, çözünürlük ya da bölgede sonuç güvenilir değildir.
-- Etiketler OpenStreetMap'ten gelir ve eksiktir; doğrulama ölçüsü bu yüzden iyimser ya da kötümser olabilir.
+- {tarif.get('etiket_notu', "Etiketler OpenStreetMap'ten gelir ve eksiktir; doğrulama ölçüsü bu yüzden iyimser ya da kötümser olabilir.")}
 - Araştırma amaçlıdır; resmî karar için tek başına kullanılmamalıdır.
 
 ## Veri, lisans ve atıf
 
 - Eğitim verisi: {tarif['ad']} veri seti. Kaynaklar: {kaynaklar}.
-- Görüntü: Contains modified Copernicus Sentinel data. Etiket: © OpenStreetMap katkıcıları (ODbL 1.0).
+- Görüntü: Contains modified Copernicus Sentinel data. Etiket: {tarif.get('etiket_atfi', '© OpenStreetMap katkıcıları (ODbL 1.0)')}.
 - Mimari: {tarif['mimari']}, Ultralytics YOLO ile eğitildi (AGPL-3.0).
 """
 
 
 def atif_metni(tarif: dict) -> str:
-    return ("Contains modified Copernicus Sentinel data. © OpenStreetMap contributors, ODbL 1.0. "
+    return (f"Contains modified Copernicus Sentinel data. {tarif.get('etiket_atfi_en', '© OpenStreetMap contributors, ODbL 1.0.')} "
             f"{tarif['ad']}.")

@@ -2757,7 +2757,7 @@
   },
   {
    "id": "buyuk_otopark",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "set_id": "01a22904-3194-7c42-b2f8-c97dc765b29c",
    "set_slug": "turkiye-buyuk-otopark-segmentasyonu-sentinel-2-cok-zamanli-osm",
    "veri_ozeti": {
@@ -2827,7 +2827,8 @@
     "uretim_zamani": "2026-11-29T16:23Z"
    },
    "zamanlar": {
-    "yuklendi": "2026-11-29T20:36:08Z"
+    "yuklendi": "2026-11-29T20:36:08Z",
+    "egitimde": "2026-11-29T20:36:14Z"
    },
    "surum_id": "01a22905-b010-7320-afeb-4a3939557f5a",
    "item_sayisi": 1413,
@@ -2836,7 +2837,11 @@
     "val": 287,
     "test": 141,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a22905-b774-7ec1-9f04-f8937499efe3",
+   "is_id": "01a22905-c79c-7992-94c2-6fc9dc6f869e",
+   "epok": 60,
+   "tahmin_cr": 0.14
   },
   {
    "id": "saglik_egitim_yerleskesi",

@@ -2669,7 +2669,7 @@
   },
   {
    "id": "atiksu_aritma",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "set_id": "01a22902-46a6-76a2-b84a-f248e7e00839",
    "set_slug": "turkiye-atik-su-aritma-tesisi-segmentasyonu-sentinel-2-cok-zamanli-osm",
    "veri_ozeti": {
@@ -2739,7 +2739,8 @@
     "uretim_zamani": "2026-11-29T16:16Z"
    },
    "zamanlar": {
-    "yuklendi": "2026-11-29T20:34:14Z"
+    "yuklendi": "2026-11-29T20:34:14Z",
+    "egitimde": "2026-11-29T20:34:23Z"
    },
    "surum_id": "01a22903-f2a2-7913-9027-a1420c78eaba",
    "item_sayisi": 1419,
@@ -2748,7 +2749,11 @@
     "val": 285,
     "test": 144,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a22904-0572-7192-8d66-160b54e52b00",
+   "is_id": "01a22904-140c-75d3-bd9b-367cf5836682",
+   "epok": 60,
+   "tahmin_cr": 0.14
   },
   {
    "id": "buyuk_otopark",

@@ -3904,7 +3904,83 @@
   },
   {
    "id": "naip_tenis_kortu",
-   "durum": "bekliyor"
+   "durum": "yuklendi",
+   "set_id": "01a22da5-fdf7-7da1-846f-2de6a141460c",
+   "set_slug": "tenis-kortu-segmentasyonu-naip-06-m-hava-fotografi-abd-osm",
+   "veri_ozeti": {
+    "tarif": "naip_tenis_kortu",
+    "siniflar": [
+     "tenis_kortu"
+    ],
+    "goruntu_bolum": {
+     "test": 127,
+     "val": 284,
+     "train": 884
+    },
+    "goruntu_toplam": 1295,
+    "pencere_bolum": {
+     "test": 127,
+     "val": 284,
+     "train": 884
+    },
+    "pencere_toplam": 1295,
+    "etiket_satiri_bolum_sinif": {
+     "train": {
+      "tenis_kortu": 4456
+     },
+     "val": {
+      "tenis_kortu": 1456
+     },
+     "test": {
+      "tenis_kortu": 638
+     }
+    },
+    "goruntu_sayisi_sinifi_iceren": {
+     "train": {
+      "tenis_kortu": 884
+     },
+     "val": {
+      "tenis_kortu": 284
+     },
+     "test": {
+      "tenis_kortu": 127
+     }
+    },
+    "osm_kullanilabilir_cokgen": {
+     "tenis_kortu": 30761
+    },
+    "osm_dokum_tarihi": "2026-11-30",
+    "yil_dagilimi": {
+     "2019": 1,
+     "2021": 7,
+     "2022": 36,
+     "2023": 1250,
+     "2024": 1
+    },
+    "mevsim_dagilimi": {
+     "sonbahar": 560,
+     "kis": 687,
+     "yaz": 39,
+     "ilkbahar": 9
+    },
+    "atlanan_ve_sayaclar": {
+     "yazilan_pencere": 1295,
+     "goruntu": 1295,
+     "bos_piksel": 5
+    },
+    "uretim_zamani": "2026-11-30T17:56Z"
+   },
+   "zamanlar": {
+    "yuklendi": "2026-11-30T18:12:28Z"
+   },
+   "surum_id": "01a22da8-85d4-7970-9b75-d9d47251ec0f",
+   "item_sayisi": 1295,
+   "bolum_ayari": {
+    "train": 884,
+    "val": 284,
+    "test": 127,
+    "unassigned": 0
+   }
   }
  ]
 }

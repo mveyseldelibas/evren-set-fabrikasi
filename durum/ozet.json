@@ -123,7 +123,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-11-30T18:09:36Z",
+ "son_calisma": "2026-11-30T18:12:28Z",
  "bu_calismada_yapilanlar": [
   "akdeniz_balik_ciftligi: veri kuruluyor",
   "arazi_ortusu_siniflandirma: veri kuruluyor",
@@ -145,17 +145,20 @@
   "naip_yuzme_havuzu: set oluşturuldu (özel)",
   "naip_yuzme_havuzu: ZIP yükleme bitti",
   "yükleme doğrulandı: platform {'train': 893, 'validation': 259, 'test': 134}, yerel {'train': 893, 'val': 259, 'test': 134}, etiketsiz 0",
-  "naip_yuzme_havuzu: kuru koşu epok=50 tahmin=0.29 CR (x2.4=0.7)"
+  "naip_yuzme_havuzu: kuru koşu epok=50 tahmin=0.29 CR (x2.4=0.7)",
+  "naip_tenis_kortu: set oluşturuldu (özel)",
+  "naip_tenis_kortu: ZIP yükleme bitti",
+  "yükleme doğrulandı: platform {'train': 884, 'validation': 284, 'test': 127}, yerel {'train': 884, 'val': 284, 'test': 127}, etiketsiz 0"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 42,
- "kalan_tarif": 1,
+ "kalan_tarif": 0,
  "durum_sayilari": {
   "zayif": 24,
   "yayimlandi": 4,
   "hata": 9,
   "egitimde": 4,
-  "bekliyor": 1
+  "yuklendi": 1
  },
  "telegram_gunluk": {
   "2026-11-30": {

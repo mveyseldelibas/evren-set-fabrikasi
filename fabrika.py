@@ -195,6 +195,11 @@ class Fabrika:
 
     def devam_et(self) -> None:
         """Yüklenmiş ama eğitimi başlamamış (ör. maliyet ya da geçici hata) öğelerin eğitimini yeniden dener."""
+        for o in [x for x in self.d.kuyruk["ogeler"] if x["durum"] == "hata" and x.get("surum_id")
+                  and x.get("deneme", 0) < 1 and "eğitim maliyeti" in (x.get("neden") or "")]:
+            # 30.11: yüklenmiş, sürümü olan ama kuru koşu anlık geçersiz döndüğü için eğitimi başlamamış öğe; bir kez yeniden dene
+            kq.gecis(o, "yuklendi", deneme=o.get("deneme", 0) + 1)
+            self.d.eylem(f"{o['id']}: eğitim yeniden deneniyor (deneme {o['deneme']})")
         for o in [x for x in self.d.kuyruk["ogeler"] if x["durum"] == "yuklendi"]:
             try:
                 self._egitim_baslat(o, self.tarif_yukle(o["id"]).TARIF)
@@ -336,14 +341,14 @@ class Fabrika:
         self.d.eylem(f"yükleme doğrulandı: platform {sayim}, yerel {yerel}, etiketsiz {etiketsiz}")
 
     def _egitim_baslat(self, o: dict, tarif: dict) -> None:
-        proje = self.api.proje_olustur(tarif["ad"], tarif["aciklama"])
+        proje = o.get("proje_id") or self.api.proje_olustur(tarif["ad"], tarif["aciklama"])   # yeniden denemede aynı proje
         o["proje_id"] = proje
         epok = tarif["epok"]
         for deneme in range(2):
             govde = egitim.govde(tarif, o["surum_id"], epok)
             j = self.api.egitim_kuru(proje, govde)
-            for _ in range(4):        # 28.11: sürüm yeni oluşturulunca kuru koşu bir süre hatasız "geçersiz" dönüyor
-                if j.get("valid") or j.get("errors"):
+            for _ in range(4):        # 28.11/30.11: sürüm yeni oluşturulunca kuru koşu bir süre "geçersiz" (bazen hatalı) dönüyor
+                if j.get("valid"):
                     break
                 self.bekle(60)
                 j = self.api.egitim_kuru(proje, govde)

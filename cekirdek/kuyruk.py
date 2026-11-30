@@ -14,7 +14,7 @@ GECISLER = {
     "bekliyor": {"yuklendi", "hata"},
     "yuklendi": {"egitimde", "hata"},
     "egitimde": {"yayimlandi", "zayif", "hata"},
-    "yayimlandi": set(), "zayif": {"yayimlandi"}, "hata": {"bekliyor"},   # zayif -> yayimlandi: iyileştirme kapıyı geçerse
+    "yayimlandi": set(), "zayif": {"yayimlandi"}, "hata": {"bekliyor", "yuklendi"},   # zayif -> yayimlandi: iyileştirme kapıyı geçerse
       # hata -> bekliyor: elle yeniden deneme
 }
 # birleştirmede ilerlik sırası (uçtaki durumlar: hata < zayıf < yayımlandı)
@@ -94,6 +94,8 @@ def birlestir(bizim: dict, uzak: dict) -> dict:
         a, c = b.get(i), u.get(i)
         if a is None:
             ogeler.append(c)
+        elif c is not None and a.get("deneme", 0) != c.get("deneme", 0):   # 30.11: yeniden deneme sayısı yüksek olan güncel
+            ogeler.append(a if a.get("deneme", 0) > c.get("deneme", 0) else c)
         elif c is None or SIRA[a["durum"]] >= SIRA[c["durum"]]:
             ogeler.append(a)
         else:

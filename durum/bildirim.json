@@ -1,6 +1,13 @@
 {
  "mesajlar": [
   {
+   "id": "2026-11-30T19:02:04Z-kuyruk-",
+   "zaman": "2026-11-30T19:02:04Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
+  },
+  {
    "id": "2026-11-30T17:58:15Z-basladi-akdeniz_balik_ciftligi",
    "zaman": "2026-11-30T17:58:15Z",
    "tur": "basladi",
@@ -521,13 +528,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-11-27T18:23:59Z-hata-maden_ocagi",
-   "zaman": "2026-11-27T18:23:59Z",
-   "tur": "hata",
-   "tarif": "maden_ocagi",
-   "mesaj": "Tarif başarısız: maden_ocagi (RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz)."
-  },
-  {
    "id": "2026-11-27T18:28:17Z-basladi-arazi_ortusu_worldcover",
    "zaman": "2026-11-27T18:28:17Z",
    "tur": "basladi",
@@ -936,6 +936,13 @@
   {
    "id": "2026-11-30T18:12:47Z-kuyruk-",
    "zaman": "2026-11-30T18:12:47Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
+  },
+  {
+   "id": "2026-11-30T19:02:04Z-kuyruk-",
+   "zaman": "2026-11-30T19:02:04Z",
    "tur": "kuyruk",
    "tarif": "",
    "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."

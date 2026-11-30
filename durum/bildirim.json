@@ -1,6 +1,13 @@
 {
  "mesajlar": [
   {
+   "id": "2026-11-30T17:58:15Z-basladi-akdeniz_balik_ciftligi",
+   "zaman": "2026-11-30T17:58:15Z",
+   "tur": "basladi",
+   "tarif": "akdeniz_balik_ciftligi",
+   "mesaj": "Eğitim başladı: Akdeniz Balık Çiftliği Segmentasyonu (Türkiye ve Akdeniz komşuları) - Sentinel-2 çok zamanlı (OSM) (1007 öğe, ~0 CR)."
+  },
+  {
    "id": "2026-11-29T22:15:03Z-zayif-kumsal",
    "zaman": "2026-11-29T22:15:03Z",
    "tur": "zayif",
@@ -479,13 +486,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-11-27T16:40:41Z-hata-sera",
-   "zaman": "2026-11-27T16:40:41Z",
-   "tur": "hata",
-   "tarif": "sera",
-   "mesaj": "Tarif başarısız: sera (RuntimeError: yeterli görüntü üretilemedi: 423 < 1000)."
-  },
-  {
    "id": "2026-11-27T18:10:08Z-basladi-meyve_bahcesi_ve_bag",
    "zaman": "2026-11-27T18:10:08Z",
    "tur": "basladi",
@@ -897,6 +897,13 @@
    "tur": "yayimlandi",
    "tarif": "atiksu_aritma",
    "mesaj": "Yayımlandı: Türkiye Atık Su Arıtma Tesisi Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (ölçü %66.2, 1419 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-atiksu-aritma-seg-sentinel2-yolo11s-seg"
+  },
+  {
+   "id": "2026-11-30T17:58:15Z-basladi-akdeniz_balik_ciftligi",
+   "zaman": "2026-11-30T17:58:15Z",
+   "tur": "basladi",
+   "tarif": "akdeniz_balik_ciftligi",
+   "mesaj": "Eğitim başladı: Akdeniz Balık Çiftliği Segmentasyonu (Türkiye ve Akdeniz komşuları) - Sentinel-2 çok zamanlı (OSM) (1007 öğe, ~0 CR)."
   }
  ]
 }

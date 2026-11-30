@@ -3603,7 +3603,118 @@
   },
   {
    "id": "arazi_ortusu_siniflandirma",
-   "durum": "bekliyor"
+   "durum": "yuklendi",
+   "set_id": "01a22d9b-91c2-7bd0-87ce-1f0d777bed91",
+   "set_slug": "turkiye-arazi-ortusu-siniflandirma-eurosat-tarzi-sentinel-2-2021-esa-worldcover",
+   "veri_ozeti": {
+    "tarif": "arazi_ortusu_siniflandirma",
+    "siniflar": [
+     "agac",
+     "cayir",
+     "tarim",
+     "yapi",
+     "su",
+     "sulak_alan"
+    ],
+    "dusen_siniflar": [
+     "calilik",
+     "ciplak"
+    ],
+    "goruntu_bolum": {
+     "train": 5027,
+     "test": 645,
+     "val": 1334
+    },
+    "goruntu_toplam": 7006,
+    "pencere_bolum": {
+     "val": 135,
+     "train": 510,
+     "test": 73
+    },
+    "pencere_toplam": 718,
+    "etiket_satiri_bolum_sinif": {
+     "train": {
+      "tarim": 1257,
+      "su": 1124,
+      "agac": 1026,
+      "cayir": 1104,
+      "yapi": 236,
+      "sulak_alan": 280
+     },
+     "val": {
+      "su": 229,
+      "tarim": 360,
+      "agac": 360,
+      "yapi": 30,
+      "cayir": 310,
+      "sulak_alan": 45
+     },
+     "test": {
+      "cayir": 161,
+      "yapi": 47,
+      "sulak_alan": 69,
+      "agac": 151,
+      "su": 56,
+      "tarim": 161
+     }
+    },
+    "goruntu_sayisi_sinifi_iceren": {
+     "train": {
+      "tarim": 1257,
+      "su": 1124,
+      "agac": 1026,
+      "cayir": 1104,
+      "yapi": 236,
+      "sulak_alan": 280
+     },
+     "val": {
+      "su": 229,
+      "tarim": 360,
+      "agac": 360,
+      "yapi": 30,
+      "cayir": 310,
+      "sulak_alan": 45
+     },
+     "test": {
+      "cayir": 161,
+      "yapi": 47,
+      "sulak_alan": 69,
+      "agac": 151,
+      "su": 56,
+      "tarim": 161
+     }
+    },
+    "yil_dagilimi": {
+     "2021": 2111
+    },
+    "mevsim_dagilimi": {
+     "ilkbahar": 661,
+     "yaz": 731,
+     "sonbahar": 719
+    },
+    "kaynak_satiri": "Etiket haritası: ESA WorldCover 2021 v200 (10 m); görüntüler 2021 yılından",
+    "atlanan_ve_sayaclar": {
+     "bulutKarBos": 1385,
+     "yazilan_pencere": 718,
+     "goruntu": 2111,
+     "gecerli_tarih_yok": 18,
+     "etiket_karo_siniri": 6,
+     "yama_benzer": 1345,
+     "yama_doymus": 58
+    },
+    "uretim_zamani": "2026-11-30T16:58Z"
+   },
+   "zamanlar": {
+    "yuklendi": "2026-11-30T18:03:50Z"
+   },
+   "surum_id": "01a22da0-9c51-7e92-bd8b-18afa553087d",
+   "item_sayisi": 7006,
+   "bolum_ayari": {
+    "train": 5027,
+    "val": 1334,
+    "test": 645,
+    "unassigned": 0
+   }
   },
   {
    "id": "urun_turu_siniflandirma",

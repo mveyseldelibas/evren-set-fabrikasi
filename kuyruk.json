@@ -965,12 +965,22 @@
    },
    "cr_gercek": "1.35",
    "iyi": {
-    "durum": "egitimde",
+    "durum": "zayif",
     "is_id": "01a22961-4153-7941-9dfe-e7ca65b76df7",
     "mimari": "yolo11m-seg",
     "model_adi": "tr-maden-ocagi-seg-sentinel2-yolo11m-seg",
     "onceki_olcu": 0.28028,
-    "zaman": "2026-11-29T22:16:09Z"
+    "zaman": "2026-11-29T22:16:09Z",
+    "model_id": "01a2297e-5a57-7033-9276-9410098d0b2e",
+    "metrik": {
+     "mAP50": 0.35956,
+     "mask_mAP50": 0.30896,
+     "mAP50_95": 0.14401,
+     "mask_mAP50_95": 0.10329,
+     "precision": 0.46414,
+     "recall": 0.42872,
+     "kapi_olcusu": 0.30896
+    }
    }
   },
   {
@@ -1670,12 +1680,22 @@
    "cr_gercek": "2.82",
    "neden": "başarı ölçüsü 0.228 < 0.50",
    "iyi": {
-    "durum": "egitimde",
+    "durum": "zayif",
     "is_id": "01a22961-4715-7ef1-85f0-b4be068c6d4c",
     "mimari": "yolo11m-seg",
     "model_adi": "tr-tarla-seg-sentinel2-yolo11m-seg",
     "onceki_olcu": 0.22774,
-    "zaman": "2026-11-29T22:16:11Z"
+    "zaman": "2026-11-29T22:16:11Z",
+    "model_id": "01a22984-75c4-7e90-8af8-2c83da819ecb",
+    "metrik": {
+     "mAP50": 0.28352,
+     "mask_mAP50": 0.2471,
+     "mAP50_95": 0.14542,
+     "mask_mAP50_95": 0.10216,
+     "precision": 0.36129,
+     "recall": 0.34485,
+     "kapi_olcusu": 0.2471
+    }
    }
   },
   {

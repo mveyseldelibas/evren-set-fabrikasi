@@ -15,6 +15,13 @@
    "mesaj": "Eğitim başladı: Türkiye Arazi Örtüsü Sınıflandırma (EuroSAT tarzı) - Sentinel-2 2021 + ESA WorldCover (7006 öğe, ~0 CR)."
   },
   {
+   "id": "2026-11-30T18:06:21Z-basladi-urun_turu_siniflandirma",
+   "zaman": "2026-11-30T18:06:21Z",
+   "tur": "basladi",
+   "tarif": "urun_turu_siniflandirma",
+   "mesaj": "Eğitim başladı: Türkiye Tarla Ürünü Sınıflandırma (kışlık tahıl, mısır, diğer) - Sentinel-2 2021 + ESA WorldCereal (3260 öğe, ~0 CR)."
+  },
+  {
    "id": "2026-11-29T22:15:03Z-zayif-kumsal",
    "zaman": "2026-11-29T22:15:03Z",
    "tur": "zayif",
@@ -493,13 +500,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-11-27T18:12:32Z-basladi-sulak_alan",
-   "zaman": "2026-11-27T18:12:32Z",
-   "tur": "basladi",
-   "tarif": "sulak_alan",
-   "mesaj": "Eğitim başladı: Türkiye Sulak Alan Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (2694 öğe, ~0 CR)."
-  },
-  {
    "id": "2026-11-27T18:15:54Z-basladi-futbol_sahasi",
    "zaman": "2026-11-27T18:15:54Z",
    "tur": "basladi",
@@ -911,6 +911,13 @@
    "tur": "basladi",
    "tarif": "arazi_ortusu_siniflandirma",
    "mesaj": "Eğitim başladı: Türkiye Arazi Örtüsü Sınıflandırma (EuroSAT tarzı) - Sentinel-2 2021 + ESA WorldCover (7006 öğe, ~0 CR)."
+  },
+  {
+   "id": "2026-11-30T18:06:21Z-basladi-urun_turu_siniflandirma",
+   "zaman": "2026-11-30T18:06:21Z",
+   "tur": "basladi",
+   "tarif": "urun_turu_siniflandirma",
+   "mesaj": "Eğitim başladı: Türkiye Tarla Ürünü Sınıflandırma (kışlık tahıl, mısır, diğer) - Sentinel-2 2021 + ESA WorldCereal (3260 öğe, ~0 CR)."
   }
  ]
 }

@@ -3819,7 +3819,83 @@
   },
   {
    "id": "naip_yuzme_havuzu",
-   "durum": "bekliyor"
+   "durum": "yuklendi",
+   "set_id": "01a22da2-fb08-73a2-877d-e41d93a8d263",
+   "set_slug": "yuzme-havuzu-segmentasyonu-naip-06-m-hava-fotografi-abd-osm",
+   "veri_ozeti": {
+    "tarif": "naip_yuzme_havuzu",
+    "siniflar": [
+     "yuzme_havuzu"
+    ],
+    "goruntu_bolum": {
+     "train": 893,
+     "val": 259,
+     "test": 134
+    },
+    "goruntu_toplam": 1286,
+    "pencere_bolum": {
+     "train": 893,
+     "val": 259,
+     "test": 134
+    },
+    "pencere_toplam": 1286,
+    "etiket_satiri_bolum_sinif": {
+     "train": {
+      "yuzme_havuzu": 5035
+     },
+     "val": {
+      "yuzme_havuzu": 1280
+     },
+     "test": {
+      "yuzme_havuzu": 667
+     }
+    },
+    "goruntu_sayisi_sinifi_iceren": {
+     "train": {
+      "yuzme_havuzu": 893
+     },
+     "val": {
+      "yuzme_havuzu": 259
+     },
+     "test": {
+      "yuzme_havuzu": 134
+     }
+    },
+    "osm_kullanilabilir_cokgen": {
+     "yuzme_havuzu": 59053
+    },
+    "osm_dokum_tarihi": "2026-11-30",
+    "yil_dagilimi": {
+     "2019": 3,
+     "2021": 10,
+     "2022": 42,
+     "2023": 1224,
+     "2024": 7
+    },
+    "mevsim_dagilimi": {
+     "sonbahar": 283,
+     "kis": 849,
+     "yaz": 114,
+     "ilkbahar": 40
+    },
+    "atlanan_ve_sayaclar": {
+     "yazilan_pencere": 1286,
+     "goruntu": 1286,
+     "bos_piksel": 14
+    },
+    "uretim_zamani": "2026-11-30T17:47Z"
+   },
+   "zamanlar": {
+    "yuklendi": "2026-11-30T18:09:28Z"
+   },
+   "surum_id": "01a22da5-c2de-7a70-aef5-2f82f7987289",
+   "item_sayisi": 1286,
+   "bolum_ayari": {
+    "train": 893,
+    "val": 259,
+    "test": 134,
+    "unassigned": 0
+   }
   },
   {
    "id": "naip_tenis_kortu",

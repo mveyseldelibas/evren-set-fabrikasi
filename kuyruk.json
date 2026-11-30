@@ -3723,7 +3723,94 @@
   },
   {
    "id": "urun_turu_siniflandirma",
-   "durum": "bekliyor"
+   "durum": "yuklendi",
+   "set_id": "01a22da0-bbe1-7ee2-a2dd-a82664f8b50b",
+   "set_slug": "turkiye-tarla-urunu-siniflandirma-kislik-tahil-misir-diger-sentinel-2-2021-esa-worldcereal",
+   "veri_ozeti": {
+    "tarif": "urun_turu_siniflandirma",
+    "siniflar": [
+     "kislik_tahil",
+     "misir",
+     "diger_tarla"
+    ],
+    "dusen_siniflar": [],
+    "goruntu_bolum": {
+     "train": 2372,
+     "test": 306,
+     "val": 582
+    },
+    "goruntu_toplam": 3260,
+    "pencere_bolum": {
+     "test": 157,
+     "train": 1143,
+     "val": 320
+    },
+    "pencere_toplam": 1620,
+    "etiket_satiri_bolum_sinif": {
+     "train": {
+      "misir": 311,
+      "kislik_tahil": 1477,
+      "diger_tarla": 584
+     },
+     "val": {
+      "diger_tarla": 90,
+      "kislik_tahil": 444,
+      "misir": 48
+     },
+     "test": {
+      "kislik_tahil": 190,
+      "diger_tarla": 60,
+      "misir": 56
+     }
+    },
+    "goruntu_sayisi_sinifi_iceren": {
+     "train": {
+      "misir": 311,
+      "kislik_tahil": 1477,
+      "diger_tarla": 584
+     },
+     "val": {
+      "diger_tarla": 90,
+      "kislik_tahil": 444,
+      "misir": 48
+     },
+     "test": {
+      "kislik_tahil": 190,
+      "diger_tarla": 60,
+      "misir": 56
+     }
+    },
+    "yil_dagilimi": {
+     "2021": 4850
+    },
+    "mevsim_dagilimi": {
+     "ilkbahar": 1608,
+     "yaz": 1624,
+     "sonbahar": 1618
+    },
+    "kaynak_satiri": "Etiket haritası: ESA WorldCereal 2021 v100 (10 m; kışlık tahıl, mısır, geçici ürün); görüntüler 2021 yılından",
+    "atlanan_ve_sayaclar": {
+     "bulutKarBos": 743,
+     "yazilan_pencere": 1620,
+     "goruntu": 4850,
+     "etiket_bos": 235,
+     "gecerli_tarih_yok": 236,
+     "okumaHatasi": 2,
+     "yama_benzer": 83
+    },
+    "uretim_zamani": "2026-11-30T17:30Z"
+   },
+   "zamanlar": {
+    "yuklendi": "2026-11-30T18:06:14Z"
+   },
+   "surum_id": "01a22da2-d01a-7db2-9318-a8758325f74f",
+   "item_sayisi": 3260,
+   "bolum_ayari": {
+    "train": 2372,
+    "val": 582,
+    "test": 306,
+    "unassigned": 0
+   }
   },
   {
    "id": "naip_yuzme_havuzu",

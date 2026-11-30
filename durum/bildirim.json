@@ -36,6 +36,13 @@
    "mesaj": "Eğitim başladı: Tenis Kortu Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (1295 öğe, ~1 CR)."
   },
   {
+   "id": "2026-11-30T18:12:47Z-kuyruk-",
+   "zaman": "2026-11-30T18:12:47Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
+  },
+  {
    "id": "2026-11-29T22:15:03Z-zayif-kumsal",
    "zaman": "2026-11-29T22:15:03Z",
    "tur": "zayif",
@@ -514,13 +521,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-11-27T18:20:58Z-basladi-gunes_enerjisi",
-   "zaman": "2026-11-27T18:20:58Z",
-   "tur": "basladi",
-   "tarif": "gunes_enerjisi",
-   "mesaj": "Eğitim başladı: Türkiye Güneş Enerjisi Santrali Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (2693 öğe, ~0 CR)."
-  },
-  {
    "id": "2026-11-27T18:23:59Z-hata-maden_ocagi",
    "zaman": "2026-11-27T18:23:59Z",
    "tur": "hata",
@@ -932,6 +932,13 @@
    "tur": "basladi",
    "tarif": "naip_tenis_kortu",
    "mesaj": "Eğitim başladı: Tenis Kortu Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (1295 öğe, ~1 CR)."
+  },
+  {
+   "id": "2026-11-30T18:12:47Z-kuyruk-",
+   "zaman": "2026-11-30T18:12:47Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
   }
  ]
 }

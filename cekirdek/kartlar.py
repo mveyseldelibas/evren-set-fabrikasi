@@ -93,7 +93,13 @@ def _sinif_metrik_tablosu(m: dict) -> str:
             f"|---|--:|--:|--:|\n{satir}\n")
 
 
-def model_karti(tarif: dict, ozet: dict, m: dict, is_bilgi: dict) -> str:
+def baslangic_notu(deger) -> str:
+    return (f"> **Başlangıç modeli.** Kapı ölçüsü {_yuzde(deger)}; kullanılabilir model eşiği olan %50'nin altında. "
+            "Bu model tek başına üretimde ya da karar için kullanılmamalıdır. Aynı türden alanlar için kendi verinizle "
+            "ince ayar yaparken başlangıç ağırlığı olarak ya da karşılaştırma tabanı olarak işe yarar.\n\n")
+
+
+def model_karti(tarif: dict, ozet: dict, m: dict, is_bilgi: dict, baslangic: bool = False) -> str:
     gorev = tarif["gorev"]
     deger = metrik_degeri(gorev, m)
     pc = m.get("per_class") or {}
@@ -110,7 +116,7 @@ def model_karti(tarif: dict, ozet: dict, m: dict, is_bilgi: dict) -> str:
     kaynaklar = "; ".join(f"{k['ad']} ({k['lisans']})" for k in tarif["kaynaklar"])
     return f"""# {tarif['ad']} modeli ({tarif['mimari']})
 
-{tarif['aciklama']} {'Model her yama için tek bir sınıf ve olasılık verir.' if gorev == 'classify' else 'Model her nesne için hem kutu hem maske üretir.'} Sınıflar: {', '.join(ozet['siniflar'])}.
+{baslangic_notu(deger) if baslangic else ''}{tarif['aciklama']} {'Model her yama için tek bir sınıf ve olasılık verir.' if gorev == 'classify' else 'Model her nesne için hem kutu hem maske üretir.'} Sınıflar: {', '.join(ozet['siniflar'])}.
 
 ## Ölçüm (platform doğrulama bölümü, {_n(ozet['goruntu_bolum'].get('val', 0))} görüntü)
 

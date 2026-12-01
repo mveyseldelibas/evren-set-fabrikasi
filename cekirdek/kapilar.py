@@ -10,6 +10,7 @@ from __future__ import annotations
 
 EN_AZ_OGE = 1000
 ESIK = 0.50
+BASLANGIC_ESIK = 0.35      # 02.12 sahip: %35-50 arası "başlangıç modeli" olarak dürüst kartla açılır
 EN_AZ_METIN = 200          # README ve kart için anlamlı uzunluk (karakter)
 
 IZINLI_LISANSLAR = {
@@ -64,3 +65,12 @@ def degerlendir(gorev: str, oge_sayisi: int | None, metrik: dict | None, lisans:
     if not kart or len(kart.strip()) < EN_AZ_METIN:
         nedenler.append("model kartı boş ya da çok kısa")
     return (not nedenler), nedenler
+
+
+def baslangic_mi(gorev: str, oge_sayisi: int | None, metrik: dict | None, lisans: str | None,
+                 readme: str | None, kart: str | None) -> bool:
+    """Ölçü %35-50 arasında ve öteki bütün kapılar geçiliyorsa True: model "başlangıç modeli" olarak açılabilir."""
+    v = metrik_degeri(gorev, metrik)
+    if v is None or not (BASLANGIC_ESIK <= v < ESIK):
+        return False
+    return degerlendir(gorev, oge_sayisi, metrik, lisans, readme, kart, esik=BASLANGIC_ESIK)[0]

@@ -113,6 +113,10 @@ class EvrenApi:
     def set_readme(self, set_id, metin) -> None:
         self._tamam(self._iste("PATCH", f"/datasets/{set_id}", headers=self.hj, json={"readme": metin}), "set readme")
 
+    def set_getir(self, sahip, slug) -> dict:
+        r = self._tamam(self._iste("GET", f"/datasets/{sahip}/{slug}", headers=self.h), "set getir")
+        return _veri(r)
+
     def set_gorunurluk(self, set_id, gorunurluk) -> None:
         self._tamam(self._iste("PATCH", f"/datasets/{set_id}", headers=self.hj,
                                     json={"visibility": gorunurluk, **({"contributions_enabled": True} if gorunurluk == "public" else {})}),

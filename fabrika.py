@@ -135,6 +135,76 @@ class Fabrika:
             except Exception as e:
                 self.d.hata(f"{o['id']} yayım hatası: {type(e).__name__} {str(e)[:150]}")
 
+    # -- başlangıç modelleri (02.12 sahip: %35-50 dürüst kartla açılır) ------------------------
+    TABAN_NOT = "## Taban model hakkında not"
+
+    def _en_iyi_model(self, o: dict, tarif: dict):
+        """Taban ve (varsa) iyileştirme modelinden ölçüsü yüksek olanı: (model_id, metrik, tarif kopyası)."""
+        secenek = [(o.get("model_id"), o.get("metrik"), tarif)]
+        iyi = o.get("iyi") or {}
+        if iyi.get("model_id") and iyi.get("metrik"):
+            secenek.append((iyi["model_id"], iyi["metrik"], {**tarif, "mimari": iyi.get("mimari") or tarif["mimari"],
+                                                             "model_adi": iyi.get("model_adi") or tarif["model_adi"]}))
+        secenek = [s for s in secenek if s[0] and s[1]]
+        return max(secenek, key=lambda s: kapilar.metrik_degeri(tarif["gorev"], s[1]) or 0) if secenek else None
+
+    def baslangic_adaylari(self) -> list:
+        adaylar = []
+        for o in self.d.kuyruk["ogeler"]:
+            if o["durum"] != "zayif" or o.get("baslangic") or not o.get("set_id"):
+                continue
+            tarif = self.tarif_yukle(o["id"]).TARIF
+            sec = self._en_iyi_model(o, tarif)
+            if not sec:
+                continue
+            mid, metrik, t2 = sec
+            kart = kartlar.model_karti(t2, o["veri_ozeti"], metrik, {"cr": None}, baslangic=True)
+            readme = kartlar.set_readme(tarif, o["veri_ozeti"], tarif["yontem"](tarif, o["veri_ozeti"]))
+            if kapilar.baslangic_mi(tarif["gorev"], o.get("item_sayisi"), metrik, tarif["lisans"], readme, kart):
+                adaylar.append((kapilar.metrik_degeri(tarif["gorev"], metrik), o, mid, t2, kart))
+        return sorted(adaylar, key=lambda a: -a[0])
+
+    def baslangic_yayimla(self) -> None:
+        if not self.yayim:
+            return
+        adaylar = self.baslangic_adaylari()
+        if not adaylar:
+            return
+        cr = self._bugun_cr()
+        if cr is None or cr >= YAYIM_CR_SINIRI or not pencere.pencere_icinde(self.simdi(), getattr(self, "_bugun_etiket", None)):
+            self.d.eylem(f"başlangıç modelleri gece penceresini bekliyor: {[a[1]['id'] for a in adaylar]}")
+            return
+        sahip = self.d.kuyruk.get("sahip", "")
+        for v, o, mid, t2, kart in adaylar:
+            if not self.d.hakki_var("model_yayin"):
+                self.d.eylem(f"{o['id']}: günlük model yayım sınırı doldu, başlangıç modeli yarına kaldı")
+                break
+            try:
+                once = self._acik_modeller()
+                s = self.api.set_getir(sahip, o["set_slug"])
+                readme = s.get("readme") or ""
+                not_ = (f"\n\n{self.TABAN_NOT}\nBu setle eğitilen en iyi model ({t2['mimari']}) doğrulamada %{v * 100:.1f} "
+                        "maske mAP50 aldı. Kullanılabilir model eşiği %50 olduğu için model \"başlangıç modeli\" olarak "
+                        "açıldı: tek başına karar için değil, ince ayar ve karşılaştırma için. Düşük skorun ana nedeni "
+                        "Sentinel-2'nin 10 m çözünürlüğü ve OpenStreetMap etiketlerinin eksikliği.\n")
+                yeni = (readme.split(self.TABAN_NOT)[0].rstrip() if self.TABAN_NOT in readme else readme.rstrip()) + not_
+                self.api.set_readme(o["set_id"], yeni)
+                if str(s.get("visibility", "")).lower() != "public":
+                    self.api.set_gorunurluk(o["set_id"], "public")
+                    self.d.artir("set_yayin")
+                self.api.model_karti(mid, kart)
+                self._atif_yaz(mid, t2)
+                self.api.model_gorunurluk(mid, "PUBLIC")
+                self.d.artir("model_yayin")
+                for x in sorted((self._acik_modeller() - once) - {mid}):
+                    self.api.model_gorunurluk(x, "PRIVATE")
+                    self.d.eylem(f"kendiliğinden açılan model gizlendi: {x}")
+                o["baslangic"] = {"model_id": mid, "olcu": round(v, 4), "mimari": t2["mimari"], "zaman": kq.simdi()}
+                self.d.bildir("yayimlandi", f"Başlangıç modeli açıldı: {t2['ad']} (%{v * 100:.1f}, {t2['mimari']}).", o["id"])
+                self.d.eylem(f"{o['id']}: başlangıç modeli yayımlandı ({mid})")
+            except Exception as e:
+                self.d.hata(f"{o['id']} başlangıç yayım hatası: {type(e).__name__} {str(e)[:150]}")
+
     # -- CR penceresi -----------------------------------------------------------------------
     def _bugun_cr(self):
         try:
@@ -440,6 +510,7 @@ def main(argv=None) -> int:
         iyilestir.izle(f)
         iyilestir.baslat(f)
         f.yayimla_hazirlar(bekle=False)
+        f.baslangic_yayimla()
         f.bitir()
         from cekirdek import ozet_bildir
         ozet_bildir.gonder_gerekirse(api, f)
@@ -451,6 +522,7 @@ def main(argv=None) -> int:
     f.yeni_baslat(a.tarif)
     iyilestir.baslat(f)
     f.yayimla_hazirlar()
+    f.baslangic_yayimla()
     f.bitir()
     return 1 if f.d.hatalar and not f.d.eylemler else 0
 

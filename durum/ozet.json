@@ -128,7 +128,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-01T02:05:30Z",
+ "son_calisma": "2026-12-01T02:05:32Z",
  "bu_calismada_yapilanlar": [
   "arazi_ortusu_siniflandirma: kapılar geçildi, yayım penceresini bekliyor",
   "urun_turu_siniflandirma: kapılar geçildi, yayım penceresini bekliyor",
@@ -149,6 +149,9 @@
  "telegram_gunluk": {
   "2026-11-30": {
    "puan_ilk": 19997
+  },
+  "2026-12-01": {
+   "puan_ilk": 20547
   }
  }
 }

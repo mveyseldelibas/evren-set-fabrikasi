@@ -113,11 +113,15 @@ class Fabrika:
             o["durum"] == "zayif" and (o.get("iyi") or {}).get("durum") == "gecti"))]
         if not hazir:
             return
-        # 29.11: günlük 100 CR dolunca yayım puan getirmez. Yayımın CR'si küçük (set 3/gün, model 2/gün) olduğu için
-        # tavan dolmadan, günün herhangi bir saatinde yayımla; tavan doluysa ertesi güne bırak.
+        # 01.12: set açılışı ~25 CR getiriyor; gün başında yayımlamak tavanı doldurup o günün etiket puanını sıfırladı.
+        # Yayım yalnız gece penceresinde (23:25-23:58 TSİ; etiket sayacı 300'ü doldurduysa 20:30'dan) ve tavan
+        # dolmamışken yapılır (tavan doluysa yayım puan getirmez, ertesi geceye kalır).
         cr = self._bugun_cr()
         if cr is None or cr >= YAYIM_CR_SINIRI:
             self.d.eylem(f"yayım ertelendi (bugün CR {cr}; tavan dolu ya da okunamadı): {[o['id'] for o in hazir]}")
+            return
+        if not pencere.pencere_icinde(self.simdi(), getattr(self, "_bugun_etiket", None)):
+            self.d.eylem(f"yayım gece penceresini bekliyor ({pencere.tsi(self.simdi()):%H:%M} TSİ): {[o['id'] for o in hazir]}")
             return
         for o in hazir:
             if not (self.d.hakki_var("set_yayin") and self.d.hakki_var("model_yayin")):

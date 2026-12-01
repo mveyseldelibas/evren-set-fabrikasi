@@ -244,10 +244,18 @@ class PencereTesti(unittest.TestCase):
         return fabrika.Fabrika(api, d, bugun=BUGUN, tarifler_kaydi=lambda i: modul, bekle=bekle, log=lambda *a: None,
                                simdi=lambda: t["an"])
 
-    def test_tavan_dolmadiysa_her_saatte_yayimlar(self):        # 29.11: yayım puanı için tavan dolmadan yayımla
+    def test_gunduz_yayimlamaz_gece_penceresini_bekler(self):   # 01.12: gün içi yayım etiket puanını öldürüyordu
         with tempfile.TemporaryDirectory() as d:
             api = SahteApi({})
             f = self._fabrika(api, self.U(10, 0), d)          # 13:00 TSİ, CR düşük
+            f.yayimla_hazirlar()
+            self.assertEqual(f.d.kuyruk["ogeler"][0]["durum"], "egitimde")
+            self.assertFalse(any(c[0] == "set_gorunurluk" for c in api.cagrilar))
+
+    def test_gece_penceresinde_yayimlar(self):
+        with tempfile.TemporaryDirectory() as d:
+            api = SahteApi({})
+            f = self._fabrika(api, self.U(20, 30), d)         # 23:30 TSİ, CR düşük
             f.yayimla_hazirlar()
             self.assertEqual(f.d.kuyruk["ogeler"][0]["durum"], "yayimlandi")
 

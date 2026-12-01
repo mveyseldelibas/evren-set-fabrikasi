@@ -107,7 +107,7 @@ def model_karti(tarif: dict, ozet: dict, m: dict, is_bilgi: dict, baslangic: boo
     ek = f"- Zayıf sınıf: {', '.join(zayif)} (AP@50 %30'un altında); bu sınıfın çıktısına güvenmeyin.\n" if zayif else ""
     sinirlar = "".join(f"- {x}\n" for x in tarif["sinirlar"])
     if gorev == "classify":
-        tablo = f"| Ölçü | Değer |\n|---|--:|\n| top-1 | {_yuzde(m.get('top1'))} |\n| top-5 | {_yuzde(m.get('top5'))} |\n| F1 | {_s(m.get('f1'))} |\n"
+        tablo = f"| Ölçü | Değer |\n|---|--:|\n| top-1 | {_yuzde(m.get('top1'))} |\n| top-5 | {_yuzde(m.get('top5'))} |\n| Sınıf ortalaması duyarlılık | {_yuzde(m.get('recall'))} |\n| Sınıf ortalaması kesinlik | {_yuzde(m.get('precision'))} |\n"
     else:
         tablo = (f"| Ölçü | Maske | Kutu |\n|---|--:|--:|\n| mAP@50 | {_yuzde(m.get('mask_mAP50'))} | {_yuzde(m.get('mAP50'))} |\n"
                  f"| mAP@50-95 | {_yuzde(m.get('mask_mAP50_95'))} | {_yuzde(m.get('mAP50_95'))} |\n"

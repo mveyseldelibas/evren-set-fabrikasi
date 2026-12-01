@@ -2,7 +2,7 @@
 
 Bir veri seti ve modeli ancak tüm kapılar geçilirse herkese açılır:
   1. veri seti öğe sayısı >= EN_AZ_OGE
-  2. başarı ölçüsü >= ESIK (segment ve tespitte mAP50, sınıflandırmada top-1)
+  2. başarı ölçüsü >= ESIK (segment ve tespitte mAP50, sınıflandırmada top-1 ile sınıf ortalaması duyarlılığın küçüğü)
   3. lisans izin listesinde (CC0, PDDL, kamu malı, CC-BY-4.0, CC-BY-SA-4.0, ODbL; NC/ND asla)
   4. veri seti README'si ve model kartı boş değil
 """
@@ -36,7 +36,13 @@ def metrik_degeri(gorev: str, m: dict | None) -> float | None:
     if not m:
         return None
     if gorev == "classify":
-        v = m.get("top1")
+        # 02.12: dengesiz sınıflarda top-1 çoğunluk sınıfından şişer (ürün türü: val %76 kışlık tahıl, top-1 %78,5,
+        # sınıf ortalaması duyarlılık %48,9). Kapı ölçüsü top-1 ile sınıf ortalaması duyarlılığın küçüğüdür.
+        t, r = m.get("top1"), m.get("recall")
+        try:
+            v = min(float(t), float(r)) if t is not None and r is not None else t
+        except (TypeError, ValueError):
+            v = t
     elif gorev == "segment":
         v = m.get("mask_mAP50", m.get("mAP50"))
     else:

@@ -18,3 +18,11 @@ class BaslangicTesti(unittest.TestCase):       # 02.12: %35-50 "başlangıç mod
         from cekirdek.kapilar import baslangic_mi
         self.assertFalse(baslangic_mi("segment", 800, self.M(0.42), "ODbL", self.UZUN, self.UZUN))
         self.assertFalse(baslangic_mi("segment", 2000, self.M(0.42), "CC-BY-NC-4.0", self.UZUN, self.UZUN))
+
+
+class SiniflandirmaKapisiTesti(unittest.TestCase):   # 02.12: çoğunluk sınıfı top-1'i şişirmesin
+    def test_kucuk_olan(self):
+        from cekirdek.kapilar import metrik_degeri
+        self.assertAlmostEqual(metrik_degeri("classify", {"top1": 0.785, "recall": 0.489}), 0.489)
+        self.assertAlmostEqual(metrik_degeri("classify", {"top1": 0.92, "recall": 0.95}), 0.92)
+        self.assertAlmostEqual(metrik_degeri("classify", {"top1": 0.7}), 0.7)

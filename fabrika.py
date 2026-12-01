@@ -124,6 +124,15 @@ class Fabrika:
             self.d.eylem(f"yayım gece penceresini bekliyor ({pencere.tsi(self.simdi()):%H:%M} TSİ): {[o['id'] for o in hazir]}")
             return
         for o in hazir:
+            tarif = self.tarif_yukle(o["id"]).TARIF
+            v = kapilar.metrik_degeri(tarif["gorev"], o.get("metrik"))
+            if o["durum"] == "egitimde" and o.get("metrik") and (v is None or v < kapilar.ESIK):   # 02.12: kapı kuralı sonradan sıkılaştıysa
+                o.pop("yayina_hazir", None)
+                if o.get("metrik"):
+                    o["metrik"]["kapi_olcusu"] = v
+                kq.gecis(o, "zayif", neden=f"yayımdan önce yeniden ölçüldü: kapı ölçüsü {v} < {kapilar.ESIK}")
+                self.d.bildir("zayif", f"Yayım iptal, zayıf kaldı: {tarif['ad']} (kapı ölçüsü {v}).", o["id"])
+                continue
             if not (self.d.hakki_var("set_yayin") and self.d.hakki_var("model_yayin")):
                 self.d.eylem(f"{o['id']}: günlük yayım sınırına ulaşıldı, yarına kaldı")
                 continue

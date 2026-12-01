@@ -1,6 +1,27 @@
 {
  "mesajlar": [
   {
+   "id": "2026-12-01T02:04:30Z-zayif-akdeniz_balik_ciftligi",
+   "zaman": "2026-12-01T02:04:30Z",
+   "tur": "zayif",
+   "tarif": "akdeniz_balik_ciftligi",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Akdeniz Balık Çiftliği Segmentasyonu (Türkiye ve Akdeniz komşuları) - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.254 < 0.50)."
+  },
+  {
+   "id": "2026-12-01T02:05:14Z-zayif-naip_yuzme_havuzu",
+   "zaman": "2026-12-01T02:05:14Z",
+   "tur": "zayif",
+   "tarif": "naip_yuzme_havuzu",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Yüzme Havuzu Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (başarı ölçüsü 0.257 < 0.50)."
+  },
+  {
+   "id": "2026-12-01T02:05:30Z-kuyruk-",
+   "zaman": "2026-12-01T02:05:30Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
+  },
+  {
    "id": "2026-11-30T19:02:04Z-kuyruk-",
    "zaman": "2026-11-30T19:02:04Z",
    "tur": "kuyruk",
@@ -528,27 +549,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-11-27T18:28:17Z-basladi-arazi_ortusu_worldcover",
-   "zaman": "2026-11-27T18:28:17Z",
-   "tur": "basladi",
-   "tarif": "arazi_ortusu_worldcover",
-   "mesaj": "Eğitim başladı: Türkiye Arazi Örtüsü Segmentasyonu (10 sınıf) - Sentinel-2 2021 + ESA WorldCover (3004 öğe, ~1 CR)."
-  },
-  {
-   "id": "2026-11-27T18:30:40Z-hata-su_gecisleri_jrc",
-   "zaman": "2026-11-27T18:30:40Z",
-   "tur": "hata",
-   "tarif": "su_gecisleri_jrc",
-   "mesaj": "Tarif başarısız: su_gecisleri_jrc (RuntimeError: yükleme eksik: val yerel 598, platform 522)."
-  },
-  {
-   "id": "2026-11-27T18:34:40Z-basladi-yapi_islev_yukseklik_ghsl",
-   "zaman": "2026-11-27T18:34:40Z",
-   "tur": "basladi",
-   "tarif": "yapi_islev_yukseklik_ghsl",
-   "mesaj": "Eğitim başladı: Türkiye Yapı İşlevi ve Yükseklik Sınıfı Segmentasyonu - Sentinel-2 + JRC GHSL (2018) (2584 öğe, ~0 CR)."
-  },
-  {
    "id": "2026-11-27T18:38:28Z-basladi-urun_turu_worldcereal",
    "zaman": "2026-11-27T18:38:28Z",
    "tur": "basladi",
@@ -943,6 +943,27 @@
   {
    "id": "2026-11-30T19:02:04Z-kuyruk-",
    "zaman": "2026-11-30T19:02:04Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
+  },
+  {
+   "id": "2026-12-01T02:04:30Z-zayif-akdeniz_balik_ciftligi",
+   "zaman": "2026-12-01T02:04:30Z",
+   "tur": "zayif",
+   "tarif": "akdeniz_balik_ciftligi",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Akdeniz Balık Çiftliği Segmentasyonu (Türkiye ve Akdeniz komşuları) - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.254 < 0.50)."
+  },
+  {
+   "id": "2026-12-01T02:05:14Z-zayif-naip_yuzme_havuzu",
+   "zaman": "2026-12-01T02:05:14Z",
+   "tur": "zayif",
+   "tarif": "naip_yuzme_havuzu",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Yüzme Havuzu Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (başarı ölçüsü 0.257 < 0.50)."
+  },
+  {
+   "id": "2026-12-01T02:05:30Z-kuyruk-",
+   "zaman": "2026-12-01T02:05:30Z",
    "tur": "kuyruk",
    "tarif": "",
    "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."

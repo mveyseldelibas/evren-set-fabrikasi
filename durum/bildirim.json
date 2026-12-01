@@ -1,6 +1,41 @@
 {
  "mesajlar": [
   {
+   "id": "2026-12-01T09:34:22Z-zayif-saglik_egitim_yerleskesi",
+   "zaman": "2026-12-01T09:34:22Z",
+   "tur": "zayif",
+   "tarif": "saglik_egitim_yerleskesi",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Hastane ve Okul Yerleşkesi Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.336 < 0.50)."
+  },
+  {
+   "id": "2026-12-01T09:34:37Z-zayif-akdeniz_sera",
+   "zaman": "2026-12-01T09:34:37Z",
+   "tur": "zayif",
+   "tarif": "akdeniz_sera",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Akdeniz Sera Alanı Segmentasyonu (Türkiye ve Akdeniz komşuları) - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.120 < 0.50)."
+  },
+  {
+   "id": "2026-12-01T09:34:52Z-zayif-akdeniz_zeytinlik",
+   "zaman": "2026-12-01T09:34:52Z",
+   "tur": "zayif",
+   "tarif": "akdeniz_zeytinlik",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Akdeniz Zeytinlik Segmentasyonu (Türkiye ve Akdeniz komşuları) - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.046 < 0.50)."
+  },
+  {
+   "id": "2026-12-01T09:34:58Z-zayif-akdeniz_liman_marina",
+   "zaman": "2026-12-01T09:34:58Z",
+   "tur": "zayif",
+   "tarif": "akdeniz_liman_marina",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Akdeniz Liman ve Marina Segmentasyonu (Türkiye ve Akdeniz komşuları) - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.239 < 0.50)."
+  },
+  {
+   "id": "2026-12-01T09:35:33Z-kuyruk-",
+   "zaman": "2026-12-01T09:35:33Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
+  },
+  {
    "id": "2026-12-01T06:07:25Z-basladi-saglik_egitim_yerleskesi",
    "zaman": "2026-12-01T06:07:25Z",
    "tur": "basladi",
@@ -584,41 +619,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-11-27T23:41:05Z-zayif-arazi_ortusu_worldcover",
-   "zaman": "2026-11-27T23:41:05Z",
-   "tur": "zayif",
-   "tarif": "arazi_ortusu_worldcover",
-   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Arazi Örtüsü Segmentasyonu (10 sınıf) - Sentinel-2 2021 + ESA WorldCover (başarı ölçüsü 0.082 < 0.50)."
-  },
-  {
-   "id": "2026-11-27T23:41:12Z-zayif-su_gecisleri_jrc",
-   "zaman": "2026-11-27T23:41:12Z",
-   "tur": "zayif",
-   "tarif": "su_gecisleri_jrc",
-   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Yüzey Suyu Değişimi Segmentasyonu (kalıcı, mevsimlik, yeni, kaybolan) - Sentinel-2 + JRC GSW (başarı ölçüsü 0.135 < 0.50)."
-  },
-  {
-   "id": "2026-11-27T23:41:17Z-zayif-yapi_islev_yukseklik_ghsl",
-   "zaman": "2026-11-27T23:41:17Z",
-   "tur": "zayif",
-   "tarif": "yapi_islev_yukseklik_ghsl",
-   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Yapı İşlevi ve Yükseklik Sınıfı Segmentasyonu - Sentinel-2 + JRC GHSL (2018) (başarı ölçüsü 0.057 < 0.50)."
-  },
-  {
-   "id": "2026-11-27T23:41:22Z-zayif-urun_turu_worldcereal",
-   "zaman": "2026-11-27T23:41:22Z",
-   "tur": "zayif",
-   "tarif": "urun_turu_worldcereal",
-   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Tarla Ürünü Segmentasyonu (kışlık tahıl, mısır, diğer) - Sentinel-2 2021 + ESA WorldCereal (başarı ölçüsü 0.094 < 0.50)."
-  },
-  {
-   "id": "2026-11-28T15:47:20Z-hata-sera",
-   "zaman": "2026-11-28T15:47:20Z",
-   "tur": "hata",
-   "tarif": "sera",
-   "mesaj": "Tarif başarısız: sera (RuntimeError: yeterli görüntü üretilemedi: 498 < 1000)."
-  },
-  {
    "id": "2026-11-28T17:45:26Z-yayimlandi-futbol_sahasi",
    "zaman": "2026-11-28T17:45:26Z",
    "tur": "yayimlandi",
@@ -999,6 +999,41 @@
   {
    "id": "2026-12-01T06:07:39Z-kuyruk-",
    "zaman": "2026-12-01T06:07:39Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
+  },
+  {
+   "id": "2026-12-01T09:34:22Z-zayif-saglik_egitim_yerleskesi",
+   "zaman": "2026-12-01T09:34:22Z",
+   "tur": "zayif",
+   "tarif": "saglik_egitim_yerleskesi",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Hastane ve Okul Yerleşkesi Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.336 < 0.50)."
+  },
+  {
+   "id": "2026-12-01T09:34:37Z-zayif-akdeniz_sera",
+   "zaman": "2026-12-01T09:34:37Z",
+   "tur": "zayif",
+   "tarif": "akdeniz_sera",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Akdeniz Sera Alanı Segmentasyonu (Türkiye ve Akdeniz komşuları) - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.120 < 0.50)."
+  },
+  {
+   "id": "2026-12-01T09:34:52Z-zayif-akdeniz_zeytinlik",
+   "zaman": "2026-12-01T09:34:52Z",
+   "tur": "zayif",
+   "tarif": "akdeniz_zeytinlik",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Akdeniz Zeytinlik Segmentasyonu (Türkiye ve Akdeniz komşuları) - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.046 < 0.50)."
+  },
+  {
+   "id": "2026-12-01T09:34:58Z-zayif-akdeniz_liman_marina",
+   "zaman": "2026-12-01T09:34:58Z",
+   "tur": "zayif",
+   "tarif": "akdeniz_liman_marina",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Akdeniz Liman ve Marina Segmentasyonu (Türkiye ve Akdeniz komşuları) - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.239 < 0.50)."
+  },
+  {
+   "id": "2026-12-01T09:35:33Z-kuyruk-",
+   "zaman": "2026-12-01T09:35:33Z",
    "tur": "kuyruk",
    "tarif": "",
    "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."

@@ -128,14 +128,21 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-01T02:05:32Z",
+ "son_calisma": "2026-12-01T06:07:33Z",
  "bu_calismada_yapilanlar": [
   "arazi_ortusu_siniflandirma: kapılar geçildi, yayım penceresini bekliyor",
   "urun_turu_siniflandirma: kapılar geçildi, yayım penceresini bekliyor",
   "naip_tenis_kortu: kapılar geçildi, yayım penceresini bekliyor",
-  "naip_yuzme_havuzu: iyileştirme eğitimi başladı (yolo11m-seg, önceki ölçü %25.7)",
-  "akdeniz_balik_ciftligi: iyileştirme eğitimi başladı (yolo11m-seg, önceki ölçü %25.4)",
-  "yayım ertelendi (bugün CR 114.0; tavan dolu ya da okunamadı): ['arazi_ortusu_siniflandirma', 'urun_turu_siniflandirma', 'naip_tenis_kortu']"
+  "akdeniz_balik_ciftligi: iyileştirme de zayıf (%23.8)",
+  "naip_yuzme_havuzu: iyileştirme de zayıf (%26.0)",
+  "saglik_egitim_yerleskesi: eğitim yeniden deneniyor (deneme 1)",
+  "akdeniz_sera: eğitim yeniden deneniyor (deneme 1)",
+  "akdeniz_zeytinlik: eğitim yeniden deneniyor (deneme 1)",
+  "akdeniz_liman_marina: eğitim yeniden deneniyor (deneme 1)",
+  "saglik_egitim_yerleskesi: kuru koşu epok=60 tahmin=0.20 CR (x2.4=0.5)",
+  "akdeniz_sera: kuru koşu epok=60 tahmin=0.19 CR (x2.4=0.5)",
+  "akdeniz_zeytinlik: kuru koşu epok=60 tahmin=0.19 CR (x2.4=0.5)",
+  "akdeniz_liman_marina: kuru koşu epok=60 tahmin=0.18 CR (x2.4=0.4)"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 42,
@@ -143,8 +150,8 @@
  "durum_sayilari": {
   "zayif": 26,
   "yayimlandi": 4,
-  "hata": 9,
-  "egitimde": 3
+  "hata": 5,
+  "egitimde": 7
  },
  "telegram_gunluk": {
   "2026-11-30": {

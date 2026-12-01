@@ -1,6 +1,34 @@
 {
  "mesajlar": [
   {
+   "id": "2026-12-01T06:07:25Z-basladi-saglik_egitim_yerleskesi",
+   "zaman": "2026-12-01T06:07:25Z",
+   "tur": "basladi",
+   "tarif": "saglik_egitim_yerleskesi",
+   "mesaj": "Eğitim başladı: Türkiye Hastane ve Okul Yerleşkesi Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (2700 öğe, ~0 CR)."
+  },
+  {
+   "id": "2026-12-01T06:07:27Z-basladi-akdeniz_sera",
+   "zaman": "2026-12-01T06:07:27Z",
+   "tur": "basladi",
+   "tarif": "akdeniz_sera",
+   "mesaj": "Eğitim başladı: Akdeniz Sera Alanı Segmentasyonu (Türkiye ve Akdeniz komşuları) - Sentinel-2 çok zamanlı (OSM) (2269 öğe, ~0 CR)."
+  },
+  {
+   "id": "2026-12-01T06:07:29Z-basladi-akdeniz_zeytinlik",
+   "zaman": "2026-12-01T06:07:29Z",
+   "tur": "basladi",
+   "tarif": "akdeniz_zeytinlik",
+   "mesaj": "Eğitim başladı: Akdeniz Zeytinlik Segmentasyonu (Türkiye ve Akdeniz komşuları) - Sentinel-2 çok zamanlı (OSM) (2400 öğe, ~0 CR)."
+  },
+  {
+   "id": "2026-12-01T06:07:33Z-basladi-akdeniz_liman_marina",
+   "zaman": "2026-12-01T06:07:33Z",
+   "tur": "basladi",
+   "tarif": "akdeniz_liman_marina",
+   "mesaj": "Eğitim başladı: Akdeniz Liman ve Marina Segmentasyonu (Türkiye ve Akdeniz komşuları) - Sentinel-2 çok zamanlı (OSM) (2141 öğe, ~0 CR)."
+  },
+  {
    "id": "2026-12-01T02:04:30Z-zayif-akdeniz_balik_ciftligi",
    "zaman": "2026-12-01T02:04:30Z",
    "tur": "zayif",
@@ -549,34 +577,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-11-27T18:38:28Z-basladi-urun_turu_worldcereal",
-   "zaman": "2026-11-27T18:38:28Z",
-   "tur": "basladi",
-   "tarif": "urun_turu_worldcereal",
-   "mesaj": "Eğitim başladı: Türkiye Tarla Ürünü Segmentasyonu (kışlık tahıl, mısır, diğer) - Sentinel-2 2021 + ESA WorldCereal (2767 öğe, ~1 CR)."
-  },
-  {
-   "id": "2026-11-27T23:40:00Z-zayif-meyve_bahcesi_ve_bag",
-   "zaman": "2026-11-27T23:40:00Z",
-   "tur": "zayif",
-   "tarif": "meyve_bahcesi_ve_bag",
-   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Meyve Bahçesi ve Bağ Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.123 < 0.50)."
-  },
-  {
-   "id": "2026-11-27T23:40:19Z-zayif-sulak_alan",
-   "zaman": "2026-11-27T23:40:19Z",
-   "tur": "zayif",
-   "tarif": "sulak_alan",
-   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Sulak Alan Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.174 < 0.50)."
-  },
-  {
-   "id": "2026-11-27T23:40:44Z-zayif-insaat_alani",
-   "zaman": "2026-11-27T23:40:44Z",
-   "tur": "zayif",
-   "tarif": "insaat_alani",
-   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye İnşaat Alanı Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.109 < 0.50)."
-  },
-  {
    "id": "2026-11-27T23:40:59Z-zayif-maden_ocagi",
    "zaman": "2026-11-27T23:40:59Z",
    "tur": "zayif",
@@ -967,6 +967,34 @@
    "tur": "kuyruk",
    "tarif": "",
    "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
+  },
+  {
+   "id": "2026-12-01T06:07:25Z-basladi-saglik_egitim_yerleskesi",
+   "zaman": "2026-12-01T06:07:25Z",
+   "tur": "basladi",
+   "tarif": "saglik_egitim_yerleskesi",
+   "mesaj": "Eğitim başladı: Türkiye Hastane ve Okul Yerleşkesi Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (2700 öğe, ~0 CR)."
+  },
+  {
+   "id": "2026-12-01T06:07:27Z-basladi-akdeniz_sera",
+   "zaman": "2026-12-01T06:07:27Z",
+   "tur": "basladi",
+   "tarif": "akdeniz_sera",
+   "mesaj": "Eğitim başladı: Akdeniz Sera Alanı Segmentasyonu (Türkiye ve Akdeniz komşuları) - Sentinel-2 çok zamanlı (OSM) (2269 öğe, ~0 CR)."
+  },
+  {
+   "id": "2026-12-01T06:07:29Z-basladi-akdeniz_zeytinlik",
+   "zaman": "2026-12-01T06:07:29Z",
+   "tur": "basladi",
+   "tarif": "akdeniz_zeytinlik",
+   "mesaj": "Eğitim başladı: Akdeniz Zeytinlik Segmentasyonu (Türkiye ve Akdeniz komşuları) - Sentinel-2 çok zamanlı (OSM) (2400 öğe, ~0 CR)."
+  },
+  {
+   "id": "2026-12-01T06:07:33Z-basladi-akdeniz_liman_marina",
+   "zaman": "2026-12-01T06:07:33Z",
+   "tur": "basladi",
+   "tarif": "akdeniz_liman_marina",
+   "mesaj": "Eğitim başladı: Akdeniz Liman ve Marina Segmentasyonu (Türkiye ve Akdeniz komşuları) - Sentinel-2 çok zamanlı (OSM) (2141 öğe, ~0 CR)."
   }
  ]
 }

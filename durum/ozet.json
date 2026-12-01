@@ -128,13 +128,11 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-01T15:38:09Z",
+ "son_calisma": "2026-12-01T16:06:10Z",
  "bu_calismada_yapilanlar": [
   "arazi_ortusu_siniflandirma: kapılar geçildi, yayım penceresini bekliyor",
   "urun_turu_siniflandirma: kapılar geçildi, yayım penceresini bekliyor",
   "naip_tenis_kortu: kapılar geçildi, yayım penceresini bekliyor",
-  "saglik_egitim_yerleskesi: iyileştirme de zayıf (%37.0)",
-  "akdeniz_liman_marina: iyileştirme de zayıf (%20.4)",
   "yayım ertelendi (bugün CR 114.0; tavan dolu ya da okunamadı): ['arazi_ortusu_siniflandirma', 'urun_turu_siniflandirma', 'naip_tenis_kortu']"
  ],
  "bu_calismada_hatalar": [],

@@ -29,6 +29,13 @@
    "mesaj": "Eğitim başladı: Akdeniz Liman ve Marina Segmentasyonu (Türkiye ve Akdeniz komşuları) - Sentinel-2 çok zamanlı (OSM) (2141 öğe, ~0 CR)."
   },
   {
+   "id": "2026-12-01T06:07:39Z-kuyruk-",
+   "zaman": "2026-12-01T06:07:39Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
+  },
+  {
    "id": "2026-12-01T02:04:30Z-zayif-akdeniz_balik_ciftligi",
    "zaman": "2026-12-01T02:04:30Z",
    "tur": "zayif",
@@ -577,13 +584,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-11-27T23:40:59Z-zayif-maden_ocagi",
-   "zaman": "2026-11-27T23:40:59Z",
-   "tur": "zayif",
-   "tarif": "maden_ocagi",
-   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Maden ve Taş Ocağı Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.280 < 0.50)."
-  },
-  {
    "id": "2026-11-27T23:41:05Z-zayif-arazi_ortusu_worldcover",
    "zaman": "2026-11-27T23:41:05Z",
    "tur": "zayif",
@@ -995,6 +995,13 @@
    "tur": "basladi",
    "tarif": "akdeniz_liman_marina",
    "mesaj": "Eğitim başladı: Akdeniz Liman ve Marina Segmentasyonu (Türkiye ve Akdeniz komşuları) - Sentinel-2 çok zamanlı (OSM) (2141 öğe, ~0 CR)."
+  },
+  {
+   "id": "2026-12-01T06:07:39Z-kuyruk-",
+   "zaman": "2026-12-01T06:07:39Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
   }
  ]
 }

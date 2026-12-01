@@ -128,7 +128,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-01T06:07:33Z",
+ "son_calisma": "2026-12-01T06:07:39Z",
  "bu_calismada_yapilanlar": [
   "arazi_ortusu_siniflandirma: kapılar geçildi, yayım penceresini bekliyor",
   "urun_turu_siniflandirma: kapılar geçildi, yayım penceresini bekliyor",
@@ -142,7 +142,8 @@
   "saglik_egitim_yerleskesi: kuru koşu epok=60 tahmin=0.20 CR (x2.4=0.5)",
   "akdeniz_sera: kuru koşu epok=60 tahmin=0.19 CR (x2.4=0.5)",
   "akdeniz_zeytinlik: kuru koşu epok=60 tahmin=0.19 CR (x2.4=0.5)",
-  "akdeniz_liman_marina: kuru koşu epok=60 tahmin=0.18 CR (x2.4=0.4)"
+  "akdeniz_liman_marina: kuru koşu epok=60 tahmin=0.18 CR (x2.4=0.4)",
+  "yayım ertelendi (bugün CR 114.0; tavan dolu ya da okunamadı): ['arazi_ortusu_siniflandirma', 'urun_turu_siniflandirma', 'naip_tenis_kortu']"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 42,

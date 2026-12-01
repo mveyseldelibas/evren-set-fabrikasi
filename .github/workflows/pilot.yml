@@ -29,6 +29,20 @@ jobs:
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq osmium-tool
       - run: pip install -r requirements.txt
       - run: mkdir -p pilot_cikti
+      - name: Geofabrik ay anahtarı
+        id: ay
+        run: echo "ay=$(date -u +%Y-%m)" >> "$GITHUB_OUTPUT"
+      - name: OSM dökümü önbelleği (fabrika ile aynı anahtar)
+        id: osm
+        uses: actions/cache@v4
+        with:
+          path: veri/turkey-latest.osm.pbf
+          key: osm-turkiye-${{ steps.ay.outputs.ay }}
+      - name: OSM dökümünü indir
+        if: steps.osm.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p veri
+          curl -fL --retry 5 --retry-delay 10 -o veri/turkey-latest.osm.pbf https://download.geofabrik.de/europe/turkey-latest.osm.pbf
       - name: Pilot
         run: python -P fabrika.py --kuru --tarif "${{ github.event.inputs.tarif }}" --pilot "${{ github.event.inputs.pilot }}"
       - uses: actions/upload-artifact@v4

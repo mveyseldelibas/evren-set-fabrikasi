@@ -3117,12 +3117,22 @@
    },
    "cr_gercek": "2.35",
    "iyi": {
-    "durum": "egitimde",
+    "durum": "zayif",
     "is_id": "01a230f5-97b8-77e2-a713-37520a0e4dab",
     "mimari": "yolo11m-seg",
     "model_adi": "tr-hastane-okul-seg-sentinel2-yolo11m-seg",
     "onceki_olcu": 0.33608,
-    "zaman": "2026-12-01T09:35:31Z"
+    "zaman": "2026-12-01T09:35:31Z",
+    "model_id": "01a23106-54d6-78d2-a781-802d2fc648f3",
+    "metrik": {
+     "mAP50": 0.39501,
+     "mask_mAP50": 0.37014,
+     "mAP50_95": 0.15271,
+     "mask_mAP50_95": 0.12956,
+     "precision": 0.5635,
+     "recall": 0.36655,
+     "kapi_olcusu": 0.37014
+    }
    }
   },
   {
@@ -3588,12 +3598,22 @@
    },
    "cr_gercek": "1.85",
    "iyi": {
-    "durum": "egitimde",
+    "durum": "zayif",
     "is_id": "01a230f5-9dbd-7902-a818-69f777e906a6",
     "mimari": "yolo11m-seg",
     "model_adi": "akdeniz-liman-marina-seg-sentinel2-yolo11m-seg",
     "onceki_olcu": 0.23919,
-    "zaman": "2026-12-01T09:35:33Z"
+    "zaman": "2026-12-01T09:35:33Z",
+    "model_id": "01a23103-9599-7cd3-b16a-2279b38dd9ea",
+    "metrik": {
+     "mAP50": 0.26697,
+     "mask_mAP50": 0.20418,
+     "mAP50_95": 0.10708,
+     "mask_mAP50_95": 0.07663,
+     "precision": 0.34226,
+     "recall": 0.32958,
+     "kapi_olcusu": 0.20418
+    }
    }
   },
   {

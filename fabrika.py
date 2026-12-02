@@ -55,7 +55,7 @@ class Fabrika:
         self.tarif_yukle = tarifler_kaydi or tarif_modulu
         self.bekle, self.log = bekle, log
         self.simdi = simdi or (lambda: datetime.now(timezone.utc))
-        self.azami_bekleme_sn = 4 * 3600
+        self.azami_bekleme_sn = 5 * 3600   # 02.12: 18:36 koşusu 19:05te bitip 23:25e 4 sa 20 dk kalınca set ertelendi
 
     # ================================================================== a) eğitim izleme
     def izle(self) -> None:

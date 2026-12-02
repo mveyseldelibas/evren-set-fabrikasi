@@ -102,19 +102,10 @@ class KarsilastirTesti(unittest.TestCase):
         f.yayimla_hazirlar(bekle=False)
         self.assertEqual(o["durum"], "yayimlandi")
 
-    def test_yayimlanmis_sette_ek_mimari(self):
+    def test_yayimlanmis_ve_uzak_setler_denenmez(self):       # 02.12: yalnız fayda
         self._durum(0, 0)
-        api = Api({"mask_mAP50": 0.61})
-        f = kur(api, [oge("t1", durum="yayimlandi", olcu=0.55)])
-        karsilastir.baslat(f)
-        karsilastir.izle(f)
-        karsilastir.yayimla(f)
-        k = next(iter(f.d.kuyruk["ogeler"][0]["karsilastirma"].values()))
-        self.assertIn("yayinda", k)
-
-
-if __name__ == "__main__":
-    unittest.main()
+        f = kur(Api({}), [oge("t1", durum="yayimlandi", olcu=0.55), oge("t2", olcu=0.25)])
+        self.assertEqual(karsilastir.baslat(f), 0)
 
 
 class KurSaklaTesti(unittest.TestCase):         # 02.12: öğleden sonra kur, sürümde sakla, gece indir ve yükle

@@ -5,11 +5,8 @@ on:
   workflow_dispatch:
   schedule:
     - cron: "15 0 * * *"    # 03:15 TSİ
-    - cron: "15 3 * * *"    # 06:15 TSİ (02.12: karşılaştırma eğitimleri için ek koşular, eşzamanlı sınır 5)
     - cron: "15 6 * * *"    # 09:15 TSİ
-    - cron: "15 9 * * *"    # 12:15 TSİ
     - cron: "15 12 * * *"   # 15:15 TSİ
-    - cron: "15 18 * * *"   # 21:15 TSİ
     - cron: "35 20 * * *"   # 23:35 TSİ (yayım penceresi + günlük özet)
 
 concurrency:

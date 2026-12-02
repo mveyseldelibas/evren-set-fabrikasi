@@ -1,7 +1,7 @@
 """Mimari karşılaştırması: boş günlük eğitim haklarını aynı sette başka mimarilerle eğitimle doldurur (02.12.2026).
 
-Sahip (02.12): "puanım az artmış, maksimum yap günlük". Platform günde 20 eğitim bitişini ve 20 model oluşturmayı
-puanlar; fabrika yeni setlere ve iyileştirmeye günde birkaç eğitim kullanıyor, gerisi boş kalıyordu.
+Sahip (02.12): önce "maksimum yap günlük", ardından "puan için değil, faydalı olsun". Bu yüzden yalnız kapıya yakın
+(%35-50) zayıf setlerde, daha iyi bir mimarinin seti kullanılabilir modele taşıma şansı olduğu yerde çalışır.
 
 Kurallar (sayı şişirme yok, her eğitim gerçek bir ölçüm):
   - Aynı set sürümü, farklı mimari. Her set ve mimari için EN ÇOK BİR eğitim; denenen bir daha denenmez.
@@ -46,11 +46,11 @@ def adaylar(f) -> list:
     adlar = {m.get("name") for m in f.api.modeller()}
     c = []
     for o in f.d.kuyruk["ogeler"]:
-        if o["durum"] not in ("zayif", "yayimlandi") or not o.get("surum_id") or not o.get("proje_id"):
+        if o["durum"] != "zayif" or not o.get("surum_id") or not o.get("proje_id"):
             continue
         tarif = f.tarif_yukle(o["id"]).TARIF
         olcu = (o.get("metrik") or {}).get("kapi_olcusu") or 0
-        if olcu < EN_AZ_OLCU:
+        if not (kapilar.BASLANGIC_ESIK <= olcu < kapilar.ESIK):   # 02.12 sahip: yalnız fayda; eşiğe yakın, geçme şansı olan setler
             continue
         denenen = _denenmis(o) | {tarif["mimari"]}
         for sira, mim in enumerate(VARYANT.get(tarif["gorev"], [])):

@@ -27,7 +27,7 @@ jobs:
       CI: "true"
       PYTHONUNBUFFERED: "1"
       PYTHONFAULTHANDLER: "1"
-      ADET: ${{ github.event.inputs.adet || '10' }}
+      ADET: ${{ github.event.inputs.adet || '3' }}
     steps:
       - uses: actions/checkout@v4
 

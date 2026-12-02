@@ -88,6 +88,7 @@ jobs:
           EVREN_PLATFORM_KEY: ${{ secrets.EVREN_PLATFORM_KEY }}
           YAYIM: ${{ github.event.inputs.yayim || '1' }}
           TARIF: ${{ github.event.inputs.tarif }}
+          GH_TOKEN: ${{ github.token }}
         run: |
           if [ -n "$TARIF" ]; then python -P fabrika.py --tarif "$TARIF"; else python -P fabrika.py; fi
 

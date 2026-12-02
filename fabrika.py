@@ -36,6 +36,15 @@ BITIS_DURUMLARI = ("COMPLETED", "SUCCEEDED")
 HATA_DURUMLARI = ("FAILED", "CANCELLED", "ERROR")
 
 
+KURULUM_SURUM = "kurulum"     # 02.12: öğleden sonra kurulan setler bu GitHub sürümünde (release) gece yüklemesini bekler
+KUR_SURE_SN = 280 * 60       # kurulum koşusu bu süreden sonra yeni tarife başlamaz (iş zaman aşımı 340 dk)
+
+
+def _gh(*a) -> None:
+    import subprocess
+    subprocess.run(["gh", *a], check=True, capture_output=True, text=True)
+
+
 class Ertelendi(Exception):
     """CR penceresi kaçtı: öğe bekliyor kalır, yarın yeniden denenir."""
 
@@ -288,6 +297,9 @@ class Fabrika:
             kq.gecis(o, "yuklendi", deneme=o.get("deneme", 0) + 1)
             self.d.eylem(f"{o['id']}: eğitim yeniden deneniyor (deneme {o['deneme']})")
         for o in [x for x in self.d.kuyruk["ogeler"] if x["durum"] == "yuklendi"]:
+            if not self._egitim_yeri_var():
+                self.d.eylem("yüklenmiş setlerin eğitimi: eşzamanlı sınır dolu, sonraki koşu")
+                break
             try:
                 self._egitim_baslat(o, self.tarif_yukle(o["id"]).TARIF)
             except Exception as e:
@@ -320,8 +332,9 @@ class Fabrika:
                    and self.d.hakki_var("yeni_yukleme")):
                 if zorla_tarif:
                     o = kq.bul(self.d.kuyruk, zorla_tarif)
-                else:
-                    o = next((x for x in self.d.kuyruk["ogeler"] if x["durum"] == "bekliyor" and x["id"] not in alinan), None)
+                else:                   # 02.12: öğleden sonra kurulup saklananlar önce
+                    bek = [x for x in self.d.kuyruk["ogeler"] if x["durum"] == "bekliyor" and x["id"] not in alinan]
+                    o = next((x for x in bek if x.get("kurulum")), None) or next(iter(bek), None)
                 if o is None or o["durum"] != "bekliyor" or o["id"] in alinan:
                     break
                 alinan.add(o["id"])
@@ -330,7 +343,7 @@ class Fabrika:
                     break
                 self.d.artir("yeni_yukleme")
                 try:
-                    hazir.append((o, *self._kur(o)))
+                    hazir.append((o, *self._kurulumdan(o)))
                 except Exception as e:
                     self.d.artir("yeni_yukleme", -1)
                     self._tarif_hatasi(o, e)
@@ -340,6 +353,7 @@ class Fabrika:
             for i, (o, tarif, calisma, ozet, readme) in enumerate(hazir):
                 try:
                     self._yukle_ve_baslat(o, tarif, calisma, ozet, readme)
+                    self._kurulum_sil(o)
                 except Ertelendi as e:
                     for o2, *_ in hazir[i:]:
                         self.d.artir("yeni_yukleme", -1)
@@ -347,10 +361,85 @@ class Fabrika:
                     return
                 except Exception as e:
                     self._tarif_hatasi(o, e)
+                    self._kurulum_sil(o)
                 self.gonder()
         finally:
             for _, _, calisma, _, _ in hazir:
                 shutil.rmtree(calisma, ignore_errors=True)
+
+    # -- 02.12: kur-sakla (öğleden sonra kur, gece yükle) -----------------------------------
+    def _kurulumdan(self, o: dict):
+        """Saklanmış kurulum varsa indirir; yoksa ya da indirilemezse tarifi şimdi kurar."""
+        k = o.get("kurulum") or {}
+        if not k.get("varlik") or k.get("silindi"):
+            return self._kur(o)
+        import json
+        import subprocess
+        tarif = self.tarif_yukle(o["id"]).TARIF
+        calisma = Path(tempfile.mkdtemp(prefix=f"set_{o['id']}_", dir=os.environ.get("FABRIKA_GECICI") or None))
+        try:
+            _gh("release", "download", KURULUM_SURUM, "-p", k["varlik"], "-D", str(calisma), "--clobber")
+            tar = calisma / k["varlik"]
+            subprocess.run(["tar", "-xf", str(tar), "-C", str(calisma)], check=True)
+            tar.unlink()
+            ozet = json.loads((calisma / "_ozet.json").read_text(encoding="utf-8"))
+            readme = (calisma / "_readme.md").read_text(encoding="utf-8")
+        except Exception as e:
+            shutil.rmtree(calisma, ignore_errors=True)
+            self.d.eylem(f"{o['id']}: saklı kurulum indirilemedi ({type(e).__name__}); yeniden kuruluyor")
+            return self._kur(o)
+        self.d.eylem(f"{o['id']}: saklı kurulum indirildi ({k['varlik']})")
+        return tarif, calisma, ozet, readme
+
+    def _kurulum_sil(self, o: dict) -> None:
+        k = o.get("kurulum") or {}
+        if k.get("varlik") and not k.get("silindi"):
+            try:
+                _gh("release", "delete-asset", KURULUM_SURUM, k["varlik"], "-y")
+                k["silindi"] = kq.simdi()
+            except Exception:
+                pass
+
+    def sadece_kur(self, n: int) -> int:
+        """Sıradaki en çok n tarifi kurar, GitHub sürümüne saklar (CR getirmez, pencere beklemez). Kurulan sayıyı döndürür."""
+        import json
+        import subprocess
+        t0, kurulan = time.time(), 0
+        for o in [x for x in self.d.kuyruk["ogeler"] if x["durum"] == "bekliyor" and not (
+                (x.get("kurulum") or {}).get("varlik") and not (x.get("kurulum") or {}).get("silindi"))]:
+            if kurulan >= n or time.time() - t0 > KUR_SURE_SN:
+                break
+            if shutil.disk_usage(self.kok).free / 1e9 < EN_AZ_DISK_GB:
+                self.d.hata("disk yetersiz, kurulum durdu")
+                break
+            calisma = None
+            try:
+                tarif, calisma, ozet, readme = self._kur(o)
+                (calisma / "_ozet.json").write_text(json.dumps(ozet, ensure_ascii=False, default=str), encoding="utf-8")
+                (calisma / "_readme.md").write_text(readme, encoding="utf-8")
+                ad = f"{o['id']}-{self.d.bugun}.tar"
+                tar = Path(tempfile.gettempdir()) / ad
+                subprocess.run(["tar", "-cf", str(tar), "-C", str(calisma), "--exclude=./_osm", "."], check=True)
+                _gh("release", "upload", KURULUM_SURUM, str(tar), "--clobber")
+                tar.unlink(missing_ok=True)
+                o["kurulum"] = {"varlik": ad, "zaman": kq.simdi(), "goruntu": ozet.get("goruntu_toplam")}
+                self.d.eylem(f"{o['id']}: kuruldu ve saklandı ({ozet.get('goruntu_toplam')} görüntü)")
+                kurulan += 1
+            except Exception as e:
+                self._tarif_hatasi(o, e)
+            finally:
+                if calisma:
+                    shutil.rmtree(calisma, ignore_errors=True)
+            self.gonder()
+        return kurulan
+
+    def _egitim_yeri_var(self) -> bool:
+        from cekirdek import iyilestir
+        try:
+            bugun, calisan = iyilestir.is_durumu(self.api)
+        except Exception:
+            return True
+        return calisan < iyilestir.ESZAMANLI and bugun < iyilestir.GUNLUK_EGITIM
 
     def _tarif_hatasi(self, o: dict, e: Exception) -> None:
         kq.gecis(o, "hata", neden=f"{type(e).__name__}: {str(e)[:250]}")
@@ -392,6 +481,9 @@ class Fabrika:
             raise RuntimeError(f"sürüm öğe sayısı {v.get('item_count')} < {kapilar.EN_AZ_OGE}")
         kq.gecis(o, "yuklendi", surum_id=v["id"], item_sayisi=v.get("item_count"), bolum_ayari=v.get("split_config"))
         self.gonder()
+        if not self._egitim_yeri_var():       # 02.12: günde 10 sete çıkınca eşzamanlı 5 eğitim sınırı dolabilir
+            self.d.eylem(f"{o['id']}: eğitim sırası dolu; eğitim sonraki koşuda başlar")
+            return
         self._egitim_baslat(o, tarif)
 
     def _zip_yukle(self, tarif_id, set_id, dizin: Path) -> None:
@@ -505,6 +597,7 @@ def main(argv=None) -> int:
     ap.add_argument("--kuru", action="store_true", help="ağda yazma yok; ilk tarifin pilotunu kur ve yazdır")
     ap.add_argument("--pilot", type=int, default=12)
     ap.add_argument("--tarif", help="yalnız bu tarifi başlat (bekliyor olmalı)")
+    ap.add_argument("--kur", type=int, default=0, help="02.12: yalnız kur ve sakla (en çok N tarif); yükleme gece")
     ap.add_argument("--doldur", action="store_true", help="gün içi: izle, boş eğitim haklarını iyileştirmeyle doldur, yayımla, özet")
     a = ap.parse_args(argv)
     if a.kuru:
@@ -518,10 +611,15 @@ def main(argv=None) -> int:
                 gunluk_yeni=int(os.environ.get("GUNLUK_YENI", "1") or 1))
     kq.esitle(f.d.kuyruk, tarifler.SIRA)
     from cekirdek import iyilestir, karsilastir
+    if a.kur:
+        f.sadece_kur(a.kur)
+        f.bitir()
+        return 0
     if a.doldur:            # 29.11: gün içi doldurma koşusu (izle, iyileştirme, pencere açıksa yayım, özet)
         f.izle()
         iyilestir.izle(f)
         karsilastir.izle(f)
+        f.devam_et()                    # 02.12: yüklenmiş ama sıra bekleyen yeni setler karşılaştırmadan önce
         iyilestir.baslat(f)
         karsilastir.baslat(f)
         f.yayimla_hazirlar(bekle=False)

@@ -115,3 +115,40 @@ class KarsilastirTesti(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class KurSaklaTesti(unittest.TestCase):         # 02.12: öğleden sonra kur, sürümde sakla, gece indir ve yükle
+    def test_kur_sakla_indir(self):
+        import shutil as sh
+        depo = Path(tempfile.mkdtemp())
+
+        def sahte_gh(*a):
+            if a[:2] == ("release", "upload"):
+                sh.copy(a[3], depo / Path(a[3]).name)
+            elif a[:2] == ("release", "download"):
+                sh.copy(depo / a[4], Path(a[6]) / a[4])
+            elif a[:2] == ("release", "delete-asset"):
+                (depo / a[3]).unlink()
+        eski = fabrika._gh
+        fabrika._gh = sahte_gh
+        try:
+            f = kur(Api({}), [{"id": "t1", "durum": "bekliyor"}, {"id": "t2", "durum": "bekliyor"}])
+
+            def sahte_kur(o):
+                d = Path(tempfile.mkdtemp())
+                (d / "images" / "train").mkdir(parents=True)
+                (d / "images" / "train" / "a.jpg").write_bytes(b"x")
+                return TARIF, d, {"goruntu_toplam": 1200}, "readme metni"
+            f._kur = sahte_kur
+            self.assertEqual(f.sadece_kur(1), 1)
+            o = f.d.kuyruk["ogeler"][0]
+            self.assertTrue((depo / o["kurulum"]["varlik"]).exists())
+            self.assertNotIn("kurulum", f.d.kuyruk["ogeler"][1])
+            f._kur = lambda o: (_ for _ in ()).throw(AssertionError("yeniden kurulmamalı"))
+            tarif, calisma, ozet, readme = f._kurulumdan(o)
+            self.assertEqual((ozet["goruntu_toplam"], readme), (1200, "readme metni"))
+            self.assertTrue((calisma / "images" / "train" / "a.jpg").exists())
+            f._kurulum_sil(o)
+            self.assertFalse(any(depo.iterdir()))
+        finally:
+            fabrika._gh = eski

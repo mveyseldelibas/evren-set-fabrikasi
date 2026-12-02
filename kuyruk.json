@@ -3861,14 +3861,14 @@
     "top5": 0.99925,
     "precision": 0.9186,
     "recall": 0.9205,
-    "kapi_olcusu": 0.92279
+    "kapi_olcusu": 0.9205
    },
    "cr_gercek": "0.70",
    "yayina_hazir": true
   },
   {
    "id": "urun_turu_siniflandirma",
-   "durum": "egitimde",
+   "durum": "zayif",
    "set_id": "01a22da0-bbe1-7ee2-a2dd-a82664f8b50b",
    "set_slug": "turkiye-tarla-urunu-siniflandirma-kislik-tahil-misir-diger-sentinel-2-2021-esa-worldcereal",
    "veri_ozeti": {
@@ -3947,7 +3947,8 @@
    },
    "zamanlar": {
     "yuklendi": "2026-11-30T18:06:14Z",
-    "egitimde": "2026-11-30T18:06:21Z"
+    "egitimde": "2026-11-30T18:06:21Z",
+    "zayif": "2026-12-02T02:10:46Z"
    },
    "surum_id": "01a22da2-d01a-7db2-9318-a8758325f74f",
    "item_sayisi": 3260,
@@ -3967,10 +3968,19 @@
     "top5": 1.0,
     "precision": 0.4574,
     "recall": 0.4893,
-    "kapi_olcusu": 0.78522
+    "kapi_olcusu": 0.4893
    },
    "cr_gercek": "0.24",
-   "yayina_hazir": true
+   "yayina_hazir": true,
+   "neden": "başarı ölçüsü 0.489 < 0.50",
+   "iyi": {
+    "durum": "egitimde",
+    "is_id": "01a23485-134c-7810-abf7-7fc576a0a9de",
+    "mimari": "yolo11m-cls",
+    "model_adi": "tr-urun-turu-cls-sentinel2-yolo11m-cls",
+    "onceki_olcu": 0.4893,
+    "zaman": "2026-12-02T02:11:06Z"
+   }
   },
   {
    "id": "naip_yuzme_havuzu",
@@ -4184,6 +4194,10 @@
    },
    "cr_gercek": "1.29",
    "yayina_hazir": true
+  },
+  {
+   "id": "arazi_kullanimi_osm_siniflandirma",
+   "durum": "bekliyor"
   }
  ]
 }

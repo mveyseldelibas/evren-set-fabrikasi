@@ -1,6 +1,20 @@
 {
  "mesajlar": [
   {
+   "id": "2026-12-02T02:10:46Z-zayif-urun_turu_siniflandirma",
+   "zaman": "2026-12-02T02:10:46Z",
+   "tur": "zayif",
+   "tarif": "urun_turu_siniflandirma",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Tarla Ürünü Sınıflandırma (kışlık tahıl, mısır, diğer) - Sentinel-2 2021 + ESA WorldCereal (başarı ölçüsü 0.489 < 0.50)."
+  },
+  {
+   "id": "2026-12-02T02:11:10Z-kuyruk-",
+   "zaman": "2026-12-02T02:11:10Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 1 tarif kaldı; yenilerini ekleyin."
+  },
+  {
    "id": "2026-12-01T16:06:10Z-kuyruk-",
    "zaman": "2026-12-01T16:06:10Z",
    "tur": "kuyruk",
@@ -633,20 +647,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-11-28T17:48:12Z-basladi-universite_kampusu",
-   "zaman": "2026-11-28T17:48:12Z",
-   "tur": "basladi",
-   "tarif": "universite_kampusu",
-   "mesaj": "Eğitim başladı: Türkiye Üniversite Kampüsü Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (1233 öğe, ~0 CR)."
-  },
-  {
-   "id": "2026-11-28T17:51:10Z-basladi-orman",
-   "zaman": "2026-11-28T17:51:10Z",
-   "tur": "basladi",
-   "tarif": "orman",
-   "mesaj": "Eğitim başladı: Türkiye Orman Alanı Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (2997 öğe, ~1 CR)."
-  },
-  {
    "id": "2026-11-28T17:54:10Z-basladi-tarim_arazisi",
    "zaman": "2026-11-28T17:54:10Z",
    "tur": "basladi",
@@ -1051,6 +1051,20 @@
    "tur": "kuyruk",
    "tarif": "",
    "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
+  },
+  {
+   "id": "2026-12-02T02:10:46Z-zayif-urun_turu_siniflandirma",
+   "zaman": "2026-12-02T02:10:46Z",
+   "tur": "zayif",
+   "tarif": "urun_turu_siniflandirma",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Tarla Ürünü Sınıflandırma (kışlık tahıl, mısır, diğer) - Sentinel-2 2021 + ESA WorldCereal (başarı ölçüsü 0.489 < 0.50)."
+  },
+  {
+   "id": "2026-12-02T02:11:10Z-kuyruk-",
+   "zaman": "2026-12-02T02:11:10Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 1 tarif kaldı; yenilerini ekleyin."
   }
  ]
 }

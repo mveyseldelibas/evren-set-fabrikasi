@@ -1,6 +1,13 @@
 {
  "mesajlar": [
   {
+   "id": "2026-12-02T13:44:27Z-kuyruk-",
+   "zaman": "2026-12-02T13:44:27Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 1 tarif kaldı; yenilerini ekleyin."
+  },
+  {
    "id": "2026-12-02T10:55:43Z-iyilesti-urun_turu_siniflandirma",
    "zaman": "2026-12-02T10:55:43Z",
    "tur": "iyilesti",
@@ -661,13 +668,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-11-28T17:59:59Z-basladi-calilik_ve_funda",
-   "zaman": "2026-11-28T17:59:59Z",
-   "tur": "basladi",
-   "tarif": "calilik_ve_funda",
-   "mesaj": "Eğitim başladı: Türkiye Çalılık (Maki) ve Funda Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (2986 öğe, ~1 CR)."
-  },
-  {
    "id": "2026-11-28T18:02:53Z-basladi-cayir_mera",
    "zaman": "2026-11-28T18:02:53Z",
    "tur": "basladi",
@@ -1076,6 +1076,13 @@
   {
    "id": "2026-12-02T10:55:52Z-kuyruk-",
    "zaman": "2026-12-02T10:55:52Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 1 tarif kaldı; yenilerini ekleyin."
+  },
+  {
+   "id": "2026-12-02T13:44:27Z-kuyruk-",
+   "zaman": "2026-12-02T13:44:27Z",
    "tur": "kuyruk",
    "tarif": "",
    "mesaj": "Kuyrukta yalnız 1 tarif kaldı; yenilerini ekleyin."

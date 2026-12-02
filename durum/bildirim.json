@@ -1,6 +1,13 @@
 {
  "mesajlar": [
   {
+   "id": "2026-12-02T16:07:54Z-kuyruk-",
+   "zaman": "2026-12-02T16:07:54Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 1 tarif kaldı; yenilerini ekleyin."
+  },
+  {
    "id": "2026-12-02T13:44:27Z-kuyruk-",
    "zaman": "2026-12-02T13:44:27Z",
    "tur": "kuyruk",
@@ -668,13 +675,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-11-28T18:02:53Z-basladi-cayir_mera",
-   "zaman": "2026-11-28T18:02:53Z",
-   "tur": "basladi",
-   "tarif": "cayir_mera",
-   "mesaj": "Eğitim başladı: Türkiye Çayır ve Mera Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (2993 öğe, ~1 CR)."
-  },
-  {
    "id": "2026-11-28T18:05:31Z-hata-ciplak_kaya_ve_kum",
    "zaman": "2026-11-28T18:05:31Z",
    "tur": "hata",
@@ -1083,6 +1083,13 @@
   {
    "id": "2026-12-02T13:44:27Z-kuyruk-",
    "zaman": "2026-12-02T13:44:27Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 1 tarif kaldı; yenilerini ekleyin."
+  },
+  {
+   "id": "2026-12-02T16:07:54Z-kuyruk-",
+   "zaman": "2026-12-02T16:07:54Z",
    "tur": "kuyruk",
    "tarif": "",
    "mesaj": "Kuyrukta yalnız 1 tarif kaldı; yenilerini ekleyin."

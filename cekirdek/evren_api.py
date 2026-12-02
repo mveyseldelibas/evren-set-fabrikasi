@@ -72,6 +72,11 @@ class EvrenApi:
         return _veri(r).get("stats", {})
 
     # -- veri seti -----------------------------------------------------------------------
+    def bakiye(self) -> float:
+        """Kullanılabilir CR bakiyesi (/billing/balance)."""
+        r = self._tamam(self._iste("GET", "/billing/balance", headers=self.h), "bakiye")
+        return float(_veri(r).get("available") or 0)
+
     def set_olustur(self, ad, aciklama, lisans, gorunurluk="private") -> dict:
         r = self._tamam(self._iste("POST", "/datasets", headers=self.hj, json={
             "name": ad, "modality": "VISION", "visibility": gorunurluk, "license": platform_lisansi(lisans),

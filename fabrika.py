@@ -110,7 +110,7 @@ class Fabrika:
 
     def yayimla_hazirlar(self, bekle: bool = True) -> None:
         hazir = [o for o in self.d.kuyruk["ogeler"] if o.get("yayina_hazir") and (o["durum"] == "egitimde" or (
-            o["durum"] == "zayif" and (o.get("iyi") or {}).get("durum") == "gecti"))]
+            o["durum"] == "zayif" and ((o.get("iyi") or {}).get("durum") == "gecti" or o.get("karsilastirma_gecti"))))]
         if not hazir:
             return
         # 01.12: set açılışı ~25 CR getiriyor; gün başında yayımlamak tavanı doldurup o günün etiket puanını sıfırladı.
@@ -154,6 +154,10 @@ class Fabrika:
         if iyi.get("model_id") and iyi.get("metrik"):
             secenek.append((iyi["model_id"], iyi["metrik"], {**tarif, "mimari": iyi.get("mimari") or tarif["mimari"],
                                                              "model_adi": iyi.get("model_adi") or tarif["model_adi"]}))
+        for mim, k in (o.get("karsilastirma") or {}).items():      # 02.12: mimari karşılaştırması
+            if k.get("model_id") and k.get("metrik"):
+                from cekirdek import karsilastir
+                secenek.append((k["model_id"], k["metrik"], karsilastir.varyant_tarif(tarif, mim)))
         secenek = [s for s in secenek if s[0] and s[1]]
         return max(secenek, key=lambda s: kapilar.metrik_degeri(tarif["gorev"], s[1]) or 0) if secenek else None
 
@@ -513,25 +517,31 @@ def main(argv=None) -> int:
                 yayim=os.environ.get("YAYIM", "1") != "0",
                 gunluk_yeni=int(os.environ.get("GUNLUK_YENI", "1") or 1))
     kq.esitle(f.d.kuyruk, tarifler.SIRA)
-    from cekirdek import iyilestir
+    from cekirdek import iyilestir, karsilastir
     if a.doldur:            # 29.11: gün içi doldurma koşusu (izle, iyileştirme, pencere açıksa yayım, özet)
         f.izle()
         iyilestir.izle(f)
+        karsilastir.izle(f)
         iyilestir.baslat(f)
+        karsilastir.baslat(f)
         f.yayimla_hazirlar(bekle=False)
         f.baslangic_yayimla()
+        karsilastir.yayimla(f)
         f.bitir()
         from cekirdek import ozet_bildir
         ozet_bildir.gonder_gerekirse(api, f)
         return 0
     f.izle()
     iyilestir.izle(f)
+    karsilastir.izle(f)
     f.devam_et()
     f.gonder()
     f.yeni_baslat(a.tarif)
     iyilestir.baslat(f)
+    karsilastir.baslat(f)
     f.yayimla_hazirlar()
     f.baslangic_yayimla()
+    karsilastir.yayimla(f)
     f.bitir()
     return 1 if f.d.hatalar and not f.d.eylemler else 0
 

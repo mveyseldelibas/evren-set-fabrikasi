@@ -133,7 +133,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-02T02:11:10Z",
+ "son_calisma": "2026-12-02T02:11:13Z",
  "bu_calismada_yapilanlar": [
   "arazi_ortusu_siniflandirma: kapılar geçildi, yayım penceresini bekliyor",
   "naip_tenis_kortu: kapılar geçildi, yayım penceresini bekliyor",
@@ -157,6 +157,9 @@
   },
   "2026-12-01": {
    "puan_ilk": 20547
+  },
+  "2026-12-02": {
+   "puan_ilk": 20787
   }
  }
 }

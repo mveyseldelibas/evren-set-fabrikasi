@@ -133,13 +133,12 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-02T02:11:13Z",
+ "son_calisma": "2026-12-02T10:55:52Z",
  "bu_calismada_yapilanlar": [
   "arazi_ortusu_siniflandirma: kapılar geçildi, yayım penceresini bekliyor",
   "naip_tenis_kortu: kapılar geçildi, yayım penceresini bekliyor",
-  "urun_turu_siniflandirma: iyileştirme eğitimi başladı (yolo11m-cls, önceki ölçü %48.9)",
-  "yayım gece penceresini bekliyor (05:11 TSİ): ['arazi_ortusu_siniflandirma', 'naip_tenis_kortu']",
-  "başlangıç modelleri gece penceresini bekliyor: ['urun_turu_siniflandirma', 'universite_kampusu', 'ticari_alan', 'konut_alani', 'sanayi_bolgesi', 'ulasim_enerji_altyapisi', 'buyuk_otopark', 'saglik_egitim_yerleskesi']"
+  "yayım gece penceresini bekliyor (13:55 TSİ): ['arazi_ortusu_siniflandirma', 'urun_turu_siniflandirma', 'naip_tenis_kortu']",
+  "başlangıç modelleri gece penceresini bekliyor: ['universite_kampusu', 'ticari_alan', 'konut_alani', 'sanayi_bolgesi', 'ulasim_enerji_altyapisi', 'buyuk_otopark', 'saglik_egitim_yerleskesi']"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 43,

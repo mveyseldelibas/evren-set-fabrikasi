@@ -3962,24 +3962,32 @@
    "is_id": "01a22da2-e9ed-78b1-a17c-11a6b3113496",
    "epok": 40,
    "tahmin_cr": 0.12,
-   "model_id": "01a22e87-3f74-7bf1-8ea6-e4064a695306",
+   "model_id": "01a23486-b54d-7831-9d80-1f597245a599",
    "metrik": {
-    "top1": 0.78522,
+    "top1": 0.80241,
     "top5": 1.0,
-    "precision": 0.4574,
-    "recall": 0.4893,
-    "kapi_olcusu": 0.4893
+    "precision": 0.6371,
+    "recall": 0.6901,
+    "kapi_olcusu": 0.6901
    },
    "cr_gercek": "0.24",
    "yayina_hazir": true,
    "neden": "başarı ölçüsü 0.489 < 0.50",
    "iyi": {
-    "durum": "egitimde",
+    "durum": "gecti",
     "is_id": "01a23485-134c-7810-abf7-7fc576a0a9de",
     "mimari": "yolo11m-cls",
     "model_adi": "tr-urun-turu-cls-sentinel2-yolo11m-cls",
     "onceki_olcu": 0.4893,
-    "zaman": "2026-12-02T02:11:06Z"
+    "zaman": "2026-12-02T02:11:06Z",
+    "model_id": "01a23486-b54d-7831-9d80-1f597245a599",
+    "metrik": {
+     "top1": 0.80241,
+     "top5": 1.0,
+     "precision": 0.6371,
+     "recall": 0.6901,
+     "kapi_olcusu": 0.6901
+    }
    }
   },
   {

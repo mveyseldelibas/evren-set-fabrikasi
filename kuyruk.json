@@ -103,6 +103,14 @@
    "neden": "başarı ölçüsü 0.392 < 0.50",
    "iyi": {
     "durum": "onceden_denendi"
+   },
+   "karsilastirma": {
+    "yolo11m-seg": {
+     "durum": "egitimde",
+     "is_id": "01a238af-022b-7d72-99ad-84b04bfc0a76",
+     "model_adi": "tr-sanayi-bolgesi-seg-sentinel2-yolo11m-seg",
+     "zaman": "2026-12-02T21:35:23Z"
+    }
    }
   },
   {
@@ -752,6 +760,14 @@
    "cr_gercek": "1.39",
    "iyi": {
     "durum": "onceden_denendi"
+   },
+   "karsilastirma": {
+    "yolo11m-seg": {
+     "durum": "egitimde",
+     "is_id": "01a238ae-e78e-7141-8b9e-6dc7a42297af",
+     "model_adi": "tr-universite-kampusu-seg-sentinel2-yolo11m-seg",
+     "zaman": "2026-12-02T21:35:17Z"
+    }
    }
   },
   {
@@ -1802,6 +1818,14 @@
    "neden": "başarı ölçüsü 0.398 < 0.50",
    "iyi": {
     "durum": "onceden_denendi"
+   },
+   "karsilastirma": {
+    "yolo11m-seg": {
+     "durum": "egitimde",
+     "is_id": "01a238ae-fab7-70d1-ab6c-dda75dc7ee8f",
+     "model_adi": "tr-konut-alani-seg-sentinel2-yolo11m-seg",
+     "zaman": "2026-12-02T21:35:21Z"
+    }
    }
   },
   {
@@ -2578,6 +2602,14 @@
      "recall": 0.50799,
      "kapi_olcusu": 0.41682
     }
+   },
+   "karsilastirma": {
+    "yolov8s-seg": {
+     "durum": "egitimde",
+     "is_id": "01a238af-098f-76a3-a04b-2896cb114dd5",
+     "model_adi": "tr-ticari-alan-seg-sentinel2-yolov8s-seg",
+     "zaman": "2026-12-02T21:35:25Z"
+    }
    }
   },
   {
@@ -3277,6 +3309,14 @@
      "precision": 0.53159,
      "recall": 0.45814,
      "kapi_olcusu": 0.39083
+    }
+   },
+   "karsilastirma": {
+    "yolov8s-seg": {
+     "durum": "egitimde",
+     "is_id": "01a238af-115a-7b62-976b-7d60fefe295d",
+     "model_adi": "tr-ulasim-enerji-seg-sentinel2-yolov8s-seg",
+     "zaman": "2026-12-02T21:35:27Z"
     }
    }
   },
@@ -4205,6 +4245,46 @@
   },
   {
    "id": "arazi_kullanimi_osm_siniflandirma",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "naip_depolama_tanki",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "naip_silo",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "naip_akaryakit_istasyonu",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "naip_otopark",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "naip_havaalani_apron",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "naip_golet",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "naip_meyve_bahcesi_bag",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "naip_mezarlik",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "naip_sera",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "naip_ahir",
    "durum": "bekliyor"
   }
  ]

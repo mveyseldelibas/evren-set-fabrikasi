@@ -1,6 +1,13 @@
 {
  "mesajlar": [
   {
+   "id": "2026-12-02T16:25:29Z-kuyruk-",
+   "zaman": "2026-12-02T16:25:29Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 1 tarif kaldı; yenilerini ekleyin."
+  },
+  {
    "id": "2026-12-02T16:07:54Z-kuyruk-",
    "zaman": "2026-12-02T16:07:54Z",
    "tur": "kuyruk",
@@ -675,13 +682,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-11-28T18:05:31Z-hata-ciplak_kaya_ve_kum",
-   "zaman": "2026-11-28T18:05:31Z",
-   "tur": "hata",
-   "tarif": "ciplak_kaya_ve_kum",
-   "mesaj": "Tarif başarısız: ciplak_kaya_ve_kum (RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz)."
-  },
-  {
    "id": "2026-11-28T18:08:46Z-hata-kentsel_park",
    "zaman": "2026-11-28T18:08:46Z",
    "tur": "hata",
@@ -1090,6 +1090,13 @@
   {
    "id": "2026-12-02T16:07:54Z-kuyruk-",
    "zaman": "2026-12-02T16:07:54Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 1 tarif kaldı; yenilerini ekleyin."
+  },
+  {
+   "id": "2026-12-02T16:25:29Z-kuyruk-",
+   "zaman": "2026-12-02T16:25:29Z",
    "tur": "kuyruk",
    "tarif": "",
    "mesaj": "Kuyrukta yalnız 1 tarif kaldı; yenilerini ekleyin."

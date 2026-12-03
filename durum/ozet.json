@@ -218,7 +218,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-03T18:35:55Z",
+ "son_calisma": "2026-12-03T18:36:00Z",
  "bu_calismada_yapilanlar": [
   "arazi_ortusu_siniflandirma: kapılar geçildi, yayım penceresini bekliyor",
   "naip_tenis_kortu: kapılar geçildi, yayım penceresini bekliyor",
@@ -226,20 +226,22 @@
   "naip_depolama_tanki: veri kuruluyor",
   "naip_silo: veri kuruluyor",
   "yayım ertelendi (bugün CR 110.0; tavan dolu ya da okunamadı): ['universite_kampusu', 'arazi_ortusu_siniflandirma', 'urun_turu_siniflandirma', 'naip_tenis_kortu']",
+  "yayım ertelendi (bugün CR 110.0; tavan dolu ya da okunamadı): ['universite_kampusu', 'arazi_ortusu_siniflandirma', 'urun_turu_siniflandirma', 'naip_tenis_kortu']",
   "yayım ertelendi (bugün CR 110.0; tavan dolu ya da okunamadı): ['universite_kampusu', 'arazi_ortusu_siniflandirma', 'urun_turu_siniflandirma', 'naip_tenis_kortu']"
  ],
  "bu_calismada_hatalar": [
   "arazi_kullanimi_osm_siniflandirma: ApiHata set oluşturma: HTTP 409 {\"success\":false,\"error\":{\"code\":\"CONFLICT\",\"message\":\"'turkiye-arazi-kullanimi-siniflandirma-yama-sentinel-2-openstreetmap' slug'i zaten kullanılıyor\",\"details\":null,\"request_",
-  "naip_depolama_tanki: ApiHata set oluşturma: HTTP 409 {\"success\":false,\"error\":{\"code\":\"CONFLICT\",\"message\":\"'depolama-tanki-segmentasyonu-naip-06-m-hava-fotografi-abd-osm' slug'i zaten kullanılıyor\",\"details\":null,\"request_id\":\"4"
+  "naip_depolama_tanki: ApiHata set oluşturma: HTTP 409 {\"success\":false,\"error\":{\"code\":\"CONFLICT\",\"message\":\"'depolama-tanki-segmentasyonu-naip-06-m-hava-fotografi-abd-osm' slug'i zaten kullanılıyor\",\"details\":null,\"request_id\":\"4",
+  "naip_silo: ApiHata set oluşturma: HTTP 409 {\"success\":false,\"error\":{\"code\":\"CONFLICT\",\"message\":\"'silo-segmentasyonu-naip-06-m-hava-fotografi-abd-osm' slug'i zaten kullanılıyor\",\"details\":null,\"request_id\":\"03ca4a48-c8"
  ],
  "kuyruk_uzunlugu": 53,
- "kalan_tarif": 9,
+ "kalan_tarif": 8,
  "durum_sayilari": {
   "zayif": 31,
   "yayimlandi": 4,
-  "hata": 7,
+  "hata": 8,
   "egitimde": 2,
-  "bekliyor": 9
+  "bekliyor": 8
  },
  "telegram_gunluk": {
   "2026-11-30": {

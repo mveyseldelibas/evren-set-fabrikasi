@@ -4694,7 +4694,7 @@
   },
   {
    "id": "naip_silo",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "set_id": "01a23cfd-b226-7511-b3a9-aeecc354011a",
    "set_slug": "silo-segmentasyonu-naip-06-m-hava-fotografi-abd-osm",
    "veri_ozeti": {
@@ -4757,7 +4757,8 @@
     "uretim_zamani": "2026-12-03T16:45Z"
    },
    "zamanlar": {
-    "yuklendi": "2026-12-03T17:42:47Z"
+    "yuklendi": "2026-12-03T17:42:47Z",
+    "egitimde": "2026-12-03T17:42:59Z"
    },
    "surum_id": "01a23d00-6936-7eb3-baef-98cc3c25d8ef",
    "item_sayisi": 1283,
@@ -4766,7 +4767,11 @@
     "val": 251,
     "test": 131,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a23d00-8699-7143-8044-c624e3ec6693",
+   "is_id": "01a23d00-9827-76e2-8475-66ebaffefb84",
+   "epok": 50,
+   "tahmin_cr": 1.24
   },
   {
    "id": "naip_akaryakit_istasyonu",

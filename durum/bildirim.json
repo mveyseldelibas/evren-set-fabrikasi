@@ -50,6 +50,13 @@
    "mesaj": "Eğitim başladı: Depolama Tankı Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (1082 öğe, ~3 CR)."
   },
   {
+   "id": "2026-12-03T17:42:59Z-basladi-naip_silo",
+   "zaman": "2026-12-03T17:42:59Z",
+   "tur": "basladi",
+   "tarif": "naip_silo",
+   "mesaj": "Eğitim başladı: Silo Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (1283 öğe, ~3 CR)."
+  },
+  {
    "id": "2026-12-02T16:25:29Z-kuyruk-",
    "zaman": "2026-12-02T16:25:29Z",
    "tur": "kuyruk",
@@ -731,13 +738,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-11-28T18:42:37Z-zayif-calilik_ve_funda",
-   "zaman": "2026-11-28T18:42:37Z",
-   "tur": "zayif",
-   "tarif": "calilik_ve_funda",
-   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Çalılık (Maki) ve Funda Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.039 < 0.50)."
-  },
-  {
    "id": "2026-11-28T18:42:43Z-zayif-cayir_mera",
    "zaman": "2026-11-28T18:42:43Z",
    "tur": "zayif",
@@ -1149,6 +1149,13 @@
    "tur": "basladi",
    "tarif": "naip_depolama_tanki",
    "mesaj": "Eğitim başladı: Depolama Tankı Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (1082 öğe, ~3 CR)."
+  },
+  {
+   "id": "2026-12-03T17:42:59Z-basladi-naip_silo",
+   "zaman": "2026-12-03T17:42:59Z",
+   "tur": "basladi",
+   "tarif": "naip_silo",
+   "mesaj": "Eğitim başladı: Silo Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (1283 öğe, ~3 CR)."
   }
  ]
 }

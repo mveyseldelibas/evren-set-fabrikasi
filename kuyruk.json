@@ -4611,7 +4611,7 @@
   },
   {
    "id": "naip_depolama_tanki",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "set_id": "01a23cfb-4992-7bd1-a5de-ded5fff44315",
    "set_slug": "depolama-tanki-segmentasyonu-naip-06-m-hava-fotografi-abd-osm",
    "veri_ozeti": {
@@ -4676,7 +4676,8 @@
     "uretim_zamani": "2026-12-03T16:28Z"
    },
    "zamanlar": {
-    "yuklendi": "2026-12-03T17:39:31Z"
+    "yuklendi": "2026-12-03T17:39:31Z",
+    "egitimde": "2026-12-03T17:39:40Z"
    },
    "surum_id": "01a23cfd-6d2a-7d10-af54-b218c2b9f3e1",
    "item_sayisi": 1082,
@@ -4685,7 +4686,11 @@
     "val": 220,
     "test": 108,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a23cfd-80a3-7200-a929-dbb531db43f7",
+   "is_id": "01a23cfd-8f1a-7bb3-8e8c-7f926bb4f104",
+   "epok": 50,
+   "tahmin_cr": 1.09
   },
   {
    "id": "naip_silo",

@@ -43,6 +43,13 @@
    "mesaj": "Eğitim başladı: Türkiye Arazi Kullanımı Sınıflandırma (yama) - Sentinel-2 + OpenStreetMap (4897 öğe, ~1 CR)."
   },
   {
+   "id": "2026-12-03T17:39:40Z-basladi-naip_depolama_tanki",
+   "zaman": "2026-12-03T17:39:40Z",
+   "tur": "basladi",
+   "tarif": "naip_depolama_tanki",
+   "mesaj": "Eğitim başladı: Depolama Tankı Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (1082 öğe, ~3 CR)."
+  },
+  {
    "id": "2026-12-02T16:25:29Z-kuyruk-",
    "zaman": "2026-12-02T16:25:29Z",
    "tur": "kuyruk",
@@ -724,13 +731,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-11-28T18:42:29Z-zayif-konut_alani",
-   "zaman": "2026-11-28T18:42:29Z",
-   "tur": "zayif",
-   "tarif": "konut_alani",
-   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Konut Alanı Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.398 < 0.50)."
-  },
-  {
    "id": "2026-11-28T18:42:37Z-zayif-calilik_ve_funda",
    "zaman": "2026-11-28T18:42:37Z",
    "tur": "zayif",
@@ -1142,6 +1142,13 @@
    "tur": "basladi",
    "tarif": "arazi_kullanimi_osm_siniflandirma",
    "mesaj": "Eğitim başladı: Türkiye Arazi Kullanımı Sınıflandırma (yama) - Sentinel-2 + OpenStreetMap (4897 öğe, ~1 CR)."
+  },
+  {
+   "id": "2026-12-03T17:39:40Z-basladi-naip_depolama_tanki",
+   "zaman": "2026-12-03T17:39:40Z",
+   "tur": "basladi",
+   "tarif": "naip_depolama_tanki",
+   "mesaj": "Eğitim başladı: Depolama Tankı Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (1082 öğe, ~3 CR)."
   }
  ]
 }

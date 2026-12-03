@@ -218,7 +218,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-03T18:36:00Z",
+ "son_calisma": "2026-12-03T18:36:08Z",
  "bu_calismada_yapilanlar": [
   "arazi_ortusu_siniflandirma: kapılar geçildi, yayım penceresini bekliyor",
   "naip_tenis_kortu: kapılar geçildi, yayım penceresini bekliyor",
@@ -227,7 +227,11 @@
   "naip_silo: veri kuruluyor",
   "yayım ertelendi (bugün CR 110.0; tavan dolu ya da okunamadı): ['universite_kampusu', 'arazi_ortusu_siniflandirma', 'urun_turu_siniflandirma', 'naip_tenis_kortu']",
   "yayım ertelendi (bugün CR 110.0; tavan dolu ya da okunamadı): ['universite_kampusu', 'arazi_ortusu_siniflandirma', 'urun_turu_siniflandirma', 'naip_tenis_kortu']",
-  "yayım ertelendi (bugün CR 110.0; tavan dolu ya da okunamadı): ['universite_kampusu', 'arazi_ortusu_siniflandirma', 'urun_turu_siniflandirma', 'naip_tenis_kortu']"
+  "yayım ertelendi (bugün CR 110.0; tavan dolu ya da okunamadı): ['universite_kampusu', 'arazi_ortusu_siniflandirma', 'urun_turu_siniflandirma', 'naip_tenis_kortu']",
+  "iyileştirme: boş hak yok (bugün 20, çalışan 0)",
+  "karşılaştırma: boş hak yok (bugün 20, çalışan 0)",
+  "yayım ertelendi (bugün CR 110.0; tavan dolu ya da okunamadı): ['universite_kampusu', 'arazi_ortusu_siniflandirma', 'urun_turu_siniflandirma', 'naip_tenis_kortu']",
+  "başlangıç modelleri gece penceresini bekliyor: ['ticari_alan', 'sanayi_bolgesi', 'konut_alani', 'ulasim_enerji_altyapisi', 'buyuk_otopark', 'saglik_egitim_yerleskesi']"
  ],
  "bu_calismada_hatalar": [
   "arazi_kullanimi_osm_siniflandirma: ApiHata set oluşturma: HTTP 409 {\"success\":false,\"error\":{\"code\":\"CONFLICT\",\"message\":\"'turkiye-arazi-kullanimi-siniflandirma-yama-sentinel-2-openstreetmap' slug'i zaten kullanılıyor\",\"details\":null,\"request_",

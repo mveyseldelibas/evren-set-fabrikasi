@@ -4694,7 +4694,79 @@
   },
   {
    "id": "naip_silo",
-   "durum": "bekliyor"
+   "durum": "yuklendi",
+   "set_id": "01a23cfd-b226-7511-b3a9-aeecc354011a",
+   "set_slug": "silo-segmentasyonu-naip-06-m-hava-fotografi-abd-osm",
+   "veri_ozeti": {
+    "tarif": "naip_silo",
+    "siniflar": [
+     "silo"
+    ],
+    "goruntu_bolum": {
+     "train": 901,
+     "val": 251,
+     "test": 131
+    },
+    "goruntu_toplam": 1283,
+    "pencere_bolum": {
+     "train": 901,
+     "val": 251,
+     "test": 131
+    },
+    "pencere_toplam": 1283,
+    "etiket_satiri_bolum_sinif": {
+     "train": {
+      "silo": 5324
+     },
+     "val": {
+      "silo": 1648
+     },
+     "test": {
+      "silo": 794
+     }
+    },
+    "goruntu_sayisi_sinifi_iceren": {
+     "train": {
+      "silo": 901
+     },
+     "val": {
+      "silo": 251
+     },
+     "test": {
+      "silo": 131
+     }
+    },
+    "osm_kullanilabilir_cokgen": {
+     "silo": 17250
+    },
+    "osm_dokum_tarihi": "2026-12-03",
+    "yil_dagilimi": {
+     "2021": 1,
+     "2023": 1130,
+     "2024": 152
+    },
+    "mevsim_dagilimi": {
+     "sonbahar": 360,
+     "yaz": 923
+    },
+    "atlanan_ve_sayaclar": {
+     "yazilan_pencere": 1283,
+     "goruntu": 1283,
+     "etiket_yok": 17
+    },
+    "uretim_zamani": "2026-12-03T16:45Z"
+   },
+   "zamanlar": {
+    "yuklendi": "2026-12-03T17:42:47Z"
+   },
+   "surum_id": "01a23d00-6936-7eb3-baef-98cc3c25d8ef",
+   "item_sayisi": 1283,
+   "bolum_ayari": {
+    "train": 901,
+    "val": 251,
+    "test": 131,
+    "unassigned": 0
+   }
   },
   {
    "id": "naip_akaryakit_istasyonu",

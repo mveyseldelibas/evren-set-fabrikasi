@@ -218,7 +218,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-03T20:43:24Z",
+ "son_calisma": "2026-12-03T20:43:30Z",
  "bu_calismada_yapilanlar": [
   "iyileştirme: boş hak yok (bugün 20, çalışan 0)",
   "karşılaştırma: boş hak yok (bugün 20, çalışan 0)",
@@ -244,7 +244,8 @@
    "puan_ilk": 20787
   },
   "2026-12-03": {
-   "puan_ilk": 20987
+   "puan_ilk": 20987,
+   "telegram": "2026-12-03T23:43+00:00"
   }
  }
 }

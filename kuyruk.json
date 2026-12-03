@@ -4490,86 +4490,11 @@
   },
   {
    "id": "naip_depolama_tanki",
-   "durum": "egitimde",
-   "set_id": "01a23cfb-4992-7bd1-a5de-ded5fff44315",
-   "set_slug": "depolama-tanki-segmentasyonu-naip-06-m-hava-fotografi-abd-osm",
-   "veri_ozeti": {
-    "tarif": "naip_depolama_tanki",
-    "siniflar": [
-     "depolama_tanki"
-    ],
-    "goruntu_bolum": {
-     "train": 754,
-     "val": 220,
-     "test": 108
-    },
-    "goruntu_toplam": 1082,
-    "pencere_bolum": {
-     "train": 754,
-     "val": 220,
-     "test": 108
-    },
-    "pencere_toplam": 1082,
-    "etiket_satiri_bolum_sinif": {
-     "train": {
-      "depolama_tanki": 2146
-     },
-     "val": {
-      "depolama_tanki": 675
-     },
-     "test": {
-      "depolama_tanki": 269
-     }
-    },
-    "goruntu_sayisi_sinifi_iceren": {
-     "train": {
-      "depolama_tanki": 754
-     },
-     "val": {
-      "depolama_tanki": 220
-     },
-     "test": {
-      "depolama_tanki": 108
-     }
-    },
-    "osm_kullanilabilir_cokgen": {
-     "depolama_tanki": 5034
-    },
-    "osm_dokum_tarihi": "2026-12-03",
-    "yil_dagilimi": {
-     "2021": 7,
-     "2022": 358,
-     "2023": 717
-    },
-    "mevsim_dagilimi": {
-     "sonbahar": 569,
-     "yaz": 71,
-     "kis": 414,
-     "ilkbahar": 28
-    },
-    "atlanan_ve_sayaclar": {
-     "yazilan_pencere": 1082,
-     "goruntu": 1082,
-     "bos_piksel": 8
-    },
-    "uretim_zamani": "2026-12-03T16:28Z"
-   },
+   "durum": "hata",
    "zamanlar": {
-    "yuklendi": "2026-12-03T17:39:31Z",
-    "egitimde": "2026-12-03T17:39:40Z"
+    "hata": "2026-12-03T18:35:55Z"
    },
-   "surum_id": "01a23cfd-6d2a-7d10-af54-b218c2b9f3e1",
-   "item_sayisi": 1082,
-   "bolum_ayari": {
-    "train": 754,
-    "val": 220,
-    "test": 108,
-    "unassigned": 0
-   },
-   "proje_id": "01a23cfd-80a3-7200-a929-dbb531db43f7",
-   "is_id": "01a23cfd-8f1a-7bb3-8e8c-7f926bb4f104",
-   "epok": 50,
-   "tahmin_cr": 1.09
+   "neden": "ApiHata: set oluşturma: HTTP 409 {\"success\":false,\"error\":{\"code\":\"CONFLICT\",\"message\":\"'depolama-tanki-segmentasyonu-naip-06-m-hava-fotografi-abd-osm' slug'i zaten kullanılıyor\",\"details\":null,\"request_id\":\"46dc1e4a-86a0-486e-9603-e"
   },
   {
    "id": "naip_silo",

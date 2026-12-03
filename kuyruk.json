@@ -155,12 +155,6 @@
       "kapi_olcusu": 0.36568
      },
      "cr": "2.32"
-    },
-    "yolo26s-seg": {
-     "durum": "egitimde",
-     "is_id": "01a23d00-f97b-7cc3-9ca2-d136ff24be1d",
-     "model_adi": "tr-sanayi-bolgesi-seg-sentinel2-yolo26s-seg",
-     "zaman": "2026-12-03T17:43:24Z"
     }
    }
   },
@@ -1978,12 +1972,6 @@
       "kapi_olcusu": 0.3835
      },
      "cr": "2.55"
-    },
-    "yolo26s-seg": {
-     "durum": "egitimde",
-     "is_id": "01a23d00-f190-75f2-879b-651a9b25b87a",
-     "model_adi": "tr-konut-alani-seg-sentinel2-yolo26s-seg",
-     "zaman": "2026-12-03T17:43:22Z"
     }
    }
   },

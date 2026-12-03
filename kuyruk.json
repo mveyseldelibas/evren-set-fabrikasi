@@ -123,10 +123,27 @@
      "cr": "2.69"
     },
     "yolov8s-seg": {
-     "durum": "egitimde",
+     "durum": "bitti",
      "is_id": "01a23aba-0353-7131-82b2-d3c7170226f1",
      "model_adi": "tr-sanayi-bolgesi-seg-sentinel2-yolov8s-seg",
-     "zaman": "2026-12-03T07:06:39Z"
+     "zaman": "2026-12-03T07:06:39Z",
+     "model_id": "01a23b17-503c-70b1-ba8f-9794198883d0",
+     "metrik": {
+      "mAP50": 0.40012,
+      "mask_mAP50": 0.39226,
+      "mAP50_95": 0.176,
+      "mask_mAP50_95": 0.15646,
+      "precision": 0.49953,
+      "recall": 0.39833,
+      "kapi_olcusu": 0.39226
+     },
+     "cr": "1.92"
+    },
+    "yolo11n-seg": {
+     "durum": "egitimde",
+     "is_id": "01a23c71-4f73-7ac3-a6cd-46e7b0cb97ab",
+     "model_adi": "tr-sanayi-bolgesi-seg-sentinel2-yolo11n-seg",
+     "zaman": "2026-12-03T15:06:29Z"
     }
    }
   },
@@ -797,10 +814,27 @@
      "cr": "1.51"
     },
     "yolov8s-seg": {
-     "durum": "egitimde",
+     "durum": "bitti",
      "is_id": "01a23ab9-ea89-7521-a5bf-23f6a00842a0",
      "model_adi": "tr-universite-kampusu-seg-sentinel2-yolov8s-seg",
-     "zaman": "2026-12-03T07:06:33Z"
+     "zaman": "2026-12-03T07:06:33Z",
+     "model_id": "01a23b12-f607-7b10-8108-f47fc5db5630",
+     "metrik": {
+      "mAP50": 0.52171,
+      "mask_mAP50": 0.45619,
+      "mAP50_95": 0.20817,
+      "mask_mAP50_95": 0.15112,
+      "precision": 0.58012,
+      "recall": 0.47566,
+      "kapi_olcusu": 0.45619
+     },
+     "cr": "1.14"
+    },
+    "yolo11n-seg": {
+     "durum": "egitimde",
+     "is_id": "01a23c71-425c-7970-9ee0-0faace73dee6",
+     "model_adi": "tr-universite-kampusu-seg-sentinel2-yolo11n-seg",
+     "zaman": "2026-12-03T15:06:25Z"
     }
    }
   },
@@ -1872,10 +1906,27 @@
      "cr": "3.02"
     },
     "yolov8s-seg": {
-     "durum": "egitimde",
+     "durum": "bitti",
      "is_id": "01a23ab9-f0a2-7772-b33e-5300ffb195d7",
      "model_adi": "tr-konut-alani-seg-sentinel2-yolov8s-seg",
-     "zaman": "2026-12-03T07:06:34Z"
+     "zaman": "2026-12-03T07:06:34Z",
+     "model_id": "01a23b1b-95c3-7a23-b090-f3365120ce9a",
+     "metrik": {
+      "mAP50": 0.42467,
+      "mask_mAP50": 0.38863,
+      "mAP50_95": 0.1722,
+      "mask_mAP50_95": 0.13142,
+      "precision": 0.59626,
+      "recall": 0.37914,
+      "kapi_olcusu": 0.38863
+     },
+     "cr": "2.70"
+    },
+    "yolo11n-seg": {
+     "durum": "egitimde",
+     "is_id": "01a23c71-48eb-7462-8c84-9a57a581fc2e",
+     "model_adi": "tr-konut-alani-seg-sentinel2-yolo11n-seg",
+     "zaman": "2026-12-03T15:06:27Z"
     }
    }
   },
@@ -2673,10 +2724,27 @@
      "cr": "1.81"
     },
     "yolo11n-seg": {
-     "durum": "egitimde",
+     "durum": "bitti",
      "is_id": "01a23aba-08d4-7b01-8ce8-744a14a09973",
      "model_adi": "tr-ticari-alan-seg-sentinel2-yolo11n-seg",
-     "zaman": "2026-12-03T07:06:40Z"
+     "zaman": "2026-12-03T07:06:40Z",
+     "model_id": "01a23b15-dd4f-75d0-a714-e7f319015dbb",
+     "metrik": {
+      "mAP50": 0.46128,
+      "mask_mAP50": 0.43557,
+      "mAP50_95": 0.17526,
+      "mask_mAP50_95": 0.14166,
+      "precision": 0.5869,
+      "recall": 0.46809,
+      "kapi_olcusu": 0.43557
+     },
+     "cr": "1.66"
+    },
+    "yolo26s-seg": {
+     "durum": "egitimde",
+     "is_id": "01a23c71-55be-7fc3-b872-f65859365666",
+     "model_adi": "tr-ticari-alan-seg-sentinel2-yolo26s-seg",
+     "zaman": "2026-12-03T15:06:30Z"
     }
    }
   },
@@ -3398,10 +3466,27 @@
      "cr": "1.80"
     },
     "yolo11n-seg": {
-     "durum": "egitimde",
+     "durum": "bitti",
      "is_id": "01a23aba-0ddb-7ad0-b47a-e524f46a798c",
      "model_adi": "tr-ulasim-enerji-seg-sentinel2-yolo11n-seg",
-     "zaman": "2026-12-03T07:06:42Z"
+     "zaman": "2026-12-03T07:06:42Z",
+     "model_id": "01a23b16-7a5b-7422-ba6c-0c64dceacf11",
+     "metrik": {
+      "mAP50": 0.41468,
+      "mask_mAP50": 0.36951,
+      "mAP50_95": 0.22769,
+      "mask_mAP50_95": 0.17339,
+      "precision": 0.5205,
+      "recall": 0.42886,
+      "kapi_olcusu": 0.36951
+     },
+     "cr": "1.77"
+    },
+    "yolo26s-seg": {
+     "durum": "egitimde",
+     "is_id": "01a23c71-5c0d-7bc3-99c6-5c3a5c41602a",
+     "model_adi": "tr-ulasim-enerji-seg-sentinel2-yolo26s-seg",
+     "zaman": "2026-12-03T15:06:32Z"
     }
    }
   },

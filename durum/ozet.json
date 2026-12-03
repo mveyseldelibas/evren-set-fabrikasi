@@ -218,20 +218,26 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-03T17:44:55Z",
+ "son_calisma": "2026-12-03T18:35:43Z",
  "bu_calismada_yapilanlar": [
   "arazi_ortusu_siniflandirma: kapılar geçildi, yayım penceresini bekliyor",
-  "naip_tenis_kortu: kapılar geçildi, yayım penceresini bekliyor"
+  "naip_tenis_kortu: kapılar geçildi, yayım penceresini bekliyor",
+  "arazi_kullanimi_osm_siniflandirma: veri kuruluyor",
+  "naip_depolama_tanki: veri kuruluyor",
+  "naip_silo: veri kuruluyor",
+  "yayım ertelendi (bugün CR 110.0; tavan dolu ya da okunamadı): ['universite_kampusu', 'arazi_ortusu_siniflandirma', 'urun_turu_siniflandirma', 'naip_tenis_kortu']"
  ],
- "bu_calismada_hatalar": [],
+ "bu_calismada_hatalar": [
+  "arazi_kullanimi_osm_siniflandirma: ApiHata set oluşturma: HTTP 409 {\"success\":false,\"error\":{\"code\":\"CONFLICT\",\"message\":\"'turkiye-arazi-kullanimi-siniflandirma-yama-sentinel-2-openstreetmap' slug'i zaten kullanılıyor\",\"details\":null,\"request_"
+ ],
  "kuyruk_uzunlugu": 53,
- "kalan_tarif": 11,
+ "kalan_tarif": 10,
  "durum_sayilari": {
   "zayif": 31,
   "yayimlandi": 4,
-  "hata": 5,
+  "hata": 6,
   "egitimde": 2,
-  "bekliyor": 11
+  "bekliyor": 10
  },
  "telegram_gunluk": {
   "2026-11-30": {

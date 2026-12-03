@@ -2,6 +2,16 @@
  "sahip": "u43bd0650c87e",
  "ogeler": [
   {
+   "id": "iha_floodnet_sel",
+   "durum": "bekliyor",
+   "kurulum": {
+    "varlik": "iha_floodnet_sel-2026-12-04.tar",
+    "zaman": "2026-12-03T22:01:05Z",
+    "goruntu": 9372,
+    "yerel": true
+   }
+  },
+  {
    "id": "iha_open_cities_bina",
    "durum": "bekliyor",
    "kurulum": {

@@ -1,6 +1,13 @@
 {
  "mesajlar": [
   {
+   "id": "2026-12-03T15:38:13Z-iyilesti-universite_kampusu",
+   "zaman": "2026-12-03T15:38:13Z",
+   "tur": "iyilesti",
+   "tarif": "universite_kampusu",
+   "mesaj": "Karşılaştırmada kapı geçildi: Türkiye Üniversite Kampüsü Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (yolo11n-seg, %54.3); yayım penceresini bekliyor."
+  },
+  {
    "id": "2026-12-02T16:25:29Z-kuyruk-",
    "zaman": "2026-12-02T16:25:29Z",
    "tur": "kuyruk",
@@ -682,13 +689,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-11-28T18:08:46Z-hata-kentsel_park",
-   "zaman": "2026-11-28T18:08:46Z",
-   "tur": "hata",
-   "tarif": "kentsel_park",
-   "mesaj": "Tarif başarısız: kentsel_park (RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz)."
-  },
-  {
    "id": "2026-11-28T18:11:49Z-basladi-ic_su_yuzeyleri",
    "zaman": "2026-11-28T18:11:49Z",
    "tur": "basladi",
@@ -1100,6 +1100,13 @@
    "tur": "kuyruk",
    "tarif": "",
    "mesaj": "Kuyrukta yalnız 1 tarif kaldı; yenilerini ekleyin."
+  },
+  {
+   "id": "2026-12-03T15:38:13Z-iyilesti-universite_kampusu",
+   "zaman": "2026-12-03T15:38:13Z",
+   "tur": "iyilesti",
+   "tarif": "universite_kampusu",
+   "mesaj": "Karşılaştırmada kapı geçildi: Türkiye Üniversite Kampüsü Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (yolo11n-seg, %54.3); yayım penceresini bekliyor."
   }
  ]
 }

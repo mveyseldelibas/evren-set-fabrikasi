@@ -138,22 +138,15 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-03T15:06:35Z",
+ "son_calisma": "2026-12-03T15:38:53Z",
  "bu_calismada_yapilanlar": [
   "arazi_ortusu_siniflandirma: kapılar geçildi, yayım penceresini bekliyor",
   "naip_tenis_kortu: kapılar geçildi, yayım penceresini bekliyor",
-  "sanayi_bolgesi: karşılaştırma bitti (yolov8s-seg %39.2)",
-  "universite_kampusu: karşılaştırma bitti (yolov8s-seg %45.6)",
-  "konut_alani: karşılaştırma bitti (yolov8s-seg %38.9)",
-  "ticari_alan: karşılaştırma bitti (yolo11n-seg %43.6)",
-  "ulasim_enerji_altyapisi: karşılaştırma bitti (yolo11n-seg %37.0)",
-  "universite_kampusu: karşılaştırma eğitimi başladı (yolo11n-seg)",
-  "konut_alani: karşılaştırma eğitimi başladı (yolo11n-seg)",
-  "sanayi_bolgesi: karşılaştırma eğitimi başladı (yolo11n-seg)",
-  "ticari_alan: karşılaştırma eğitimi başladı (yolo26s-seg)",
-  "ulasim_enerji_altyapisi: karşılaştırma eğitimi başladı (yolo26s-seg)",
-  "yayım gece penceresini bekliyor (18:06 TSİ): ['arazi_ortusu_siniflandirma', 'urun_turu_siniflandirma', 'naip_tenis_kortu']",
-  "başlangıç modelleri gece penceresini bekliyor: ['universite_kampusu', 'ticari_alan', 'sanayi_bolgesi', 'konut_alani', 'ulasim_enerji_altyapisi', 'buyuk_otopark', 'saglik_egitim_yerleskesi']"
+  "sanayi_bolgesi: karşılaştırma bitti (yolo11n-seg %36.6)",
+  "universite_kampusu: karşılaştırma bitti (yolo11n-seg %54.3)",
+  "konut_alani: karşılaştırma bitti (yolo11n-seg %38.4)",
+  "ticari_alan: karşılaştırma bitti (yolo26s-seg %40.0)",
+  "ulasim_enerji_altyapisi: karşılaştırma bitti (yolo26s-seg %38.2)"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 53,

@@ -260,7 +260,7 @@ class Fabrika:
         if kod >= 300:       # platform lisans kodunu tanımıyorsa: genel kod
             self.api.model_atif(model_id, "CC-BY-4.0", "; ".join(k["ad"] for k in tarif["kaynaklar"]),
                                 kartlar.atif_metni(tarif))
-        self.api.model_aciklama(model_id, f"{tarif['ad']} - {tarif['mimari']}, Sentinel-2 + OpenStreetMap")
+        self.api.model_aciklama(model_id, f"{tarif['ad']} - {tarif['mimari']}, {tarif.get('kaynak_kisa', 'Sentinel-2 + OpenStreetMap')}")
 
     def _acik_modeller(self) -> set:
         return {m["id"] for m in self.api.modeller() if str(m.get("visibility", "")).upper() == "PUBLIC"}

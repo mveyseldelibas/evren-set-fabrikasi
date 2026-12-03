@@ -2,6 +2,16 @@
  "sahip": "u43bd0650c87e",
  "ogeler": [
   {
+   "id": "iha_open_cities_bina",
+   "durum": "bekliyor",
+   "kurulum": {
+    "varlik": "iha_open_cities_bina-2026-12-04.tar",
+    "zaman": "2026-12-03T21:45:32Z",
+    "goruntu": 2244,
+    "yerel": true
+   }
+  },
+  {
    "id": "sanayi_bolgesi",
    "durum": "zayif",
    "set_id": "01a21018-5831-7b10-9a00-a84ff2b9c170",

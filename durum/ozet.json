@@ -223,7 +223,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-04T20:39:20Z",
+ "son_calisma": "2026-12-04T20:39:26Z",
  "bu_calismada_yapilanlar": [
   "iha_floodnet_sel: saklı kurulum indirildi (iha_floodnet_sel-2026-12-04.tar)",
   "iha_open_cities_bina: saklı kurulum indirildi (iha_open_cities_bina-2026-12-04.tar)",
@@ -505,13 +505,14 @@
   "pencere dışı (23:24 TSİ) ve bugünkü kazanç 22.48 < 100; pencereye 1 dk var, bekleniyor",
   "iha_floodnet_sel: set oluşturuldu (özel)",
   "iha_floodnet_sel: ZIP yükleme bitti",
-  "yükleme doğrulandı: platform {'train': 5780, 'validation': 1800, 'test': 1792}, yerel {'train': 5780, 'val': 1800, 'test': 1792}, etiketsiz 12"
+  "yükleme doğrulandı: platform {'train': 5780, 'validation': 1800, 'test': 1792}, yerel {'train': 5780, 'val': 1800, 'test': 1792}, etiketsiz 12",
+  "iha_floodnet_sel: kuru koşu epok=50 tahmin=6.61 CR (x2.4=15.9)"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 55,
  "kalan_tarif": 9,
  "durum_sayilari": {
-  "yuklendi": 1,
+  "egitimde": 1,
   "bekliyor": 9,
   "zayif": 29,
   "yayimlandi": 8,

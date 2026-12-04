@@ -1,6 +1,13 @@
 {
  "mesajlar": [
   {
+   "id": "2026-12-04T20:39:26Z-basladi-iha_floodnet_sel",
+   "zaman": "2026-12-04T20:39:26Z",
+   "tur": "basladi",
+   "tarif": "iha_floodnet_sel",
+   "mesaj": "Eğitim başladı: İHA Sel Sonrası Hasar Segmentasyonu - FloodNet (9 sınıf) (9372 öğe, ~16 CR)."
+  },
+  {
    "id": "2026-12-03T18:35:43Z-hata-arazi_kullanimi_osm_siniflandirma",
    "zaman": "2026-12-03T18:35:43Z",
    "tur": "hata",
@@ -759,13 +766,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-01T16:06:10Z-kuyruk-",
-   "zaman": "2026-12-01T16:06:10Z",
-   "tur": "kuyruk",
-   "tarif": "",
-   "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
-  },
-  {
    "id": "2026-12-02T02:10:46Z-zayif-urun_turu_siniflandirma",
    "zaman": "2026-12-02T02:10:46Z",
    "tur": "zayif",
@@ -1177,6 +1177,13 @@
    "tur": "basladi",
    "tarif": "saglik_egitim_yerleskesi",
    "mesaj": "Eğitim başladı: Türkiye Hastane ve Okul Yerleşkesi Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (2700 öğe, ~0 CR)."
+  },
+  {
+   "id": "2026-12-04T20:39:26Z-basladi-iha_floodnet_sel",
+   "zaman": "2026-12-04T20:39:26Z",
+   "tur": "basladi",
+   "tarif": "iha_floodnet_sel",
+   "mesaj": "Eğitim başladı: İHA Sel Sonrası Hasar Segmentasyonu - FloodNet (9 sınıf) (9372 öğe, ~16 CR)."
   }
  ]
 }

@@ -3,12 +3,13 @@
  "ogeler": [
   {
    "id": "iha_floodnet_sel",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "kurulum": {
     "varlik": "iha_floodnet_sel-2026-12-04.tar",
     "zaman": "2026-12-03T22:01:05Z",
     "goruntu": 9372,
-    "yerel": true
+    "yerel": true,
+    "silindi": "2026-12-04T20:39:26Z"
    },
    "set_id": "01a242bb-7180-7953-bb75-f5e0b06a7031",
    "set_slug": "iha-sel-sonrasi-hasar-segmentasyonu-floodnet-9-sinif",
@@ -110,7 +111,8 @@
     "kaynak_satiri": "Kaynak: FloodNet Track 1 (gözetimli), Harvey Kasırgası sonrası İHA görüntüleri, 2017"
    },
    "zamanlar": {
-    "yuklendi": "2026-12-04T20:39:20Z"
+    "yuklendi": "2026-12-04T20:39:20Z",
+    "egitimde": "2026-12-04T20:39:26Z"
    },
    "surum_id": "01a242c8-573d-73d1-ac58-aed3a5593f5b",
    "item_sayisi": 9372,
@@ -119,7 +121,11 @@
     "val": 1800,
     "test": 1792,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a242c8-7947-7681-9cf0-71c31ecf1907",
+   "is_id": "01a242c8-7e5a-7480-851c-3bab667dd3d4",
+   "epok": 50,
+   "tahmin_cr": 6.61
   },
   {
    "id": "iha_open_cities_bina",

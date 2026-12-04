@@ -175,6 +175,12 @@
       "kapi_olcusu": 0.36568
      },
      "cr": "2.32"
+    },
+    "yolov8m-seg": {
+     "durum": "egitimde",
+     "is_id": "01a23e95-a070-7022-b929-25386c758afc",
+     "model_adi": "tr-sanayi-bolgesi-seg-sentinel2-yolov8m-seg",
+     "zaman": "2026-12-04T01:05:23Z"
     }
    }
   },
@@ -1992,6 +1998,12 @@
       "kapi_olcusu": 0.3835
      },
      "cr": "2.55"
+    },
+    "yolov8m-seg": {
+     "durum": "egitimde",
+     "is_id": "01a23e95-8ed0-7372-ab18-3bb3ab6bd599",
+     "model_adi": "tr-konut-alani-seg-sentinel2-yolov8m-seg",
+     "zaman": "2026-12-04T01:05:19Z"
     }
    }
   },
@@ -2821,6 +2833,12 @@
       "kapi_olcusu": 0.39977
      },
      "cr": "1.99"
+    },
+    "yolov8m-seg": {
+     "durum": "egitimde",
+     "is_id": "01a23e95-784e-7702-b83f-dfe10a23c4d2",
+     "model_adi": "tr-ticari-alan-seg-sentinel2-yolov8m-seg",
+     "zaman": "2026-12-04T01:05:13Z"
     }
    }
   },
@@ -3574,6 +3592,12 @@
       "kapi_olcusu": 0.38249
      },
      "cr": "2.09"
+    },
+    "yolov8m-seg": {
+     "durum": "egitimde",
+     "is_id": "01a23e95-b346-7bd3-a895-a7ec95e90516",
+     "model_adi": "tr-ulasim-enerji-seg-sentinel2-yolov8m-seg",
+     "zaman": "2026-12-04T01:05:28Z"
     }
    }
   },

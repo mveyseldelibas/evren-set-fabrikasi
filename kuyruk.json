@@ -6291,7 +6291,12 @@
   },
   {
    "id": "naip_mezarlik",
-   "durum": "bekliyor"
+   "durum": "bekliyor",
+   "kurulum": {
+    "varlik": "naip_mezarlik-2026-12-04.tar",
+    "zaman": "2026-12-04T21:15:29Z",
+    "goruntu": 1300
+   }
   },
   {
    "id": "naip_sera",

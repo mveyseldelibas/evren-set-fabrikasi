@@ -223,12 +223,14 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-04T21:10:34Z",
+ "son_calisma": "2026-12-04T21:15:29Z",
  "bu_calismada_yapilanlar": [
   "naip_golet: veri kuruluyor",
   "naip_golet: kuruldu ve saklandı (1293 görüntü)",
   "naip_meyve_bahcesi_bag: veri kuruluyor",
-  "naip_meyve_bahcesi_bag: kuruldu ve saklandı (1300 görüntü)"
+  "naip_meyve_bahcesi_bag: kuruldu ve saklandı (1300 görüntü)",
+  "naip_mezarlik: veri kuruluyor",
+  "naip_mezarlik: kuruldu ve saklandı (1300 görüntü)"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 55,

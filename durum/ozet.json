@@ -223,7 +223,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-04T01:05:29Z",
+ "son_calisma": "2026-12-04T01:05:33Z",
  "bu_calismada_yapilanlar": [
   "ticari_alan: karşılaştırma eğitimi başladı (yolov8m-seg)",
   "konut_alani: karşılaştırma eğitimi başladı (yolov8m-seg)",
@@ -253,6 +253,9 @@
   "2026-12-03": {
    "puan_ilk": 20987,
    "telegram": "2026-12-03T23:43+00:00"
+  },
+  "2026-12-04": {
+   "puan_ilk": 21767
   }
  }
 }

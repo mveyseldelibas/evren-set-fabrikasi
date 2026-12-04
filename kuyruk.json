@@ -3,12 +3,122 @@
  "ogeler": [
   {
    "id": "iha_floodnet_sel",
-   "durum": "bekliyor",
+   "durum": "yuklendi",
    "kurulum": {
     "varlik": "iha_floodnet_sel-2026-12-04.tar",
     "zaman": "2026-12-03T22:01:05Z",
     "goruntu": 9372,
     "yerel": true
+   },
+   "set_id": "01a242bb-7180-7953-bb75-f5e0b06a7031",
+   "set_slug": "iha-sel-sonrasi-hasar-segmentasyonu-floodnet-9-sinif",
+   "veri_ozeti": {
+    "tarif": "iha_floodnet_sel",
+    "siniflar": [
+     "bina_su_basmis",
+     "bina_su_basmamis",
+     "yol_su_basmis",
+     "yol_su_basmamis",
+     "su",
+     "agac",
+     "arac",
+     "havuz",
+     "cim"
+    ],
+    "goruntu_bolum": {
+     "test": 1792,
+     "train": 5780,
+     "val": 1800
+    },
+    "goruntu_toplam": 9372,
+    "pencere_bolum": {
+     "test": 448,
+     "train": 1445,
+     "val": 450
+    },
+    "pencere_toplam": 2343,
+    "etiket_satiri_bolum_sinif": {
+     "test": {
+      "su": 1432,
+      "cim": 9086,
+      "havuz": 291,
+      "bina_su_basmamis": 1335,
+      "yol_su_basmamis": 2376,
+      "agac": 8591,
+      "arac": 934,
+      "bina_su_basmis": 1213,
+      "yol_su_basmis": 953
+     },
+     "train": {
+      "su": 6031,
+      "bina_su_basmamis": 3883,
+      "agac": 26448,
+      "havuz": 842,
+      "cim": 28032,
+      "yol_su_basmamis": 6935,
+      "arac": 2967,
+      "yol_su_basmis": 3156,
+      "bina_su_basmis": 3622
+     },
+     "val": {
+      "bina_su_basmamis": 1138,
+      "yol_su_basmamis": 2093,
+      "su": 2109,
+      "agac": 8808,
+      "arac": 1000,
+      "havuz": 283,
+      "cim": 8845,
+      "yol_su_basmis": 813,
+      "bina_su_basmis": 1298
+     }
+    },
+    "goruntu_sayisi_sinifi_iceren": {
+     "test": {
+      "cim": 1635,
+      "su": 479,
+      "havuz": 172,
+      "yol_su_basmamis": 605,
+      "arac": 324,
+      "bina_su_basmamis": 359,
+      "agac": 1118,
+      "bina_su_basmis": 151,
+      "yol_su_basmis": 169
+     },
+     "train": {
+      "su": 1729,
+      "bina_su_basmamis": 1162,
+      "cim": 5239,
+      "agac": 3635,
+      "havuz": 573,
+      "yol_su_basmamis": 1771,
+      "arac": 977,
+      "yol_su_basmis": 554,
+      "bina_su_basmis": 476
+     },
+     "val": {
+      "yol_su_basmamis": 571,
+      "arac": 308,
+      "havuz": 183,
+      "su": 546,
+      "bina_su_basmamis": 349,
+      "agac": 1129,
+      "cim": 1624,
+      "yol_su_basmis": 177,
+      "bina_su_basmis": 160
+     }
+    },
+    "kaynak_satiri": "Kaynak: FloodNet Track 1 (gözetimli), Harvey Kasırgası sonrası İHA görüntüleri, 2017"
+   },
+   "zamanlar": {
+    "yuklendi": "2026-12-04T20:39:20Z"
+   },
+   "surum_id": "01a242c8-573d-73d1-ac58-aed3a5593f5b",
+   "item_sayisi": 9372,
+   "bolum_ayari": {
+    "train": 5780,
+    "val": 1800,
+    "test": 1792,
+    "unassigned": 0
    }
   },
   {

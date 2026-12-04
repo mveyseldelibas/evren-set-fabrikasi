@@ -6165,11 +6165,86 @@
   },
   {
    "id": "naip_akaryakit_istasyonu",
-   "durum": "bekliyor",
+   "durum": "yuklendi",
    "kurulum": {
     "varlik": "naip_akaryakit_istasyonu-2026-12-04.tar",
     "zaman": "2026-12-04T08:06:06Z",
     "goruntu": 1291
+   },
+   "set_id": "01a242cc-7771-7bb3-b915-97570f71b8e2",
+   "set_slug": "akaryakit-istasyonu-segmentasyonu-naip-06-m-hava-fotografi-abd-osm",
+   "veri_ozeti": {
+    "tarif": "naip_akaryakit_istasyonu",
+    "siniflar": [
+     "akaryakit_istasyonu"
+    ],
+    "goruntu_bolum": {
+     "train": 899,
+     "val": 260,
+     "test": 132
+    },
+    "goruntu_toplam": 1291,
+    "pencere_bolum": {
+     "train": 899,
+     "val": 260,
+     "test": 132
+    },
+    "pencere_toplam": 1291,
+    "etiket_satiri_bolum_sinif": {
+     "train": {
+      "akaryakit_istasyonu": 1264
+     },
+     "val": {
+      "akaryakit_istasyonu": 367
+     },
+     "test": {
+      "akaryakit_istasyonu": 195
+     }
+    },
+    "goruntu_sayisi_sinifi_iceren": {
+     "train": {
+      "akaryakit_istasyonu": 899
+     },
+     "val": {
+      "akaryakit_istasyonu": 260
+     },
+     "test": {
+      "akaryakit_istasyonu": 132
+     }
+    },
+    "osm_kullanilabilir_cokgen": {
+     "akaryakit_istasyonu": 6824
+    },
+    "osm_dokum_tarihi": "2026-12-04",
+    "yil_dagilimi": {
+     "2019": 3,
+     "2021": 12,
+     "2022": 286,
+     "2023": 990
+    },
+    "mevsim_dagilimi": {
+     "sonbahar": 646,
+     "yaz": 57,
+     "kis": 548,
+     "ilkbahar": 40
+    },
+    "atlanan_ve_sayaclar": {
+     "yazilan_pencere": 1291,
+     "goruntu": 1291,
+     "bos_piksel": 9
+    },
+    "uretim_zamani": "2026-12-04T08:05Z"
+   },
+   "zamanlar": {
+    "yuklendi": "2026-12-04T20:45:58Z"
+   },
+   "surum_id": "01a242ce-7c49-7ff1-a3c4-dd79e045a04d",
+   "item_sayisi": 1291,
+   "bolum_ayari": {
+    "train": 899,
+    "val": 260,
+    "test": 132,
+    "unassigned": 0
    }
   },
   {

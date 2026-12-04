@@ -4568,7 +4568,12 @@
   },
   {
    "id": "naip_havaalani_apron",
-   "durum": "bekliyor"
+   "durum": "bekliyor",
+   "kurulum": {
+    "varlik": "naip_havaalani_apron-2026-12-04.tar",
+    "zaman": "2026-12-04T08:30:10Z",
+    "goruntu": 1070
+   }
   },
   {
    "id": "naip_golet",

@@ -223,12 +223,14 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-04T08:20:00Z",
+ "son_calisma": "2026-12-04T08:30:10Z",
  "bu_calismada_yapilanlar": [
   "naip_akaryakit_istasyonu: veri kuruluyor",
   "naip_akaryakit_istasyonu: kuruldu ve saklandı (1291 görüntü)",
   "naip_otopark: veri kuruluyor",
-  "naip_otopark: kuruldu ve saklandı (1294 görüntü)"
+  "naip_otopark: kuruldu ve saklandı (1294 görüntü)",
+  "naip_havaalani_apron: veri kuruluyor",
+  "naip_havaalani_apron: kuruldu ve saklandı (1070 görüntü)"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 55,

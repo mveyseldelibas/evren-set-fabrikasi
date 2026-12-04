@@ -223,11 +223,16 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-04T22:41:37Z",
+ "son_calisma": "2026-12-04T22:41:54Z",
  "bu_calismada_yapilanlar": [
   "naip_akaryakit_istasyonu: kapılar geçildi, yayım penceresini bekliyor",
   "iha_floodnet_sel: iyileştirme de zayıf (%41.3)",
-  "iha_floodnet_sel: karşılaştırma bitti (yolov8s-seg %40.2)"
+  "iha_floodnet_sel: karşılaştırma bitti (yolov8s-seg %40.2)",
+  "naip_otopark: saklı kurulum indirildi (naip_otopark-2026-12-04.tar)",
+  "pencere dışı (01:41 TSİ) ve bugünkü kazanç 0 < 100; sonraki koşuya bırakıldı",
+  "naip_otopark: ertelendi (CR penceresi kaçtı; yükleme yarın gece)",
+  "iha_floodnet_sel: karşılaştırma eğitimi başladı (yolo11n-seg)",
+  "yayım gece penceresini bekliyor (01:41 TSİ): ['naip_akaryakit_istasyonu']"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 55,

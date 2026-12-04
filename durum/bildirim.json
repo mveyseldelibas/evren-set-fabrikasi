@@ -22,6 +22,48 @@
    "mesaj": "Eğitim başladı: Akaryakıt İstasyonu Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (1291 öğe, ~3 CR)."
   },
   {
+   "id": "2026-12-04T20:46:42Z-yayimlandi-ticari_alan",
+   "zaman": "2026-12-04T20:46:42Z",
+   "tur": "yayimlandi",
+   "tarif": "ticari_alan",
+   "mesaj": "Başlangıç modeli açıldı: Türkiye Ticari Alan ve Alışveriş Merkezi Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (%43.6, yolo11n-seg)."
+  },
+  {
+   "id": "2026-12-04T20:46:49Z-yayimlandi-sanayi_bolgesi",
+   "zaman": "2026-12-04T20:46:49Z",
+   "tur": "yayimlandi",
+   "tarif": "sanayi_bolgesi",
+   "mesaj": "Başlangıç modeli açıldı: Türkiye Sanayi Bölgesi Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (%42.6, yolo11m-seg)."
+  },
+  {
+   "id": "2026-12-04T20:47:57Z-yayimlandi-ulasim_enerji_altyapisi",
+   "zaman": "2026-12-04T20:47:57Z",
+   "tur": "yayimlandi",
+   "tarif": "ulasim_enerji_altyapisi",
+   "mesaj": "Başlangıç modeli açıldı: Türkiye Havalimanı, Demiryolu ve Enerji Tesisi Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (%41.9, yolov8m-seg)."
+  },
+  {
+   "id": "2026-12-04T20:48:16Z-yayimlandi-konut_alani",
+   "zaman": "2026-12-04T20:48:16Z",
+   "tur": "yayimlandi",
+   "tarif": "konut_alani",
+   "mesaj": "Başlangıç modeli açıldı: Türkiye Konut Alanı Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (%41.2, yolo11m-seg)."
+  },
+  {
+   "id": "2026-12-04T20:49:08Z-yayimlandi-buyuk_otopark",
+   "zaman": "2026-12-04T20:49:08Z",
+   "tur": "yayimlandi",
+   "tarif": "buyuk_otopark",
+   "mesaj": "Başlangıç modeli açıldı: Türkiye Büyük Otopark Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (%37.1, yolo11m-seg)."
+  },
+  {
+   "id": "2026-12-04T20:49:57Z-yayimlandi-saglik_egitim_yerleskesi",
+   "zaman": "2026-12-04T20:49:57Z",
+   "tur": "yayimlandi",
+   "tarif": "saglik_egitim_yerleskesi",
+   "mesaj": "Başlangıç modeli açıldı: Türkiye Hastane ve Okul Yerleşkesi Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (%37.0, yolo11m-seg)."
+  },
+  {
    "id": "2026-12-03T18:35:43Z-hata-arazi_kullanimi_osm_siniflandirma",
    "zaman": "2026-12-03T18:35:43Z",
    "tur": "hata",
@@ -780,48 +822,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-02T10:55:43Z-iyilesti-urun_turu_siniflandirma",
-   "zaman": "2026-12-02T10:55:43Z",
-   "tur": "iyilesti",
-   "tarif": "urun_turu_siniflandirma",
-   "mesaj": "İyileştirme kapıyı geçti: Türkiye Tarla Ürünü Sınıflandırma (kışlık tahıl, mısır, diğer) - Sentinel-2 2021 + ESA WorldCereal (%69.0); yayım penceresini bekliyor."
-  },
-  {
-   "id": "2026-12-02T10:55:52Z-kuyruk-",
-   "zaman": "2026-12-02T10:55:52Z",
-   "tur": "kuyruk",
-   "tarif": "",
-   "mesaj": "Kuyrukta yalnız 1 tarif kaldı; yenilerini ekleyin."
-  },
-  {
-   "id": "2026-12-02T13:44:27Z-kuyruk-",
-   "zaman": "2026-12-02T13:44:27Z",
-   "tur": "kuyruk",
-   "tarif": "",
-   "mesaj": "Kuyrukta yalnız 1 tarif kaldı; yenilerini ekleyin."
-  },
-  {
-   "id": "2026-12-02T16:07:54Z-kuyruk-",
-   "zaman": "2026-12-02T16:07:54Z",
-   "tur": "kuyruk",
-   "tarif": "",
-   "mesaj": "Kuyrukta yalnız 1 tarif kaldı; yenilerini ekleyin."
-  },
-  {
-   "id": "2026-12-02T16:25:29Z-kuyruk-",
-   "zaman": "2026-12-02T16:25:29Z",
-   "tur": "kuyruk",
-   "tarif": "",
-   "mesaj": "Kuyrukta yalnız 1 tarif kaldı; yenilerini ekleyin."
-  },
-  {
-   "id": "2026-12-03T15:38:13Z-iyilesti-universite_kampusu",
-   "zaman": "2026-12-03T15:38:13Z",
-   "tur": "iyilesti",
-   "tarif": "universite_kampusu",
-   "mesaj": "Karşılaştırmada kapı geçildi: Türkiye Üniversite Kampüsü Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (yolo11n-seg, %54.3); yayım penceresini bekliyor."
-  },
-  {
    "id": "2026-12-03T17:30:33Z-yayimlandi-universite_kampusu",
    "zaman": "2026-12-03T17:30:33Z",
    "tur": "yayimlandi",
@@ -1198,6 +1198,48 @@
    "tur": "basladi",
    "tarif": "naip_akaryakit_istasyonu",
    "mesaj": "Eğitim başladı: Akaryakıt İstasyonu Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (1291 öğe, ~3 CR)."
+  },
+  {
+   "id": "2026-12-04T20:46:42Z-yayimlandi-ticari_alan",
+   "zaman": "2026-12-04T20:46:42Z",
+   "tur": "yayimlandi",
+   "tarif": "ticari_alan",
+   "mesaj": "Başlangıç modeli açıldı: Türkiye Ticari Alan ve Alışveriş Merkezi Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (%43.6, yolo11n-seg)."
+  },
+  {
+   "id": "2026-12-04T20:46:49Z-yayimlandi-sanayi_bolgesi",
+   "zaman": "2026-12-04T20:46:49Z",
+   "tur": "yayimlandi",
+   "tarif": "sanayi_bolgesi",
+   "mesaj": "Başlangıç modeli açıldı: Türkiye Sanayi Bölgesi Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (%42.6, yolo11m-seg)."
+  },
+  {
+   "id": "2026-12-04T20:47:57Z-yayimlandi-ulasim_enerji_altyapisi",
+   "zaman": "2026-12-04T20:47:57Z",
+   "tur": "yayimlandi",
+   "tarif": "ulasim_enerji_altyapisi",
+   "mesaj": "Başlangıç modeli açıldı: Türkiye Havalimanı, Demiryolu ve Enerji Tesisi Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (%41.9, yolov8m-seg)."
+  },
+  {
+   "id": "2026-12-04T20:48:16Z-yayimlandi-konut_alani",
+   "zaman": "2026-12-04T20:48:16Z",
+   "tur": "yayimlandi",
+   "tarif": "konut_alani",
+   "mesaj": "Başlangıç modeli açıldı: Türkiye Konut Alanı Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (%41.2, yolo11m-seg)."
+  },
+  {
+   "id": "2026-12-04T20:49:08Z-yayimlandi-buyuk_otopark",
+   "zaman": "2026-12-04T20:49:08Z",
+   "tur": "yayimlandi",
+   "tarif": "buyuk_otopark",
+   "mesaj": "Başlangıç modeli açıldı: Türkiye Büyük Otopark Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (%37.1, yolo11m-seg)."
+  },
+  {
+   "id": "2026-12-04T20:49:57Z-yayimlandi-saglik_egitim_yerleskesi",
+   "zaman": "2026-12-04T20:49:57Z",
+   "tur": "yayimlandi",
+   "tarif": "saglik_egitim_yerleskesi",
+   "mesaj": "Başlangıç modeli açıldı: Türkiye Hastane ve Okul Yerleşkesi Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (%37.0, yolo11m-seg)."
   }
  ]
 }

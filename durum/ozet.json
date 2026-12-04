@@ -52,8 +52,8 @@
   },
   "2026-12-04": {
    "yeni_yukleme": 3,
-   "set_yayin": 0,
-   "model_yayin": 0
+   "set_yayin": 4,
+   "model_yayin": 6
   }
  },
  "yayinlananlar": [
@@ -223,7 +223,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-04T20:46:09Z",
+ "son_calisma": "2026-12-04T20:49:57Z",
  "bu_calismada_yapilanlar": [
   "iha_floodnet_sel: saklı kurulum indirildi (iha_floodnet_sel-2026-12-04.tar)",
   "iha_open_cities_bina: saklı kurulum indirildi (iha_open_cities_bina-2026-12-04.tar)",
@@ -512,7 +512,25 @@
   "naip_akaryakit_istasyonu: set oluşturuldu (özel)",
   "naip_akaryakit_istasyonu: ZIP yükleme bitti",
   "yükleme doğrulandı: platform {'train': 899, 'validation': 260, 'test': 132}, yerel {'train': 899, 'val': 260, 'test': 132}, etiketsiz 0",
-  "naip_akaryakit_istasyonu: kuru koşu epok=50 tahmin=1.23 CR (x2.4=3.0)"
+  "naip_akaryakit_istasyonu: kuru koşu epok=50 tahmin=1.23 CR (x2.4=3.0)",
+  "kendiliğinden açılan model gizlendi: 01a2290a-05a9-7593-bc05-f0536190dde7",
+  "kendiliğinden açılan model gizlendi: 01a2292c-b7bf-7cb1-b937-bebb06f7701a",
+  "kendiliğinden açılan model gizlendi: 01a238b8-ffbb-7fe3-af21-2d4e56d82b71",
+  "kendiliğinden açılan model gizlendi: 01a23c7c-4d0e-7120-9bea-ce1623211619",
+  "kendiliğinden açılan model gizlendi: 01a23ea1-15ff-71e3-8f25-40041ec7d3b6",
+  "ticari_alan: başlangıç modeli yayımlandı (01a23b15-dd4f-75d0-a714-e7f319015dbb)",
+  "sanayi_bolgesi: başlangıç modeli yayımlandı (01a238bd-e1ea-73a0-a810-421051054cba)",
+  "kendiliğinden açılan model gizlendi: 01a22927-c0b6-79e2-9508-0f7e19565565",
+  "kendiliğinden açılan model gizlendi: 01a2296e-a18a-7291-82d0-2a12512f8b62",
+  "kendiliğinden açılan model gizlendi: 01a238b9-048a-7b51-bf2a-b4801543edcb",
+  "kendiliğinden açılan model gizlendi: 01a23b16-7a5b-7422-ba6c-0c64dceacf11",
+  "kendiliğinden açılan model gizlendi: 01a23c7c-e8e0-77b0-9620-a9eac08df1a5",
+  "ulasim_enerji_altyapisi: başlangıç modeli yayımlandı (01a23ea0-51f6-7090-9aee-deb62c929ffb)",
+  "konut_alani: başlangıç modeli yayımlandı (01a238bf-a3e6-7922-99b3-61057ccd3797)",
+  "kendiliğinden açılan model gizlendi: 01a2291b-5761-7f51-aeb8-a6648ae29bdd",
+  "buyuk_otopark: başlangıç modeli yayımlandı (01a22972-e642-70e0-8f61-63022d06f14e)",
+  "kendiliğinden açılan model gizlendi: 01a23044-0365-7120-90eb-592d17c16683",
+  "saglik_egitim_yerleskesi: başlangıç modeli yayımlandı (01a23106-54d6-78d2-a781-802d2fc648f3)"
  ],
  "bu_calismada_hatalar": [
   "iha_open_cities_bina: RuntimeError etiketsiz öğe fazla: 45/2244"

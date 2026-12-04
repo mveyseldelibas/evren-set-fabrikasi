@@ -1764,6 +1764,12 @@
      },
      "cr": "2.60"
     }
+   },
+   "baslangic": {
+    "model_id": "01a238bd-e1ea-73a0-a810-421051054cba",
+    "olcu": 0.4256,
+    "mimari": "yolo11m-seg",
+    "zaman": "2026-12-04T20:46:49Z"
    }
   },
   {
@@ -3598,6 +3604,12 @@
      },
      "cr": "2.70"
     }
+   },
+   "baslangic": {
+    "model_id": "01a238bf-a3e6-7922-99b3-61057ccd3797",
+    "olcu": 0.4119,
+    "mimari": "yolo11m-seg",
+    "zaman": "2026-12-04T20:48:16Z"
    }
   },
   {
@@ -4444,6 +4456,12 @@
      },
      "cr": "2.11"
     }
+   },
+   "baslangic": {
+    "model_id": "01a23b15-dd4f-75d0-a714-e7f319015dbb",
+    "olcu": 0.4356,
+    "mimari": "yolo11n-seg",
+    "zaman": "2026-12-04T20:46:42Z"
    }
   },
   {
@@ -4871,6 +4889,12 @@
      "recall": 0.4,
      "kapi_olcusu": 0.37083
     }
+   },
+   "baslangic": {
+    "model_id": "01a22972-e642-70e0-8f61-63022d06f14e",
+    "olcu": 0.3708,
+    "mimari": "yolo11m-seg",
+    "zaman": "2026-12-04T20:49:08Z"
    }
   },
   {
@@ -4999,6 +5023,12 @@
      "recall": 0.36655,
      "kapi_olcusu": 0.37014
     }
+   },
+   "baslangic": {
+    "model_id": "01a23106-54d6-78d2-a781-802d2fc648f3",
+    "olcu": 0.3701,
+    "mimari": "yolo11m-seg",
+    "zaman": "2026-12-04T20:49:57Z"
    }
   },
   {
@@ -5214,6 +5244,12 @@
      },
      "cr": "1.93"
     }
+   },
+   "baslangic": {
+    "model_id": "01a23ea0-51f6-7090-9aee-deb62c929ffb",
+    "olcu": 0.4187,
+    "mimari": "yolov8m-seg",
+    "zaman": "2026-12-04T20:47:57Z"
    }
   },
   {

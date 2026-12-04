@@ -223,14 +223,8 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-04T14:44:46Z",
- "bu_calismada_yapilanlar": [
-  "sanayi_bolgesi: karşılaştırma bitti (yolov8m-seg %41.3)",
-  "konut_alani: karşılaştırma bitti (yolov8m-seg %38.8)",
-  "ticari_alan: karşılaştırma bitti (yolov8m-seg %41.9)",
-  "ulasim_enerji_altyapisi: karşılaştırma bitti (yolov8m-seg %41.9)",
-  "başlangıç modelleri gece penceresini bekliyor: ['ticari_alan', 'sanayi_bolgesi', 'ulasim_enerji_altyapisi', 'konut_alani', 'buyuk_otopark', 'saglik_egitim_yerleskesi']"
- ],
+ "son_calisma": "2026-12-04T15:36:14Z",
+ "bu_calismada_yapilanlar": [],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 55,
  "kalan_tarif": 10,

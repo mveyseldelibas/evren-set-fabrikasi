@@ -223,23 +223,22 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-04T21:15:31Z",
+ "son_calisma": "2026-12-04T21:16:41Z",
  "bu_calismada_yapilanlar": [
-  "naip_golet: veri kuruluyor",
-  "naip_golet: kuruldu ve saklandı (1293 görüntü)",
-  "naip_meyve_bahcesi_bag: veri kuruluyor",
-  "naip_meyve_bahcesi_bag: kuruldu ve saklandı (1300 görüntü)",
-  "naip_mezarlik: veri kuruluyor",
-  "naip_mezarlik: kuruldu ve saklandı (1300 görüntü)"
+  "naip_akaryakit_istasyonu: kapılar geçildi, yayım penceresini bekliyor",
+  "iha_floodnet_sel: iyileştirme eğitimi başladı (yolo11m-seg, önceki ölçü %40.9)",
+  "iha_floodnet_sel: karşılaştırma eğitimi başladı (yolov8s-seg)",
+  "yayım gece penceresini bekliyor (00:16 TSİ): ['naip_akaryakit_istasyonu']"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 55,
- "kalan_tarif": 10,
+ "kalan_tarif": 7,
  "durum_sayilari": {
-  "bekliyor": 10,
-  "zayif": 29,
+  "zayif": 30,
+  "hata": 9,
   "yayimlandi": 8,
-  "hata": 8
+  "egitimde": 1,
+  "bekliyor": 7
  },
  "telegram_gunluk": {
   "2026-11-30": {

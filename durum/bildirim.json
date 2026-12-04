@@ -822,69 +822,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-11-28T18:41:57Z-zayif-universite_kampusu",
-   "zaman": "2026-11-28T18:41:57Z",
-   "tur": "zayif",
-   "tarif": "universite_kampusu",
-   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Üniversite Kampüsü Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.487 < 0.50)."
-  },
-  {
-   "id": "2026-11-28T18:42:14Z-zayif-orman",
-   "zaman": "2026-11-28T18:42:14Z",
-   "tur": "zayif",
-   "tarif": "orman",
-   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Orman Alanı Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.292 < 0.50)."
-  },
-  {
-   "id": "2026-11-28T18:42:20Z-zayif-tarim_arazisi",
-   "zaman": "2026-11-28T18:42:20Z",
-   "tur": "zayif",
-   "tarif": "tarim_arazisi",
-   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Tarım Arazisi (Tarla) Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.228 < 0.50)."
-  },
-  {
-   "id": "2026-11-28T18:42:29Z-zayif-konut_alani",
-   "zaman": "2026-11-28T18:42:29Z",
-   "tur": "zayif",
-   "tarif": "konut_alani",
-   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Konut Alanı Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.398 < 0.50)."
-  },
-  {
-   "id": "2026-11-28T18:42:37Z-zayif-calilik_ve_funda",
-   "zaman": "2026-11-28T18:42:37Z",
-   "tur": "zayif",
-   "tarif": "calilik_ve_funda",
-   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Çalılık (Maki) ve Funda Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.039 < 0.50)."
-  },
-  {
-   "id": "2026-11-28T18:42:43Z-zayif-cayir_mera",
-   "zaman": "2026-11-28T18:42:43Z",
-   "tur": "zayif",
-   "tarif": "cayir_mera",
-   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Çayır ve Mera Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.127 < 0.50)."
-  },
-  {
-   "id": "2026-11-28T18:42:51Z-zayif-ic_su_yuzeyleri",
-   "zaman": "2026-11-28T18:42:51Z",
-   "tur": "zayif",
-   "tarif": "ic_su_yuzeyleri",
-   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye İç Su Yüzeyleri Segmentasyonu (baraj gölü, doğal göl, gölet, nehir) - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.327 < 0.50)."
-  },
-  {
-   "id": "2026-11-28T18:42:58Z-zayif-hayvancilik_tesisi",
-   "zaman": "2026-11-28T18:42:58Z",
-   "tur": "zayif",
-   "tarif": "hayvancilik_tesisi",
-   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Hayvancılık Tesisi (Çiftlik Avlusu) Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.333 < 0.50)."
-  },
-  {
-   "id": "2026-11-28T22:14:36Z-zayif-ciplak_kaya_ve_kum",
-   "zaman": "2026-11-28T22:14:36Z",
-   "tur": "zayif",
-   "tarif": "ciplak_kaya_ve_kum",
-   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Çıplak Kaya ve Kum Alanı Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.090 < 0.50)."
-  },
-  {
    "id": "2026-11-28T22:14:49Z-zayif-kentsel_park",
    "zaman": "2026-11-28T22:14:49Z",
    "tur": "zayif",
@@ -1240,6 +1177,69 @@
    "tur": "iyilesti",
    "tarif": "universite_kampusu",
    "mesaj": "Karşılaştırmada kapı geçildi: Türkiye Üniversite Kampüsü Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (yolo11n-seg, %54.3); yayım penceresini bekliyor."
+  },
+  {
+   "id": "2026-12-03T17:30:33Z-yayimlandi-universite_kampusu",
+   "zaman": "2026-12-03T17:30:33Z",
+   "tur": "yayimlandi",
+   "tarif": "universite_kampusu",
+   "mesaj": "Yayımlandı: Türkiye Üniversite Kampüsü Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (ölçü %54.3, 1233 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-universite-kampusu-seg-sentinel2-yolo11n-seg"
+  },
+  {
+   "id": "2026-12-03T17:31:39Z-yayimlandi-arazi_ortusu_siniflandirma",
+   "zaman": "2026-12-03T17:31:39Z",
+   "tur": "yayimlandi",
+   "tarif": "arazi_ortusu_siniflandirma",
+   "mesaj": "Yayımlandı: Türkiye Arazi Örtüsü Sınıflandırma (EuroSAT tarzı) - Sentinel-2 2021 + ESA WorldCover (ölçü %92.0, 7006 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-arazi-ortusu-cls-sentinel2-yolo11s-cls"
+  },
+  {
+   "id": "2026-12-03T17:32:28Z-yayimlandi-urun_turu_siniflandirma",
+   "zaman": "2026-12-03T17:32:28Z",
+   "tur": "yayimlandi",
+   "tarif": "urun_turu_siniflandirma",
+   "mesaj": "Yayımlandı: Türkiye Tarla Ürünü Sınıflandırma (kışlık tahıl, mısır, diğer) - Sentinel-2 2021 + ESA WorldCereal (ölçü %69.0, 3260 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-urun-turu-cls-sentinel2-yolo11m-cls"
+  },
+  {
+   "id": "2026-12-03T17:33:19Z-yayimlandi-naip_tenis_kortu",
+   "zaman": "2026-12-03T17:33:19Z",
+   "tur": "yayimlandi",
+   "tarif": "naip_tenis_kortu",
+   "mesaj": "Yayımlandı: Tenis Kortu Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (ölçü %80.5, 1295 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/abd-tenis-kortu-seg-naip-yolo11s-seg"
+  },
+  {
+   "id": "2026-12-03T17:37:04Z-basladi-arazi_kullanimi_osm_siniflandirma",
+   "zaman": "2026-12-03T17:37:04Z",
+   "tur": "basladi",
+   "tarif": "arazi_kullanimi_osm_siniflandirma",
+   "mesaj": "Eğitim başladı: Türkiye Arazi Kullanımı Sınıflandırma (yama) - Sentinel-2 + OpenStreetMap (4897 öğe, ~1 CR)."
+  },
+  {
+   "id": "2026-12-03T17:39:40Z-basladi-naip_depolama_tanki",
+   "zaman": "2026-12-03T17:39:40Z",
+   "tur": "basladi",
+   "tarif": "naip_depolama_tanki",
+   "mesaj": "Eğitim başladı: Depolama Tankı Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (1082 öğe, ~3 CR)."
+  },
+  {
+   "id": "2026-12-03T17:42:59Z-basladi-naip_silo",
+   "zaman": "2026-12-03T17:42:59Z",
+   "tur": "basladi",
+   "tarif": "naip_silo",
+   "mesaj": "Eğitim başladı: Silo Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (1283 öğe, ~3 CR)."
+  },
+  {
+   "id": "2026-11-28T18:11:49Z-basladi-ic_su_yuzeyleri",
+   "zaman": "2026-11-28T18:11:49Z",
+   "tur": "basladi",
+   "tarif": "ic_su_yuzeyleri",
+   "mesaj": "Eğitim başladı: Türkiye İç Su Yüzeyleri Segmentasyonu (baraj gölü, doğal göl, gölet, nehir) - Sentinel-2 çok zamanlı (OSM) (2983 öğe, ~1 CR)."
+  },
+  {
+   "id": "2026-11-28T18:14:01Z-basladi-hayvancilik_tesisi",
+   "zaman": "2026-11-28T18:14:01Z",
+   "tur": "basladi",
+   "tarif": "hayvancilik_tesisi",
+   "mesaj": "Eğitim başladı: Türkiye Hayvancılık Tesisi (Çiftlik Avlusu) Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (2398 öğe, ~1 CR)."
   }
  ]
 }

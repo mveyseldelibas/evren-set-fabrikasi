@@ -6282,7 +6282,12 @@
   },
   {
    "id": "naip_meyve_bahcesi_bag",
-   "durum": "bekliyor"
+   "durum": "bekliyor",
+   "kurulum": {
+    "varlik": "naip_meyve_bahcesi_bag-2026-12-04.tar",
+    "zaman": "2026-12-04T21:10:34Z",
+    "goruntu": 1300
+   }
   },
   {
    "id": "naip_mezarlik",

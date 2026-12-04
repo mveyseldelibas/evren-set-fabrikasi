@@ -223,7 +223,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-04T21:16:41Z",
+ "son_calisma": "2026-12-04T21:16:45Z",
  "bu_calismada_yapilanlar": [
   "naip_akaryakit_istasyonu: kapılar geçildi, yayım penceresini bekliyor",
   "iha_floodnet_sel: iyileştirme eğitimi başladı (yolo11m-seg, önceki ölçü %40.9)",
@@ -256,6 +256,9 @@
   },
   "2026-12-04": {
    "puan_ilk": 21767
+  },
+  "2026-12-05": {
+   "puan_ilk": 22340
   }
  }
 }

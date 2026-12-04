@@ -822,69 +822,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-11-29T20:44:21Z-hata-akdeniz_sera",
-   "zaman": "2026-11-29T20:44:21Z",
-   "tur": "hata",
-   "tarif": "akdeniz_sera",
-   "mesaj": "Tarif başarısız: akdeniz_sera (RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz)."
-  },
-  {
-   "id": "2026-11-29T20:47:24Z-hata-akdeniz_zeytinlik",
-   "zaman": "2026-11-29T20:47:24Z",
-   "tur": "hata",
-   "tarif": "akdeniz_zeytinlik",
-   "mesaj": "Tarif başarısız: akdeniz_zeytinlik (RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz)."
-  },
-  {
-   "id": "2026-11-29T20:49:46Z-hata-akdeniz_liman_marina",
-   "zaman": "2026-11-29T20:49:46Z",
-   "tur": "hata",
-   "tarif": "akdeniz_liman_marina",
-   "mesaj": "Tarif başarısız: akdeniz_liman_marina (RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz)."
-  },
-  {
-   "id": "2026-12-03T18:35:55Z-hata-naip_depolama_tanki",
-   "zaman": "2026-12-03T18:35:55Z",
-   "tur": "hata",
-   "tarif": "naip_depolama_tanki",
-   "mesaj": "Tarif başarısız: naip_depolama_tanki (ApiHata: set oluşturma: HTTP 409 {\"success\":false,\"error\":{\"code\":\"CONFLICT\",\"message\":\"'depolama-tanki-segmentasyonu-naip-06-m-h)."
-  },
-  {
-   "id": "2026-11-29T20:49:55Z-kuyruk-",
-   "zaman": "2026-11-29T20:49:55Z",
-   "tur": "kuyruk",
-   "tarif": "",
-   "mesaj": "Kuyrukta yalnız 1 tarif kaldı; yenilerini ekleyin."
-  },
-  {
-   "id": "2026-11-25T19:12:05Z-zayif-sanayi_bolgesi",
-   "zaman": "2026-11-25T19:12:05Z",
-   "tur": "zayif",
-   "tarif": "sanayi_bolgesi",
-   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Sanayi Bölgesi Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.392 < 0.50)."
-  },
-  {
-   "id": "2026-11-29T20:50:33Z-zayif-ticari_alan",
-   "zaman": "2026-11-29T20:50:33Z",
-   "tur": "zayif",
-   "tarif": "ticari_alan",
-   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Ticari Alan ve Alışveriş Merkezi Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.423 < 0.50)."
-  },
-  {
-   "id": "2026-11-29T20:50:42Z-zayif-cop_depolama",
-   "zaman": "2026-11-29T20:50:42Z",
-   "tur": "zayif",
-   "tarif": "cop_depolama",
-   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Katı Atık Depolama (Çöp Sahası) Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.328 < 0.50)."
-  },
-  {
-   "id": "2026-11-29T22:15:03Z-zayif-kumsal",
-   "zaman": "2026-11-29T22:15:03Z",
-   "tur": "zayif",
-   "tarif": "kumsal",
-   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Kumsal (Plaj) Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.190 < 0.50)."
-  },
-  {
    "id": "2026-11-29T22:15:38Z-zayif-buyuk_otopark",
    "zaman": "2026-11-29T22:15:38Z",
    "tur": "zayif",
@@ -1240,6 +1177,69 @@
    "tur": "zayif",
    "tarif": "ciplak_kaya_ve_kum",
    "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Çıplak Kaya ve Kum Alanı Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.090 < 0.50)."
+  },
+  {
+   "id": "2026-11-28T22:14:49Z-zayif-kentsel_park",
+   "zaman": "2026-11-28T22:14:49Z",
+   "tur": "zayif",
+   "tarif": "kentsel_park",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Kentsel Park Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.321 < 0.50)."
+  },
+  {
+   "id": "2026-11-29T20:27:34Z-basladi-ticari_alan",
+   "zaman": "2026-11-29T20:27:34Z",
+   "tur": "basladi",
+   "tarif": "ticari_alan",
+   "mesaj": "Eğitim başladı: Türkiye Ticari Alan ve Alışveriş Merkezi Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (2058 öğe, ~0 CR)."
+  },
+  {
+   "id": "2026-11-29T20:30:22Z-basladi-cop_depolama",
+   "zaman": "2026-11-29T20:30:22Z",
+   "tur": "basladi",
+   "tarif": "cop_depolama",
+   "mesaj": "Eğitim başladı: Türkiye Katı Atık Depolama (Çöp Sahası) Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (2310 öğe, ~0 CR)."
+  },
+  {
+   "id": "2026-12-03T18:35:43Z-hata-arazi_kullanimi_osm_siniflandirma",
+   "zaman": "2026-12-03T18:35:43Z",
+   "tur": "hata",
+   "tarif": "arazi_kullanimi_osm_siniflandirma",
+   "mesaj": "Tarif başarısız: arazi_kullanimi_osm_siniflandirma (ApiHata: set oluşturma: HTTP 409 {\"success\":false,\"error\":{\"code\":\"CONFLICT\",\"message\":\"'turkiye-arazi-kullanimi-siniflandirma-ya)."
+  },
+  {
+   "id": "2026-11-29T20:32:21Z-basladi-kumsal",
+   "zaman": "2026-11-29T20:32:21Z",
+   "tur": "basladi",
+   "tarif": "kumsal",
+   "mesaj": "Eğitim başladı: Türkiye Kumsal (Plaj) Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (1794 öğe, ~0 CR)."
+  },
+  {
+   "id": "2026-11-29T20:34:23Z-basladi-atiksu_aritma",
+   "zaman": "2026-11-29T20:34:23Z",
+   "tur": "basladi",
+   "tarif": "atiksu_aritma",
+   "mesaj": "Eğitim başladı: Türkiye Atık Su Arıtma Tesisi Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (1419 öğe, ~0 CR)."
+  },
+  {
+   "id": "2026-11-29T20:36:14Z-basladi-buyuk_otopark",
+   "zaman": "2026-11-29T20:36:14Z",
+   "tur": "basladi",
+   "tarif": "buyuk_otopark",
+   "mesaj": "Eğitim başladı: Türkiye Büyük Otopark Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (1413 öğe, ~0 CR)."
+  },
+  {
+   "id": "2026-11-29T20:39:12Z-hata-saglik_egitim_yerleskesi",
+   "zaman": "2026-11-29T20:39:12Z",
+   "tur": "hata",
+   "tarif": "saglik_egitim_yerleskesi",
+   "mesaj": "Tarif başarısız: saglik_egitim_yerleskesi (RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz)."
+  },
+  {
+   "id": "2026-11-29T20:41:53Z-basladi-ulasim_enerji_altyapisi",
+   "zaman": "2026-11-29T20:41:53Z",
+   "tur": "basladi",
+   "tarif": "ulasim_enerji_altyapisi",
+   "mesaj": "Eğitim başladı: Türkiye Havalimanı, Demiryolu ve Enerji Tesisi Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (2073 öğe, ~0 CR)."
   }
  ]
 }

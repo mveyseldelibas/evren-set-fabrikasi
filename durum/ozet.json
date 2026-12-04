@@ -223,13 +223,10 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-04T01:05:33Z",
+ "son_calisma": "2026-12-04T08:06:06Z",
  "bu_calismada_yapilanlar": [
-  "ticari_alan: karşılaştırma eğitimi başladı (yolov8m-seg)",
-  "konut_alani: karşılaştırma eğitimi başladı (yolov8m-seg)",
-  "sanayi_bolgesi: karşılaştırma eğitimi başladı (yolov8m-seg)",
-  "ulasim_enerji_altyapisi: karşılaştırma eğitimi başladı (yolov8m-seg)",
-  "başlangıç modelleri gece penceresini bekliyor: ['ticari_alan', 'sanayi_bolgesi', 'konut_alani', 'ulasim_enerji_altyapisi', 'buyuk_otopark', 'saglik_egitim_yerleskesi']"
+  "naip_akaryakit_istasyonu: veri kuruluyor",
+  "naip_akaryakit_istasyonu: kuruldu ve saklandı (1291 görüntü)"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 55,

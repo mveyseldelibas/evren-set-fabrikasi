@@ -4550,7 +4550,12 @@
   },
   {
    "id": "naip_akaryakit_istasyonu",
-   "durum": "bekliyor"
+   "durum": "bekliyor",
+   "kurulum": {
+    "varlik": "naip_akaryakit_istasyonu-2026-12-04.tar",
+    "zaman": "2026-12-04T08:06:06Z",
+    "goruntu": 1291
+   }
   },
   {
    "id": "naip_otopark",

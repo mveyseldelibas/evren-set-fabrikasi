@@ -223,14 +223,13 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-04T08:30:12Z",
+ "son_calisma": "2026-12-04T14:44:44Z",
  "bu_calismada_yapilanlar": [
-  "naip_akaryakit_istasyonu: veri kuruluyor",
-  "naip_akaryakit_istasyonu: kuruldu ve saklandı (1291 görüntü)",
-  "naip_otopark: veri kuruluyor",
-  "naip_otopark: kuruldu ve saklandı (1294 görüntü)",
-  "naip_havaalani_apron: veri kuruluyor",
-  "naip_havaalani_apron: kuruldu ve saklandı (1070 görüntü)"
+  "sanayi_bolgesi: karşılaştırma bitti (yolov8m-seg %41.3)",
+  "konut_alani: karşılaştırma bitti (yolov8m-seg %38.8)",
+  "ticari_alan: karşılaştırma bitti (yolov8m-seg %41.9)",
+  "ulasim_enerji_altyapisi: karşılaştırma bitti (yolov8m-seg %41.9)",
+  "başlangıç modelleri gece penceresini bekliyor: ['ticari_alan', 'sanayi_bolgesi', 'ulasim_enerji_altyapisi', 'konut_alani', 'buyuk_otopark', 'saglik_egitim_yerleskesi']"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 55,

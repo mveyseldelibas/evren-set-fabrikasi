@@ -177,10 +177,21 @@
      "cr": "2.32"
     },
     "yolov8m-seg": {
-     "durum": "egitimde",
+     "durum": "bitti",
      "is_id": "01a23e95-a070-7022-b929-25386c758afc",
      "model_adi": "tr-sanayi-bolgesi-seg-sentinel2-yolov8m-seg",
-     "zaman": "2026-12-04T01:05:23Z"
+     "zaman": "2026-12-04T01:05:23Z",
+     "model_id": "01a23ea3-fa7a-7052-bd71-d1ded17344a4",
+     "metrik": {
+      "mAP50": 0.43023,
+      "mask_mAP50": 0.41292,
+      "mAP50_95": 0.20106,
+      "mask_mAP50_95": 0.17441,
+      "precision": 0.53885,
+      "recall": 0.40648,
+      "kapi_olcusu": 0.41292
+     },
+     "cr": "2.60"
     }
    }
   },
@@ -2000,10 +2011,21 @@
      "cr": "2.55"
     },
     "yolov8m-seg": {
-     "durum": "egitimde",
+     "durum": "bitti",
      "is_id": "01a23e95-8ed0-7372-ab18-3bb3ab6bd599",
      "model_adi": "tr-konut-alani-seg-sentinel2-yolov8m-seg",
-     "zaman": "2026-12-04T01:05:19Z"
+     "zaman": "2026-12-04T01:05:19Z",
+     "model_id": "01a23ea4-7122-70c0-b099-e7d2babbc703",
+     "metrik": {
+      "mAP50": 0.42635,
+      "mask_mAP50": 0.3883,
+      "mAP50_95": 0.18103,
+      "mask_mAP50_95": 0.1334,
+      "precision": 0.54811,
+      "recall": 0.40613,
+      "kapi_olcusu": 0.3883
+     },
+     "cr": "2.70"
     }
    }
   },
@@ -2835,10 +2857,21 @@
      "cr": "1.99"
     },
     "yolov8m-seg": {
-     "durum": "egitimde",
+     "durum": "bitti",
      "is_id": "01a23e95-784e-7702-b83f-dfe10a23c4d2",
      "model_adi": "tr-ticari-alan-seg-sentinel2-yolov8m-seg",
-     "zaman": "2026-12-04T01:05:13Z"
+     "zaman": "2026-12-04T01:05:13Z",
+     "model_id": "01a23ea1-15ff-71e3-8f25-40041ec7d3b6",
+     "metrik": {
+      "mAP50": 0.46879,
+      "mask_mAP50": 0.41908,
+      "mAP50_95": 0.17787,
+      "mask_mAP50_95": 0.13683,
+      "precision": 0.67392,
+      "recall": 0.4539,
+      "kapi_olcusu": 0.41908
+     },
+     "cr": "2.11"
     }
    }
   },
@@ -3594,10 +3627,21 @@
      "cr": "2.09"
     },
     "yolov8m-seg": {
-     "durum": "egitimde",
+     "durum": "bitti",
      "is_id": "01a23e95-b346-7bd3-a895-a7ec95e90516",
      "model_adi": "tr-ulasim-enerji-seg-sentinel2-yolov8m-seg",
-     "zaman": "2026-12-04T01:05:28Z"
+     "zaman": "2026-12-04T01:05:28Z",
+     "model_id": "01a23ea0-51f6-7090-9aee-deb62c929ffb",
+     "metrik": {
+      "mAP50": 0.44757,
+      "mask_mAP50": 0.41868,
+      "mAP50_95": 0.2529,
+      "mask_mAP50_95": 0.19101,
+      "precision": 0.58347,
+      "recall": 0.46947,
+      "kapi_olcusu": 0.41868
+     },
+     "cr": "1.93"
     }
    }
   },

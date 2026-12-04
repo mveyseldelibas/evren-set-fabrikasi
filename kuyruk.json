@@ -185,7 +185,7 @@
   },
   {
    "id": "iha_open_cities_bina",
-   "durum": "hata",
+   "durum": "yuklendi",
    "kurulum": {
     "varlik": "iha_open_cities_bina-2026-12-04.tar",
     "zaman": "2026-12-03T21:45:32Z",
@@ -1644,9 +1644,19 @@
     "bos_karo_atilan": 1215
    },
    "zamanlar": {
-    "hata": "2026-12-04T20:43:42Z"
+    "hata": "2026-12-04T20:43:42Z",
+    "yuklendi": "2026-12-04T23:13:28Z"
    },
-   "neden": "RuntimeError: etiketsiz öğe fazla: 45/2244"
+   "neden": "05.12 elle kurtarıldı: 45 etiketsiz öğe bilerek boş karo (bos_karo); denetim düzeltildi",
+   "surum_id": "01a24355-8c84-7ef0-a7a2-c66dbca3e1a5",
+   "item_sayisi": 2244,
+   "bolum_ayari": {
+    "train": 1547,
+    "val": 416,
+    "test": 281,
+    "unassigned": 0
+   },
+   "deneme": 1
   },
   {
    "id": "sanayi_bolgesi",

@@ -515,8 +515,10 @@ class Fabrika:
                 raise RuntimeError(f"yükleme eksik: {b} yerel {n}, platform {pn}")
             if n and pn < 0.98 * n:
                 self.d.eylem(f"{b}: platform {n - pn} benzer görüntüyü eledi (yerel {n}, platform {pn}); kabul edildi")
-        if etiketsiz > 0.02 * max(len(ogeler), 1):
-            raise RuntimeError(f"etiketsiz öğe fazla: {etiketsiz}/{len(ogeler)}")
+        # 05.12: tarifin bilerek tuttuğu boş (arka plan) karolar sınırdan düşülür (Open Cities 45/2244 bu yüzden düştü)
+        bilerek_bos = int(ozet.get("bos_karo") or 0)
+        if etiketsiz - bilerek_bos > 0.02 * max(len(ogeler), 1):
+            raise RuntimeError(f"etiketsiz öğe fazla: {etiketsiz}/{len(ogeler)} (bilerek boş {bilerek_bos})")
         self.d.eylem(f"yükleme doğrulandı: platform {sayim}, yerel {yerel}, etiketsiz {etiketsiz}")
 
     def _egitim_baslat(self, o: dict, tarif: dict) -> None:

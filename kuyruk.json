@@ -6165,11 +6165,12 @@
   },
   {
    "id": "naip_akaryakit_istasyonu",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "kurulum": {
     "varlik": "naip_akaryakit_istasyonu-2026-12-04.tar",
     "zaman": "2026-12-04T08:06:06Z",
-    "goruntu": 1291
+    "goruntu": 1291,
+    "silindi": "2026-12-04T20:46:09Z"
    },
    "set_id": "01a242cc-7771-7bb3-b915-97570f71b8e2",
    "set_slug": "akaryakit-istasyonu-segmentasyonu-naip-06-m-hava-fotografi-abd-osm",
@@ -6236,7 +6237,8 @@
     "uretim_zamani": "2026-12-04T08:05Z"
    },
    "zamanlar": {
-    "yuklendi": "2026-12-04T20:45:58Z"
+    "yuklendi": "2026-12-04T20:45:58Z",
+    "egitimde": "2026-12-04T20:46:08Z"
    },
    "surum_id": "01a242ce-7c49-7ff1-a3c4-dd79e045a04d",
    "item_sayisi": 1291,
@@ -6245,7 +6247,11 @@
     "val": 260,
     "test": 132,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a242ce-8a3b-7940-b474-60d74c306ae4",
+   "is_id": "01a242ce-a32f-7093-8718-6e04bd172d3b",
+   "epok": 50,
+   "tahmin_cr": 1.23
   },
   {
    "id": "naip_otopark",

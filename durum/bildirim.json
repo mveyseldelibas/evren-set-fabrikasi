@@ -15,6 +15,13 @@
    "mesaj": "Tarif başarısız: iha_open_cities_bina (RuntimeError: etiketsiz öğe fazla: 45/2244)."
   },
   {
+   "id": "2026-12-04T20:46:08Z-basladi-naip_akaryakit_istasyonu",
+   "zaman": "2026-12-04T20:46:08Z",
+   "tur": "basladi",
+   "tarif": "naip_akaryakit_istasyonu",
+   "mesaj": "Eğitim başladı: Akaryakıt İstasyonu Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (1291 öğe, ~3 CR)."
+  },
+  {
    "id": "2026-12-03T18:35:43Z-hata-arazi_kullanimi_osm_siniflandirma",
    "zaman": "2026-12-03T18:35:43Z",
    "tur": "hata",
@@ -773,13 +780,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-02T02:11:10Z-kuyruk-",
-   "zaman": "2026-12-02T02:11:10Z",
-   "tur": "kuyruk",
-   "tarif": "",
-   "mesaj": "Kuyrukta yalnız 1 tarif kaldı; yenilerini ekleyin."
-  },
-  {
    "id": "2026-12-02T10:55:43Z-iyilesti-urun_turu_siniflandirma",
    "zaman": "2026-12-02T10:55:43Z",
    "tur": "iyilesti",
@@ -1191,6 +1191,13 @@
    "tur": "hata",
    "tarif": "iha_open_cities_bina",
    "mesaj": "Tarif başarısız: iha_open_cities_bina (RuntimeError: etiketsiz öğe fazla: 45/2244)."
+  },
+  {
+   "id": "2026-12-04T20:46:08Z-basladi-naip_akaryakit_istasyonu",
+   "zaman": "2026-12-04T20:46:08Z",
+   "tur": "basladi",
+   "tarif": "naip_akaryakit_istasyonu",
+   "mesaj": "Eğitim başladı: Akaryakıt İstasyonu Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (1291 öğe, ~3 CR)."
   }
  ]
 }

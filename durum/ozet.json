@@ -223,7 +223,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-04T20:45:58Z",
+ "son_calisma": "2026-12-04T20:46:09Z",
  "bu_calismada_yapilanlar": [
   "iha_floodnet_sel: saklı kurulum indirildi (iha_floodnet_sel-2026-12-04.tar)",
   "iha_open_cities_bina: saklı kurulum indirildi (iha_open_cities_bina-2026-12-04.tar)",
@@ -511,7 +511,8 @@
   "iha_open_cities_bina: ZIP yükleme bitti",
   "naip_akaryakit_istasyonu: set oluşturuldu (özel)",
   "naip_akaryakit_istasyonu: ZIP yükleme bitti",
-  "yükleme doğrulandı: platform {'train': 899, 'validation': 260, 'test': 132}, yerel {'train': 899, 'val': 260, 'test': 132}, etiketsiz 0"
+  "yükleme doğrulandı: platform {'train': 899, 'validation': 260, 'test': 132}, yerel {'train': 899, 'val': 260, 'test': 132}, etiketsiz 0",
+  "naip_akaryakit_istasyonu: kuru koşu epok=50 tahmin=1.23 CR (x2.4=3.0)"
  ],
  "bu_calismada_hatalar": [
   "iha_open_cities_bina: RuntimeError etiketsiz öğe fazla: 45/2244"
@@ -519,11 +520,10 @@
  "kuyruk_uzunlugu": 55,
  "kalan_tarif": 7,
  "durum_sayilari": {
-  "egitimde": 1,
+  "egitimde": 2,
   "hata": 9,
   "zayif": 29,
   "yayimlandi": 8,
-  "yuklendi": 1,
   "bekliyor": 7
  },
  "telegram_gunluk": {

@@ -140,19 +140,40 @@
    "cr_gercek": "5.38",
    "neden": "başarı ölçüsü 0.409 < 0.50; lisans izinli değil: 'custom'",
    "iyi": {
-    "durum": "egitimde",
+    "durum": "zayif",
     "is_id": "01a242ea-74cf-7601-9289-bb4469b6ee66",
     "mimari": "yolo11m-seg",
     "model_adi": "iha-sel-hasar-seg-floodnet-yolo11m-seg",
     "onceki_olcu": 0.40886,
-    "zaman": "2026-12-04T21:16:31Z"
+    "zaman": "2026-12-04T21:16:31Z",
+    "model_id": "01a24312-cc37-7c03-b012-9c12bc380c9b",
+    "metrik": {
+     "mAP50": 0.41686,
+     "mask_mAP50": 0.41338,
+     "mAP50_95": 0.29608,
+     "mask_mAP50_95": 0.26642,
+     "precision": 0.61329,
+     "recall": 0.40302,
+     "kapi_olcusu": 0.41338
+    }
    },
    "karsilastirma": {
     "yolov8s-seg": {
-     "durum": "egitimde",
+     "durum": "bitti",
      "is_id": "01a242ea-97eb-7630-a531-7a22595c34b9",
      "model_adi": "iha-sel-hasar-seg-floodnet-yolov8s-seg",
-     "zaman": "2026-12-04T21:16:40Z"
+     "zaman": "2026-12-04T21:16:40Z",
+     "model_id": "01a24309-dd56-7d42-853f-5e1a37e3fc14",
+     "metrik": {
+      "mAP50": 0.40459,
+      "mask_mAP50": 0.4022,
+      "mAP50_95": 0.2847,
+      "mask_mAP50_95": 0.25949,
+      "precision": 0.60201,
+      "recall": 0.39563,
+      "kapi_olcusu": 0.4022
+     },
+     "cr": "5.65"
     }
    }
   },

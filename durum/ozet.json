@@ -223,12 +223,11 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-04T21:16:45Z",
+ "son_calisma": "2026-12-04T22:41:37Z",
  "bu_calismada_yapilanlar": [
   "naip_akaryakit_istasyonu: kapılar geçildi, yayım penceresini bekliyor",
-  "iha_floodnet_sel: iyileştirme eğitimi başladı (yolo11m-seg, önceki ölçü %40.9)",
-  "iha_floodnet_sel: karşılaştırma eğitimi başladı (yolov8s-seg)",
-  "yayım gece penceresini bekliyor (00:16 TSİ): ['naip_akaryakit_istasyonu']"
+  "iha_floodnet_sel: iyileştirme de zayıf (%41.3)",
+  "iha_floodnet_sel: karşılaştırma bitti (yolov8s-seg %40.2)"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 55,

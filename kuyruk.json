@@ -6516,11 +6516,95 @@
   },
   {
    "id": "naip_havaalani_apron",
-   "durum": "bekliyor",
+   "durum": "yuklendi",
    "kurulum": {
     "varlik": "naip_havaalani_apron-2026-12-04.tar",
     "zaman": "2026-12-04T08:30:10Z",
     "goruntu": 1070
+   },
+   "set_id": "01a24746-12f3-73d2-b880-07c750448af3",
+   "set_slug": "havaalani-apronu-ve-helikopter-pisti-segmentasyonu-naip-06-m-hava-fotografi-abd-osm",
+   "veri_ozeti": {
+    "tarif": "naip_havaalani_apron",
+    "siniflar": [
+     "apron",
+     "helipad"
+    ],
+    "goruntu_bolum": {
+     "train": 743,
+     "val": 217,
+     "test": 110
+    },
+    "goruntu_toplam": 1070,
+    "pencere_bolum": {
+     "train": 743,
+     "val": 217,
+     "test": 110
+    },
+    "pencere_toplam": 1070,
+    "etiket_satiri_bolum_sinif": {
+     "train": {
+      "helipad": 682,
+      "apron": 334
+     },
+     "val": {
+      "apron": 103,
+      "helipad": 172
+     },
+     "test": {
+      "helipad": 87,
+      "apron": 55
+     }
+    },
+    "goruntu_sayisi_sinifi_iceren": {
+     "train": {
+      "helipad": 514,
+      "apron": 262
+     },
+     "val": {
+      "apron": 75,
+      "helipad": 148
+     },
+     "test": {
+      "helipad": 77,
+      "apron": 38
+     }
+    },
+    "osm_kullanilabilir_cokgen": {
+     "apron": 958,
+     "helipad": 1263
+    },
+    "osm_dokum_tarihi": "2026-12-04",
+    "yil_dagilimi": {
+     "2019": 1,
+     "2021": 18,
+     "2022": 17,
+     "2023": 1022,
+     "2024": 12
+    },
+    "mevsim_dagilimi": {
+     "kis": 422,
+     "sonbahar": 439,
+     "yaz": 181,
+     "ilkbahar": 28
+    },
+    "atlanan_ve_sayaclar": {
+     "yazilan_pencere": 1070,
+     "goruntu": 1070,
+     "bos_piksel": 22
+    },
+    "uretim_zamani": "2026-12-04T08:30Z"
+   },
+   "zamanlar": {
+    "yuklendi": "2026-12-05T17:37:15Z"
+   },
+   "surum_id": "01a24748-1444-7db0-9c03-4184f2596a07",
+   "item_sayisi": 1070,
+   "bolum_ayari": {
+    "train": 743,
+    "val": 217,
+    "test": 110,
+    "unassigned": 0
    }
   },
   {

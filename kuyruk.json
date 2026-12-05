@@ -6516,11 +6516,12 @@
   },
   {
    "id": "naip_havaalani_apron",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "kurulum": {
     "varlik": "naip_havaalani_apron-2026-12-04.tar",
     "zaman": "2026-12-04T08:30:10Z",
-    "goruntu": 1070
+    "goruntu": 1070,
+    "silindi": "2026-12-05T17:37:27Z"
    },
    "set_id": "01a24746-12f3-73d2-b880-07c750448af3",
    "set_slug": "havaalani-apronu-ve-helikopter-pisti-segmentasyonu-naip-06-m-hava-fotografi-abd-osm",
@@ -6596,7 +6597,8 @@
     "uretim_zamani": "2026-12-04T08:30Z"
    },
    "zamanlar": {
-    "yuklendi": "2026-12-05T17:37:15Z"
+    "yuklendi": "2026-12-05T17:37:15Z",
+    "egitimde": "2026-12-05T17:37:26Z"
    },
    "surum_id": "01a24748-1444-7db0-9c03-4184f2596a07",
    "item_sayisi": 1070,
@@ -6605,7 +6607,11 @@
     "val": 217,
     "test": 110,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a24748-2d45-7df0-bb63-cbe47164ac4a",
+   "is_id": "01a24748-3bac-7a93-bb0f-fbdfee1f00e9",
+   "epok": 50,
+   "tahmin_cr": 1.09
   },
   {
    "id": "naip_golet",

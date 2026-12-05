@@ -22,6 +22,13 @@
    "mesaj": "Eğitim başladı: Açık Otopark Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (1294 öğe, ~3 CR)."
   },
   {
+   "id": "2026-12-05T17:37:26Z-basladi-naip_havaalani_apron",
+   "zaman": "2026-12-05T17:37:26Z",
+   "tur": "basladi",
+   "tarif": "naip_havaalani_apron",
+   "mesaj": "Eğitim başladı: Havaalanı Apronu ve Helikopter Pisti Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (1070 öğe, ~3 CR)."
+  },
+  {
    "id": "2026-12-05T02:39:02Z-basladi-iha_open_cities_bina",
    "zaman": "2026-12-05T02:39:02Z",
    "tur": "basladi",
@@ -857,13 +864,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-01T16:06:10Z-kuyruk-",
-   "zaman": "2026-12-01T16:06:10Z",
-   "tur": "kuyruk",
-   "tarif": "",
-   "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
-  },
-  {
    "id": "2026-12-02T02:10:46Z-zayif-urun_turu_siniflandirma",
    "zaman": "2026-12-02T02:10:46Z",
    "tur": "zayif",
@@ -1275,6 +1275,13 @@
    "tur": "basladi",
    "tarif": "naip_otopark",
    "mesaj": "Eğitim başladı: Açık Otopark Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (1294 öğe, ~3 CR)."
+  },
+  {
+   "id": "2026-12-05T17:37:26Z-basladi-naip_havaalani_apron",
+   "zaman": "2026-12-05T17:37:26Z",
+   "tur": "basladi",
+   "tarif": "naip_havaalani_apron",
+   "mesaj": "Eğitim başladı: Havaalanı Apronu ve Helikopter Pisti Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (1070 öğe, ~3 CR)."
   }
  ]
 }

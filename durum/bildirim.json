@@ -1,6 +1,13 @@
 {
  "mesajlar": [
   {
+   "id": "2026-12-05T02:39:02Z-basladi-iha_open_cities_bina",
+   "zaman": "2026-12-05T02:39:02Z",
+   "tur": "basladi",
+   "tarif": "iha_open_cities_bina",
+   "mesaj": "Eğitim başladı: İHA Bina Ayak İzi Segmentasyonu - Open Cities AI (15 cm, 7 Afrika şehri) (2244 öğe, ~5 CR)."
+  },
+  {
    "id": "2026-12-04T21:16:13Z-zayif-iha_floodnet_sel",
    "zaman": "2026-12-04T21:16:13Z",
    "tur": "zayif",
@@ -829,13 +836,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-04T20:47:57Z-yayimlandi-ulasim_enerji_altyapisi",
-   "zaman": "2026-12-04T20:47:57Z",
-   "tur": "yayimlandi",
-   "tarif": "ulasim_enerji_altyapisi",
-   "mesaj": "Başlangıç modeli açıldı: Türkiye Havalimanı, Demiryolu ve Enerji Tesisi Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (%41.9, yolov8m-seg)."
-  },
-  {
    "id": "2026-12-04T20:48:16Z-yayimlandi-konut_alani",
    "zaman": "2026-12-04T20:48:16Z",
    "tur": "yayimlandi",
@@ -1247,6 +1247,13 @@
    "tur": "kuyruk",
    "tarif": "",
    "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
+  },
+  {
+   "id": "2026-12-05T02:39:02Z-basladi-iha_open_cities_bina",
+   "zaman": "2026-12-05T02:39:02Z",
+   "tur": "basladi",
+   "tarif": "iha_open_cities_bina",
+   "mesaj": "Eğitim başladı: İHA Bina Ayak İzi Segmentasyonu - Open Cities AI (15 cm, 7 Afrika şehri) (2244 öğe, ~5 CR)."
   }
  ]
 }

@@ -228,11 +228,10 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-05T15:33:05Z",
+ "son_calisma": "2026-12-05T15:36:42Z",
  "bu_calismada_yapilanlar": [
   "iha_open_cities_bina: kapılar geçildi, yayım penceresini bekliyor",
-  "naip_akaryakit_istasyonu: kapılar geçildi, yayım penceresini bekliyor",
-  "yayım gece penceresini bekliyor (18:33 TSİ): ['iha_open_cities_bina', 'naip_akaryakit_istasyonu']"
+  "naip_akaryakit_istasyonu: kapılar geçildi, yayım penceresini bekliyor"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 55,

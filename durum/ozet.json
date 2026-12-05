@@ -228,13 +228,12 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-05T02:39:20Z",
+ "son_calisma": "2026-12-05T07:45:37Z",
  "bu_calismada_yapilanlar": [
+  "iha_open_cities_bina: kapılar geçildi, yayım penceresini bekliyor",
   "naip_akaryakit_istasyonu: kapılar geçildi, yayım penceresini bekliyor",
-  "iha_floodnet_sel: karşılaştırma bitti (yolo11n-seg %39.0)",
-  "iha_open_cities_bina: kuru koşu epok=50 tahmin=2.11 CR (x2.4=5.1)",
-  "iha_floodnet_sel: karşılaştırma eğitimi başladı (yolo26s-seg)",
-  "yayım gece penceresini bekliyor (05:39 TSİ): ['naip_akaryakit_istasyonu']"
+  "iha_floodnet_sel: karşılaştırma bitti (yolo26s-seg %40.7)",
+  "yayım gece penceresini bekliyor (10:45 TSİ): ['iha_open_cities_bina', 'naip_akaryakit_istasyonu']"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 55,

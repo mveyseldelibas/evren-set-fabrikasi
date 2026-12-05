@@ -193,10 +193,26 @@
      "cr": "4.64"
     },
     "yolo26s-seg": {
-     "durum": "egitimde",
+     "durum": "bitti",
      "is_id": "01a24411-f675-7f42-aa96-be46688fa0e0",
      "model_adi": "iha-sel-hasar-seg-floodnet-yolo26s-seg",
-     "zaman": "2026-12-05T02:39:18Z"
+     "zaman": "2026-12-05T02:39:18Z",
+     "model_id": "01a24431-7c06-71c1-8fff-06436c40a98c",
+     "metrik": {
+      "mAP50": 0.41162,
+      "mask_mAP50": 0.40692,
+      "mAP50_95": 0.28647,
+      "mask_mAP50_95": 0.2571,
+      "precision": 0.62077,
+      "recall": 0.39753,
+      "kapi_olcusu": 0.40692
+     },
+     "cr": "5.70"
+    },
+    "yolov8m-seg": {
+     "durum": "atlandi",
+     "neden": "pahalı (13.3 CR tahmin)",
+     "zaman": "2026-12-05T07:45:37Z"
     }
    },
    "baslangic": {
@@ -1683,7 +1699,19 @@
    "proje_id": "01a24411-a28e-70b3-b2a2-0d574baa9b71",
    "is_id": "01a24411-b902-7fc2-b775-c4263e748d10",
    "epok": 50,
-   "tahmin_cr": 2.11
+   "tahmin_cr": 2.11,
+   "model_id": "01a2441b-af58-77c3-a317-40cb17541d5a",
+   "metrik": {
+    "mAP50": 0.7901,
+    "mask_mAP50": 0.76548,
+    "mAP50_95": 0.55126,
+    "mask_mAP50_95": 0.47775,
+    "precision": 0.78453,
+    "recall": 0.71098,
+    "kapi_olcusu": 0.76548
+   },
+   "cr_gercek": "1.80",
+   "yayina_hazir": true
   },
   {
    "id": "sanayi_bolgesi",

@@ -6424,7 +6424,7 @@
   },
   {
    "id": "naip_otopark",
-   "durum": "egitimde",
+   "durum": "zayif",
    "kurulum": {
     "varlik": "naip_otopark-2026-12-04.tar",
     "zaman": "2026-12-04T08:20:00Z",
@@ -6499,7 +6499,8 @@
    },
    "zamanlar": {
     "yuklendi": "2026-12-05T17:34:51Z",
-    "egitimde": "2026-12-05T17:35:00Z"
+    "egitimde": "2026-12-05T17:35:00Z",
+    "zayif": "2026-12-05T20:30:23Z"
    },
    "surum_id": "01a24745-dea0-7ff0-8ede-9fb2cb1845aa",
    "item_sayisi": 1294,
@@ -6512,7 +6513,35 @@
    "proje_id": "01a24745-fb2b-7f20-8504-e8e0fb311d2f",
    "is_id": "01a24746-006e-7d00-bccf-3f5e244abbf1",
    "epok": 50,
-   "tahmin_cr": 1.24
+   "tahmin_cr": 1.24,
+   "model_id": "01a247b7-8905-76c3-a420-9774e48150f5",
+   "metrik": {
+    "mAP50": 0.42891,
+    "mask_mAP50": 0.41394,
+    "mAP50_95": 0.24294,
+    "mask_mAP50_95": 0.19717,
+    "precision": 0.46529,
+    "recall": 0.47421,
+    "kapi_olcusu": 0.41394
+   },
+   "cr_gercek": "1.43",
+   "neden": "başarı ölçüsü 0.414 < 0.50",
+   "iyi": {
+    "durum": "egitimde",
+    "is_id": "01a247e6-dae7-7881-9020-a766b4222768",
+    "mimari": "yolo11m-seg",
+    "model_adi": "abd-otopark-seg-naip-yolo11m-seg",
+    "onceki_olcu": 0.41394,
+    "zaman": "2026-12-05T20:30:42Z"
+   },
+   "karsilastirma": {
+    "yolov8s-seg": {
+     "durum": "egitimde",
+     "is_id": "01a247e6-f7f9-7b72-9f84-2e2f9366081a",
+     "model_adi": "abd-otopark-seg-naip-yolov8s-seg",
+     "zaman": "2026-12-05T20:30:49Z"
+    }
+   }
   },
   {
    "id": "naip_havaalani_apron",
@@ -6611,7 +6640,19 @@
    "proje_id": "01a24748-2d45-7df0-bb63-cbe47164ac4a",
    "is_id": "01a24748-3bac-7a93-bb0f-fbdfee1f00e9",
    "epok": 50,
-   "tahmin_cr": 1.09
+   "tahmin_cr": 1.09,
+   "model_id": "01a247b7-8dcc-7a71-83db-9baf73a78b34",
+   "metrik": {
+    "mAP50": 0.61816,
+    "mask_mAP50": 0.62848,
+    "mAP50_95": 0.34337,
+    "mask_mAP50_95": 0.30061,
+    "precision": 0.70327,
+    "recall": 0.56433,
+    "kapi_olcusu": 0.62848
+   },
+   "cr_gercek": "1.44",
+   "yayina_hazir": true
   },
   {
    "id": "naip_golet",

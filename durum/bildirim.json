@@ -1,6 +1,13 @@
 {
  "mesajlar": [
   {
+   "id": "2026-12-05T20:30:23Z-zayif-naip_otopark",
+   "zaman": "2026-12-05T20:30:23Z",
+   "tur": "zayif",
+   "tarif": "naip_otopark",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Açık Otopark Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (başarı ölçüsü 0.414 < 0.50)."
+  },
+  {
    "id": "2026-12-05T17:30:59Z-yayimlandi-iha_open_cities_bina",
    "zaman": "2026-12-05T17:30:59Z",
    "tur": "yayimlandi",
@@ -864,13 +871,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-02T02:10:46Z-zayif-urun_turu_siniflandirma",
-   "zaman": "2026-12-02T02:10:46Z",
-   "tur": "zayif",
-   "tarif": "urun_turu_siniflandirma",
-   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Tarla Ürünü Sınıflandırma (kışlık tahıl, mısır, diğer) - Sentinel-2 2021 + ESA WorldCereal (başarı ölçüsü 0.489 < 0.50)."
-  },
-  {
    "id": "2026-12-02T02:11:10Z-kuyruk-",
    "zaman": "2026-12-02T02:11:10Z",
    "tur": "kuyruk",
@@ -1282,6 +1282,13 @@
    "tur": "basladi",
    "tarif": "naip_havaalani_apron",
    "mesaj": "Eğitim başladı: Havaalanı Apronu ve Helikopter Pisti Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (1070 öğe, ~3 CR)."
+  },
+  {
+   "id": "2026-12-05T20:30:23Z-zayif-naip_otopark",
+   "zaman": "2026-12-05T20:30:23Z",
+   "tur": "zayif",
+   "tarif": "naip_otopark",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Açık Otopark Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (başarı ölçüsü 0.414 < 0.50)."
   }
  ]
 }

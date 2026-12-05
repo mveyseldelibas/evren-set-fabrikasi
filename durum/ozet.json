@@ -270,23 +270,22 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-05T19:10:19Z",
+ "son_calisma": "2026-12-05T20:30:50Z",
  "bu_calismada_yapilanlar": [
-  "naip_golet: veri kuruluyor",
-  "naip_golet: kuruldu ve saklandı (1294 görüntü)",
-  "naip_meyve_bahcesi_bag: veri kuruluyor",
-  "naip_meyve_bahcesi_bag: kuruldu ve saklandı (1296 görüntü)",
-  "naip_mezarlik: veri kuruluyor",
-  "naip_mezarlik: kuruldu ve saklandı (1297 görüntü)"
+  "naip_havaalani_apron: kapılar geçildi, yayım penceresini bekliyor",
+  "naip_otopark: iyileştirme eğitimi başladı (yolo11m-seg, önceki ölçü %41.4)",
+  "naip_otopark: karşılaştırma eğitimi başladı (yolov8s-seg)",
+  "yayım ertelendi (bugün CR 110.0; tavan dolu ya da okunamadı): ['naip_havaalani_apron']",
+  "başlangıç modelleri gece penceresini bekliyor: ['naip_otopark']"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 55,
  "kalan_tarif": 5,
  "durum_sayilari": {
-  "zayif": 30,
+  "zayif": 31,
   "yayimlandi": 10,
   "hata": 8,
-  "egitimde": 2,
+  "egitimde": 1,
   "bekliyor": 5
  },
  "telegram_gunluk": {

@@ -6615,7 +6615,12 @@
   },
   {
    "id": "naip_golet",
-   "durum": "bekliyor"
+   "durum": "bekliyor",
+   "kurulum": {
+    "varlik": "naip_golet-2026-12-05.tar",
+    "zaman": "2026-12-05T18:58:38Z",
+    "goruntu": 1294
+   }
   },
   {
    "id": "naip_meyve_bahcesi_bag",

@@ -15,6 +15,13 @@
    "mesaj": "Yayımlandı: Akaryakıt İstasyonu Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (ölçü %64.1, 1291 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/abd-akaryakit-istasyonu-seg-naip-yolo11s-seg"
   },
   {
+   "id": "2026-12-05T17:35:00Z-basladi-naip_otopark",
+   "zaman": "2026-12-05T17:35:00Z",
+   "tur": "basladi",
+   "tarif": "naip_otopark",
+   "mesaj": "Eğitim başladı: Açık Otopark Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (1294 öğe, ~3 CR)."
+  },
+  {
    "id": "2026-12-05T02:39:02Z-basladi-iha_open_cities_bina",
    "zaman": "2026-12-05T02:39:02Z",
    "tur": "basladi",
@@ -850,13 +857,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-04T20:49:57Z-yayimlandi-saglik_egitim_yerleskesi",
-   "zaman": "2026-12-04T20:49:57Z",
-   "tur": "yayimlandi",
-   "tarif": "saglik_egitim_yerleskesi",
-   "mesaj": "Başlangıç modeli açıldı: Türkiye Hastane ve Okul Yerleşkesi Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (%37.0, yolo11m-seg)."
-  },
-  {
    "id": "2026-12-01T16:06:10Z-kuyruk-",
    "zaman": "2026-12-01T16:06:10Z",
    "tur": "kuyruk",
@@ -1268,6 +1268,13 @@
    "tur": "yayimlandi",
    "tarif": "naip_akaryakit_istasyonu",
    "mesaj": "Yayımlandı: Akaryakıt İstasyonu Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (ölçü %64.1, 1291 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/abd-akaryakit-istasyonu-seg-naip-yolo11s-seg"
+  },
+  {
+   "id": "2026-12-05T17:35:00Z-basladi-naip_otopark",
+   "zaman": "2026-12-05T17:35:00Z",
+   "tur": "basladi",
+   "tarif": "naip_otopark",
+   "mesaj": "Eğitim başladı: Açık Otopark Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (1294 öğe, ~3 CR)."
   }
  ]
 }

@@ -270,7 +270,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-05T17:34:51Z",
+ "son_calisma": "2026-12-05T17:35:01Z",
  "bu_calismada_yapilanlar": [
   "iha_open_cities_bina: kapılar geçildi, yayım penceresini bekliyor",
   "naip_akaryakit_istasyonu: kapılar geçildi, yayım penceresini bekliyor",
@@ -388,7 +388,8 @@
   "naip_akaryakit_istasyonu: yayımlandı",
   "naip_otopark: set oluşturuldu (özel)",
   "naip_otopark: ZIP yükleme bitti",
-  "yükleme doğrulandı: platform {'train': 915, 'validation': 251, 'test': 128}, yerel {'train': 915, 'val': 251, 'test': 128}, etiketsiz 0"
+  "yükleme doğrulandı: platform {'train': 915, 'validation': 251, 'test': 128}, yerel {'train': 915, 'val': 251, 'test': 128}, etiketsiz 0",
+  "naip_otopark: kuru koşu epok=50 tahmin=1.24 CR (x2.4=3.0)"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 55,
@@ -397,7 +398,7 @@
   "zayif": 30,
   "yayimlandi": 10,
   "hata": 8,
-  "yuklendi": 1,
+  "egitimde": 1,
   "bekliyor": 6
  },
  "telegram_gunluk": {

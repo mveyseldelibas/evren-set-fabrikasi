@@ -6424,11 +6424,12 @@
   },
   {
    "id": "naip_otopark",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "kurulum": {
     "varlik": "naip_otopark-2026-12-04.tar",
     "zaman": "2026-12-04T08:20:00Z",
-    "goruntu": 1294
+    "goruntu": 1294,
+    "silindi": "2026-12-05T17:35:01Z"
    },
    "set_id": "01a24743-5463-7263-b195-b2909d900351",
    "set_slug": "acik-otopark-segmentasyonu-naip-06-m-hava-fotografi-abd-osm",
@@ -6497,7 +6498,8 @@
     "uretim_zamani": "2026-12-04T08:19Z"
    },
    "zamanlar": {
-    "yuklendi": "2026-12-05T17:34:51Z"
+    "yuklendi": "2026-12-05T17:34:51Z",
+    "egitimde": "2026-12-05T17:35:00Z"
    },
    "surum_id": "01a24745-dea0-7ff0-8ede-9fb2cb1845aa",
    "item_sayisi": 1294,
@@ -6506,7 +6508,11 @@
     "val": 251,
     "test": 128,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a24745-fb2b-7f20-8504-e8e0fb311d2f",
+   "is_id": "01a24746-006e-7d00-bccf-3f5e244abbf1",
+   "epok": 50,
+   "tahmin_cr": 1.24
   },
   {
    "id": "naip_havaalani_apron",

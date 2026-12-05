@@ -270,7 +270,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-05T20:30:50Z",
+ "son_calisma": "2026-12-05T20:30:58Z",
  "bu_calismada_yapilanlar": [
   "naip_havaalani_apron: kapılar geçildi, yayım penceresini bekliyor",
   "naip_otopark: iyileştirme eğitimi başladı (yolo11m-seg, önceki ölçü %41.4)",
@@ -306,7 +306,8 @@
    "puan_ilk": 21767
   },
   "2026-12-05": {
-   "puan_ilk": 22340
+   "puan_ilk": 22340,
+   "telegram": "2026-12-05T23:30+00:00"
   }
  }
 }

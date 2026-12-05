@@ -6527,19 +6527,40 @@
    "cr_gercek": "1.43",
    "neden": "başarı ölçüsü 0.414 < 0.50",
    "iyi": {
-    "durum": "egitimde",
+    "durum": "zayif",
     "is_id": "01a247e6-dae7-7881-9020-a766b4222768",
     "mimari": "yolo11m-seg",
     "model_adi": "abd-otopark-seg-naip-yolo11m-seg",
     "onceki_olcu": 0.41394,
-    "zaman": "2026-12-05T20:30:42Z"
+    "zaman": "2026-12-05T20:30:42Z",
+    "model_id": "01a247ef-628d-74d3-b02b-efd4019ac37a",
+    "metrik": {
+     "mAP50": 0.44114,
+     "mask_mAP50": 0.42209,
+     "mAP50_95": 0.25651,
+     "mask_mAP50_95": 0.20815,
+     "precision": 0.45437,
+     "recall": 0.51433,
+     "kapi_olcusu": 0.42209
+    }
    },
    "karsilastirma": {
     "yolov8s-seg": {
-     "durum": "egitimde",
+     "durum": "bitti",
      "is_id": "01a247e6-f7f9-7b72-9f84-2e2f9366081a",
      "model_adi": "abd-otopark-seg-naip-yolov8s-seg",
-     "zaman": "2026-12-05T20:30:49Z"
+     "zaman": "2026-12-05T20:30:49Z",
+     "model_id": "01a247ed-3f69-7cd3-bfef-116410c5cb9c",
+     "metrik": {
+      "mAP50": 0.39408,
+      "mask_mAP50": 0.38483,
+      "mAP50_95": 0.22922,
+      "mask_mAP50_95": 0.18786,
+      "precision": 0.44385,
+      "recall": 0.43195,
+      "kapi_olcusu": 0.38483
+     },
+     "cr": "1.14"
     }
    }
   },

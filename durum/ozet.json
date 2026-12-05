@@ -270,11 +270,14 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-05T22:27:34Z",
+ "son_calisma": "2026-12-05T22:27:53Z",
  "bu_calismada_yapilanlar": [
   "naip_havaalani_apron: kapılar geçildi, yayım penceresini bekliyor",
   "naip_otopark: iyileştirme de zayıf (%42.2)",
-  "naip_otopark: karşılaştırma bitti (yolov8s-seg %38.5)"
+  "naip_otopark: karşılaştırma bitti (yolov8s-seg %38.5)",
+  "naip_otopark: karşılaştırma eğitimi başladı (yolo11n-seg)",
+  "yayım gece penceresini bekliyor (01:27 TSİ): ['naip_havaalani_apron']",
+  "başlangıç modelleri gece penceresini bekliyor: ['naip_otopark']"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 55,

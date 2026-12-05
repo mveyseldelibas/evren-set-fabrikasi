@@ -6561,6 +6561,12 @@
       "kapi_olcusu": 0.38483
      },
      "cr": "1.14"
+    },
+    "yolo11n-seg": {
+     "durum": "egitimde",
+     "is_id": "01a24852-1fc8-72b2-96ec-12c0086fe135",
+     "model_adi": "abd-otopark-seg-naip-yolo11n-seg",
+     "zaman": "2026-12-05T22:27:51Z"
     }
    }
   },

@@ -223,7 +223,7 @@
   },
   {
    "id": "iha_open_cities_bina",
-   "durum": "egitimde",
+   "durum": "yayimlandi",
    "kurulum": {
     "varlik": "iha_open_cities_bina-2026-12-04.tar",
     "zaman": "2026-12-03T21:45:32Z",
@@ -1684,7 +1684,8 @@
    "zamanlar": {
     "hata": "2026-12-04T20:43:42Z",
     "yuklendi": "2026-12-04T23:13:28Z",
-    "egitimde": "2026-12-05T02:39:02Z"
+    "egitimde": "2026-12-05T02:39:02Z",
+    "yayimlandi": "2026-12-05T17:30:59Z"
    },
    "neden": "05.12 elle kurtarıldı: 45 etiketsiz öğe bilerek boş karo (bos_karo); denetim düzeltildi",
    "surum_id": "01a24355-8c84-7ef0-a7a2-c66dbca3e1a5",
@@ -1710,8 +1711,7 @@
     "recall": 0.71098,
     "kapi_olcusu": 0.76548
    },
-   "cr_gercek": "1.80",
-   "yayina_hazir": true
+   "cr_gercek": "1.80"
   },
   {
    "id": "sanayi_bolgesi",
@@ -6322,7 +6322,7 @@
   },
   {
    "id": "naip_akaryakit_istasyonu",
-   "durum": "egitimde",
+   "durum": "yayimlandi",
    "kurulum": {
     "varlik": "naip_akaryakit_istasyonu-2026-12-04.tar",
     "zaman": "2026-12-04T08:06:06Z",
@@ -6395,7 +6395,8 @@
    },
    "zamanlar": {
     "yuklendi": "2026-12-04T20:45:58Z",
-    "egitimde": "2026-12-04T20:46:08Z"
+    "egitimde": "2026-12-04T20:46:08Z",
+    "yayimlandi": "2026-12-05T17:31:58Z"
    },
    "surum_id": "01a242ce-7c49-7ff1-a3c4-dd79e045a04d",
    "item_sayisi": 1291,
@@ -6419,16 +6420,92 @@
     "recall": 0.75476,
     "kapi_olcusu": 0.64115
    },
-   "cr_gercek": "2.83",
-   "yayina_hazir": true
+   "cr_gercek": "2.83"
   },
   {
    "id": "naip_otopark",
-   "durum": "bekliyor",
+   "durum": "yuklendi",
    "kurulum": {
     "varlik": "naip_otopark-2026-12-04.tar",
     "zaman": "2026-12-04T08:20:00Z",
     "goruntu": 1294
+   },
+   "set_id": "01a24743-5463-7263-b195-b2909d900351",
+   "set_slug": "acik-otopark-segmentasyonu-naip-06-m-hava-fotografi-abd-osm",
+   "veri_ozeti": {
+    "tarif": "naip_otopark",
+    "siniflar": [
+     "otopark"
+    ],
+    "goruntu_bolum": {
+     "train": 915,
+     "val": 251,
+     "test": 128
+    },
+    "goruntu_toplam": 1294,
+    "pencere_bolum": {
+     "train": 915,
+     "val": 251,
+     "test": 128
+    },
+    "pencere_toplam": 1294,
+    "etiket_satiri_bolum_sinif": {
+     "train": {
+      "otopark": 4916
+     },
+     "val": {
+      "otopark": 1404
+     },
+     "test": {
+      "otopark": 829
+     }
+    },
+    "goruntu_sayisi_sinifi_iceren": {
+     "train": {
+      "otopark": 915
+     },
+     "val": {
+      "otopark": 251
+     },
+     "test": {
+      "otopark": 128
+     }
+    },
+    "osm_kullanilabilir_cokgen": {
+     "otopark": 87191
+    },
+    "osm_dokum_tarihi": "2026-12-04",
+    "yil_dagilimi": {
+     "2019": 2,
+     "2021": 8,
+     "2022": 29,
+     "2023": 1254,
+     "2024": 1
+    },
+    "mevsim_dagilimi": {
+     "kis": 570,
+     "sonbahar": 357,
+     "yaz": 345,
+     "ilkbahar": 22
+    },
+    "atlanan_ve_sayaclar": {
+     "yazilan_pencere": 1294,
+     "goruntu": 1294,
+     "bos_piksel": 3,
+     "hata:APIError": 3
+    },
+    "uretim_zamani": "2026-12-04T08:19Z"
+   },
+   "zamanlar": {
+    "yuklendi": "2026-12-05T17:34:51Z"
+   },
+   "surum_id": "01a24745-dea0-7ff0-8ede-9fb2cb1845aa",
+   "item_sayisi": 1294,
+   "bolum_ayari": {
+    "train": 915,
+    "val": 251,
+    "test": 128,
+    "unassigned": 0
    }
   },
   {

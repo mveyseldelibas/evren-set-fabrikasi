@@ -1,6 +1,20 @@
 {
  "mesajlar": [
   {
+   "id": "2026-12-05T17:30:59Z-yayimlandi-iha_open_cities_bina",
+   "zaman": "2026-12-05T17:30:59Z",
+   "tur": "yayimlandi",
+   "tarif": "iha_open_cities_bina",
+   "mesaj": "Yayımlandı: İHA Bina Ayak İzi Segmentasyonu - Open Cities AI (15 cm, 7 Afrika şehri) (ölçü %76.5, 2244 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/iha-bina-seg-opencities-yolo11s-seg"
+  },
+  {
+   "id": "2026-12-05T17:31:58Z-yayimlandi-naip_akaryakit_istasyonu",
+   "zaman": "2026-12-05T17:31:58Z",
+   "tur": "yayimlandi",
+   "tarif": "naip_akaryakit_istasyonu",
+   "mesaj": "Yayımlandı: Akaryakıt İstasyonu Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (ölçü %64.1, 1291 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/abd-akaryakit-istasyonu-seg-naip-yolo11s-seg"
+  },
+  {
    "id": "2026-12-05T02:39:02Z-basladi-iha_open_cities_bina",
    "zaman": "2026-12-05T02:39:02Z",
    "tur": "basladi",
@@ -836,20 +850,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-04T20:48:16Z-yayimlandi-konut_alani",
-   "zaman": "2026-12-04T20:48:16Z",
-   "tur": "yayimlandi",
-   "tarif": "konut_alani",
-   "mesaj": "Başlangıç modeli açıldı: Türkiye Konut Alanı Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (%41.2, yolo11m-seg)."
-  },
-  {
-   "id": "2026-12-04T20:49:08Z-yayimlandi-buyuk_otopark",
-   "zaman": "2026-12-04T20:49:08Z",
-   "tur": "yayimlandi",
-   "tarif": "buyuk_otopark",
-   "mesaj": "Başlangıç modeli açıldı: Türkiye Büyük Otopark Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (%37.1, yolo11m-seg)."
-  },
-  {
    "id": "2026-12-04T20:49:57Z-yayimlandi-saglik_egitim_yerleskesi",
    "zaman": "2026-12-04T20:49:57Z",
    "tur": "yayimlandi",
@@ -1254,6 +1254,20 @@
    "tur": "basladi",
    "tarif": "iha_open_cities_bina",
    "mesaj": "Eğitim başladı: İHA Bina Ayak İzi Segmentasyonu - Open Cities AI (15 cm, 7 Afrika şehri) (2244 öğe, ~5 CR)."
+  },
+  {
+   "id": "2026-12-05T17:30:59Z-yayimlandi-iha_open_cities_bina",
+   "zaman": "2026-12-05T17:30:59Z",
+   "tur": "yayimlandi",
+   "tarif": "iha_open_cities_bina",
+   "mesaj": "Yayımlandı: İHA Bina Ayak İzi Segmentasyonu - Open Cities AI (15 cm, 7 Afrika şehri) (ölçü %76.5, 2244 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/iha-bina-seg-opencities-yolo11s-seg"
+  },
+  {
+   "id": "2026-12-05T17:31:58Z-yayimlandi-naip_akaryakit_istasyonu",
+   "zaman": "2026-12-05T17:31:58Z",
+   "tur": "yayimlandi",
+   "tarif": "naip_akaryakit_istasyonu",
+   "mesaj": "Yayımlandı: Akaryakıt İstasyonu Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (ölçü %64.1, 1291 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/abd-akaryakit-istasyonu-seg-naip-yolo11s-seg"
   }
  ]
 }

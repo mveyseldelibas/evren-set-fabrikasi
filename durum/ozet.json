@@ -275,12 +275,10 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-06T15:35:52Z",
+ "son_calisma": "2026-12-06T15:37:03Z",
  "bu_calismada_yapilanlar": [
   "naip_havaalani_apron: kapılar geçildi, yayım penceresini bekliyor",
-  "naip_otopark: karşılaştırma bitti (yolov8m-seg %39.9)",
-  "yayım gece penceresini bekliyor (18:35 TSİ): ['naip_havaalani_apron']",
-  "başlangıç modelleri gece penceresini bekliyor: ['naip_otopark']"
+  "naip_otopark: karşılaştırma bitti (yolov8m-seg %39.9)"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 55,

@@ -6563,10 +6563,27 @@
      "cr": "1.14"
     },
     "yolo11n-seg": {
-     "durum": "egitimde",
+     "durum": "bitti",
      "is_id": "01a24852-1fc8-72b2-96ec-12c0086fe135",
      "model_adi": "abd-otopark-seg-naip-yolo11n-seg",
-     "zaman": "2026-12-05T22:27:51Z"
+     "zaman": "2026-12-05T22:27:51Z",
+     "model_id": "01a24857-249c-7911-b4ec-913c1b53eac2",
+     "metrik": {
+      "mAP50": 0.40071,
+      "mask_mAP50": 0.39217,
+      "mAP50_95": 0.22547,
+      "mask_mAP50_95": 0.18719,
+      "precision": 0.42954,
+      "recall": 0.47627,
+      "kapi_olcusu": 0.39217
+     },
+     "cr": "0.89"
+    },
+    "yolo26s-seg": {
+     "durum": "egitimde",
+     "is_id": "01a2490e-5ea7-7b42-81d5-8435811366bf",
+     "model_adi": "abd-otopark-seg-naip-yolo26s-seg",
+     "zaman": "2026-12-06T01:53:28Z"
     }
    }
   },

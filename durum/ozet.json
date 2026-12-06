@@ -59,6 +59,11 @@
    "yeni_yukleme": 2,
    "set_yayin": 2,
    "model_yayin": 2
+  },
+  "2026-12-06": {
+   "yeni_yukleme": 0,
+   "set_yayin": 0,
+   "model_yayin": 0
   }
  },
  "yayinlananlar": [
@@ -270,13 +275,12 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-05T22:27:53Z",
+ "son_calisma": "2026-12-06T01:53:32Z",
  "bu_calismada_yapilanlar": [
   "naip_havaalani_apron: kapılar geçildi, yayım penceresini bekliyor",
-  "naip_otopark: iyileştirme de zayıf (%42.2)",
-  "naip_otopark: karşılaştırma bitti (yolov8s-seg %38.5)",
-  "naip_otopark: karşılaştırma eğitimi başladı (yolo11n-seg)",
-  "yayım gece penceresini bekliyor (01:27 TSİ): ['naip_havaalani_apron']",
+  "naip_otopark: karşılaştırma bitti (yolo11n-seg %39.2)",
+  "naip_otopark: karşılaştırma eğitimi başladı (yolo26s-seg)",
+  "yayım gece penceresini bekliyor (04:53 TSİ): ['naip_havaalani_apron']",
   "başlangıç modelleri gece penceresini bekliyor: ['naip_otopark']"
  ],
  "bu_calismada_hatalar": [],

@@ -6613,11 +6613,17 @@
      },
      "cr": "1.22"
     }
+   },
+   "baslangic": {
+    "model_id": "01a247ef-628d-74d3-b02b-efd4019ac37a",
+    "olcu": 0.4221,
+    "mimari": "yolo11m-seg",
+    "zaman": "2026-12-06T20:27:19Z"
    }
   },
   {
    "id": "naip_havaalani_apron",
-   "durum": "egitimde",
+   "durum": "yayimlandi",
    "kurulum": {
     "varlik": "naip_havaalani_apron-2026-12-04.tar",
     "zaman": "2026-12-04T08:30:10Z",
@@ -6699,7 +6705,8 @@
    },
    "zamanlar": {
     "yuklendi": "2026-12-05T17:37:15Z",
-    "egitimde": "2026-12-05T17:37:26Z"
+    "egitimde": "2026-12-05T17:37:26Z",
+    "yayimlandi": "2026-12-06T20:25:53Z"
    },
    "surum_id": "01a24748-1444-7db0-9c03-4184f2596a07",
    "item_sayisi": 1070,
@@ -6723,8 +6730,7 @@
     "recall": 0.56433,
     "kapi_olcusu": 0.62848
    },
-   "cr_gercek": "1.44",
-   "yayina_hazir": true
+   "cr_gercek": "1.44"
   },
   {
    "id": "naip_golet",

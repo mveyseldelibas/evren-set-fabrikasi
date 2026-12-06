@@ -1,6 +1,20 @@
 {
  "mesajlar": [
   {
+   "id": "2026-12-06T20:25:53Z-yayimlandi-naip_havaalani_apron",
+   "zaman": "2026-12-06T20:25:53Z",
+   "tur": "yayimlandi",
+   "tarif": "naip_havaalani_apron",
+   "mesaj": "Yayımlandı: Havaalanı Apronu ve Helikopter Pisti Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (ölçü %62.8, 1070 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/abd-apron-helipad-seg-naip-yolo11s-seg"
+  },
+  {
+   "id": "2026-12-06T20:27:19Z-yayimlandi-naip_otopark",
+   "zaman": "2026-12-06T20:27:19Z",
+   "tur": "yayimlandi",
+   "tarif": "naip_otopark",
+   "mesaj": "Başlangıç modeli açıldı: Açık Otopark Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (%42.2, yolo11m-seg)."
+  },
+  {
    "id": "2026-12-05T20:30:23Z-zayif-naip_otopark",
    "zaman": "2026-12-05T20:30:23Z",
    "tur": "zayif",
@@ -871,20 +885,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-02T02:11:10Z-kuyruk-",
-   "zaman": "2026-12-02T02:11:10Z",
-   "tur": "kuyruk",
-   "tarif": "",
-   "mesaj": "Kuyrukta yalnız 1 tarif kaldı; yenilerini ekleyin."
-  },
-  {
-   "id": "2026-12-02T10:55:43Z-iyilesti-urun_turu_siniflandirma",
-   "zaman": "2026-12-02T10:55:43Z",
-   "tur": "iyilesti",
-   "tarif": "urun_turu_siniflandirma",
-   "mesaj": "İyileştirme kapıyı geçti: Türkiye Tarla Ürünü Sınıflandırma (kışlık tahıl, mısır, diğer) - Sentinel-2 2021 + ESA WorldCereal (%69.0); yayım penceresini bekliyor."
-  },
-  {
    "id": "2026-12-02T10:55:52Z-kuyruk-",
    "zaman": "2026-12-02T10:55:52Z",
    "tur": "kuyruk",
@@ -1289,6 +1289,20 @@
    "tur": "zayif",
    "tarif": "naip_otopark",
    "mesaj": "Zayıf kaldı, gizli tutuldu: Açık Otopark Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (başarı ölçüsü 0.414 < 0.50)."
+  },
+  {
+   "id": "2026-12-06T20:25:53Z-yayimlandi-naip_havaalani_apron",
+   "zaman": "2026-12-06T20:25:53Z",
+   "tur": "yayimlandi",
+   "tarif": "naip_havaalani_apron",
+   "mesaj": "Yayımlandı: Havaalanı Apronu ve Helikopter Pisti Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (ölçü %62.8, 1070 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/abd-apron-helipad-seg-naip-yolo11s-seg"
+  },
+  {
+   "id": "2026-12-06T20:27:19Z-yayimlandi-naip_otopark",
+   "zaman": "2026-12-06T20:27:19Z",
+   "tur": "yayimlandi",
+   "tarif": "naip_otopark",
+   "mesaj": "Başlangıç modeli açıldı: Açık Otopark Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (%42.2, yolo11m-seg)."
   }
  ]
 }

@@ -892,20 +892,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-02T16:07:54Z-kuyruk-",
-   "zaman": "2026-12-02T16:07:54Z",
-   "tur": "kuyruk",
-   "tarif": "",
-   "mesaj": "Kuyrukta yalnız 1 tarif kaldı; yenilerini ekleyin."
-  },
-  {
-   "id": "2026-12-02T16:25:29Z-kuyruk-",
-   "zaman": "2026-12-02T16:25:29Z",
-   "tur": "kuyruk",
-   "tarif": "",
-   "mesaj": "Kuyrukta yalnız 1 tarif kaldı; yenilerini ekleyin."
-  },
-  {
    "id": "2026-12-03T15:38:13Z-iyilesti-universite_kampusu",
    "zaman": "2026-12-03T15:38:13Z",
    "tur": "iyilesti",
@@ -1310,6 +1296,20 @@
    "tur": "hata",
    "tarif": "naip_sera",
    "mesaj": "Tarif başarısız: naip_sera (RuntimeError: yeterli görüntü üretilemedi: 663 < 1000)."
+  },
+  {
+   "id": "2026-12-02T10:55:52Z-kuyruk-",
+   "zaman": "2026-12-02T10:55:52Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 1 tarif kaldı; yenilerini ekleyin."
+  },
+  {
+   "id": "2026-12-02T13:44:27Z-kuyruk-",
+   "zaman": "2026-12-02T13:44:27Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 1 tarif kaldı; yenilerini ekleyin."
   }
  ]
 }

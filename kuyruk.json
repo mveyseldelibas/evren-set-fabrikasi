@@ -6763,7 +6763,12 @@
   },
   {
    "id": "naip_ahir",
-   "durum": "bekliyor"
+   "durum": "bekliyor",
+   "kurulum": {
+    "varlik": "naip_ahir-2026-12-06.tar",
+    "zaman": "2026-12-06T20:47:25Z",
+    "goruntu": 1300
+   }
   }
  ]
 }

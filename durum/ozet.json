@@ -296,9 +296,11 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-06T20:37:11Z",
+ "son_calisma": "2026-12-06T20:47:26Z",
  "bu_calismada_yapilanlar": [
-  "naip_sera: veri kuruluyor"
+  "naip_sera: veri kuruluyor",
+  "naip_ahir: veri kuruluyor",
+  "naip_ahir: kuruldu ve saklandı (1300 görüntü)"
  ],
  "bu_calismada_hatalar": [
   "naip_sera: RuntimeError yeterli görüntü üretilemedi: 663 < 1000"

@@ -899,27 +899,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-03T17:32:28Z-yayimlandi-urun_turu_siniflandirma",
-   "zaman": "2026-12-03T17:32:28Z",
-   "tur": "yayimlandi",
-   "tarif": "urun_turu_siniflandirma",
-   "mesaj": "Yayımlandı: Türkiye Tarla Ürünü Sınıflandırma (kışlık tahıl, mısır, diğer) - Sentinel-2 2021 + ESA WorldCereal (ölçü %69.0, 3260 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-urun-turu-cls-sentinel2-yolo11m-cls"
-  },
-  {
-   "id": "2026-12-03T17:33:19Z-yayimlandi-naip_tenis_kortu",
-   "zaman": "2026-12-03T17:33:19Z",
-   "tur": "yayimlandi",
-   "tarif": "naip_tenis_kortu",
-   "mesaj": "Yayımlandı: Tenis Kortu Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (ölçü %80.5, 1295 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/abd-tenis-kortu-seg-naip-yolo11s-seg"
-  },
-  {
-   "id": "2026-12-03T17:37:04Z-basladi-arazi_kullanimi_osm_siniflandirma",
-   "zaman": "2026-12-03T17:37:04Z",
-   "tur": "basladi",
-   "tarif": "arazi_kullanimi_osm_siniflandirma",
-   "mesaj": "Eğitim başladı: Türkiye Arazi Kullanımı Sınıflandırma (yama) - Sentinel-2 + OpenStreetMap (4897 öğe, ~1 CR)."
-  },
-  {
    "id": "2026-12-03T17:39:40Z-basladi-naip_depolama_tanki",
    "zaman": "2026-12-03T17:39:40Z",
    "tur": "basladi",
@@ -1317,6 +1296,27 @@
    "tur": "kuyruk",
    "tarif": "",
    "mesaj": "Kuyrukta yalnız 4 tarif kaldı; yenilerini ekleyin."
+  },
+  {
+   "id": "2026-12-03T15:38:13Z-iyilesti-universite_kampusu",
+   "zaman": "2026-12-03T15:38:13Z",
+   "tur": "iyilesti",
+   "tarif": "universite_kampusu",
+   "mesaj": "Karşılaştırmada kapı geçildi: Türkiye Üniversite Kampüsü Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (yolo11n-seg, %54.3); yayım penceresini bekliyor."
+  },
+  {
+   "id": "2026-12-03T17:30:33Z-yayimlandi-universite_kampusu",
+   "zaman": "2026-12-03T17:30:33Z",
+   "tur": "yayimlandi",
+   "tarif": "universite_kampusu",
+   "mesaj": "Yayımlandı: Türkiye Üniversite Kampüsü Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (ölçü %54.3, 1233 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-universite-kampusu-seg-sentinel2-yolo11n-seg"
+  },
+  {
+   "id": "2026-12-03T17:31:39Z-yayimlandi-arazi_ortusu_siniflandirma",
+   "zaman": "2026-12-03T17:31:39Z",
+   "tur": "yayimlandi",
+   "tarif": "arazi_ortusu_siniflandirma",
+   "mesaj": "Yayımlandı: Türkiye Arazi Örtüsü Sınıflandırma (EuroSAT tarzı) - Sentinel-2 2021 + ESA WorldCover (ölçü %92.0, 7006 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-arazi-ortusu-cls-sentinel2-yolo11s-cls"
   }
  ]
 }

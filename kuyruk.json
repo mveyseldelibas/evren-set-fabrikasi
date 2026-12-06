@@ -6613,6 +6613,12 @@
      },
      "cr": "1.22"
     }
+   },
+   "baslangic": {
+    "model_id": "01a247ef-628d-74d3-b02b-efd4019ac37a",
+    "olcu": 0.4221,
+    "mimari": "yolo11m-seg",
+    "zaman": "2026-12-06T20:27:19Z"
    }
   },
   {
@@ -6763,12 +6769,7 @@
   },
   {
    "id": "naip_ahir",
-   "durum": "bekliyor",
-   "kurulum": {
-    "varlik": "naip_ahir-2026-12-06.tar",
-    "zaman": "2026-12-06T20:47:25Z",
-    "goruntu": 1300
-   }
+   "durum": "bekliyor"
   }
  ]
 }

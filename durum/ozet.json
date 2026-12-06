@@ -296,16 +296,16 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-06T20:48:17Z",
+ "son_calisma": "2026-12-06T22:27:25Z",
  "bu_calismada_yapilanlar": [],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 55,
- "kalan_tarif": 5,
+ "kalan_tarif": 4,
  "durum_sayilari": {
   "zayif": 31,
   "yayimlandi": 11,
-  "hata": 8,
-  "bekliyor": 5
+  "hata": 9,
+  "bekliyor": 4
  },
  "telegram_gunluk": {
   "2026-11-30": {

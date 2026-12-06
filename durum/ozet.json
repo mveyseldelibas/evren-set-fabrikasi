@@ -296,8 +296,16 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-06T22:27:25Z",
- "bu_calismada_yapilanlar": [],
+ "son_calisma": "2026-12-06T22:28:08Z",
+ "bu_calismada_yapilanlar": [
+  "naip_golet: saklı kurulum indirildi (naip_golet-2026-12-05.tar)",
+  "naip_meyve_bahcesi_bag: saklı kurulum indirildi (naip_meyve_bahcesi_bag-2026-12-05.tar)",
+  "naip_mezarlik: saklı kurulum indirildi (naip_mezarlik-2026-12-05.tar)",
+  "pencere dışı (01:27 TSİ) ve bugünkü kazanç 0 < 100; sonraki koşuya bırakıldı",
+  "naip_golet: ertelendi (CR penceresi kaçtı; yükleme yarın gece)",
+  "naip_meyve_bahcesi_bag: ertelendi (CR penceresi kaçtı; yükleme yarın gece)",
+  "naip_mezarlik: ertelendi (CR penceresi kaçtı; yükleme yarın gece)"
+ ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 55,
  "kalan_tarif": 4,

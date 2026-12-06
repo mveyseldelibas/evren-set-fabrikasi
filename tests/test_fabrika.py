@@ -84,6 +84,15 @@ class KuyrukTesti(unittest.TestCase):
         self.assertEqual([o["durum"] for o in s["ogeler"]], ["egitimde", "bekliyor", "bekliyor"])
         self.assertEqual(kq.esitle({"ogeler": []}, ["x", "y"])["ogeler"][1]["id"], "y")
 
+    def test_yetim_hata_ilerlemeyi_ezmez(self):
+        ilerleme = {"id": "a", "durum": "egitimde", "set_id": "s1", "is_id": "i1"}
+        yetim = {"id": "a", "durum": "hata", "neden": "ApiHata: set oluşturma: HTTP 409"}
+        for b, u in ((ilerleme, yetim), (yetim, ilerleme)):
+            self.assertEqual(kq.birlestir({"ogeler": [b]}, {"ogeler": [u]})["ogeler"][0]["durum"], "egitimde")
+        # gerçek hata (set kimliği yok) eski 'bekliyor' kaydına yenilmez
+        s = kq.birlestir({"ogeler": [yetim]}, {"ogeler": [{"id": "a", "durum": "bekliyor"}]})
+        self.assertEqual(s["ogeler"][0]["durum"], "hata")
+
     def test_ozet_birlestir(self):
         a = {"gunluk": {BUGUN: {"set_yayin": 2}}, "yayinlananlar": [{"tarif": "x"}]}
         b = {"gunluk": {BUGUN: {"set_yayin": 3, "model_yayin": 1}}, "yayinlananlar": [{"tarif": "y"}]}

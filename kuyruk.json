@@ -6298,27 +6298,302 @@
   },
   {
    "id": "arazi_kullanimi_osm_siniflandirma",
-   "durum": "hata",
-   "zamanlar": {
-    "hata": "2026-12-03T18:35:43Z"
+   "durum": "egitimde",
+   "set_id": "01a23cf7-d7b3-7de2-bd53-52f7718e264e",
+   "set_slug": "turkiye-arazi-kullanimi-siniflandirma-yama-sentinel-2-openstreetmap",
+   "veri_ozeti": {
+    "tarif": "arazi_kullanimi_osm_siniflandirma",
+    "siniflar": [
+     "konut",
+     "sanayi",
+     "tarla",
+     "bag_bahce",
+     "orman",
+     "cayir_mera",
+     "calilik"
+    ],
+    "dusen_siniflar": [
+     "maden",
+     "ticari"
+    ],
+    "goruntu_bolum": {
+     "val": 967,
+     "test": 473,
+     "train": 3457
+    },
+    "goruntu_toplam": 4897,
+    "pencere_bolum": {
+     "val": 277,
+     "train": 984,
+     "test": 139
+    },
+    "pencere_toplam": 1400,
+    "etiket_satiri_bolum_sinif": {
+     "train": {
+      "cayir_mera": 555,
+      "calilik": 569,
+      "tarla": 680,
+      "sanayi": 288,
+      "bag_bahce": 157,
+      "orman": 985,
+      "konut": 223
+     },
+     "val": {
+      "orman": 266,
+      "tarla": 214,
+      "sanayi": 70,
+      "calilik": 175,
+      "cayir_mera": 109,
+      "konut": 67,
+      "bag_bahce": 66
+     },
+     "test": {
+      "cayir_mera": 41,
+      "orman": 150,
+      "tarla": 150,
+      "bag_bahce": 10,
+      "sanayi": 21,
+      "konut": 24,
+      "calilik": 77
+     }
+    },
+    "goruntu_sayisi_sinifi_iceren": {
+     "train": {
+      "cayir_mera": 555,
+      "calilik": 569,
+      "tarla": 680,
+      "sanayi": 288,
+      "bag_bahce": 157,
+      "orman": 985,
+      "konut": 223
+     },
+     "val": {
+      "orman": 266,
+      "tarla": 214,
+      "sanayi": 70,
+      "calilik": 175,
+      "cayir_mera": 109,
+      "konut": 67,
+      "bag_bahce": 66
+     },
+     "test": {
+      "cayir_mera": 41,
+      "orman": 150,
+      "tarla": 150,
+      "bag_bahce": 10,
+      "sanayi": 21,
+      "konut": 24,
+      "calilik": 77
+     }
+    },
+    "yil_dagilimi": {
+     "2019": 404,
+     "2020": 437,
+     "2021": 392,
+     "2022": 727,
+     "2023": 545,
+     "2024": 472,
+     "2025": 717,
+     "2026": 499
+    },
+    "mevsim_dagilimi": {
+     "yaz": 1415,
+     "ilkbahar": 1377,
+     "sonbahar": 1401
+    },
+    "kaynak_satiri": "Etiket: OpenStreetMap (Geofabrik Türkiye dökümü) çokgenleri",
+    "atlanan_ve_sayaclar": {
+     "yama_doymus": 42,
+     "yama_benzer": 545
+    },
+    "uretim_zamani": "2026-12-03T16:08Z"
    },
-   "neden": "ApiHata: set oluşturma: HTTP 409 {\"success\":false,\"error\":{\"code\":\"CONFLICT\",\"message\":\"'turkiye-arazi-kullanimi-siniflandirma-yama-sentinel-2-openstreetmap' slug'i zaten kullanılıyor\",\"details\":null,\"request_id\":\"b118717a-aa48-4664-"
+   "zamanlar": {
+    "yuklendi": "2026-12-03T17:36:58Z",
+    "egitimde": "2026-12-03T17:37:04Z"
+   },
+   "surum_id": "01a23cfb-1586-7d20-b495-b7a8dd249d58",
+   "item_sayisi": 4897,
+   "bolum_ayari": {
+    "train": 3457,
+    "val": 967,
+    "test": 473,
+    "unassigned": 0
+   },
+   "proje_id": "01a23cfb-2817-7051-bf93-c13d46bc8d6c",
+   "is_id": "01a23cfb-2dfb-7fa0-9a36-34f4cf3765f8",
+   "epok": 40,
+   "tahmin_cr": 0.5,
+   "deneme": 1,
+   "neden": "07.12 elle geri alındı: 03.12'de set yüklenip eğitim başlamıştı; paralel koşunun 409 'hata' kaydı birleştirmede bunu ezmişti"
   },
   {
    "id": "naip_depolama_tanki",
-   "durum": "hata",
-   "zamanlar": {
-    "hata": "2026-12-03T18:35:55Z"
+   "durum": "egitimde",
+   "set_id": "01a23cfb-4992-7bd1-a5de-ded5fff44315",
+   "set_slug": "depolama-tanki-segmentasyonu-naip-06-m-hava-fotografi-abd-osm",
+   "veri_ozeti": {
+    "tarif": "naip_depolama_tanki",
+    "siniflar": [
+     "depolama_tanki"
+    ],
+    "goruntu_bolum": {
+     "train": 754,
+     "val": 220,
+     "test": 108
+    },
+    "goruntu_toplam": 1082,
+    "pencere_bolum": {
+     "train": 754,
+     "val": 220,
+     "test": 108
+    },
+    "pencere_toplam": 1082,
+    "etiket_satiri_bolum_sinif": {
+     "train": {
+      "depolama_tanki": 2146
+     },
+     "val": {
+      "depolama_tanki": 675
+     },
+     "test": {
+      "depolama_tanki": 269
+     }
+    },
+    "goruntu_sayisi_sinifi_iceren": {
+     "train": {
+      "depolama_tanki": 754
+     },
+     "val": {
+      "depolama_tanki": 220
+     },
+     "test": {
+      "depolama_tanki": 108
+     }
+    },
+    "osm_kullanilabilir_cokgen": {
+     "depolama_tanki": 5034
+    },
+    "osm_dokum_tarihi": "2026-12-03",
+    "yil_dagilimi": {
+     "2021": 7,
+     "2022": 358,
+     "2023": 717
+    },
+    "mevsim_dagilimi": {
+     "sonbahar": 569,
+     "yaz": 71,
+     "kis": 414,
+     "ilkbahar": 28
+    },
+    "atlanan_ve_sayaclar": {
+     "yazilan_pencere": 1082,
+     "goruntu": 1082,
+     "bos_piksel": 8
+    },
+    "uretim_zamani": "2026-12-03T16:28Z"
    },
-   "neden": "ApiHata: set oluşturma: HTTP 409 {\"success\":false,\"error\":{\"code\":\"CONFLICT\",\"message\":\"'depolama-tanki-segmentasyonu-naip-06-m-hava-fotografi-abd-osm' slug'i zaten kullanılıyor\",\"details\":null,\"request_id\":\"46dc1e4a-86a0-486e-9603-e"
+   "zamanlar": {
+    "yuklendi": "2026-12-03T17:39:31Z",
+    "egitimde": "2026-12-03T17:39:40Z"
+   },
+   "surum_id": "01a23cfd-6d2a-7d10-af54-b218c2b9f3e1",
+   "item_sayisi": 1082,
+   "bolum_ayari": {
+    "train": 754,
+    "val": 220,
+    "test": 108,
+    "unassigned": 0
+   },
+   "proje_id": "01a23cfd-80a3-7200-a929-dbb531db43f7",
+   "is_id": "01a23cfd-8f1a-7bb3-8e8c-7f926bb4f104",
+   "epok": 50,
+   "tahmin_cr": 1.09,
+   "deneme": 1,
+   "neden": "07.12 elle geri alındı: 03.12'de set yüklenip eğitim başlamıştı; paralel koşunun 409 'hata' kaydı birleştirmede bunu ezmişti"
   },
   {
    "id": "naip_silo",
-   "durum": "hata",
-   "zamanlar": {
-    "hata": "2026-12-03T18:36:00Z"
+   "durum": "egitimde",
+   "set_id": "01a23cfd-b226-7511-b3a9-aeecc354011a",
+   "set_slug": "silo-segmentasyonu-naip-06-m-hava-fotografi-abd-osm",
+   "veri_ozeti": {
+    "tarif": "naip_silo",
+    "siniflar": [
+     "silo"
+    ],
+    "goruntu_bolum": {
+     "train": 901,
+     "val": 251,
+     "test": 131
+    },
+    "goruntu_toplam": 1283,
+    "pencere_bolum": {
+     "train": 901,
+     "val": 251,
+     "test": 131
+    },
+    "pencere_toplam": 1283,
+    "etiket_satiri_bolum_sinif": {
+     "train": {
+      "silo": 5324
+     },
+     "val": {
+      "silo": 1648
+     },
+     "test": {
+      "silo": 794
+     }
+    },
+    "goruntu_sayisi_sinifi_iceren": {
+     "train": {
+      "silo": 901
+     },
+     "val": {
+      "silo": 251
+     },
+     "test": {
+      "silo": 131
+     }
+    },
+    "osm_kullanilabilir_cokgen": {
+     "silo": 17250
+    },
+    "osm_dokum_tarihi": "2026-12-03",
+    "yil_dagilimi": {
+     "2021": 1,
+     "2023": 1130,
+     "2024": 152
+    },
+    "mevsim_dagilimi": {
+     "sonbahar": 360,
+     "yaz": 923
+    },
+    "atlanan_ve_sayaclar": {
+     "yazilan_pencere": 1283,
+     "goruntu": 1283,
+     "etiket_yok": 17
+    },
+    "uretim_zamani": "2026-12-03T16:45Z"
    },
-   "neden": "ApiHata: set oluşturma: HTTP 409 {\"success\":false,\"error\":{\"code\":\"CONFLICT\",\"message\":\"'silo-segmentasyonu-naip-06-m-hava-fotografi-abd-osm' slug'i zaten kullanılıyor\",\"details\":null,\"request_id\":\"03ca4a48-c883-4b81-85bb-502d4783aca"
+   "zamanlar": {
+    "yuklendi": "2026-12-03T17:42:47Z",
+    "egitimde": "2026-12-03T17:42:59Z"
+   },
+   "surum_id": "01a23d00-6936-7eb3-baef-98cc3c25d8ef",
+   "item_sayisi": 1283,
+   "bolum_ayari": {
+    "train": 901,
+    "val": 251,
+    "test": 131,
+    "unassigned": 0
+   },
+   "proje_id": "01a23d00-8699-7143-8044-c624e3ec6693",
+   "is_id": "01a23d00-9827-76e2-8475-66ebaffefb84",
+   "epok": 50,
+   "tahmin_cr": 1.24,
+   "deneme": 1,
+   "neden": "07.12 elle geri alındı: 03.12'de set yüklenip eğitim başlamıştı; paralel koşunun 409 'hata' kaydı birleştirmede bunu ezmişti"
   },
   {
    "id": "naip_akaryakit_istasyonu",

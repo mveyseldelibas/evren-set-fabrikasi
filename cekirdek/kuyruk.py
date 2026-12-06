@@ -83,6 +83,11 @@ def kalan_tarif(k: dict) -> int:
     return sum(1 for o in k["ogeler"] if o["durum"] == "bekliyor")
 
 
+def _yetim_hata(o: dict) -> bool:
+    """Set kimliği olmayan hata (kurulum ya da set oluşturma aşamasında düşmüş) ama karşı tarafta ilerleme olabilir."""
+    return o["durum"] == "hata" and not o.get("set_id")
+
+
 def birlestir(bizim: dict, uzak: dict) -> dict:
     """İki kuyruğu birleştir: her tarif için daha ilerideki durum kazanır; eşitse bizimki."""
     sonuc = {**uzak, **bizim}
@@ -96,6 +101,10 @@ def birlestir(bizim: dict, uzak: dict) -> dict:
             ogeler.append(c)
         elif c is not None and a.get("deneme", 0) != c.get("deneme", 0):   # 30.11: yeniden deneme sayısı yüksek olan güncel
             ogeler.append(a if a.get("deneme", 0) > c.get("deneme", 0) else c)
+        elif c is not None and ((_yetim_hata(a) and c.get("set_id")) or (_yetim_hata(c) and a.get("set_id"))):
+            # 07.12: paralel koşu seti yeniden kurmaya kalkıp 409 alınca set kimliksiz 'hata' yazıyordu; SIRA'da hata
+            # eğitimdeden ileri olduğu için yüklenmiş/eğitimdeki gerçek ilerlemeyi eziyordu (depolama tankı, silo, arazi)
+            ogeler.append(c if _yetim_hata(a) else a)
         elif c is None or SIRA[a["durum"]] >= SIRA[c["durum"]]:
             ogeler.append(a)
         else:

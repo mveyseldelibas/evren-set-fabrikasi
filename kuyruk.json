@@ -6613,12 +6613,6 @@
      },
      "cr": "1.22"
     }
-   },
-   "baslangic": {
-    "model_id": "01a247ef-628d-74d3-b02b-efd4019ac37a",
-    "olcu": 0.4221,
-    "mimari": "yolo11m-seg",
-    "zaman": "2026-12-06T20:27:19Z"
    }
   },
   {
@@ -6761,7 +6755,11 @@
   },
   {
    "id": "naip_sera",
-   "durum": "bekliyor"
+   "durum": "hata",
+   "zamanlar": {
+    "hata": "2026-12-06T20:37:11Z"
+   },
+   "neden": "RuntimeError: yeterli görüntü üretilemedi: 663 < 1000"
   },
   {
    "id": "naip_ahir",

@@ -1,6 +1,13 @@
 {
  "mesajlar": [
   {
+   "id": "2026-12-06T20:37:11Z-hata-naip_sera",
+   "zaman": "2026-12-06T20:37:11Z",
+   "tur": "hata",
+   "tarif": "naip_sera",
+   "mesaj": "Tarif başarısız: naip_sera (RuntimeError: yeterli görüntü üretilemedi: 663 < 1000)."
+  },
+  {
    "id": "2026-12-06T20:25:53Z-yayimlandi-naip_havaalani_apron",
    "zaman": "2026-12-06T20:25:53Z",
    "tur": "yayimlandi",
@@ -885,20 +892,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-02T10:55:52Z-kuyruk-",
-   "zaman": "2026-12-02T10:55:52Z",
-   "tur": "kuyruk",
-   "tarif": "",
-   "mesaj": "Kuyrukta yalnız 1 tarif kaldı; yenilerini ekleyin."
-  },
-  {
-   "id": "2026-12-02T13:44:27Z-kuyruk-",
-   "zaman": "2026-12-02T13:44:27Z",
-   "tur": "kuyruk",
-   "tarif": "",
-   "mesaj": "Kuyrukta yalnız 1 tarif kaldı; yenilerini ekleyin."
-  },
-  {
    "id": "2026-12-02T16:07:54Z-kuyruk-",
    "zaman": "2026-12-02T16:07:54Z",
    "tur": "kuyruk",
@@ -1303,6 +1296,20 @@
    "tur": "yayimlandi",
    "tarif": "naip_otopark",
    "mesaj": "Başlangıç modeli açıldı: Açık Otopark Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (%42.2, yolo11m-seg)."
+  },
+  {
+   "id": "2026-12-02T10:55:43Z-iyilesti-urun_turu_siniflandirma",
+   "zaman": "2026-12-02T10:55:43Z",
+   "tur": "iyilesti",
+   "tarif": "urun_turu_siniflandirma",
+   "mesaj": "İyileştirme kapıyı geçti: Türkiye Tarla Ürünü Sınıflandırma (kışlık tahıl, mısır, diğer) - Sentinel-2 2021 + ESA WorldCereal (%69.0); yayım penceresini bekliyor."
+  },
+  {
+   "id": "2026-12-06T20:37:11Z-hata-naip_sera",
+   "zaman": "2026-12-06T20:37:11Z",
+   "tur": "hata",
+   "tarif": "naip_sera",
+   "mesaj": "Tarif başarısız: naip_sera (RuntimeError: yeterli görüntü üretilemedi: 663 < 1000)."
   }
  ]
 }

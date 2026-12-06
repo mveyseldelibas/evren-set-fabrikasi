@@ -8,6 +8,13 @@
    "mesaj": "Tarif başarısız: naip_sera (RuntimeError: yeterli görüntü üretilemedi: 663 < 1000)."
   },
   {
+   "id": "2026-12-06T20:47:27Z-kuyruk-",
+   "zaman": "2026-12-06T20:47:27Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 4 tarif kaldı; yenilerini ekleyin."
+  },
+  {
    "id": "2026-12-06T20:25:53Z-yayimlandi-naip_havaalani_apron",
    "zaman": "2026-12-06T20:25:53Z",
    "tur": "yayimlandi",
@@ -892,27 +899,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-03T15:38:13Z-iyilesti-universite_kampusu",
-   "zaman": "2026-12-03T15:38:13Z",
-   "tur": "iyilesti",
-   "tarif": "universite_kampusu",
-   "mesaj": "Karşılaştırmada kapı geçildi: Türkiye Üniversite Kampüsü Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (yolo11n-seg, %54.3); yayım penceresini bekliyor."
-  },
-  {
-   "id": "2026-12-03T17:30:33Z-yayimlandi-universite_kampusu",
-   "zaman": "2026-12-03T17:30:33Z",
-   "tur": "yayimlandi",
-   "tarif": "universite_kampusu",
-   "mesaj": "Yayımlandı: Türkiye Üniversite Kampüsü Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (ölçü %54.3, 1233 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-universite-kampusu-seg-sentinel2-yolo11n-seg"
-  },
-  {
-   "id": "2026-12-03T17:31:39Z-yayimlandi-arazi_ortusu_siniflandirma",
-   "zaman": "2026-12-03T17:31:39Z",
-   "tur": "yayimlandi",
-   "tarif": "arazi_ortusu_siniflandirma",
-   "mesaj": "Yayımlandı: Türkiye Arazi Örtüsü Sınıflandırma (EuroSAT tarzı) - Sentinel-2 2021 + ESA WorldCover (ölçü %92.0, 7006 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-arazi-ortusu-cls-sentinel2-yolo11s-cls"
-  },
-  {
    "id": "2026-12-03T17:32:28Z-yayimlandi-urun_turu_siniflandirma",
    "zaman": "2026-12-03T17:32:28Z",
    "tur": "yayimlandi",
@@ -1310,6 +1296,27 @@
    "tur": "kuyruk",
    "tarif": "",
    "mesaj": "Kuyrukta yalnız 1 tarif kaldı; yenilerini ekleyin."
+  },
+  {
+   "id": "2026-12-02T16:07:54Z-kuyruk-",
+   "zaman": "2026-12-02T16:07:54Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 1 tarif kaldı; yenilerini ekleyin."
+  },
+  {
+   "id": "2026-12-02T16:25:29Z-kuyruk-",
+   "zaman": "2026-12-02T16:25:29Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 1 tarif kaldı; yenilerini ekleyin."
+  },
+  {
+   "id": "2026-12-06T20:47:27Z-kuyruk-",
+   "zaman": "2026-12-06T20:47:27Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 4 tarif kaldı; yenilerini ekleyin."
   }
  ]
 }

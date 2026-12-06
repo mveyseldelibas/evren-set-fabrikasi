@@ -6597,10 +6597,21 @@
      "cr": "1.16"
     },
     "yolov8m-seg": {
-     "durum": "egitimde",
+     "durum": "bitti",
      "is_id": "01a24a44-a8df-7322-8776-e09ec0a1ceff",
      "model_adi": "abd-otopark-seg-naip-yolov8m-seg",
-     "zaman": "2026-12-06T07:32:24Z"
+     "zaman": "2026-12-06T07:32:24Z",
+     "model_id": "01a24a4b-6776-7482-a2ba-c869897ab508",
+     "metrik": {
+      "mAP50": 0.41522,
+      "mask_mAP50": 0.39888,
+      "mAP50_95": 0.23858,
+      "mask_mAP50_95": 0.19503,
+      "precision": 0.45295,
+      "recall": 0.48424,
+      "kapi_olcusu": 0.39888
+     },
+     "cr": "1.22"
     }
    }
   },

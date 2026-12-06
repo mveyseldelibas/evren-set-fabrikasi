@@ -296,7 +296,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-06T20:48:08Z",
+ "son_calisma": "2026-12-06T20:48:17Z",
  "bu_calismada_yapilanlar": [],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 55,
@@ -329,7 +329,8 @@
    "telegram": "2026-12-05T23:30+00:00"
   },
   "2026-12-06": {
-   "puan_ilk": 22888
+   "puan_ilk": 22888,
+   "telegram": "2026-12-06T23:48+00:00"
   }
  }
 }

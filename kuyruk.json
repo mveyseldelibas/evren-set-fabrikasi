@@ -7282,11 +7282,83 @@
   },
   {
    "id": "naip_mezarlik",
-   "durum": "bekliyor",
+   "durum": "yuklendi",
    "kurulum": {
     "varlik": "naip_mezarlik-2026-12-05.tar",
     "zaman": "2026-12-05T19:10:17Z",
     "goruntu": 1297
+   },
+   "set_id": "01a25235-ab70-7010-ab48-25530794f1fb",
+   "set_slug": "mezarlik-segmentasyonu-naip-06-m-hava-fotografi-abd-osm",
+   "veri_ozeti": {
+    "tarif": "naip_mezarlik",
+    "siniflar": [
+     "mezarlik"
+    ],
+    "goruntu_bolum": {
+     "train": 907,
+     "val": 260,
+     "test": 130
+    },
+    "goruntu_toplam": 1297,
+    "pencere_bolum": {
+     "train": 907,
+     "val": 260,
+     "test": 130
+    },
+    "pencere_toplam": 1297,
+    "etiket_satiri_bolum_sinif": {
+     "train": {
+      "mezarlik": 1037
+     },
+     "val": {
+      "mezarlik": 300
+     },
+     "test": {
+      "mezarlik": 152
+     }
+    },
+    "goruntu_sayisi_sinifi_iceren": {
+     "train": {
+      "mezarlik": 907
+     },
+     "val": {
+      "mezarlik": 260
+     },
+     "test": {
+      "mezarlik": 130
+     }
+    },
+    "osm_kullanilabilir_cokgen": {
+     "mezarlik": 19751
+    },
+    "osm_dokum_tarihi": "2026-12-05",
+    "yil_dagilimi": {
+     "2022": 383,
+     "2023": 914
+    },
+    "mevsim_dagilimi": {
+     "sonbahar": 1074,
+     "ilkbahar": 27,
+     "yaz": 196
+    },
+    "atlanan_ve_sayaclar": {
+     "yazilan_pencere": 1297,
+     "goruntu": 1297,
+     "hata:APIError": 3
+    },
+    "uretim_zamani": "2026-12-05T19:10Z"
+   },
+   "zamanlar": {
+    "yuklendi": "2026-12-07T20:35:28Z"
+   },
+   "surum_id": "01a25237-f2a7-75d3-81be-1beca386ade0",
+   "item_sayisi": 1297,
+   "bolum_ayari": {
+    "train": 907,
+    "val": 260,
+    "test": 130,
+    "unassigned": 0
    }
   },
   {

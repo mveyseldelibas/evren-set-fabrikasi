@@ -301,7 +301,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-07T02:03:28Z",
+ "son_calisma": "2026-12-07T02:03:32Z",
  "bu_calismada_yapilanlar": [
   "arazi_kullanimi_osm_siniflandirma: kapılar geçildi, yayım penceresini bekliyor",
   "naip_depolama_tanki: kapılar geçildi, yayım penceresini bekliyor",
@@ -344,6 +344,9 @@
   "2026-12-06": {
    "puan_ilk": 22888,
    "telegram": "2026-12-06T23:48+00:00"
+  },
+  "2026-12-07": {
+   "puan_ilk": 23304
   }
  }
 }

@@ -7187,11 +7187,91 @@
   },
   {
    "id": "naip_meyve_bahcesi_bag",
-   "durum": "bekliyor",
+   "durum": "yuklendi",
    "kurulum": {
     "varlik": "naip_meyve_bahcesi_bag-2026-12-05.tar",
     "zaman": "2026-12-05T19:05:29Z",
     "goruntu": 1296
+   },
+   "set_id": "01a25233-022b-7a70-87f1-65c33437b869",
+   "set_slug": "meyve-bahcesi-ve-bag-segmentasyonu-naip-06-m-hava-fotografi-abd-osm",
+   "veri_ozeti": {
+    "tarif": "naip_meyve_bahcesi_bag",
+    "siniflar": [
+     "meyve_bahcesi",
+     "bag"
+    ],
+    "goruntu_bolum": {
+     "test": 192,
+     "val": 248,
+     "train": 856
+    },
+    "goruntu_toplam": 1296,
+    "pencere_bolum": {
+     "test": 192,
+     "val": 248,
+     "train": 856
+    },
+    "pencere_toplam": 1296,
+    "etiket_satiri_bolum_sinif": {
+     "train": {
+      "bag": 633,
+      "meyve_bahcesi": 1384
+     },
+     "val": {
+      "meyve_bahcesi": 459,
+      "bag": 287
+     },
+     "test": {
+      "bag": 172,
+      "meyve_bahcesi": 245
+     }
+    },
+    "goruntu_sayisi_sinifi_iceren": {
+     "train": {
+      "bag": 277,
+      "meyve_bahcesi": 626
+     },
+     "val": {
+      "meyve_bahcesi": 175,
+      "bag": 82
+     },
+     "test": {
+      "bag": 81,
+      "meyve_bahcesi": 122
+     }
+    },
+    "osm_kullanilabilir_cokgen": {
+     "meyve_bahcesi": 7049,
+     "bag": 2997
+    },
+    "osm_dokum_tarihi": "2026-12-05",
+    "yil_dagilimi": {
+     "2022": 23,
+     "2023": 522,
+     "2024": 751
+    },
+    "mevsim_dagilimi": {
+     "yaz": 977,
+     "sonbahar": 319
+    },
+    "atlanan_ve_sayaclar": {
+     "yazilan_pencere": 1296,
+     "goruntu": 1296,
+     "hata:APIError": 4
+    },
+    "uretim_zamani": "2026-12-05T19:05Z"
+   },
+   "zamanlar": {
+    "yuklendi": "2026-12-07T20:32:38Z"
+   },
+   "surum_id": "01a25235-5d40-7f63-9f0c-d0c41d4e4fa2",
+   "item_sayisi": 1296,
+   "bolum_ayari": {
+    "train": 856,
+    "val": 248,
+    "test": 192,
+    "unassigned": 0
    }
   },
   {

@@ -6680,6 +6680,12 @@
       "kapi_olcusu": 0.32944
      },
      "cr": "0.83"
+    },
+    "yolo26s-seg": {
+     "durum": "egitimde",
+     "is_id": "01a25238-83a8-7cd3-96c8-fb1c73a54203",
+     "model_adi": "abd-silo-seg-naip-yolo26s-seg",
+     "zaman": "2026-12-07T20:36:05Z"
     }
    }
   },

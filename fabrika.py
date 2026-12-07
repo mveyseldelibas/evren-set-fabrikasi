@@ -316,6 +316,10 @@ class Fabrika:
         cr, et = s.get("today_earned_cr") or 0, s.get("today_annotation_count") or 0
         if cr >= 100:
             return None  # günlük tavan zaten dolu: o gün etiket puanı gelmez, yüklemenin kaybettireceği bir şey yok
+        if pencere.pencere_icinde(self.simdi()):
+            # 07.12: 23:25-23:58 ana penceresinde günün son etiket çalıştırması (23:07 TSİ) bitmiş olur; sayaç 300'ün
+            # altında kalsa da (06.12: 294) yeni etiket gelmez. Koruma burada setleri her gece erteliyordu (05-07.12).
+            return None
         if cr > KAZANC_CR_ESIK and et < KAZANC_ETIKET_ESIK:
             return f"kazanç koruması: bugün {cr} CR kazanıldı, etiket {et} < {KAZANC_ETIKET_ESIK}; yükleme yarına"
         return None

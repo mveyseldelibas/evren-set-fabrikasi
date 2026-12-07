@@ -340,13 +340,20 @@ class YuklemeYoluTesti(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             api = SahteYuklemeApi(bugun_cr=61, etiket=10)
             f = self._kur(api, d)
-            f.yeni_baslat()
-            self.assertEqual(f.d.kuyruk["ogeler"][0]["durum"], "bekliyor")
-            self.assertEqual(api.yuklenen, [])
+            f.simdi = lambda: datetime(2026, 12, 6, 17, 50, tzinfo=timezone.utc)   # 20:50 TSİ: etiket günü sürüyor
+            self.assertIn("kazanç koruması", f.kazanc_koruma_engeli())
             api2 = SahteYuklemeApi(bugun_cr=61, etiket=400)
             f2 = self._kur(api2, d)
             f2.yeni_baslat()
             self.assertEqual(f2.d.kuyruk["ogeler"][0]["durum"], "egitimde")
+
+    def test_kazanc_korumasi_son_pencerede_kalkar(self):                # 07.12: 23:25 sonrası etiket gelmez
+        with tempfile.TemporaryDirectory() as d:
+            f = self._kur(SahteYuklemeApi(bugun_cr=88, etiket=294), d)
+            f.simdi = lambda: datetime(2026, 12, 6, 20, 26, tzinfo=timezone.utc)   # 23:26 TSİ
+            self.assertIsNone(f.kazanc_koruma_engeli())
+            f.simdi = lambda: datetime(2026, 12, 6, 17, 50, tzinfo=timezone.utc)   # 20:50 TSİ: etiket sürüyor
+            self.assertIsNotNone(f.kazanc_koruma_engeli())
 
     def test_kazanc_korumasi_etiket_300(self):                         # platform sayacı 300'de durur
         with tempfile.TemporaryDirectory() as d:

@@ -6425,7 +6425,17 @@
    "epok": 40,
    "tahmin_cr": 0.5,
    "deneme": 1,
-   "neden": "07.12 elle geri alındı: 03.12'de set yüklenip eğitim başlamıştı; paralel koşunun 409 'hata' kaydı birleştirmede bunu ezmişti"
+   "neden": "07.12 elle geri alındı: 03.12'de set yüklenip eğitim başlamıştı; paralel koşunun 409 'hata' kaydı birleştirmede bunu ezmişti",
+   "model_id": "01a23cfd-eada-7e71-accf-1d12f866d8e7",
+   "metrik": {
+    "top1": 0.75491,
+    "top5": 0.99173,
+    "precision": 0.7439,
+    "recall": 0.7596,
+    "kapi_olcusu": 0.75491
+   },
+   "cr_gercek": "0.49",
+   "yayina_hazir": true
   },
   {
    "id": "naip_depolama_tanki",
@@ -6510,11 +6520,23 @@
    "epok": 50,
    "tahmin_cr": 1.09,
    "deneme": 1,
-   "neden": "07.12 elle geri alındı: 03.12'de set yüklenip eğitim başlamıştı; paralel koşunun 409 'hata' kaydı birleştirmede bunu ezmişti"
+   "neden": "07.12 elle geri alındı: 03.12'de set yüklenip eğitim başlamıştı; paralel koşunun 409 'hata' kaydı birleştirmede bunu ezmişti",
+   "model_id": "01a23d03-4496-7713-93f8-a89d2688f15d",
+   "metrik": {
+    "mAP50": 0.74293,
+    "mask_mAP50": 0.71978,
+    "mAP50_95": 0.47727,
+    "mask_mAP50_95": 0.44594,
+    "precision": 0.78284,
+    "recall": 0.66221,
+    "kapi_olcusu": 0.71978
+   },
+   "cr_gercek": "1.03",
+   "yayina_hazir": true
   },
   {
    "id": "naip_silo",
-   "durum": "egitimde",
+   "durum": "zayif",
    "set_id": "01a23cfd-b226-7511-b3a9-aeecc354011a",
    "set_slug": "silo-segmentasyonu-naip-06-m-hava-fotografi-abd-osm",
    "veri_ozeti": {
@@ -6578,7 +6600,8 @@
    },
    "zamanlar": {
     "yuklendi": "2026-12-03T17:42:47Z",
-    "egitimde": "2026-12-03T17:42:59Z"
+    "egitimde": "2026-12-03T17:42:59Z",
+    "zayif": "2026-12-07T02:03:07Z"
    },
    "surum_id": "01a23d00-6936-7eb3-baef-98cc3c25d8ef",
    "item_sayisi": 1283,
@@ -6593,7 +6616,34 @@
    "epok": 50,
    "tahmin_cr": 1.24,
    "deneme": 1,
-   "neden": "07.12 elle geri alındı: 03.12'de set yüklenip eğitim başlamıştı; paralel koşunun 409 'hata' kaydı birleştirmede bunu ezmişti"
+   "neden": "başarı ölçüsü 0.368 < 0.50",
+   "model_id": "01a23d06-d953-7983-9e01-dccf1ac7ebc0",
+   "metrik": {
+    "mAP50": 0.42694,
+    "mask_mAP50": 0.36802,
+    "mAP50_95": 0.16695,
+    "mask_mAP50_95": 0.12876,
+    "precision": 0.53999,
+    "recall": 0.45587,
+    "kapi_olcusu": 0.36802
+   },
+   "cr_gercek": "1.12",
+   "iyi": {
+    "durum": "egitimde",
+    "is_id": "01a24e3d-b160-7320-94c0-a4a40a74b19a",
+    "mimari": "yolo11m-seg",
+    "model_adi": "abd-silo-seg-naip-yolo11m-seg",
+    "onceki_olcu": 0.36802,
+    "zaman": "2026-12-07T02:03:16Z"
+   },
+   "karsilastirma": {
+    "yolov8s-seg": {
+     "durum": "egitimde",
+     "is_id": "01a24e3d-db64-70c0-ae4a-17bab6ac2ad0",
+     "model_adi": "abd-silo-seg-naip-yolov8s-seg",
+     "zaman": "2026-12-07T02:03:27Z"
+    }
+   }
   },
   {
    "id": "naip_akaryakit_istasyonu",
@@ -7044,6 +7094,22 @@
   },
   {
    "id": "naip_ahir",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "naip_gunes_paneli",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "naip_spor_sahasi",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "naip_oyun_alani",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "naip_atiksu_aritma",
    "durum": "bekliyor"
   }
  ]

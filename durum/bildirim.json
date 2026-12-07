@@ -1,6 +1,13 @@
 {
  "mesajlar": [
   {
+   "id": "2026-12-07T02:03:07Z-zayif-naip_silo",
+   "zaman": "2026-12-07T02:03:07Z",
+   "tur": "zayif",
+   "tarif": "naip_silo",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Silo Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (başarı ölçüsü 0.368 < 0.50)."
+  },
+  {
    "id": "2026-12-06T22:28:08Z-kuyruk-",
    "zaman": "2026-12-06T22:28:08Z",
    "tur": "kuyruk",
@@ -906,13 +913,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-11-28T18:41:57Z-zayif-universite_kampusu",
-   "zaman": "2026-11-28T18:41:57Z",
-   "tur": "zayif",
-   "tarif": "universite_kampusu",
-   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Üniversite Kampüsü Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.487 < 0.50)."
-  },
-  {
    "id": "2026-11-28T18:42:14Z-zayif-orman",
    "zaman": "2026-11-28T18:42:14Z",
    "tur": "zayif",
@@ -1324,6 +1324,13 @@
    "tur": "kuyruk",
    "tarif": "",
    "mesaj": "Kuyrukta yalnız 4 tarif kaldı; yenilerini ekleyin."
+  },
+  {
+   "id": "2026-12-07T02:03:07Z-zayif-naip_silo",
+   "zaman": "2026-12-07T02:03:07Z",
+   "tur": "zayif",
+   "tarif": "naip_silo",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Silo Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (başarı ölçüsü 0.368 < 0.50)."
   }
  ]
 }

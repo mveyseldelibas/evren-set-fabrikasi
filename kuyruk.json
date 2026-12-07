@@ -7097,11 +7097,12 @@
   },
   {
    "id": "naip_golet",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "kurulum": {
     "varlik": "naip_golet-2026-12-05.tar",
     "zaman": "2026-12-05T18:58:38Z",
-    "goruntu": 1294
+    "goruntu": 1294,
+    "silindi": "2026-12-07T20:29:59Z"
    },
    "set_id": "01a25230-9aa4-7191-90c4-b75630159d0b",
    "set_slug": "golet-segmentasyonu-naip-06-m-hava-fotografi-abd-osm",
@@ -7168,7 +7169,8 @@
     "uretim_zamani": "2026-12-05T18:58Z"
    },
    "zamanlar": {
-    "yuklendi": "2026-12-07T20:29:49Z"
+    "yuklendi": "2026-12-07T20:29:49Z",
+    "egitimde": "2026-12-07T20:29:58Z"
    },
    "surum_id": "01a25232-c8a1-7133-8ae3-d77b3ba2c0a3",
    "item_sayisi": 1294,
@@ -7177,7 +7179,11 @@
     "val": 260,
     "test": 130,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a25232-d980-74d2-8a47-d084212907aa",
+   "is_id": "01a25232-e73f-7af3-ac74-0f1efda51f9b",
+   "epok": 50,
+   "tahmin_cr": 1.35
   },
   {
    "id": "naip_meyve_bahcesi_bag",

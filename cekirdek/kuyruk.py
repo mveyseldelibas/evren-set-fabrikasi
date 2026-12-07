@@ -42,7 +42,11 @@ def kaydet(yol: Path, k: dict) -> None:
 
 
 def esitle(k: dict, tarif_idleri: list[str]) -> dict:
-    """Kayıtlı tariflerle kuyruğu eşitle: yeni tarifler sona eklenir, mevcut olanlara dokunulmaz."""
+    """Kayıtlı tariflerle kuyruğu eşitle: yeni tarifler sona eklenir, mevcut olanlara dokunulmaz.
+    07.12: kayıttan çıkarılan tarifin henüz başlamamış ('bekliyor', set kimliği yok) öğesi kuyruktan düşer
+    (paralel koşunun birleştirmesi onu geri getirse de sonraki koşu yine temizler)."""
+    kayitli = set(tarif_idleri)
+    k["ogeler"] = [o for o in k["ogeler"] if o["id"] in kayitli or o["durum"] != "bekliyor" or o.get("set_id")]
     var = {o["id"] for o in k["ogeler"]}
     for t in tarif_idleri:
         if t not in var:

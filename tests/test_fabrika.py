@@ -83,6 +83,9 @@ class KuyrukTesti(unittest.TestCase):
         s = kq.birlestir(k, uzak)
         self.assertEqual([o["durum"] for o in s["ogeler"]], ["egitimde", "bekliyor", "bekliyor"])
         self.assertEqual(kq.esitle({"ogeler": []}, ["x", "y"])["ogeler"][1]["id"], "y")
+        k = {"ogeler": [{"id": "eski", "durum": "bekliyor"}, {"id": "bitti", "durum": "zayif", "set_id": "s"},
+                        {"id": "x", "durum": "bekliyor"}]}
+        self.assertEqual([o["id"] for o in kq.esitle(k, ["x"])["ogeler"]], ["bitti", "x"])   # 07.12: çıkarılan tarif düşer
 
     def test_yetim_hata_ilerlemeyi_ezmez(self):
         ilerleme = {"id": "a", "durum": "egitimde", "set_id": "s1", "is_id": "i1"}

@@ -7133,22 +7133,6 @@
   {
    "id": "naip_ahir",
    "durum": "bekliyor"
-  },
-  {
-   "id": "naip_gunes_paneli",
-   "durum": "bekliyor"
-  },
-  {
-   "id": "naip_spor_sahasi",
-   "durum": "bekliyor"
-  },
-  {
-   "id": "naip_oyun_alani",
-   "durum": "bekliyor"
-  },
-  {
-   "id": "naip_atiksu_aritma",
-   "durum": "bekliyor"
   }
  ]
 }

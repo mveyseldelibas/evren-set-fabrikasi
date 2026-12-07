@@ -301,13 +301,14 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-07T02:03:32Z",
+ "son_calisma": "2026-12-07T08:10:53Z",
  "bu_calismada_yapilanlar": [
   "arazi_kullanimi_osm_siniflandirma: kapılar geçildi, yayım penceresini bekliyor",
   "naip_depolama_tanki: kapılar geçildi, yayım penceresini bekliyor",
-  "naip_silo: iyileştirme eğitimi başladı (yolo11m-seg, önceki ölçü %36.8)",
-  "naip_silo: karşılaştırma eğitimi başladı (yolov8s-seg)",
-  "yayım gece penceresini bekliyor (05:03 TSİ): ['arazi_kullanimi_osm_siniflandirma', 'naip_depolama_tanki']",
+  "naip_silo: iyileştirme de zayıf (%36.6)",
+  "naip_silo: karşılaştırma bitti (yolov8s-seg %35.8)",
+  "naip_silo: karşılaştırma eğitimi başladı (yolo11n-seg)",
+  "yayım gece penceresini bekliyor (11:10 TSİ): ['arazi_kullanimi_osm_siniflandirma', 'naip_depolama_tanki']",
   "başlangıç modelleri gece penceresini bekliyor: ['naip_silo']"
  ],
  "bu_calismada_hatalar": [],

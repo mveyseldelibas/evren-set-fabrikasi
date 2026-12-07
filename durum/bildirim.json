@@ -29,6 +29,13 @@
    "mesaj": "Eğitim başladı: Meyve Bahçesi ve Bağ Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (1296 öğe, ~3 CR)."
   },
   {
+   "id": "2026-12-07T20:35:40Z-basladi-naip_mezarlik",
+   "zaman": "2026-12-07T20:35:40Z",
+   "tur": "basladi",
+   "tarif": "naip_mezarlik",
+   "mesaj": "Eğitim başladı: Mezarlık Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (1297 öğe, ~3 CR)."
+  },
+  {
    "id": "2026-12-07T02:03:07Z-zayif-naip_silo",
    "zaman": "2026-12-07T02:03:07Z",
    "tur": "zayif",
@@ -941,13 +948,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-11-28T18:42:43Z-zayif-cayir_mera",
-   "zaman": "2026-11-28T18:42:43Z",
-   "tur": "zayif",
-   "tarif": "cayir_mera",
-   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Çayır ve Mera Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.127 < 0.50)."
-  },
-  {
    "id": "2026-11-28T18:42:51Z-zayif-ic_su_yuzeyleri",
    "zaman": "2026-11-28T18:42:51Z",
    "tur": "zayif",
@@ -1359,6 +1359,13 @@
    "tur": "basladi",
    "tarif": "naip_meyve_bahcesi_bag",
    "mesaj": "Eğitim başladı: Meyve Bahçesi ve Bağ Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (1296 öğe, ~3 CR)."
+  },
+  {
+   "id": "2026-12-07T20:35:40Z-basladi-naip_mezarlik",
+   "zaman": "2026-12-07T20:35:40Z",
+   "tur": "basladi",
+   "tarif": "naip_mezarlik",
+   "mesaj": "Eğitim başladı: Mezarlık Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (1297 öğe, ~3 CR)."
   }
  ]
 }

@@ -948,41 +948,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-11-29T20:30:22Z-basladi-cop_depolama",
-   "zaman": "2026-11-29T20:30:22Z",
-   "tur": "basladi",
-   "tarif": "cop_depolama",
-   "mesaj": "Eğitim başladı: Türkiye Katı Atık Depolama (Çöp Sahası) Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (2310 öğe, ~0 CR)."
-  },
-  {
-   "id": "2026-12-03T18:35:43Z-hata-arazi_kullanimi_osm_siniflandirma",
-   "zaman": "2026-12-03T18:35:43Z",
-   "tur": "hata",
-   "tarif": "arazi_kullanimi_osm_siniflandirma",
-   "mesaj": "Tarif başarısız: arazi_kullanimi_osm_siniflandirma (ApiHata: set oluşturma: HTTP 409 {\"success\":false,\"error\":{\"code\":\"CONFLICT\",\"message\":\"'turkiye-arazi-kullanimi-siniflandirma-ya)."
-  },
-  {
-   "id": "2026-11-29T20:32:21Z-basladi-kumsal",
-   "zaman": "2026-11-29T20:32:21Z",
-   "tur": "basladi",
-   "tarif": "kumsal",
-   "mesaj": "Eğitim başladı: Türkiye Kumsal (Plaj) Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (1794 öğe, ~0 CR)."
-  },
-  {
-   "id": "2026-11-29T20:34:23Z-basladi-atiksu_aritma",
-   "zaman": "2026-11-29T20:34:23Z",
-   "tur": "basladi",
-   "tarif": "atiksu_aritma",
-   "mesaj": "Eğitim başladı: Türkiye Atık Su Arıtma Tesisi Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (1419 öğe, ~0 CR)."
-  },
-  {
-   "id": "2026-11-29T20:36:14Z-basladi-buyuk_otopark",
-   "zaman": "2026-11-29T20:36:14Z",
-   "tur": "basladi",
-   "tarif": "buyuk_otopark",
-   "mesaj": "Eğitim başladı: Türkiye Büyük Otopark Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (1413 öğe, ~0 CR)."
-  },
-  {
    "id": "2026-11-29T20:39:12Z-hata-saglik_egitim_yerleskesi",
    "zaman": "2026-11-29T20:39:12Z",
    "tur": "hata",
@@ -1366,6 +1331,41 @@
    "tur": "zayif",
    "tarif": "cayir_mera",
    "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Çayır ve Mera Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.127 < 0.50)."
+  },
+  {
+   "id": "2026-11-28T18:42:51Z-zayif-ic_su_yuzeyleri",
+   "zaman": "2026-11-28T18:42:51Z",
+   "tur": "zayif",
+   "tarif": "ic_su_yuzeyleri",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye İç Su Yüzeyleri Segmentasyonu (baraj gölü, doğal göl, gölet, nehir) - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.327 < 0.50)."
+  },
+  {
+   "id": "2026-11-28T18:42:58Z-zayif-hayvancilik_tesisi",
+   "zaman": "2026-11-28T18:42:58Z",
+   "tur": "zayif",
+   "tarif": "hayvancilik_tesisi",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Hayvancılık Tesisi (Çiftlik Avlusu) Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.333 < 0.50)."
+  },
+  {
+   "id": "2026-11-28T22:14:36Z-zayif-ciplak_kaya_ve_kum",
+   "zaman": "2026-11-28T22:14:36Z",
+   "tur": "zayif",
+   "tarif": "ciplak_kaya_ve_kum",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Çıplak Kaya ve Kum Alanı Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.090 < 0.50)."
+  },
+  {
+   "id": "2026-11-28T22:14:49Z-zayif-kentsel_park",
+   "zaman": "2026-11-28T22:14:49Z",
+   "tur": "zayif",
+   "tarif": "kentsel_park",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Kentsel Park Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.321 < 0.50)."
+  },
+  {
+   "id": "2026-11-29T20:27:34Z-basladi-ticari_alan",
+   "zaman": "2026-11-29T20:27:34Z",
+   "tur": "basladi",
+   "tarif": "ticari_alan",
+   "mesaj": "Eğitim başladı: Türkiye Ticari Alan ve Alışveriş Merkezi Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (2058 öğe, ~0 CR)."
   }
  ]
 }

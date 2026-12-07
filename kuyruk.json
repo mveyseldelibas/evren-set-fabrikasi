@@ -6683,9 +6683,9 @@
     },
     "yolo26s-seg": {
      "durum": "egitimde",
-     "is_id": "01a25238-83a8-7cd3-96c8-fb1c73a54203",
+     "is_id": "01a25239-d9db-7941-9fa3-080775466727",
      "model_adi": "abd-silo-seg-naip-yolo26s-seg",
-     "zaman": "2026-12-07T20:36:05Z"
+     "zaman": "2026-12-07T20:37:33Z"
     }
    }
   },
@@ -7383,6 +7383,10 @@
   },
   {
    "id": "naip_ahir",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "yangin_izi",
    "durum": "bekliyor"
   },
   {

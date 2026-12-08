@@ -7383,7 +7383,12 @@
   },
   {
    "id": "naip_ahir",
-   "durum": "bekliyor"
+   "durum": "bekliyor",
+   "kurulum": {
+    "varlik": "naip_ahir-2026-12-07.tar",
+    "zaman": "2026-12-08T00:06:01Z",
+    "goruntu": 1300
+   }
   },
   {
    "id": "yangin_izi",

@@ -1,6 +1,13 @@
 {
  "mesajlar": [
   {
+   "id": "2026-12-08T06:54:04Z-kuyruk-",
+   "zaman": "2026-12-08T06:54:04Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
+  },
+  {
    "id": "2026-12-08T04:37:54Z-basladi-naip_ahir",
    "zaman": "2026-12-08T04:37:54Z",
    "tur": "basladi",
@@ -983,13 +990,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-03T18:35:55Z-hata-naip_depolama_tanki",
-   "zaman": "2026-12-03T18:35:55Z",
-   "tur": "hata",
-   "tarif": "naip_depolama_tanki",
-   "mesaj": "Tarif başarısız: naip_depolama_tanki (ApiHata: set oluşturma: HTTP 409 {\"success\":false,\"error\":{\"code\":\"CONFLICT\",\"message\":\"'depolama-tanki-segmentasyonu-naip-06-m-h)."
-  },
-  {
    "id": "2026-11-29T20:49:55Z-kuyruk-",
    "zaman": "2026-11-29T20:49:55Z",
    "tur": "kuyruk",
@@ -1398,6 +1398,13 @@
   {
    "id": "2026-12-08T04:40:36Z-kuyruk-",
    "zaman": "2026-12-08T04:40:36Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
+  },
+  {
+   "id": "2026-12-08T06:54:04Z-kuyruk-",
+   "zaman": "2026-12-08T06:54:04Z",
    "tur": "kuyruk",
    "tarif": "",
    "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."

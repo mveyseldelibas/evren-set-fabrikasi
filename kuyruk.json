@@ -7530,7 +7530,19 @@
    "proje_id": "01a253f1-8d5e-7671-ae7f-1da637607fa1",
    "is_id": "01a253f1-9eb5-7d71-b252-3fbcd20923b8",
    "epok": 50,
-   "tahmin_cr": 1.25
+   "tahmin_cr": 1.25,
+   "model_id": "01a253f8-516c-7123-9a5a-f8eca1f73ccb",
+   "metrik": {
+    "mAP50": 0.62025,
+    "mask_mAP50": 0.61847,
+    "mAP50_95": 0.3199,
+    "mask_mAP50_95": 0.25526,
+    "precision": 0.71009,
+    "recall": 0.59873,
+    "kapi_olcusu": 0.61847
+   },
+   "cr_gercek": "1.21",
+   "yayina_hazir": true
   },
   {
    "id": "yangin_izi",
@@ -7629,7 +7641,19 @@
    "proje_id": "01a253f3-c850-7a50-9961-7ca103f095dd",
    "is_id": "01a253f3-cefb-7e10-9358-3acdcd5080b8",
    "epok": 60,
-   "tahmin_cr": 0.8
+   "tahmin_cr": 0.8,
+   "model_id": "01a25400-2de9-7d23-9688-867acfa65cba",
+   "metrik": {
+    "mAP50": 0.84696,
+    "mask_mAP50": 0.80998,
+    "mAP50_95": 0.62429,
+    "mask_mAP50_95": 0.49513,
+    "precision": 0.87193,
+    "recall": 0.80168,
+    "kapi_olcusu": 0.80998
+   },
+   "cr_gercek": "2.24",
+   "yayina_hazir": true
   },
   {
    "id": "naip_gunes_paneli",

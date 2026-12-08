@@ -7447,11 +7447,12 @@
   },
   {
    "id": "naip_ahir",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "kurulum": {
     "varlik": "naip_ahir-2026-12-07.tar",
     "zaman": "2026-12-08T00:06:01Z",
-    "goruntu": 1300
+    "goruntu": 1300,
+    "silindi": "2026-12-08T04:37:55Z"
    },
    "set_id": "01a253ef-18aa-7631-ace0-013ce428e6e1",
    "set_slug": "ahir-ve-ciftlik-binasi-segmentasyonu-naip-06-m-hava-fotografi-abd-osm",
@@ -7515,7 +7516,8 @@
     "uretim_zamani": "2026-12-08T00:05Z"
    },
    "zamanlar": {
-    "yuklendi": "2026-12-08T04:37:44Z"
+    "yuklendi": "2026-12-08T04:37:44Z",
+    "egitimde": "2026-12-08T04:37:54Z"
    },
    "surum_id": "01a253f1-7b03-7930-a35b-43be77fb54dd",
    "item_sayisi": 1300,
@@ -7524,7 +7526,11 @@
     "val": 330,
     "test": 122,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a253f1-8d5e-7671-ae7f-1da637607fa1",
+   "is_id": "01a253f1-9eb5-7d71-b252-3fbcd20923b8",
+   "epok": 50,
+   "tahmin_cr": 1.25
   },
   {
    "id": "yangin_izi",

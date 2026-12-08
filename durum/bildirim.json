@@ -1,6 +1,13 @@
 {
  "mesajlar": [
   {
+   "id": "2026-12-08T04:37:54Z-basladi-naip_ahir",
+   "zaman": "2026-12-08T04:37:54Z",
+   "tur": "basladi",
+   "tarif": "naip_ahir",
+   "mesaj": "Eğitim başladı: Ahır ve Çiftlik Binası Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (1300 öğe, ~3 CR)."
+  },
+  {
    "id": "2026-12-08T02:01:29Z-kuyruk-",
    "zaman": "2026-12-08T02:01:29Z",
    "tur": "kuyruk",
@@ -962,13 +969,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-11-29T20:44:21Z-hata-akdeniz_sera",
-   "zaman": "2026-11-29T20:44:21Z",
-   "tur": "hata",
-   "tarif": "akdeniz_sera",
-   "mesaj": "Tarif başarısız: akdeniz_sera (RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz)."
-  },
-  {
    "id": "2026-11-29T20:47:24Z-hata-akdeniz_zeytinlik",
    "zaman": "2026-11-29T20:47:24Z",
    "tur": "hata",
@@ -1380,6 +1380,13 @@
    "tur": "kuyruk",
    "tarif": "",
    "mesaj": "Kuyrukta yalnız 2 tarif kaldı; yenilerini ekleyin."
+  },
+  {
+   "id": "2026-12-08T04:37:54Z-basladi-naip_ahir",
+   "zaman": "2026-12-08T04:37:54Z",
+   "tur": "basladi",
+   "tarif": "naip_ahir",
+   "mesaj": "Eğitim başladı: Ahır ve Çiftlik Binası Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (1300 öğe, ~3 CR)."
   }
  ]
 }

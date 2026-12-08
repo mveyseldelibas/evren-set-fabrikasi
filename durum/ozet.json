@@ -346,7 +346,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-08T04:37:44Z",
+ "son_calisma": "2026-12-08T04:37:55Z",
  "bu_calismada_yapilanlar": [
   "naip_golet: kapılar geçildi, yayım penceresini bekliyor",
   "naip_meyve_bahcesi_bag: kapılar geçildi, yayım penceresini bekliyor",
@@ -357,7 +357,8 @@
   "yayım ertelendi (bugün CR 100.0; tavan dolu ya da okunamadı): ['naip_golet', 'naip_meyve_bahcesi_bag', 'naip_mezarlik']",
   "naip_ahir: set oluşturuldu (özel)",
   "naip_ahir: ZIP yükleme bitti",
-  "yükleme doğrulandı: platform {'train': 848, 'validation': 330, 'test': 122}, yerel {'train': 848, 'val': 330, 'test': 122}, etiketsiz 0"
+  "yükleme doğrulandı: platform {'train': 848, 'validation': 330, 'test': 122}, yerel {'train': 848, 'val': 330, 'test': 122}, etiketsiz 0",
+  "naip_ahir: kuru koşu epok=50 tahmin=1.25 CR (x2.4=3.0)"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 56,
@@ -366,8 +367,7 @@
   "zayif": 32,
   "yayimlandi": 13,
   "hata": 6,
-  "egitimde": 3,
-  "yuklendi": 1,
+  "egitimde": 4,
   "bekliyor": 1
  },
  "telegram_gunluk": {

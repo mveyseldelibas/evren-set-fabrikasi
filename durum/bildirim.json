@@ -15,6 +15,13 @@
    "mesaj": "Eğitim başladı: Türkiye Yangın İzi Segmentasyonu - Sentinel-2 SWIR sahte renk (EFFIS etiketli) (2396 öğe, ~2 CR)."
   },
   {
+   "id": "2026-12-08T04:40:36Z-kuyruk-",
+   "zaman": "2026-12-08T04:40:36Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
+  },
+  {
    "id": "2026-12-08T02:01:29Z-kuyruk-",
    "zaman": "2026-12-08T02:01:29Z",
    "tur": "kuyruk",
@@ -976,13 +983,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-11-29T20:49:46Z-hata-akdeniz_liman_marina",
-   "zaman": "2026-11-29T20:49:46Z",
-   "tur": "hata",
-   "tarif": "akdeniz_liman_marina",
-   "mesaj": "Tarif başarısız: akdeniz_liman_marina (RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz)."
-  },
-  {
    "id": "2026-12-03T18:35:55Z-hata-naip_depolama_tanki",
    "zaman": "2026-12-03T18:35:55Z",
    "tur": "hata",
@@ -1394,6 +1394,13 @@
    "tur": "basladi",
    "tarif": "yangin_izi",
    "mesaj": "Eğitim başladı: Türkiye Yangın İzi Segmentasyonu - Sentinel-2 SWIR sahte renk (EFFIS etiketli) (2396 öğe, ~2 CR)."
+  },
+  {
+   "id": "2026-12-08T04:40:36Z-kuyruk-",
+   "zaman": "2026-12-08T04:40:36Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
   }
  ]
 }

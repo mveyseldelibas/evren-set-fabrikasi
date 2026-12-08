@@ -346,7 +346,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-08T04:40:18Z",
+ "son_calisma": "2026-12-08T04:40:36Z",
  "bu_calismada_yapilanlar": [
   "naip_golet: kapılar geçildi, yayım penceresini bekliyor",
   "naip_meyve_bahcesi_bag: kapılar geçildi, yayım penceresini bekliyor",
@@ -363,7 +363,9 @@
   "yangin_izi: set oluşturuldu (özel)",
   "yangin_izi: ZIP yükleme bitti",
   "yükleme doğrulandı: platform {'train': 1671, 'validation': 490, 'test': 235}, yerel {'train': 1671, 'val': 490, 'test': 235}, etiketsiz 0",
-  "yangin_izi: kuru koşu epok=60 tahmin=0.80 CR (x2.4=1.9)"
+  "yangin_izi: kuru koşu epok=60 tahmin=0.80 CR (x2.4=1.9)",
+  "yayım ertelendi (bugün CR 100.0; tavan dolu ya da okunamadı): ['naip_golet', 'naip_meyve_bahcesi_bag', 'naip_mezarlik']",
+  "başlangıç modelleri gece penceresini bekliyor: ['naip_silo']"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 56,

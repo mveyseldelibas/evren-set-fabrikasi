@@ -7392,7 +7392,12 @@
   },
   {
    "id": "yangin_izi",
-   "durum": "bekliyor"
+   "durum": "bekliyor",
+   "kurulum": {
+    "varlik": "yangin_izi-2026-12-07.tar",
+    "zaman": "2026-12-08T00:18:22Z",
+    "goruntu": 2396
+   }
   },
   {
    "id": "naip_gunes_paneli",

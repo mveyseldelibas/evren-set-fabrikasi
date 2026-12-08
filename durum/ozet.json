@@ -341,10 +341,12 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-08T00:06:01Z",
+ "son_calisma": "2026-12-08T00:18:22Z",
  "bu_calismada_yapilanlar": [
   "naip_ahir: veri kuruluyor",
-  "naip_ahir: kuruldu ve saklandı (1300 görüntü)"
+  "naip_ahir: kuruldu ve saklandı (1300 görüntü)",
+  "yangin_izi: veri kuruluyor",
+  "yangin_izi: kuruldu ve saklandı (2396 görüntü)"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 56,

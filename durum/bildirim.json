@@ -1,6 +1,13 @@
 {
  "mesajlar": [
   {
+   "id": "2026-12-08T00:18:24Z-kuyruk-",
+   "zaman": "2026-12-08T00:18:24Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 2 tarif kaldı; yenilerini ekleyin."
+  },
+  {
    "id": "2026-12-07T20:26:13Z-yayimlandi-arazi_kullanimi_osm_siniflandirma",
    "zaman": "2026-12-07T20:26:13Z",
    "tur": "yayimlandi",
@@ -948,13 +955,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-11-29T20:39:12Z-hata-saglik_egitim_yerleskesi",
-   "zaman": "2026-11-29T20:39:12Z",
-   "tur": "hata",
-   "tarif": "saglik_egitim_yerleskesi",
-   "mesaj": "Tarif başarısız: saglik_egitim_yerleskesi (RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz)."
-  },
-  {
    "id": "2026-11-29T20:41:53Z-basladi-ulasim_enerji_altyapisi",
    "zaman": "2026-11-29T20:41:53Z",
    "tur": "basladi",
@@ -1366,6 +1366,13 @@
    "tur": "basladi",
    "tarif": "ticari_alan",
    "mesaj": "Eğitim başladı: Türkiye Ticari Alan ve Alışveriş Merkezi Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (2058 öğe, ~0 CR)."
+  },
+  {
+   "id": "2026-12-08T00:18:24Z-kuyruk-",
+   "zaman": "2026-12-08T00:18:24Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 2 tarif kaldı; yenilerini ekleyin."
   }
  ]
 }

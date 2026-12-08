@@ -346,7 +346,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-08T23:36:10Z",
+ "son_calisma": "2026-12-08T23:36:13Z",
  "bu_calismada_yapilanlar": [
   "naip_golet: kapılar geçildi, yayım penceresini bekliyor",
   "naip_meyve_bahcesi_bag: kapılar geçildi, yayım penceresini bekliyor",
@@ -396,6 +396,9 @@
   },
   "2026-12-08": {
    "puan_ilk": 23859
+  },
+  "2026-12-09": {
+   "puan_ilk": 23947
   }
  }
 }

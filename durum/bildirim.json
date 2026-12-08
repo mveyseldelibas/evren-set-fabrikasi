@@ -1,6 +1,13 @@
 {
  "mesajlar": [
   {
+   "id": "2026-12-08T15:37:42Z-kuyruk-",
+   "zaman": "2026-12-08T15:37:42Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
+  },
+  {
    "id": "2026-12-08T10:56:56Z-kuyruk-",
    "zaman": "2026-12-08T10:56:56Z",
    "tur": "kuyruk",
@@ -997,13 +1004,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-11-25T19:12:05Z-zayif-sanayi_bolgesi",
-   "zaman": "2026-11-25T19:12:05Z",
-   "tur": "zayif",
-   "tarif": "sanayi_bolgesi",
-   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Sanayi Bölgesi Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.392 < 0.50)."
-  },
-  {
    "id": "2026-11-29T20:50:33Z-zayif-ticari_alan",
    "zaman": "2026-11-29T20:50:33Z",
    "tur": "zayif",
@@ -1412,6 +1412,13 @@
   {
    "id": "2026-12-08T10:56:56Z-kuyruk-",
    "zaman": "2026-12-08T10:56:56Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
+  },
+  {
+   "id": "2026-12-08T15:37:42Z-kuyruk-",
+   "zaman": "2026-12-08T15:37:42Z",
    "tur": "kuyruk",
    "tarif": "",
    "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."

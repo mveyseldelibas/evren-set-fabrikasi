@@ -8,6 +8,13 @@
    "mesaj": "Eğitim başladı: Ahır ve Çiftlik Binası Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (1300 öğe, ~3 CR)."
   },
   {
+   "id": "2026-12-08T04:40:17Z-basladi-yangin_izi",
+   "zaman": "2026-12-08T04:40:17Z",
+   "tur": "basladi",
+   "tarif": "yangin_izi",
+   "mesaj": "Eğitim başladı: Türkiye Yangın İzi Segmentasyonu - Sentinel-2 SWIR sahte renk (EFFIS etiketli) (2396 öğe, ~2 CR)."
+  },
+  {
    "id": "2026-12-08T02:01:29Z-kuyruk-",
    "zaman": "2026-12-08T02:01:29Z",
    "tur": "kuyruk",
@@ -969,13 +976,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-11-29T20:47:24Z-hata-akdeniz_zeytinlik",
-   "zaman": "2026-11-29T20:47:24Z",
-   "tur": "hata",
-   "tarif": "akdeniz_zeytinlik",
-   "mesaj": "Tarif başarısız: akdeniz_zeytinlik (RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz)."
-  },
-  {
    "id": "2026-11-29T20:49:46Z-hata-akdeniz_liman_marina",
    "zaman": "2026-11-29T20:49:46Z",
    "tur": "hata",
@@ -1387,6 +1387,13 @@
    "tur": "basladi",
    "tarif": "naip_ahir",
    "mesaj": "Eğitim başladı: Ahır ve Çiftlik Binası Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (1300 öğe, ~3 CR)."
+  },
+  {
+   "id": "2026-12-08T04:40:17Z-basladi-yangin_izi",
+   "zaman": "2026-12-08T04:40:17Z",
+   "tur": "basladi",
+   "tarif": "yangin_izi",
+   "mesaj": "Eğitim başladı: Türkiye Yangın İzi Segmentasyonu - Sentinel-2 SWIR sahte renk (EFFIS etiketli) (2396 öğe, ~2 CR)."
   }
  ]
 }

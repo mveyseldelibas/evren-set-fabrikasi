@@ -7534,11 +7534,12 @@
   },
   {
    "id": "yangin_izi",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "kurulum": {
     "varlik": "yangin_izi-2026-12-07.tar",
     "zaman": "2026-12-08T00:18:22Z",
-    "goruntu": 2396
+    "goruntu": 2396,
+    "silindi": "2026-12-08T04:40:18Z"
    },
    "set_id": "01a253f1-c041-7923-bde4-6a702991fc4f",
    "set_slug": "turkiye-yangin-izi-segmentasyonu-sentinel-2-swir-sahte-renk-effis-etiketli",
@@ -7614,7 +7615,8 @@
     "kaynak_satiri": "Etiket: EFFIS yanık alanı veri tabanı, 2026-12-07 indirimi (Türkiye, 2019-04 sonrası, 30 ha üstü)"
    },
    "zamanlar": {
-    "yuklendi": "2026-12-08T04:40:08Z"
+    "yuklendi": "2026-12-08T04:40:08Z",
+    "egitimde": "2026-12-08T04:40:17Z"
    },
    "surum_id": "01a253f3-ad29-70f2-8a7a-33a7612bb38b",
    "item_sayisi": 2396,
@@ -7623,7 +7625,11 @@
     "val": 490,
     "test": 235,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a253f3-c850-7a50-9961-7ca103f095dd",
+   "is_id": "01a253f3-cefb-7e10-9358-3acdcd5080b8",
+   "epok": 60,
+   "tahmin_cr": 0.8
   },
   {
    "id": "naip_gunes_paneli",

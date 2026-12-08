@@ -7447,11 +7447,83 @@
   },
   {
    "id": "naip_ahir",
-   "durum": "bekliyor",
+   "durum": "yuklendi",
    "kurulum": {
     "varlik": "naip_ahir-2026-12-07.tar",
     "zaman": "2026-12-08T00:06:01Z",
     "goruntu": 1300
+   },
+   "set_id": "01a253ef-18aa-7631-ace0-013ce428e6e1",
+   "set_slug": "ahir-ve-ciftlik-binasi-segmentasyonu-naip-06-m-hava-fotografi-abd-osm",
+   "veri_ozeti": {
+    "tarif": "naip_ahir",
+    "siniflar": [
+     "ahir"
+    ],
+    "goruntu_bolum": {
+     "train": 848,
+     "test": 122,
+     "val": 330
+    },
+    "goruntu_toplam": 1300,
+    "pencere_bolum": {
+     "train": 848,
+     "test": 122,
+     "val": 330
+    },
+    "pencere_toplam": 1300,
+    "etiket_satiri_bolum_sinif": {
+     "train": {
+      "ahir": 1568
+     },
+     "val": {
+      "ahir": 450
+     },
+     "test": {
+      "ahir": 200
+     }
+    },
+    "goruntu_sayisi_sinifi_iceren": {
+     "train": {
+      "ahir": 848
+     },
+     "val": {
+      "ahir": 330
+     },
+     "test": {
+      "ahir": 122
+     }
+    },
+    "osm_kullanilabilir_cokgen": {
+     "ahir": 6098
+    },
+    "osm_dokum_tarihi": "2026-12-07",
+    "yil_dagilimi": {
+     "2022": 35,
+     "2023": 237,
+     "2024": 1028
+    },
+    "mevsim_dagilimi": {
+     "yaz": 459,
+     "sonbahar": 832,
+     "ilkbahar": 9
+    },
+    "atlanan_ve_sayaclar": {
+     "yazilan_pencere": 1300,
+     "goruntu": 1300
+    },
+    "uretim_zamani": "2026-12-08T00:05Z"
+   },
+   "zamanlar": {
+    "yuklendi": "2026-12-08T04:37:44Z"
+   },
+   "surum_id": "01a253f1-7b03-7930-a35b-43be77fb54dd",
+   "item_sayisi": 1300,
+   "bolum_ayari": {
+    "train": 848,
+    "val": 330,
+    "test": 122,
+    "unassigned": 0
    }
   },
   {

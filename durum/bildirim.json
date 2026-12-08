@@ -1,6 +1,13 @@
 {
  "mesajlar": [
   {
+   "id": "2026-12-08T10:56:56Z-kuyruk-",
+   "zaman": "2026-12-08T10:56:56Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
+  },
+  {
    "id": "2026-12-08T06:54:04Z-kuyruk-",
    "zaman": "2026-12-08T06:54:04Z",
    "tur": "kuyruk",
@@ -990,13 +997,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-11-29T20:49:55Z-kuyruk-",
-   "zaman": "2026-11-29T20:49:55Z",
-   "tur": "kuyruk",
-   "tarif": "",
-   "mesaj": "Kuyrukta yalnız 1 tarif kaldı; yenilerini ekleyin."
-  },
-  {
    "id": "2026-11-25T19:12:05Z-zayif-sanayi_bolgesi",
    "zaman": "2026-11-25T19:12:05Z",
    "tur": "zayif",
@@ -1405,6 +1405,13 @@
   {
    "id": "2026-12-08T06:54:04Z-kuyruk-",
    "zaman": "2026-12-08T06:54:04Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
+  },
+  {
+   "id": "2026-12-08T10:56:56Z-kuyruk-",
+   "zaman": "2026-12-08T10:56:56Z",
    "tur": "kuyruk",
    "tarif": "",
    "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."

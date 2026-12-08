@@ -1,6 +1,13 @@
 {
  "mesajlar": [
   {
+   "id": "2026-12-08T02:01:29Z-kuyruk-",
+   "zaman": "2026-12-08T02:01:29Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 2 tarif kaldı; yenilerini ekleyin."
+  },
+  {
    "id": "2026-12-08T00:18:24Z-kuyruk-",
    "zaman": "2026-12-08T00:18:24Z",
    "tur": "kuyruk",
@@ -955,13 +962,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-11-29T20:41:53Z-basladi-ulasim_enerji_altyapisi",
-   "zaman": "2026-11-29T20:41:53Z",
-   "tur": "basladi",
-   "tarif": "ulasim_enerji_altyapisi",
-   "mesaj": "Eğitim başladı: Türkiye Havalimanı, Demiryolu ve Enerji Tesisi Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (2073 öğe, ~0 CR)."
-  },
-  {
    "id": "2026-11-29T20:44:21Z-hata-akdeniz_sera",
    "zaman": "2026-11-29T20:44:21Z",
    "tur": "hata",
@@ -1370,6 +1370,13 @@
   {
    "id": "2026-12-08T00:18:24Z-kuyruk-",
    "zaman": "2026-12-08T00:18:24Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 2 tarif kaldı; yenilerini ekleyin."
+  },
+  {
+   "id": "2026-12-08T02:01:29Z-kuyruk-",
+   "zaman": "2026-12-08T02:01:29Z",
    "tur": "kuyruk",
    "tarif": "",
    "mesaj": "Kuyrukta yalnız 2 tarif kaldı; yenilerini ekleyin."

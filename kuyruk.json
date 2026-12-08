@@ -6682,10 +6682,27 @@
      "cr": "0.83"
     },
     "yolo26s-seg": {
-     "durum": "egitimde",
+     "durum": "bitti",
      "is_id": "01a25239-d9db-7941-9fa3-080775466727",
      "model_adi": "abd-silo-seg-naip-yolo26s-seg",
-     "zaman": "2026-12-07T20:37:33Z"
+     "zaman": "2026-12-07T20:37:33Z",
+     "model_id": "01a2523f-c874-7e93-93f2-03a09ae8e840",
+     "metrik": {
+      "mAP50": 0.42231,
+      "mask_mAP50": 0.36947,
+      "mAP50_95": 0.16481,
+      "mask_mAP50_95": 0.12761,
+      "precision": 0.52488,
+      "recall": 0.45328,
+      "kapi_olcusu": 0.36947
+     },
+     "cr": "1.32"
+    },
+    "yolov8m-seg": {
+     "durum": "egitimde",
+     "is_id": "01a25362-5ec4-7800-b5b4-ead588d56dfc",
+     "model_adi": "abd-silo-seg-naip-yolov8m-seg",
+     "zaman": "2026-12-08T02:01:25Z"
     }
    }
   },
@@ -7189,7 +7206,19 @@
    "proje_id": "01a25232-d980-74d2-8a47-d084212907aa",
    "is_id": "01a25232-e73f-7af3-ac74-0f1efda51f9b",
    "epok": 50,
-   "tahmin_cr": 1.35
+   "tahmin_cr": 1.35,
+   "model_id": "01a2523a-105f-7260-9e1a-4ca37348059b",
+   "metrik": {
+    "mAP50": 0.67498,
+    "mask_mAP50": 0.6536,
+    "mAP50_95": 0.42577,
+    "mask_mAP50_95": 0.38269,
+    "precision": 0.70616,
+    "recall": 0.63,
+    "kapi_olcusu": 0.6536
+   },
+   "cr_gercek": "1.30",
+   "yayina_hazir": true
   },
   {
    "id": "naip_meyve_bahcesi_bag",
@@ -7284,7 +7313,19 @@
    "proje_id": "01a25235-77e2-7403-ba1f-e1b6f8080657",
    "is_id": "01a25235-866d-7fd2-8549-e54445193792",
    "epok": 50,
-   "tahmin_cr": 1.35
+   "tahmin_cr": 1.35,
+   "model_id": "01a2523c-a978-7be1-b6fc-c68796191ea7",
+   "metrik": {
+    "mAP50": 0.52686,
+    "mask_mAP50": 0.51796,
+    "mAP50_95": 0.37616,
+    "mask_mAP50_95": 0.3396,
+    "precision": 0.48898,
+    "recall": 0.5658,
+    "kapi_olcusu": 0.51796
+   },
+   "cr_gercek": "1.29",
+   "yayina_hazir": true
   },
   {
    "id": "naip_mezarlik",
@@ -7371,7 +7412,19 @@
    "proje_id": "01a25238-0994-7ff1-99ca-d7b915ff0449",
    "is_id": "01a25238-1fd3-7230-8d30-32b774f975cb",
    "epok": 50,
-   "tahmin_cr": 1.35
+   "tahmin_cr": 1.35,
+   "model_id": "01a2523f-c2ef-7511-bd8b-a72b66148556",
+   "metrik": {
+    "mAP50": 0.75172,
+    "mask_mAP50": 0.75775,
+    "mAP50_95": 0.41858,
+    "mask_mAP50_95": 0.38976,
+    "precision": 0.75629,
+    "recall": 0.64,
+    "kapi_olcusu": 0.75775
+   },
+   "cr_gercek": "1.38",
+   "yayina_hazir": true
   },
   {
    "id": "naip_sera",

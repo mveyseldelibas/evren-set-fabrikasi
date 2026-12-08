@@ -69,6 +69,11 @@
    "yeni_yukleme": 3,
    "set_yayin": 2,
    "model_yayin": 2
+  },
+  "2026-12-08": {
+   "yeni_yukleme": 0,
+   "set_yayin": 0,
+   "model_yayin": 0
   }
  },
  "yayinlananlar": [
@@ -341,12 +346,15 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-08T00:18:24Z",
+ "son_calisma": "2026-12-08T02:01:29Z",
  "bu_calismada_yapilanlar": [
-  "naip_ahir: veri kuruluyor",
-  "naip_ahir: kuruldu ve saklandı (1300 görüntü)",
-  "yangin_izi: veri kuruluyor",
-  "yangin_izi: kuruldu ve saklandı (2396 görüntü)"
+  "naip_golet: kapılar geçildi, yayım penceresini bekliyor",
+  "naip_meyve_bahcesi_bag: kapılar geçildi, yayım penceresini bekliyor",
+  "naip_mezarlik: kapılar geçildi, yayım penceresini bekliyor",
+  "naip_silo: karşılaştırma bitti (yolo26s-seg %36.9)",
+  "naip_silo: karşılaştırma eğitimi başladı (yolov8m-seg)",
+  "yayım ertelendi (bugün CR 100.0; tavan dolu ya da okunamadı): ['naip_golet', 'naip_meyve_bahcesi_bag', 'naip_mezarlik']",
+  "başlangıç modelleri gece penceresini bekliyor: ['naip_silo']"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 56,

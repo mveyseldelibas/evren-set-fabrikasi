@@ -1,6 +1,13 @@
 {
  "mesajlar": [
   {
+   "id": "2026-12-08T18:12:50Z-kuyruk-",
+   "zaman": "2026-12-08T18:12:50Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
+  },
+  {
    "id": "2026-12-08T15:37:42Z-kuyruk-",
    "zaman": "2026-12-08T15:37:42Z",
    "tur": "kuyruk",
@@ -1004,13 +1011,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-11-29T20:50:33Z-zayif-ticari_alan",
-   "zaman": "2026-11-29T20:50:33Z",
-   "tur": "zayif",
-   "tarif": "ticari_alan",
-   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Ticari Alan ve Alışveriş Merkezi Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.423 < 0.50)."
-  },
-  {
    "id": "2026-11-29T20:50:42Z-zayif-cop_depolama",
    "zaman": "2026-11-29T20:50:42Z",
    "tur": "zayif",
@@ -1419,6 +1419,13 @@
   {
    "id": "2026-12-08T15:37:42Z-kuyruk-",
    "zaman": "2026-12-08T15:37:42Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
+  },
+  {
+   "id": "2026-12-08T18:12:50Z-kuyruk-",
+   "zaman": "2026-12-08T18:12:50Z",
    "tur": "kuyruk",
    "tarif": "",
    "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."

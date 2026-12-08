@@ -346,15 +346,12 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-08T02:01:32Z",
+ "son_calisma": "2026-12-08T04:34:55Z",
  "bu_calismada_yapilanlar": [
   "naip_golet: kapılar geçildi, yayım penceresini bekliyor",
   "naip_meyve_bahcesi_bag: kapılar geçildi, yayım penceresini bekliyor",
   "naip_mezarlik: kapılar geçildi, yayım penceresini bekliyor",
-  "naip_silo: karşılaştırma bitti (yolo26s-seg %36.9)",
-  "naip_silo: karşılaştırma eğitimi başladı (yolov8m-seg)",
-  "yayım ertelendi (bugün CR 100.0; tavan dolu ya da okunamadı): ['naip_golet', 'naip_meyve_bahcesi_bag', 'naip_mezarlik']",
-  "başlangıç modelleri gece penceresini bekliyor: ['naip_silo']"
+  "naip_silo: karşılaştırma bitti (yolov8m-seg %35.7)"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 56,

@@ -7534,11 +7534,95 @@
   },
   {
    "id": "yangin_izi",
-   "durum": "bekliyor",
+   "durum": "yuklendi",
    "kurulum": {
     "varlik": "yangin_izi-2026-12-07.tar",
     "zaman": "2026-12-08T00:18:22Z",
     "goruntu": 2396
+   },
+   "set_id": "01a253f1-c041-7923-bde4-6a702991fc4f",
+   "set_slug": "turkiye-yangin-izi-segmentasyonu-sentinel-2-swir-sahte-renk-effis-etiketli",
+   "veri_ozeti": {
+    "tarif": "yangin_izi",
+    "siniflar": [
+     "yanik_alan"
+    ],
+    "goruntu_bolum": {
+     "train": 1671,
+     "val": 490,
+     "test": 235
+    },
+    "goruntu_toplam": 2396,
+    "pencere_bolum": {
+     "train": 856,
+     "val": 247,
+     "test": 119
+    },
+    "pencere_toplam": 1222,
+    "etiket_satiri_bolum_sinif": {
+     "train": {
+      "yanik_alan": 1874
+     },
+     "val": {
+      "yanik_alan": 569
+     },
+     "test": {
+      "yanik_alan": 253
+     }
+    },
+    "goruntu_sayisi_sinifi_iceren": {
+     "train": {
+      "yanik_alan": 1671
+     },
+     "val": {
+      "yanik_alan": 490
+     },
+     "test": {
+      "yanik_alan": 235
+     }
+    },
+    "osm_kullanilabilir_cokgen": {
+     "yanik_alan": 2652
+    },
+    "osm_dokum_tarihi": "EFFIS 2026-12-07",
+    "yil_dagilimi": {
+     "2019": 247,
+     "2020": 401,
+     "2021": 262,
+     "2022": 59,
+     "2023": 158,
+     "2024": 580,
+     "2025": 468,
+     "2026": 221
+    },
+    "mevsim_dagilimi": {
+     "yaz": 979,
+     "sonbahar": 1232,
+     "kis": 134,
+     "ilkbahar": 51
+    },
+    "atlanan_ve_sayaclar": {
+     "bulutKarBos": 1050,
+     "suren_yangin": 27,
+     "gecerli_tarih_yok": 64,
+     "yazilan_pencere": 1222,
+     "goruntu": 2396,
+     "etiket_az": 14,
+     "bosPiksel": 1
+    },
+    "uretim_zamani": "2026-12-08T00:18Z",
+    "kaynak_satiri": "Etiket: EFFIS yanık alanı veri tabanı, 2026-12-07 indirimi (Türkiye, 2019-04 sonrası, 30 ha üstü)"
+   },
+   "zamanlar": {
+    "yuklendi": "2026-12-08T04:40:08Z"
+   },
+   "surum_id": "01a253f3-ad29-70f2-8a7a-33a7612bb38b",
+   "item_sayisi": 2396,
+   "bolum_ayari": {
+    "train": 1671,
+    "val": 490,
+    "test": 235,
+    "unassigned": 0
    }
   },
   {

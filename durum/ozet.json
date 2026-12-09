@@ -456,7 +456,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-09T20:52:06Z",
+ "son_calisma": "2026-12-09T20:52:12Z",
  "bu_calismada_yapilanlar": [
   "naip_golet: kapılar geçildi, yayım penceresini bekliyor",
   "naip_meyve_bahcesi_bag: kapılar geçildi, yayım penceresini bekliyor",
@@ -511,7 +511,8 @@
    "puan_ilk": 23859
   },
   "2026-12-09": {
-   "puan_ilk": 23947
+   "puan_ilk": 23947,
+   "telegram": "2026-12-09T23:52+00:00"
   }
  }
 }

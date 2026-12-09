@@ -7131,7 +7131,7 @@
   },
   {
    "id": "naip_golet",
-   "durum": "egitimde",
+   "durum": "yayimlandi",
    "kurulum": {
     "varlik": "naip_golet-2026-12-05.tar",
     "zaman": "2026-12-05T18:58:38Z",
@@ -7204,7 +7204,8 @@
    },
    "zamanlar": {
     "yuklendi": "2026-12-07T20:29:49Z",
-    "egitimde": "2026-12-07T20:29:58Z"
+    "egitimde": "2026-12-07T20:29:58Z",
+    "yayimlandi": "2026-12-09T20:48:02Z"
    },
    "surum_id": "01a25232-c8a1-7133-8ae3-d77b3ba2c0a3",
    "item_sayisi": 1294,
@@ -7228,12 +7229,11 @@
     "recall": 0.63,
     "kapi_olcusu": 0.6536
    },
-   "cr_gercek": "1.30",
-   "yayina_hazir": true
+   "cr_gercek": "1.30"
   },
   {
    "id": "naip_meyve_bahcesi_bag",
-   "durum": "egitimde",
+   "durum": "yayimlandi",
    "kurulum": {
     "varlik": "naip_meyve_bahcesi_bag-2026-12-05.tar",
     "zaman": "2026-12-05T19:05:29Z",
@@ -7311,7 +7311,8 @@
    },
    "zamanlar": {
     "yuklendi": "2026-12-07T20:32:38Z",
-    "egitimde": "2026-12-07T20:32:49Z"
+    "egitimde": "2026-12-07T20:32:49Z",
+    "yayimlandi": "2026-12-09T20:49:02Z"
    },
    "surum_id": "01a25235-5d40-7f63-9f0c-d0c41d4e4fa2",
    "item_sayisi": 1296,
@@ -7335,12 +7336,11 @@
     "recall": 0.5658,
     "kapi_olcusu": 0.51796
    },
-   "cr_gercek": "1.29",
-   "yayina_hazir": true
+   "cr_gercek": "1.29"
   },
   {
    "id": "naip_mezarlik",
-   "durum": "egitimde",
+   "durum": "yayimlandi",
    "kurulum": {
     "varlik": "naip_mezarlik-2026-12-05.tar",
     "zaman": "2026-12-05T19:10:17Z",
@@ -7410,7 +7410,8 @@
    },
    "zamanlar": {
     "yuklendi": "2026-12-07T20:35:28Z",
-    "egitimde": "2026-12-07T20:35:40Z"
+    "egitimde": "2026-12-07T20:35:40Z",
+    "yayimlandi": "2026-12-09T20:50:10Z"
    },
    "surum_id": "01a25237-f2a7-75d3-81be-1beca386ade0",
    "item_sayisi": 1297,
@@ -7434,8 +7435,7 @@
     "recall": 0.64,
     "kapi_olcusu": 0.75775
    },
-   "cr_gercek": "1.38",
-   "yayina_hazir": true
+   "cr_gercek": "1.38"
   },
   {
    "id": "naip_sera",
@@ -7447,7 +7447,7 @@
   },
   {
    "id": "naip_ahir",
-   "durum": "egitimde",
+   "durum": "yayimlandi",
    "kurulum": {
     "varlik": "naip_ahir-2026-12-07.tar",
     "zaman": "2026-12-08T00:06:01Z",
@@ -7517,7 +7517,8 @@
    },
    "zamanlar": {
     "yuklendi": "2026-12-08T04:37:44Z",
-    "egitimde": "2026-12-08T04:37:54Z"
+    "egitimde": "2026-12-08T04:37:54Z",
+    "yayimlandi": "2026-12-09T20:51:10Z"
    },
    "surum_id": "01a253f1-7b03-7930-a35b-43be77fb54dd",
    "item_sayisi": 1300,
@@ -7541,12 +7542,11 @@
     "recall": 0.59873,
     "kapi_olcusu": 0.61847
    },
-   "cr_gercek": "1.21",
-   "yayina_hazir": true
+   "cr_gercek": "1.21"
   },
   {
    "id": "yangin_izi",
-   "durum": "egitimde",
+   "durum": "yayimlandi",
    "kurulum": {
     "varlik": "yangin_izi-2026-12-07.tar",
     "zaman": "2026-12-08T00:18:22Z",
@@ -7628,7 +7628,8 @@
    },
    "zamanlar": {
     "yuklendi": "2026-12-08T04:40:08Z",
-    "egitimde": "2026-12-08T04:40:17Z"
+    "egitimde": "2026-12-08T04:40:17Z",
+    "yayimlandi": "2026-12-09T20:52:06Z"
    },
    "surum_id": "01a253f3-ad29-70f2-8a7a-33a7612bb38b",
    "item_sayisi": 2396,
@@ -7652,8 +7653,7 @@
     "recall": 0.80168,
     "kapi_olcusu": 0.80998
    },
-   "cr_gercek": "2.24",
-   "yayina_hazir": true
+   "cr_gercek": "2.24"
   },
   {
    "id": "naip_gunes_paneli",

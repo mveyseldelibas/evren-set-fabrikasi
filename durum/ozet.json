@@ -77,8 +77,8 @@
   },
   "2026-12-09": {
    "yeni_yukleme": 0,
-   "set_yayin": 0,
-   "model_yayin": 0
+   "set_yayin": 5,
+   "model_yayin": 5
   }
  },
  "yayinlananlar": [
@@ -348,17 +348,126 @@
    "zaman": "2026-12-07T20:27:21Z",
    "set_url": "https://evren.ssyz.org.tr/datasets/u43bd0650c87e/depolama-tanki-segmentasyonu-naip-06-m-hava-fotografi-abd-osm",
    "model_url": "https://evren.ssyz.org.tr/models/u43bd0650c87e/abd-depolama-tanki-seg-naip-yolo11s-seg"
+  },
+  {
+   "tarif": "naip_golet",
+   "ad": "Gölet Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM)",
+   "set_id": "01a25230-9aa4-7191-90c4-b75630159d0b",
+   "set_slug": "golet-segmentasyonu-naip-06-m-hava-fotografi-abd-osm",
+   "model_adi": "abd-golet-seg-naip-yolo11s-seg",
+   "model_id": "01a2523a-105f-7260-9e1a-4ca37348059b",
+   "model_slug": "abd-golet-seg-naip-yolo11s-seg",
+   "metrik": {
+    "mAP50": 0.67498,
+    "mask_mAP50": 0.6536,
+    "mAP50_95": 0.42577,
+    "mask_mAP50_95": 0.38269,
+    "precision": 0.70616,
+    "recall": 0.63,
+    "kapi_olcusu": 0.6536
+   },
+   "zaman": "2026-12-09T20:48:02Z",
+   "set_url": "https://evren.ssyz.org.tr/datasets/u43bd0650c87e/golet-segmentasyonu-naip-06-m-hava-fotografi-abd-osm",
+   "model_url": "https://evren.ssyz.org.tr/models/u43bd0650c87e/abd-golet-seg-naip-yolo11s-seg"
+  },
+  {
+   "tarif": "naip_meyve_bahcesi_bag",
+   "ad": "Meyve Bahçesi ve Bağ Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM)",
+   "set_id": "01a25233-022b-7a70-87f1-65c33437b869",
+   "set_slug": "meyve-bahcesi-ve-bag-segmentasyonu-naip-06-m-hava-fotografi-abd-osm",
+   "model_adi": "abd-meyve-bag-seg-naip-yolo11s-seg",
+   "model_id": "01a2523c-a978-7be1-b6fc-c68796191ea7",
+   "model_slug": "abd-meyve-bag-seg-naip-yolo11s-seg",
+   "metrik": {
+    "mAP50": 0.52686,
+    "mask_mAP50": 0.51796,
+    "mAP50_95": 0.37616,
+    "mask_mAP50_95": 0.3396,
+    "precision": 0.48898,
+    "recall": 0.5658,
+    "kapi_olcusu": 0.51796
+   },
+   "zaman": "2026-12-09T20:49:02Z",
+   "set_url": "https://evren.ssyz.org.tr/datasets/u43bd0650c87e/meyve-bahcesi-ve-bag-segmentasyonu-naip-06-m-hava-fotografi-abd-osm",
+   "model_url": "https://evren.ssyz.org.tr/models/u43bd0650c87e/abd-meyve-bag-seg-naip-yolo11s-seg"
+  },
+  {
+   "tarif": "naip_mezarlik",
+   "ad": "Mezarlık Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM)",
+   "set_id": "01a25235-ab70-7010-ab48-25530794f1fb",
+   "set_slug": "mezarlik-segmentasyonu-naip-06-m-hava-fotografi-abd-osm",
+   "model_adi": "abd-mezarlik-seg-naip-yolo11s-seg",
+   "model_id": "01a2523f-c2ef-7511-bd8b-a72b66148556",
+   "model_slug": "abd-mezarlik-seg-naip-yolo11s-seg",
+   "metrik": {
+    "mAP50": 0.75172,
+    "mask_mAP50": 0.75775,
+    "mAP50_95": 0.41858,
+    "mask_mAP50_95": 0.38976,
+    "precision": 0.75629,
+    "recall": 0.64,
+    "kapi_olcusu": 0.75775
+   },
+   "zaman": "2026-12-09T20:50:10Z",
+   "set_url": "https://evren.ssyz.org.tr/datasets/u43bd0650c87e/mezarlik-segmentasyonu-naip-06-m-hava-fotografi-abd-osm",
+   "model_url": "https://evren.ssyz.org.tr/models/u43bd0650c87e/abd-mezarlik-seg-naip-yolo11s-seg"
+  },
+  {
+   "tarif": "naip_ahir",
+   "ad": "Ahır ve Çiftlik Binası Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM)",
+   "set_id": "01a253ef-18aa-7631-ace0-013ce428e6e1",
+   "set_slug": "ahir-ve-ciftlik-binasi-segmentasyonu-naip-06-m-hava-fotografi-abd-osm",
+   "model_adi": "abd-ahir-seg-naip-yolo11s-seg",
+   "model_id": "01a253f8-516c-7123-9a5a-f8eca1f73ccb",
+   "model_slug": "abd-ahir-seg-naip-yolo11s-seg",
+   "metrik": {
+    "mAP50": 0.62025,
+    "mask_mAP50": 0.61847,
+    "mAP50_95": 0.3199,
+    "mask_mAP50_95": 0.25526,
+    "precision": 0.71009,
+    "recall": 0.59873,
+    "kapi_olcusu": 0.61847
+   },
+   "zaman": "2026-12-09T20:51:10Z",
+   "set_url": "https://evren.ssyz.org.tr/datasets/u43bd0650c87e/ahir-ve-ciftlik-binasi-segmentasyonu-naip-06-m-hava-fotografi-abd-osm",
+   "model_url": "https://evren.ssyz.org.tr/models/u43bd0650c87e/abd-ahir-seg-naip-yolo11s-seg"
+  },
+  {
+   "tarif": "yangin_izi",
+   "ad": "Türkiye Yangın İzi Segmentasyonu - Sentinel-2 SWIR sahte renk (EFFIS etiketli)",
+   "set_id": "01a253f1-c041-7923-bde4-6a702991fc4f",
+   "set_slug": "turkiye-yangin-izi-segmentasyonu-sentinel-2-swir-sahte-renk-effis-etiketli",
+   "model_adi": "tr-yangin-izi-seg-sentinel2-yolo11s-seg",
+   "model_id": "01a25400-2de9-7d23-9688-867acfa65cba",
+   "model_slug": "tr-yangin-izi-seg-sentinel2-yolo11s-seg",
+   "metrik": {
+    "mAP50": 0.84696,
+    "mask_mAP50": 0.80998,
+    "mAP50_95": 0.62429,
+    "mask_mAP50_95": 0.49513,
+    "precision": 0.87193,
+    "recall": 0.80168,
+    "kapi_olcusu": 0.80998
+   },
+   "zaman": "2026-12-09T20:52:06Z",
+   "set_url": "https://evren.ssyz.org.tr/datasets/u43bd0650c87e/turkiye-yangin-izi-segmentasyonu-sentinel-2-swir-sahte-renk-effis-etiketli",
+   "model_url": "https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-yangin-izi-seg-sentinel2-yolo11s-seg"
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-09T15:38:13Z",
+ "son_calisma": "2026-12-09T20:52:06Z",
  "bu_calismada_yapilanlar": [
   "naip_golet: kapılar geçildi, yayım penceresini bekliyor",
   "naip_meyve_bahcesi_bag: kapılar geçildi, yayım penceresini bekliyor",
   "naip_mezarlik: kapılar geçildi, yayım penceresini bekliyor",
   "naip_ahir: kapılar geçildi, yayım penceresini bekliyor",
   "yangin_izi: kapılar geçildi, yayım penceresini bekliyor",
-  "yayım gece penceresini bekliyor (18:38 TSİ): ['naip_golet', 'naip_meyve_bahcesi_bag', 'naip_mezarlik', 'naip_ahir', 'yangin_izi']",
+  "naip_golet: yayımlandı",
+  "naip_meyve_bahcesi_bag: yayımlandı",
+  "naip_mezarlik: yayımlandı",
+  "naip_ahir: yayımlandı",
+  "yangin_izi: yayımlandı",
   "başlangıç modelleri gece penceresini bekliyor: ['naip_silo']"
  ],
  "bu_calismada_hatalar": [],
@@ -366,9 +475,8 @@
  "kalan_tarif": 0,
  "durum_sayilari": {
   "zayif": 32,
-  "yayimlandi": 13,
-  "hata": 6,
-  "egitimde": 5
+  "yayimlandi": 18,
+  "hata": 6
  },
  "telegram_gunluk": {
   "2026-11-30": {

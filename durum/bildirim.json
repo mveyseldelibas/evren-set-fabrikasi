@@ -1,6 +1,13 @@
 {
  "mesajlar": [
   {
+   "id": "2026-12-09T15:38:13Z-kuyruk-",
+   "zaman": "2026-12-09T15:38:13Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
+  },
+  {
    "id": "2026-12-09T11:21:57Z-kuyruk-",
    "zaman": "2026-12-09T11:21:57Z",
    "tur": "kuyruk",
@@ -1046,13 +1053,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-11-29T22:16:54Z-yayimlandi-atiksu_aritma",
-   "zaman": "2026-11-29T22:16:54Z",
-   "tur": "yayimlandi",
-   "tarif": "atiksu_aritma",
-   "mesaj": "Yayımlandı: Türkiye Atık Su Arıtma Tesisi Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (ölçü %66.2, 1419 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-atiksu-aritma-seg-sentinel2-yolo11s-seg"
-  },
-  {
    "id": "2026-11-30T17:58:15Z-basladi-akdeniz_balik_ciftligi",
    "zaman": "2026-11-30T17:58:15Z",
    "tur": "basladi",
@@ -1461,6 +1461,13 @@
   {
    "id": "2026-12-09T11:21:57Z-kuyruk-",
    "zaman": "2026-12-09T11:21:57Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
+  },
+  {
+   "id": "2026-12-09T15:38:13Z-kuyruk-",
+   "zaman": "2026-12-09T15:38:13Z",
    "tur": "kuyruk",
    "tarif": "",
    "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."

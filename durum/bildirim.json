@@ -1,6 +1,13 @@
 {
  "mesajlar": [
   {
+   "id": "2026-12-09T05:01:38Z-kuyruk-",
+   "zaman": "2026-12-09T05:01:38Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
+  },
+  {
    "id": "2026-12-09T01:26:33Z-kuyruk-",
    "zaman": "2026-12-09T01:26:33Z",
    "tur": "kuyruk",
@@ -1032,13 +1039,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-11-29T22:15:38Z-zayif-buyuk_otopark",
-   "zaman": "2026-11-29T22:15:38Z",
-   "tur": "zayif",
-   "tarif": "buyuk_otopark",
-   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Büyük Otopark Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.334 < 0.50)."
-  },
-  {
    "id": "2026-11-29T22:15:46Z-zayif-ulasim_enerji_altyapisi",
    "zaman": "2026-11-29T22:15:46Z",
    "tur": "zayif",
@@ -1447,6 +1447,13 @@
   {
    "id": "2026-12-09T01:26:33Z-kuyruk-",
    "zaman": "2026-12-09T01:26:33Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
+  },
+  {
+   "id": "2026-12-09T05:01:38Z-kuyruk-",
+   "zaman": "2026-12-09T05:01:38Z",
    "tur": "kuyruk",
    "tarif": "",
    "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."

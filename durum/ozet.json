@@ -351,14 +351,14 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-09T05:01:40Z",
+ "son_calisma": "2026-12-09T11:21:57Z",
  "bu_calismada_yapilanlar": [
   "naip_golet: kapılar geçildi, yayım penceresini bekliyor",
   "naip_meyve_bahcesi_bag: kapılar geçildi, yayım penceresini bekliyor",
   "naip_mezarlik: kapılar geçildi, yayım penceresini bekliyor",
   "naip_ahir: kapılar geçildi, yayım penceresini bekliyor",
   "yangin_izi: kapılar geçildi, yayım penceresini bekliyor",
-  "yayım gece penceresini bekliyor (08:01 TSİ): ['naip_golet', 'naip_meyve_bahcesi_bag', 'naip_mezarlik', 'naip_ahir', 'yangin_izi']",
+  "yayım gece penceresini bekliyor (14:21 TSİ): ['naip_golet', 'naip_meyve_bahcesi_bag', 'naip_mezarlik', 'naip_ahir', 'yangin_izi']",
   "başlangıç modelleri gece penceresini bekliyor: ['naip_silo']"
  ],
  "bu_calismada_hatalar": [],

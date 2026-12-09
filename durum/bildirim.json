@@ -1,6 +1,13 @@
 {
  "mesajlar": [
   {
+   "id": "2026-12-09T11:21:57Z-kuyruk-",
+   "zaman": "2026-12-09T11:21:57Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
+  },
+  {
    "id": "2026-12-09T05:01:38Z-kuyruk-",
    "zaman": "2026-12-09T05:01:38Z",
    "tur": "kuyruk",
@@ -1039,13 +1046,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-11-29T22:15:46Z-zayif-ulasim_enerji_altyapisi",
-   "zaman": "2026-11-29T22:15:46Z",
-   "tur": "zayif",
-   "tarif": "ulasim_enerji_altyapisi",
-   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Havalimanı, Demiryolu ve Enerji Tesisi Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.382 < 0.50)."
-  },
-  {
    "id": "2026-11-29T22:16:54Z-yayimlandi-atiksu_aritma",
    "zaman": "2026-11-29T22:16:54Z",
    "tur": "yayimlandi",
@@ -1454,6 +1454,13 @@
   {
    "id": "2026-12-09T05:01:38Z-kuyruk-",
    "zaman": "2026-12-09T05:01:38Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
+  },
+  {
+   "id": "2026-12-09T11:21:57Z-kuyruk-",
+   "zaman": "2026-12-09T11:21:57Z",
    "tur": "kuyruk",
    "tarif": "",
    "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."

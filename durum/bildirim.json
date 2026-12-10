@@ -1,6 +1,13 @@
 {
  "mesajlar": [
   {
+   "id": "2026-12-10T22:31:23Z-kuyruk-",
+   "zaman": "2026-12-10T22:31:23Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Tarif kuyruğu bitti. Fabrika iyileştirme ve yayıma devam ediyor; o da bitince günlük özette uyarırım."
+  },
+  {
    "id": "2026-12-10T15:37:00Z-kuyruk-",
    "zaman": "2026-12-10T15:37:00Z",
    "tur": "kuyruk",
@@ -1137,13 +1144,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-05T20:30:23Z-zayif-naip_otopark",
-   "zaman": "2026-12-05T20:30:23Z",
-   "tur": "zayif",
-   "tarif": "naip_otopark",
-   "mesaj": "Zayıf kaldı, gizli tutuldu: Açık Otopark Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (başarı ölçüsü 0.414 < 0.50)."
-  },
-  {
    "id": "2026-12-06T20:25:53Z-yayimlandi-naip_havaalani_apron",
    "zaman": "2026-12-06T20:25:53Z",
    "tur": "yayimlandi",
@@ -1555,6 +1555,13 @@
    "tur": "kuyruk",
    "tarif": "",
    "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
+  },
+  {
+   "id": "2026-12-10T22:31:23Z-kuyruk-",
+   "zaman": "2026-12-10T22:31:23Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Tarif kuyruğu bitti. Fabrika iyileştirme ve yayıma devam ediyor; o da bitince günlük özette uyarırım."
   }
  ]
 }

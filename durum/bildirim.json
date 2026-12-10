@@ -1,6 +1,13 @@
 {
  "mesajlar": [
   {
+   "id": "2026-12-10T03:02:56Z-kuyruk-",
+   "zaman": "2026-12-10T03:02:56Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
+  },
+  {
    "id": "2026-12-10T01:01:50Z-kuyruk-",
    "zaman": "2026-12-10T01:01:50Z",
    "tur": "kuyruk",
@@ -1102,13 +1109,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-05T02:39:02Z-basladi-iha_open_cities_bina",
-   "zaman": "2026-12-05T02:39:02Z",
-   "tur": "basladi",
-   "tarif": "iha_open_cities_bina",
-   "mesaj": "Eğitim başladı: İHA Bina Ayak İzi Segmentasyonu - Open Cities AI (15 cm, 7 Afrika şehri) (2244 öğe, ~5 CR)."
-  },
-  {
    "id": "2026-12-05T17:30:59Z-yayimlandi-iha_open_cities_bina",
    "zaman": "2026-12-05T17:30:59Z",
    "tur": "yayimlandi",
@@ -1517,6 +1517,13 @@
   {
    "id": "2026-12-10T01:01:50Z-kuyruk-",
    "zaman": "2026-12-10T01:01:50Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
+  },
+  {
+   "id": "2026-12-10T03:02:56Z-kuyruk-",
+   "zaman": "2026-12-10T03:02:56Z",
    "tur": "kuyruk",
    "tarif": "",
    "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."

@@ -1,6 +1,13 @@
 {
  "mesajlar": [
   {
+   "id": "2026-12-10T09:00:09Z-kuyruk-",
+   "zaman": "2026-12-10T09:00:09Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
+  },
+  {
    "id": "2026-12-10T05:53:58Z-kuyruk-",
    "zaman": "2026-12-10T05:53:58Z",
    "tur": "kuyruk",
@@ -1116,13 +1123,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-05T17:31:58Z-yayimlandi-naip_akaryakit_istasyonu",
-   "zaman": "2026-12-05T17:31:58Z",
-   "tur": "yayimlandi",
-   "tarif": "naip_akaryakit_istasyonu",
-   "mesaj": "Yayımlandı: Akaryakıt İstasyonu Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (ölçü %64.1, 1291 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/abd-akaryakit-istasyonu-seg-naip-yolo11s-seg"
-  },
-  {
    "id": "2026-12-05T17:35:00Z-basladi-naip_otopark",
    "zaman": "2026-12-05T17:35:00Z",
    "tur": "basladi",
@@ -1531,6 +1531,13 @@
   {
    "id": "2026-12-10T05:53:58Z-kuyruk-",
    "zaman": "2026-12-10T05:53:58Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
+  },
+  {
+   "id": "2026-12-10T09:00:09Z-kuyruk-",
+   "zaman": "2026-12-10T09:00:09Z",
    "tur": "kuyruk",
    "tarif": "",
    "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."

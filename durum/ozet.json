@@ -461,7 +461,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-10T03:02:56Z",
+ "son_calisma": "2026-12-10T03:03:01Z",
  "bu_calismada_yapilanlar": [
   "başlangıç modelleri gece penceresini bekliyor: ['naip_silo']"
  ],
@@ -508,6 +508,9 @@
   "2026-12-09": {
    "puan_ilk": 23947,
    "telegram": "2026-12-09T23:52+00:00"
+  },
+  "2026-12-10": {
+   "puan_ilk": 24267
   }
  }
 }

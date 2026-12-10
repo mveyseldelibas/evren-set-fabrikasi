@@ -394,3 +394,29 @@ class YuklemeYoluTesti(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestIsYorumu(unittest.TestCase):                                   # 10.12: iş kalmadıysa uyarır
+    def test_bekleyen_tarif(self):
+        from cekirdek.ozet_bildir import is_yorumu
+        y = is_yorumu([{"id": "a", "durum": "bekliyor"}], {"a"})
+        self.assertIn("sırada 1", y[0])
+
+    def test_kayittan_dusen_bekleyen_sayilmaz(self):
+        from cekirdek.ozet_bildir import is_yorumu
+        y = is_yorumu([{"id": "eski", "durum": "bekliyor"}], {"baska"})
+        self.assertTrue(y[0].startswith("⚠️"))
+
+    def test_iyilestirme_surerken_uyarmaz(self):
+        from cekirdek.ozet_bildir import is_yorumu
+        o = {"id": "z", "durum": "zayif", "surum_id": "s", "metrik": {"kapi_olcusu": 0.4}}
+        self.assertIn("iyileştirilecek zayıf set 1", is_yorumu([o], {"z"})[0])
+
+    def test_hic_is_yoksa_uyarir(self):
+        from cekirdek.ozet_bildir import is_yorumu
+        ogeler = [{"id": "y", "durum": "yayimlandi"}, {"id": "z", "durum": "zayif", "iyi": {"durum": "zayif"}},
+                  {"id": "d", "durum": "zayif", "surum_id": "s", "metrik": {"kapi_olcusu": 0.1}}]
+        y = is_yorumu(ogeler, {"y", "z", "d"})
+        self.assertTrue(y[0].startswith("⚠️"))
+        self.assertIn("yeni iş bul", y[1])
+

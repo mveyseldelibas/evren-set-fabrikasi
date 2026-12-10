@@ -557,8 +557,13 @@ class Fabrika:
             dm.gonder(self.kok)
 
     def bitir(self) -> None:
-        if kq.kalan_tarif(self.d.kuyruk) < 5:
-            self.d.bildir("kuyruk", f"Kuyrukta yalnız {kq.kalan_tarif(self.d.kuyruk)} tarif kaldı; yenilerini ekleyin.")
+        # 10.12: uyarı her koşuda değil, yalnız kalan sayısı DEĞİŞİNCE (günde 5-6 kez aynı "0 tarif" mesajı geliyordu).
+        # Kuyruk boşken ne yapıldığı ve iş kalıp kalmadığı günlük özette yorumlanır (cekirdek/ozet_bildir.is_yorumu).
+        kalan = kq.kalan_tarif(self.d.kuyruk)
+        if kalan < 5 and self.d.ozet.get("kuyruk_uyari_kalan") != kalan:
+            self.d.bildir("kuyruk", f"Kuyrukta yalnız {kalan} tarif kaldı; yenilerini ekleyin." if kalan else
+                          "Tarif kuyruğu bitti. Fabrika iyileştirme ve yayıma devam ediyor; o da bitince günlük özette uyarırım.")
+        self.d.ozet["kuyruk_uyari_kalan"] = kalan
         self.gonder()
 
 

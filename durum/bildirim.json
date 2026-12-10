@@ -1,6 +1,13 @@
 {
  "mesajlar": [
   {
+   "id": "2026-12-10T14:28:46Z-kuyruk-",
+   "zaman": "2026-12-10T14:28:46Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
+  },
+  {
    "id": "2026-12-10T09:00:09Z-kuyruk-",
    "zaman": "2026-12-10T09:00:09Z",
    "tur": "kuyruk",
@@ -1123,13 +1130,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-05T17:35:00Z-basladi-naip_otopark",
-   "zaman": "2026-12-05T17:35:00Z",
-   "tur": "basladi",
-   "tarif": "naip_otopark",
-   "mesaj": "Eğitim başladı: Açık Otopark Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (1294 öğe, ~3 CR)."
-  },
-  {
    "id": "2026-12-05T17:37:26Z-basladi-naip_havaalani_apron",
    "zaman": "2026-12-05T17:37:26Z",
    "tur": "basladi",
@@ -1538,6 +1538,13 @@
   {
    "id": "2026-12-10T09:00:09Z-kuyruk-",
    "zaman": "2026-12-10T09:00:09Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
+  },
+  {
+   "id": "2026-12-10T14:28:46Z-kuyruk-",
+   "zaman": "2026-12-10T14:28:46Z",
    "tur": "kuyruk",
    "tarif": "",
    "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."

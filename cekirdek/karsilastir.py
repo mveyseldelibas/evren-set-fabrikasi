@@ -36,7 +36,8 @@ def varyant_tarif(tarif: dict, mimari: str) -> dict:
 
 
 def _denenmis(o: dict) -> set:
-    s = {o.get("mimari_taban")} | set((o.get("karsilastirma") or {}).keys())
+    # Platform tarafında düşen eğitim (ör. 11.12 sunucu diski doldu) bir kez yeniden denenebilir.
+    s = {o.get("mimari_taban")} | {m for m, k in (o.get("karsilastirma") or {}).items() if k.get("durum") != "platform_hata"}
     iy = o.get("iyi") or {}
     if iy.get("mimari"):
         s.add(iy["mimari"])
@@ -109,7 +110,8 @@ def baslat(f, en_cok: int | None = None) -> int:
             k[mim] = {"durum": "atlandi", "neden": f"pahalı ({tahmin:.1f} CR tahmin)", "zaman": kq.simdi()}
             continue
         is_id = f.api.egitim_baslat(o["proje_id"], govde)
-        k[mim] = {"durum": "egitimde", "is_id": is_id, "model_adi": t2["model_adi"], "zaman": kq.simdi()}
+        tekrar = (k.get(mim) or {}).get("tekrar", 0) + (1 if (k.get(mim) or {}).get("durum") == "platform_hata" else 0)
+        k[mim] = {"durum": "egitimde", "is_id": is_id, "model_adi": t2["model_adi"], "zaman": kq.simdi(), "tekrar": tekrar}
         f.d.eylem(f"{o['id']}: karşılaştırma eğitimi başladı ({mim})")
         n += 1
     return n
@@ -176,7 +178,10 @@ def izle(f) -> None:
                 j = f.api.is_getir(k["is_id"])
                 st = str(j.get("status", "")).upper()
                 if st in iyilestir.HATA:
-                    k.update(durum="hata", neden=st)
+                    msg, kat = str(j.get("error_message") or ""), str(j.get("error_category") or "")
+                    platform = (kat == "DATA_PREP" or "No space left" in msg or "best.pt uretilmedi" in msg)
+                    k.update(durum="platform_hata" if platform and k.get("tekrar", 0) < 1 else "hata",
+                             neden=f"{st} {kat} {msg.split(chr(10))[-1][:100]}".strip())
                     continue
                 if st not in iyilestir.BITIS:
                     continue

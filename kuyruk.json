@@ -1716,9 +1716,10 @@
    "karsilastirma": {
     "yolo11m-seg": {
      "durum": "egitimde",
-     "is_id": "01a266f4-0d23-79a3-9c76-87dad1b3aa52",
+     "is_id": "01a26769-428a-71f1-855d-a01741481d7e",
      "model_adi": "iha-bina-seg-opencities-yolo11m-seg",
-     "zaman": "2026-12-11T21:13:20Z"
+     "zaman": "2026-12-11T23:21:22Z",
+     "tekrar": 1
     }
    }
   },
@@ -5971,9 +5972,10 @@
    "karsilastirma": {
     "yolo11m-cls": {
      "durum": "egitimde",
-     "is_id": "01a266f3-d895-7c21-9f9f-691eaa87fe6a",
+     "is_id": "01a26769-2b9a-7a81-a498-50fd8c17445e",
      "model_adi": "tr-arazi-ortusu-cls-sentinel2-yolo11m-cls",
-     "zaman": "2026-12-11T21:13:07Z"
+     "zaman": "2026-12-11T23:21:16Z",
+     "tekrar": 1
     }
    }
   },
@@ -6316,10 +6318,22 @@
    "proje_acik": "2026-12-11T21:13:13Z",
    "karsilastirma": {
     "yolo11m-seg": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a266f3-f8df-7803-8781-7c054c1ebcc0",
      "model_adi": "abd-tenis-kortu-seg-naip-yolo11m-seg",
-     "zaman": "2026-12-11T21:13:15Z"
+     "zaman": "2026-12-11T21:13:15Z",
+     "model_id": "01a266fc-8969-70e0-8e41-f791bdefb2ef",
+     "metrik": {
+      "mAP50": 0.78882,
+      "mask_mAP50": 0.79234,
+      "mAP50_95": 0.60066,
+      "mask_mAP50_95": 0.44991,
+      "precision": 0.82227,
+      "recall": 0.81937,
+      "kapi_olcusu": 0.79234
+     },
+     "cr": "1.54",
+     "yayina_hazir": true
     }
    }
   },
@@ -6462,7 +6476,17 @@
     "recall": 0.7596,
     "kapi_olcusu": 0.75491
    },
-   "cr_gercek": "0.49"
+   "cr_gercek": "0.49",
+   "proje_acik": "2026-12-11T23:21:24Z",
+   "karsilastirma": {
+    "yolo11m-cls": {
+     "durum": "egitimde",
+     "is_id": "01a26769-5c7e-74f1-b6fe-e19fcfc8361d",
+     "model_adi": "tr-arazi-kullanimi-osm-cls-sentinel2-yolo11m-cls",
+     "zaman": "2026-12-11T23:21:28Z",
+     "tekrar": 0
+    }
+   }
   },
   {
    "id": "naip_depolama_tanki",
@@ -7467,9 +7491,10 @@
    "karsilastirma": {
     "yolo11m-seg": {
      "durum": "egitimde",
-     "is_id": "01a266f4-2299-7852-a10e-7d1ead39548c",
+     "is_id": "01a26769-49fa-7a31-aa09-2deced19613b",
      "model_adi": "abd-mezarlik-seg-naip-yolo11m-seg",
-     "zaman": "2026-12-11T21:13:25Z"
+     "zaman": "2026-12-11T23:21:24Z",
+     "tekrar": 1
     }
    }
   },
@@ -7694,9 +7719,10 @@
    "karsilastirma": {
     "yolo11m-seg": {
      "durum": "egitimde",
-     "is_id": "01a266f3-ee20-7223-9b9d-74b4427d5cfe",
+     "is_id": "01a26769-3407-74a1-83c7-adf96c05f3c9",
      "model_adi": "tr-yangin-izi-seg-sentinel2-yolo11m-seg",
-     "zaman": "2026-12-11T21:13:13Z"
+     "zaman": "2026-12-11T23:21:18Z",
+     "tekrar": 1
     }
    }
   },

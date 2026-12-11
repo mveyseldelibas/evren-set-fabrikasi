@@ -466,14 +466,16 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-11T21:13:28Z",
+ "son_calisma": "2026-12-11T23:21:32Z",
  "bu_calismada_yapilanlar": [
+  "naip_tenis_kortu: karşılaştırma bitti (yolo11m-seg %79.2)",
   "arazi_ortusu_siniflandirma: karşılaştırma eğitimi başladı (yolo11m-cls)",
   "yangin_izi: karşılaştırma eğitimi başladı (yolo11m-seg)",
-  "naip_tenis_kortu: karşılaştırma eğitimi başladı (yolo11m-seg)",
   "iha_open_cities_bina: karşılaştırma eğitimi başladı (yolo11m-seg)",
   "naip_mezarlik: karşılaştırma eğitimi başladı (yolo11m-seg)",
-  "başlangıç modelleri gece penceresini bekliyor: ['naip_silo']"
+  "arazi_kullanimi_osm_siniflandirma: karşılaştırma eğitimi başladı (yolo11m-cls)",
+  "başlangıç modelleri gece penceresini bekliyor: ['naip_silo']",
+  "karşılaştırma yayımı gece penceresini bekliyor: ['naip_tenis_kortu:yolo11m-seg']"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 56,

@@ -84,6 +84,11 @@
    "yeni_yukleme": 0,
    "set_yayin": 0,
    "model_yayin": 0
+  },
+  "2026-12-11": {
+   "yeni_yukleme": 0,
+   "set_yayin": 0,
+   "model_yayin": 0
   }
  },
  "yayinlananlar": [
@@ -461,10 +466,8 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-10T22:31:28Z",
- "bu_calismada_yapilanlar": [
-  "başlangıç modelleri gece penceresini bekliyor: ['naip_silo']"
- ],
+ "son_calisma": "2026-12-11T03:42:28Z",
+ "bu_calismada_yapilanlar": [],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 56,
  "kalan_tarif": 0,

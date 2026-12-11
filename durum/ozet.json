@@ -466,8 +466,10 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-11T15:31:25Z",
- "bu_calismada_yapilanlar": [],
+ "son_calisma": "2026-12-11T15:32:02Z",
+ "bu_calismada_yapilanlar": [
+  "başlangıç modelleri gece penceresini bekliyor: ['naip_silo']"
+ ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 56,
  "kalan_tarif": 0,

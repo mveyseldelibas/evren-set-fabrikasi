@@ -102,10 +102,13 @@ class KarsilastirTesti(unittest.TestCase):
         f.yayimla_hazirlar(bekle=False)
         self.assertEqual(o["durum"], "yayimlandi")
 
-    def test_yayimlanmis_ve_uzak_setler_denenmez(self):       # 02.12: yalnız fayda
+    def test_oncelik_yayimlanmis_ve_uzak_setler(self):       # 12.12: haklar doldurulur, sıra korunur
         self._durum(0, 0)
-        f = kur(Api({}), [oge("t1", durum="yayimlandi", olcu=0.55), oge("t2", olcu=0.25)])
-        self.assertEqual(karsilastir.baslat(f), 0)
+        f = kur(Api({}), [oge("t2", olcu=0.25), oge("t1", durum="yayimlandi", olcu=0.55), oge("t3", olcu=0.45),
+                          oge("t4", olcu=0.05)])
+        sira = [o["id"] for _, o, _, _ in karsilastir.adaylar(f)]
+        self.assertEqual(sira, ["t3", "t1", "t2"])                 # kapıya yakın > yayımlanmış > uzak; çok zayıf yok
+        self.assertEqual(karsilastir.baslat(f), 3)
 
 
 class KurSaklaTesti(unittest.TestCase):         # 02.12: öğleden sonra kur, sürümde sakla, gece indir ve yükle

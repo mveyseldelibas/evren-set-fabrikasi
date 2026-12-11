@@ -128,6 +128,10 @@ class EvrenApi:
                     "set görünürlüğü")
 
     # -- eğitim --------------------------------------------------------------------------
+    def proje_gorunurluk(self, proje_id, gorunurluk) -> None:
+        self._tamam(self._iste("PATCH", f"/projects/{proje_id}", headers=self.hj, json={"visibility": gorunurluk}),
+                    "proje görünürlüğü")
+
     def proje_olustur(self, ad, aciklama) -> str:
         r = self._tamam(self._iste("POST", "/projects", headers=self.hj, json={
             "name": ad, "description": aciklama[:300], "visibility": "public"}), "proje")

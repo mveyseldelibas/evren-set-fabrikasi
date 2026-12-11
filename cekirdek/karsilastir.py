@@ -1,7 +1,9 @@
 """Mimari karşılaştırması: boş günlük eğitim haklarını aynı sette başka mimarilerle eğitimle doldurur (02.12.2026).
 
-Sahip (02.12): önce "maksimum yap günlük", ardından "puan için değil, faydalı olsun". Bu yüzden yalnız kapıya yakın
-(%35-50) zayıf setlerde, daha iyi bir mimarinin seti kullanılabilir modele taşıma şansı olduğu yerde çalışır.
+Sahip (02.12): önce "maksimum yap günlük", ardından "puan için değil, faydalı olsun" (yalnız %35-50 zayıf setler).
+Sahip (12.12): "belirledik ama yetmedi" -> günlük eğitim haklarını doldur: yayımlanmış setler ve ölçüsü EN_AZ_OLCU
+üstündeki zayıf setler de karşılaştırmaya girer. Öncelik: kapıya yakın zayıf (%35-50) > yayımlanmış > öteki zayıf.
+Eğitimler herkese açık projede koşar (eğitim bitişi ve model oluşturma olayları yalnız açık projede sayılır).
 
 Kurallar (sayı şişirme yok, her eğitim gerçek bir ölçüm):
   - Aynı set sürümü, farklı mimari. Her set ve mimari için EN ÇOK BİR eğitim; denenen bir daha denenmez.
@@ -46,18 +48,19 @@ def adaylar(f) -> list:
     adlar = {m.get("name") for m in f.api.modeller()}
     c = []
     for o in f.d.kuyruk["ogeler"]:
-        if o["durum"] != "zayif" or not o.get("surum_id") or not o.get("proje_id"):
+        if o["durum"] not in ("zayif", "yayimlandi") or not o.get("surum_id") or not o.get("proje_id"):
+            continue
+        olcu = (o.get("metrik") or {}).get("kapi_olcusu") or 0
+        if o["durum"] == "zayif" and olcu < EN_AZ_OLCU:          # etiket sorunu baskın: mimari değişikliği anlamsız
             continue
         tarif = f.tarif_yukle(o["id"]).TARIF
-        olcu = (o.get("metrik") or {}).get("kapi_olcusu") or 0
-        if not (kapilar.BASLANGIC_ESIK <= olcu < kapilar.ESIK):   # 02.12 sahip: yalnız fayda; eşiğe yakın, geçme şansı olan setler
-            continue
         denenen = _denenmis(o) | {tarif["mimari"]}
         for sira, mim in enumerate(VARYANT.get(tarif["gorev"], [])):
             if mim in denenen or varyant_tarif(tarif, mim)["model_adi"] in adlar:
                 continue
             # kapıya yakın (%35-50) setler önce: yayıma girme şansı olan; sonra yayımlanmışlar, sonra ötekiler
-            bant = 0 if 0.35 <= olcu < kapilar.ESIK else (1 if o["durum"] == "yayimlandi" else 2)
+            bant = (0 if o["durum"] == "zayif" and kapilar.BASLANGIC_ESIK <= olcu < kapilar.ESIK
+                    else (1 if o["durum"] == "yayimlandi" else 2))
             c.append(((bant, sira, -olcu), o, tarif, mim))
             break                       # set başına bir koşuda tek mimari (setler arasında dağılsın)
     return sorted(c, key=lambda a: a[0])
@@ -83,6 +86,12 @@ def baslat(f, en_cok: int | None = None) -> int:
     for _, o, tarif, mim in adaylar(f):
         if n >= bos:
             break
+        if not o.get("proje_acik") and hasattr(f.api, "proje_gorunurluk"):   # 12.12: olaylar yalnız açık projede sayılır
+            try:
+                f.api.proje_gorunurluk(o["proje_id"], "public")
+                o["proje_acik"] = kq.simdi()
+            except Exception as e:
+                f.d.hata(f"{o['id']} proje açılamadı: {type(e).__name__} {str(e)[:120]}")
         t2 = varyant_tarif(tarif, mim)
         govde = egitim.govde(t2, o["surum_id"], t2["epok"])
         j = f.api.egitim_kuru(o["proje_id"], govde)

@@ -466,8 +466,13 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-11T15:32:02Z",
+ "son_calisma": "2026-12-11T21:13:26Z",
  "bu_calismada_yapilanlar": [
+  "arazi_ortusu_siniflandirma: karşılaştırma eğitimi başladı (yolo11m-cls)",
+  "yangin_izi: karşılaştırma eğitimi başladı (yolo11m-seg)",
+  "naip_tenis_kortu: karşılaştırma eğitimi başladı (yolo11m-seg)",
+  "iha_open_cities_bina: karşılaştırma eğitimi başladı (yolo11m-seg)",
+  "naip_mezarlik: karşılaştırma eğitimi başladı (yolo11m-seg)",
   "başlangıç modelleri gece penceresini bekliyor: ['naip_silo']"
  ],
  "bu_calismada_hatalar": [],

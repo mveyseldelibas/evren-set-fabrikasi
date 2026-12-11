@@ -1711,7 +1711,16 @@
     "recall": 0.71098,
     "kapi_olcusu": 0.76548
    },
-   "cr_gercek": "1.80"
+   "cr_gercek": "1.80",
+   "proje_acik": "2026-12-11T21:13:16Z",
+   "karsilastirma": {
+    "yolo11m-seg": {
+     "durum": "egitimde",
+     "is_id": "01a266f4-0d23-79a3-9c76-87dad1b3aa52",
+     "model_adi": "iha-bina-seg-opencities-yolo11m-seg",
+     "zaman": "2026-12-11T21:13:20Z"
+    }
+   }
   },
   {
    "id": "sanayi_bolgesi",
@@ -5957,7 +5966,16 @@
     "recall": 0.9205,
     "kapi_olcusu": 0.9205
    },
-   "cr_gercek": "0.70"
+   "cr_gercek": "0.70",
+   "proje_acik": "2026-12-11T21:13:00Z",
+   "karsilastirma": {
+    "yolo11m-cls": {
+     "durum": "egitimde",
+     "is_id": "01a266f3-d895-7c21-9f9f-691eaa87fe6a",
+     "model_adi": "tr-arazi-ortusu-cls-sentinel2-yolo11m-cls",
+     "zaman": "2026-12-11T21:13:07Z"
+    }
+   }
   },
   {
    "id": "urun_turu_siniflandirma",
@@ -6294,7 +6312,16 @@
     "recall": 0.8211,
     "kapi_olcusu": 0.80484
    },
-   "cr_gercek": "1.29"
+   "cr_gercek": "1.29",
+   "proje_acik": "2026-12-11T21:13:13Z",
+   "karsilastirma": {
+    "yolo11m-seg": {
+     "durum": "egitimde",
+     "is_id": "01a266f3-f8df-7803-8781-7c054c1ebcc0",
+     "model_adi": "abd-tenis-kortu-seg-naip-yolo11m-seg",
+     "zaman": "2026-12-11T21:13:15Z"
+    }
+   }
   },
   {
    "id": "arazi_kullanimi_osm_siniflandirma",
@@ -7435,7 +7462,16 @@
     "recall": 0.64,
     "kapi_olcusu": 0.75775
    },
-   "cr_gercek": "1.38"
+   "cr_gercek": "1.38",
+   "proje_acik": "2026-12-11T21:13:24Z",
+   "karsilastirma": {
+    "yolo11m-seg": {
+     "durum": "egitimde",
+     "is_id": "01a266f4-2299-7852-a10e-7d1ead39548c",
+     "model_adi": "abd-mezarlik-seg-naip-yolo11m-seg",
+     "zaman": "2026-12-11T21:13:25Z"
+    }
+   }
   },
   {
    "id": "naip_sera",
@@ -7653,7 +7689,16 @@
     "recall": 0.80168,
     "kapi_olcusu": 0.80998
    },
-   "cr_gercek": "2.24"
+   "cr_gercek": "2.24",
+   "proje_acik": "2026-12-11T21:13:08Z",
+   "karsilastirma": {
+    "yolo11m-seg": {
+     "durum": "egitimde",
+     "is_id": "01a266f3-ee20-7223-9b9d-74b4427d5cfe",
+     "model_adi": "tr-yangin-izi-seg-sentinel2-yolo11m-seg",
+     "zaman": "2026-12-11T21:13:13Z"
+    }
+   }
   },
   {
    "id": "naip_gunes_paneli",

@@ -2355,7 +2355,17 @@
     "recall": 0.71053,
     "kapi_olcusu": 0.52007
    },
-   "cr_gercek": "2.92"
+   "cr_gercek": "2.92",
+   "proje_acik": "2026-12-12T22:01:04Z",
+   "karsilastirma": {
+    "yolo11m-seg": {
+     "durum": "egitimde",
+     "is_id": "01a26c46-2ec6-7e83-ba24-7987606156f2",
+     "model_adi": "tr-futbol-sahasi-seg-sentinel2-yolo11m-seg",
+     "zaman": "2026-12-12T22:01:09Z",
+     "tekrar": 0
+    }
+   }
   },
   {
    "id": "insaat_alani",
@@ -2736,7 +2746,17 @@
     "recall": 0.55253,
     "kapi_olcusu": 0.55085
    },
-   "cr_gercek": "2.49"
+   "cr_gercek": "2.49",
+   "proje_acik": "2026-12-12T22:00:55Z",
+   "karsilastirma": {
+    "yolo11m-seg": {
+     "durum": "egitimde",
+     "is_id": "01a26c46-0e72-7a73-8201-dcc05c16d12f",
+     "model_adi": "tr-gunes-santrali-seg-sentinel2-yolo11m-seg",
+     "zaman": "2026-12-12T22:01:01Z",
+     "tekrar": 0
+    }
+   }
   },
   {
    "id": "maden_ocagi",
@@ -6011,6 +6031,13 @@
      "zaman": "2026-12-11T23:21:16Z",
      "tekrar": 1,
      "neden": "FAILED TRAINER_ERROR EVREN: Epoch 40/40 — loss: 0.1297, top1: 92.1%, train: 3.5s, 1440 img/s, vr"
+    },
+    "yolov8s-cls": {
+     "durum": "egitimde",
+     "is_id": "01a26c46-5a57-7212-b924-e74e7af74944",
+     "model_adi": "tr-arazi-ortusu-cls-sentinel2-yolov8s-cls",
+     "zaman": "2026-12-12T22:01:20Z",
+     "tekrar": 0
     }
    }
   },
@@ -7500,7 +7527,17 @@
     "recall": 0.5658,
     "kapi_olcusu": 0.51796
    },
-   "cr_gercek": "1.29"
+   "cr_gercek": "1.29",
+   "proje_acik": "2026-12-12T22:01:12Z",
+   "karsilastirma": {
+    "yolo11m-seg": {
+     "durum": "egitimde",
+     "is_id": "01a26c46-43e3-76e3-9be2-c7b68282c215",
+     "model_adi": "abd-meyve-bag-seg-naip-yolo11m-seg",
+     "zaman": "2026-12-12T22:01:15Z",
+     "tekrar": 0
+    }
+   }
   },
   {
    "id": "naip_mezarlik",
@@ -7721,12 +7758,11 @@
    "proje_acik": "2026-12-12T07:49:57Z",
    "karsilastirma": {
     "yolo11m-seg": {
-     "durum": "platform_hata",
-     "is_id": "01a2693a-ebf5-7e53-8fec-7499554a09b2",
+     "durum": "egitimde",
+     "is_id": "01a26c45-f6c0-7a71-852a-db2adc92a126",
      "model_adi": "abd-ahir-seg-naip-yolo11m-seg",
-     "zaman": "2026-12-12T07:49:59Z",
-     "tekrar": 0,
-     "neden": "FAILED TRAINER_ERROR EVREN: yükleniyor training/01a2693a-ebf5-7e53-8"
+     "zaman": "2026-12-12T22:00:55Z",
+     "tekrar": 1
     }
    }
   },

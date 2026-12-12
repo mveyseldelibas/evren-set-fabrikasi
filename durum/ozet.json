@@ -471,8 +471,16 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-12T03:33:41Z",
- "bu_calismada_yapilanlar": [],
+ "son_calisma": "2026-12-12T05:54:24Z",
+ "bu_calismada_yapilanlar": [
+  "naip_depolama_tanki: karşılaştırma eğitimi başladı (yolo11m-seg)",
+  "mezarlik: karşılaştırma eğitimi başladı (yolo11m-seg)",
+  "atiksu_aritma: karşılaştırma eğitimi başladı (yolo11m-seg)",
+  "naip_golet: karşılaştırma eğitimi başladı (yolo11m-seg)",
+  "naip_akaryakit_istasyonu: karşılaştırma eğitimi başladı (yolo11m-seg)",
+  "başlangıç modelleri gece penceresini bekliyor: ['naip_silo']",
+  "karşılaştırma yayımı gece penceresini bekliyor: ['naip_tenis_kortu:yolo11m-seg']"
+ ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 56,
  "kalan_tarif": 0,

@@ -1715,11 +1715,12 @@
    "proje_acik": "2026-12-11T21:13:16Z",
    "karsilastirma": {
     "yolo11m-seg": {
-     "durum": "egitimde",
+     "durum": "hata",
      "is_id": "01a26769-428a-71f1-855d-a01741481d7e",
      "model_adi": "iha-bina-seg-opencities-yolo11m-seg",
      "zaman": "2026-12-11T23:21:22Z",
-     "tekrar": 1
+     "tekrar": 1,
+     "neden": "FAILED UNKNOWN Slurm: FAILED"
     }
    }
   },
@@ -2001,7 +2002,17 @@
     "recall": 0.67302,
     "kapi_olcusu": 0.68088
    },
-   "cr_gercek": "2.50"
+   "cr_gercek": "2.50",
+   "proje_acik": "2026-12-12T05:54:07Z",
+   "karsilastirma": {
+    "yolo11m-seg": {
+     "durum": "egitimde",
+     "is_id": "01a268d0-e6be-7770-a803-abc4780b68bd",
+     "model_adi": "tr-mezarlik-seg-sentinel2-yolo11m-seg",
+     "zaman": "2026-12-12T05:54:11Z",
+     "tekrar": 0
+    }
+   }
   },
   {
    "id": "meyve_bahcesi_ve_bag",
@@ -4901,7 +4912,17 @@
     "recall": 0.67029,
     "kapi_olcusu": 0.66161
    },
-   "cr_gercek": "1.44"
+   "cr_gercek": "1.44",
+   "proje_acik": "2026-12-12T05:54:12Z",
+   "karsilastirma": {
+    "yolo11m-seg": {
+     "durum": "egitimde",
+     "is_id": "01a268d0-fadc-79b3-8f2a-94010292cfdc",
+     "model_adi": "tr-atiksu-aritma-seg-sentinel2-yolo11m-seg",
+     "zaman": "2026-12-12T05:54:17Z",
+     "tekrar": 0
+    }
+   }
   },
   {
    "id": "buyuk_otopark",
@@ -5971,11 +5992,12 @@
    "proje_acik": "2026-12-11T21:13:00Z",
    "karsilastirma": {
     "yolo11m-cls": {
-     "durum": "egitimde",
+     "durum": "hata",
      "is_id": "01a26769-2b9a-7a81-a498-50fd8c17445e",
      "model_adi": "tr-arazi-ortusu-cls-sentinel2-yolo11m-cls",
      "zaman": "2026-12-11T23:21:16Z",
-     "tekrar": 1
+     "tekrar": 1,
+     "neden": "FAILED TRAINER_ERROR EVREN: Epoch 40/40 — loss: 0.1297, top1: 92.1%, train: 3.5s, 1440 img/s, vr"
     }
    }
   },
@@ -6480,11 +6502,12 @@
    "proje_acik": "2026-12-11T23:21:24Z",
    "karsilastirma": {
     "yolo11m-cls": {
-     "durum": "egitimde",
+     "durum": "hata",
      "is_id": "01a26769-5c7e-74f1-b6fe-e19fcfc8361d",
      "model_adi": "tr-arazi-kullanimi-osm-cls-sentinel2-yolo11m-cls",
      "zaman": "2026-12-11T23:21:28Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "neden": "FAILED UNKNOWN Slurm: FAILED"
     }
    }
   },
@@ -6583,7 +6606,17 @@
     "recall": 0.66221,
     "kapi_olcusu": 0.71978
    },
-   "cr_gercek": "1.03"
+   "cr_gercek": "1.03",
+   "proje_acik": "2026-12-12T05:54:01Z",
+   "karsilastirma": {
+    "yolo11m-seg": {
+     "durum": "egitimde",
+     "is_id": "01a268d0-c8e6-7ce3-9983-45fd50d0758a",
+     "model_adi": "abd-depolama-tanki-seg-naip-yolo11m-seg",
+     "zaman": "2026-12-12T05:54:04Z",
+     "tekrar": 0
+    }
+   }
   },
   {
    "id": "naip_silo",
@@ -6868,7 +6901,17 @@
     "recall": 0.75476,
     "kapi_olcusu": 0.64115
    },
-   "cr_gercek": "2.83"
+   "cr_gercek": "2.83",
+   "proje_acik": "2026-12-12T05:54:20Z",
+   "karsilastirma": {
+    "yolo11m-seg": {
+     "durum": "egitimde",
+     "is_id": "01a268d1-13d6-7b10-90a9-2a0d78f4b991",
+     "model_adi": "abd-akaryakit-istasyonu-seg-naip-yolo11m-seg",
+     "zaman": "2026-12-12T05:54:23Z",
+     "tekrar": 0
+    }
+   }
   },
   {
    "id": "naip_otopark",
@@ -7280,7 +7323,17 @@
     "recall": 0.63,
     "kapi_olcusu": 0.6536
    },
-   "cr_gercek": "1.30"
+   "cr_gercek": "1.30",
+   "proje_acik": "2026-12-12T05:54:17Z",
+   "karsilastirma": {
+    "yolo11m-seg": {
+     "durum": "egitimde",
+     "is_id": "01a268d1-082c-7d00-8171-c7eb040648b6",
+     "model_adi": "abd-golet-seg-naip-yolo11m-seg",
+     "zaman": "2026-12-12T05:54:20Z",
+     "tekrar": 0
+    }
+   }
   },
   {
    "id": "naip_meyve_bahcesi_bag",
@@ -7490,11 +7543,12 @@
    "proje_acik": "2026-12-11T21:13:24Z",
    "karsilastirma": {
     "yolo11m-seg": {
-     "durum": "egitimde",
+     "durum": "hata",
      "is_id": "01a26769-49fa-7a31-aa09-2deced19613b",
      "model_adi": "abd-mezarlik-seg-naip-yolo11m-seg",
      "zaman": "2026-12-11T23:21:24Z",
-     "tekrar": 1
+     "tekrar": 1,
+     "neden": "FAILED TRAINER_ERROR EVREN: Epoch 46/50 — loss"
     }
    }
   },
@@ -7718,11 +7772,12 @@
    "proje_acik": "2026-12-11T21:13:08Z",
    "karsilastirma": {
     "yolo11m-seg": {
-     "durum": "egitimde",
+     "durum": "hata",
      "is_id": "01a26769-3407-74a1-83c7-adf96c05f3c9",
      "model_adi": "tr-yangin-izi-seg-sentinel2-yolo11m-seg",
      "zaman": "2026-12-11T23:21:18Z",
-     "tekrar": 1
+     "tekrar": 1,
+     "neden": "FAILED TRAINER_ERROR EVREN: Epoch 56/60 — los"
     }
    }
   },

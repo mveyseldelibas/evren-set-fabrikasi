@@ -471,7 +471,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-12T22:01:21Z",
+ "son_calisma": "2026-12-12T22:01:24Z",
  "bu_calismada_yapilanlar": [
   "naip_ahir: karşılaştırma eğitimi başladı (yolo11m-seg)",
   "gunes_enerjisi: karşılaştırma eğitimi başladı (yolo11m-seg)",
@@ -533,6 +533,9 @@
   },
   "2026-12-12": {
    "puan_ilk": 24514
+  },
+  "2026-12-13": {
+   "puan_ilk": 24691
   }
  },
  "kuyruk_uyari_kalan": 0

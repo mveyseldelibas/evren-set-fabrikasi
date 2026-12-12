@@ -2006,12 +2006,11 @@
    "proje_acik": "2026-12-12T05:54:07Z",
    "karsilastirma": {
     "yolo11m-seg": {
-     "durum": "platform_hata",
-     "is_id": "01a268d0-e6be-7770-a803-abc4780b68bd",
+     "durum": "egitimde",
+     "is_id": "01a2693a-c9ce-7b52-954c-a373f17ce3f3",
      "model_adi": "tr-mezarlik-seg-sentinel2-yolo11m-seg",
-     "zaman": "2026-12-12T05:54:11Z",
-     "tekrar": 0,
-     "neden": "FAILED DATA_PREP Veri hazirlama hatasi: [Errno 28] No space left on device: '…'"
+     "zaman": "2026-12-12T07:49:51Z",
+     "tekrar": 1
     }
    }
   },
@@ -6623,12 +6622,11 @@
    "proje_acik": "2026-12-12T05:54:01Z",
    "karsilastirma": {
     "yolo11m-seg": {
-     "durum": "platform_hata",
-     "is_id": "01a268d0-c8e6-7ce3-9983-45fd50d0758a",
+     "durum": "egitimde",
+     "is_id": "01a2693a-be80-7493-9981-31d139fbc470",
      "model_adi": "abd-depolama-tanki-seg-naip-yolo11m-seg",
-     "zaman": "2026-12-12T05:54:04Z",
-     "tekrar": 0,
-     "neden": "FAILED TRAINER_ERROR EVREN: Epoch 46/50 — los"
+     "zaman": "2026-12-12T07:49:48Z",
+     "tekrar": 1
     }
    }
   },
@@ -6919,12 +6917,11 @@
    "proje_acik": "2026-12-12T05:54:20Z",
    "karsilastirma": {
     "yolo11m-seg": {
-     "durum": "platform_hata",
-     "is_id": "01a268d1-13d6-7b10-90a9-2a0d78f4b991",
+     "durum": "egitimde",
+     "is_id": "01a2693a-d470-7502-b42a-9708e2ed2fce",
      "model_adi": "abd-akaryakit-istasyonu-seg-naip-yolo11m-seg",
-     "zaman": "2026-12-12T05:54:23Z",
-     "tekrar": 0,
-     "neden": "FAILED TRAINER_ERROR EVREN: Epoch 46/50 — los"
+     "zaman": "2026-12-12T07:49:53Z",
+     "tekrar": 1
     }
    }
   },
@@ -7236,7 +7233,17 @@
     "recall": 0.56433,
     "kapi_olcusu": 0.62848
    },
-   "cr_gercek": "1.44"
+   "cr_gercek": "1.44",
+   "proje_acik": "2026-12-12T07:49:54Z",
+   "karsilastirma": {
+    "yolo11m-seg": {
+     "durum": "egitimde",
+     "is_id": "01a2693a-df0d-78e0-950c-e4ab9a42863b",
+     "model_adi": "abd-apron-helipad-seg-naip-yolo11m-seg",
+     "zaman": "2026-12-12T07:49:56Z",
+     "tekrar": 0
+    }
+   }
   },
   {
    "id": "naip_golet",
@@ -7684,7 +7691,17 @@
     "recall": 0.59873,
     "kapi_olcusu": 0.61847
    },
-   "cr_gercek": "1.21"
+   "cr_gercek": "1.21",
+   "proje_acik": "2026-12-12T07:49:57Z",
+   "karsilastirma": {
+    "yolo11m-seg": {
+     "durum": "egitimde",
+     "is_id": "01a2693a-ebf5-7e53-8fec-7499554a09b2",
+     "model_adi": "abd-ahir-seg-naip-yolo11m-seg",
+     "zaman": "2026-12-12T07:49:59Z",
+     "tekrar": 0
+    }
+   }
   },
   {
    "id": "yangin_izi",

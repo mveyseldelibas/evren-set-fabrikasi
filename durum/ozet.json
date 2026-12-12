@@ -471,13 +471,8 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-12T14:48:14Z",
- "bu_calismada_yapilanlar": [
-  "iyileştirme: boş hak yok (bugün 20, çalışan 0)",
-  "karşılaştırma: boş hak yok (bugün 20, çalışan 0)",
-  "başlangıç modelleri gece penceresini bekliyor: ['naip_silo']",
-  "karşılaştırma yayımı gece penceresini bekliyor: ['atiksu_aritma:yolo11m-seg', 'naip_tenis_kortu:yolo11m-seg', 'naip_akaryakit_istasyonu:yolo11m-seg', 'naip_havaalani_apron:yolo11m-seg', 'naip_golet:yolo11m-seg']"
- ],
+ "son_calisma": "2026-12-12T15:31:14Z",
+ "bu_calismada_yapilanlar": [],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 56,
  "kalan_tarif": 0,

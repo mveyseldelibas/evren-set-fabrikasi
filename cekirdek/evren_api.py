@@ -66,6 +66,33 @@ class EvrenApi:
             raise ApiHata(f"{ne}: HTTP {r.status_code} {r.text[:200]}")
         return r
 
+    # -- depo kapısı ----------------------------------------------------------------------
+    def depo_dolu_mu(self, set_id: str, surum_tag: str, bekle: int = 120) -> bool | None:
+        """13.12: EVREN deposu (MinIO) doluyken eğitimler sonda "best.pt üretilmedi" ile düşüyor ve kredi kesiliyor,
+        ZIP içe aktarma 200 dönüp hiç kayıt oluşturmuyor. Küçük bir dışa aktarım isteyip depoya yazılabiliyor mu bakar.
+        True = dolu, False = yazabildi, None = anlaşılamadı (temkinli tarafta kalmak çağıranın işi)."""
+        try:
+            r = self._iste("POST", f"/datasets/{set_id}/versions/{surum_tag}/export", headers=self.h,
+                           params={"format_name": "YOLO_SEG"}, deneme=1, timeout=120)
+            if r.status_code >= 300:
+                return None
+            tid = (_veri(r) or {}).get("task_id")
+            if not tid:
+                return None
+            son = time.time() + bekle
+            while time.time() < son:
+                time.sleep(5)
+                s = _veri(self._iste("GET", f"/tasks/{tid}/status", headers=self.h, timeout=60))
+                durum = str(s.get("state") or s.get("status") or "").upper()
+                if durum in ("SUCCESS", "COMPLETED", "DONE"):
+                    return False
+                if durum in ("FAILURE", "FAILED", "ERROR"):
+                    hata = str(s.get("error") or "")
+                    return True if ("StorageFull" in hata or "No space left" in hata or "free drive" in hata) else None
+        except (ApiHata, ValueError, AttributeError):
+            return None
+        return None
+
     # -- ödül/kota -----------------------------------------------------------------------
     def kazanc_ozeti(self) -> dict:
         r = self._tamam(self._iste("GET", "/billing/earning/overview", headers=self.h), "kazanç özeti")

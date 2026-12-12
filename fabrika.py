@@ -603,6 +603,30 @@ def kuru_calistir(pilot: int, tarif_id: str | None) -> int:
     return 0
 
 
+DEPO_TEST_SET = os.environ.get("DEPO_TEST_SET", "01a23cfd-b226-7511-b3a9-aeecc354011a")   # özel Silo seti, küçük
+DEPO_TEST_SURUM = os.environ.get("DEPO_TEST_SURUM", "v1.0")
+
+
+def depo_kapisi(f, api) -> bool:
+    """13.12 sahip: "açılana kadar eğitimleri durdur". EVREN deposu doluysa True döner (yükleme/eğitim yapılmaz).
+    Yalnız durum DEĞİŞİNCE bildirir. DEPO_KAPI=0 kapıyı kapatır. Ölçülemezse (None) temkinli değil açık kalır,
+    yoksa API değişince fabrika sessizce sonsuza dek durur."""
+    if os.environ.get("DEPO_KAPI", "1") == "0":
+        return False
+    dolu = api.depo_dolu_mu(DEPO_TEST_SET, DEPO_TEST_SURUM)
+    onceki = f.d.ozet.get("depo_dolu")
+    if dolu is None:
+        f.d.eylem("depo kapısı: depo durumu ölçülemedi, normal devam")
+        return False
+    if dolu != onceki:
+        f.d.bildir("depo", "EVREN deposu dolu (XMinioStorageFull): yeni yükleme ve eğitim başlatılmıyor, yalnız izleniyor."
+                   if dolu else "EVREN deposu yeniden yazılabilir: yükleme ve eğitimler kaldığı yerden devam ediyor.")
+    f.d.ozet["depo_dolu"] = dolu
+    if dolu:
+        f.d.eylem("depo kapısı: EVREN deposu dolu, yükleme ve eğitim başlatma atlandı")
+    return dolu
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--kuru", action="store_true", help="ağda yazma yok; ilk tarifin pilotunu kur ve yazdır")
@@ -624,6 +648,12 @@ def main(argv=None) -> int:
     from cekirdek import iyilestir, karsilastir
     if a.kur:
         f.sadece_kur(a.kur)
+        f.bitir()
+        return 0
+    if depo_kapisi(f, api):     # 13.12: depo doluyken yükleme ve eğitim başlatma yok; yalnız izle ve kapat
+        f.izle()
+        iyilestir.izle(f)
+        karsilastir.izle(f)
         f.bitir()
         return 0
     if a.doldur:            # 29.11: gün içi doldurma koşusu (izle, iyileştirme, pencere açıksa yayım, özet)

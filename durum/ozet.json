@@ -89,6 +89,11 @@
    "yeni_yukleme": 0,
    "set_yayin": 0,
    "model_yayin": 0
+  },
+  "2026-12-12": {
+   "yeni_yukleme": 0,
+   "set_yayin": 0,
+   "model_yayin": 0
   }
  },
  "yayinlananlar": [
@@ -466,17 +471,8 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-11T23:21:36Z",
- "bu_calismada_yapilanlar": [
-  "naip_tenis_kortu: karşılaştırma bitti (yolo11m-seg %79.2)",
-  "arazi_ortusu_siniflandirma: karşılaştırma eğitimi başladı (yolo11m-cls)",
-  "yangin_izi: karşılaştırma eğitimi başladı (yolo11m-seg)",
-  "iha_open_cities_bina: karşılaştırma eğitimi başladı (yolo11m-seg)",
-  "naip_mezarlik: karşılaştırma eğitimi başladı (yolo11m-seg)",
-  "arazi_kullanimi_osm_siniflandirma: karşılaştırma eğitimi başladı (yolo11m-cls)",
-  "başlangıç modelleri gece penceresini bekliyor: ['naip_silo']",
-  "karşılaştırma yayımı gece penceresini bekliyor: ['naip_tenis_kortu:yolo11m-seg']"
- ],
+ "son_calisma": "2026-12-12T03:33:41Z",
+ "bu_calismada_yapilanlar": [],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 56,
  "kalan_tarif": 0,

@@ -1,6 +1,13 @@
 {
  "mesajlar": [
   {
+   "id": "2026-12-13T04:27:36Z-depo-",
+   "zaman": "2026-12-13T04:27:36Z",
+   "tur": "depo",
+   "tarif": "",
+   "mesaj": "EVREN deposu yeniden yazılabilir: yükleme ve eğitimler kaldığı yerden devam ediyor."
+  },
+  {
    "id": "2026-12-10T22:31:23Z-kuyruk-",
    "zaman": "2026-12-10T22:31:23Z",
    "tur": "kuyruk",
@@ -1144,13 +1151,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-06T20:25:53Z-yayimlandi-naip_havaalani_apron",
-   "zaman": "2026-12-06T20:25:53Z",
-   "tur": "yayimlandi",
-   "tarif": "naip_havaalani_apron",
-   "mesaj": "Yayımlandı: Havaalanı Apronu ve Helikopter Pisti Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (ölçü %62.8, 1070 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/abd-apron-helipad-seg-naip-yolo11s-seg"
-  },
-  {
    "id": "2026-12-06T20:27:19Z-yayimlandi-naip_otopark",
    "zaman": "2026-12-06T20:27:19Z",
    "tur": "yayimlandi",
@@ -1562,6 +1562,13 @@
    "tur": "kuyruk",
    "tarif": "",
    "mesaj": "Tarif kuyruğu bitti. Fabrika iyileştirme ve yayıma devam ediyor; o da bitince günlük özette uyarırım."
+  },
+  {
+   "id": "2026-12-13T04:27:36Z-depo-",
+   "zaman": "2026-12-13T04:27:36Z",
+   "tur": "depo",
+   "tarif": "",
+   "mesaj": "EVREN deposu yeniden yazılabilir: yükleme ve eğitimler kaldığı yerden devam ediyor."
   }
  ]
 }

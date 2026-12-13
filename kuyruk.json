@@ -2360,10 +2360,10 @@
    "karsilastirma": {
     "yolo11m-seg": {
      "durum": "egitimde",
-     "is_id": "01a26c46-2ec6-7e83-ba24-7987606156f2",
+     "is_id": "01a26da8-3d6b-7490-9171-e47328857e20",
      "model_adi": "tr-futbol-sahasi-seg-sentinel2-yolo11m-seg",
-     "zaman": "2026-12-12T22:01:09Z",
-     "tekrar": 0
+     "zaman": "2026-12-13T04:27:53Z",
+     "tekrar": 1
     }
    }
   },
@@ -2751,10 +2751,10 @@
    "karsilastirma": {
     "yolo11m-seg": {
      "durum": "egitimde",
-     "is_id": "01a26c46-0e72-7a73-8201-dcc05c16d12f",
+     "is_id": "01a26da8-3612-74f2-a000-02eaf0335fb7",
      "model_adi": "tr-gunes-santrali-seg-sentinel2-yolo11m-seg",
-     "zaman": "2026-12-12T22:01:01Z",
-     "tekrar": 0
+     "zaman": "2026-12-13T04:27:50Z",
+     "tekrar": 1
     }
    }
   },
@@ -6034,10 +6034,10 @@
     },
     "yolov8s-cls": {
      "durum": "egitimde",
-     "is_id": "01a26c46-5a57-7212-b924-e74e7af74944",
+     "is_id": "01a26da8-4889-7243-9fb9-7b4d763c5818",
      "model_adi": "tr-arazi-ortusu-cls-sentinel2-yolov8s-cls",
-     "zaman": "2026-12-12T22:01:20Z",
-     "tekrar": 0
+     "zaman": "2026-12-13T04:27:55Z",
+     "tekrar": 1
     }
    }
   },
@@ -6396,6 +6396,13 @@
      },
      "cr": "1.54",
      "yayina_hazir": true
+    },
+    "yolov8s-seg": {
+     "durum": "egitimde",
+     "is_id": "01a26da8-56cd-7f22-82ee-b43a01acfef2",
+     "model_adi": "abd-tenis-kortu-seg-naip-yolov8s-seg",
+     "zaman": "2026-12-13T04:27:59Z",
+     "tekrar": 0
     }
    }
   },
@@ -7531,11 +7538,12 @@
    "proje_acik": "2026-12-12T22:01:12Z",
    "karsilastirma": {
     "yolo11m-seg": {
-     "durum": "egitimde",
+     "durum": "hata",
      "is_id": "01a26c46-43e3-76e3-9be2-c7b68282c215",
      "model_adi": "abd-meyve-bag-seg-naip-yolo11m-seg",
      "zaman": "2026-12-12T22:01:15Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "neden": "FAILED UNKNOWN Slurm: FAILED"
     }
    }
   },
@@ -7758,11 +7766,12 @@
    "proje_acik": "2026-12-12T07:49:57Z",
    "karsilastirma": {
     "yolo11m-seg": {
-     "durum": "egitimde",
+     "durum": "hata",
      "is_id": "01a26c45-f6c0-7a71-852a-db2adc92a126",
      "model_adi": "abd-ahir-seg-naip-yolo11m-seg",
      "zaman": "2026-12-12T22:00:55Z",
-     "tekrar": 1
+     "tekrar": 1,
+     "neden": "FAILED TRAINER_ERROR EVREN: Epoch 46/50 — loss"
     }
    }
   },
@@ -7885,6 +7894,13 @@
      "zaman": "2026-12-11T23:21:18Z",
      "tekrar": 1,
      "neden": "FAILED TRAINER_ERROR EVREN: Epoch 56/60 — los"
+    },
+    "yolov8s-seg": {
+     "durum": "egitimde",
+     "is_id": "01a26da8-4e8f-7c63-9e19-686aef40d16f",
+     "model_adi": "tr-yangin-izi-seg-sentinel2-yolov8s-seg",
+     "zaman": "2026-12-13T04:27:57Z",
+     "tekrar": 0
     }
    }
   },

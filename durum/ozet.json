@@ -476,8 +476,16 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-13T02:09:51Z",
- "bu_calismada_yapilanlar": [],
+ "son_calisma": "2026-12-13T04:28:00Z",
+ "bu_calismada_yapilanlar": [
+  "gunes_enerjisi: karşılaştırma eğitimi başladı (yolo11m-seg)",
+  "futbol_sahasi: karşılaştırma eğitimi başladı (yolo11m-seg)",
+  "arazi_ortusu_siniflandirma: karşılaştırma eğitimi başladı (yolov8s-cls)",
+  "yangin_izi: karşılaştırma eğitimi başladı (yolov8s-seg)",
+  "naip_tenis_kortu: karşılaştırma eğitimi başladı (yolov8s-seg)",
+  "başlangıç modelleri gece penceresini bekliyor: ['naip_silo']",
+  "karşılaştırma yayımı gece penceresini bekliyor: ['atiksu_aritma:yolo11m-seg', 'naip_tenis_kortu:yolo11m-seg', 'naip_akaryakit_istasyonu:yolo11m-seg', 'naip_havaalani_apron:yolo11m-seg', 'naip_golet:yolo11m-seg']"
+ ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 56,
  "kalan_tarif": 0,
@@ -535,5 +543,6 @@
    "puan_ilk": 24691
   }
  },
- "kuyruk_uyari_kalan": 0
+ "kuyruk_uyari_kalan": 0,
+ "depo_dolu": false
 }

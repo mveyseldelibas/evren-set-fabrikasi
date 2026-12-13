@@ -476,12 +476,9 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-13T06:04:20Z",
+ "son_calisma": "2026-12-13T08:52:20Z",
  "bu_calismada_yapilanlar": [
-  "depo kapısı: EVREN deposu dolu, yükleme ve eğitim başlatma atlandı",
-  "futbol_sahasi: karşılaştırma bitti (yolo11m-seg %55.6)",
-  "arazi_ortusu_siniflandirma: karşılaştırma bitti (yolov8s-cls %92.5)",
-  "naip_tenis_kortu: karşılaştırma bitti (yolov8s-seg %79.4)"
+  "depo kapısı: EVREN deposu dolu, yükleme ve eğitim başlatma atlandı"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 56,

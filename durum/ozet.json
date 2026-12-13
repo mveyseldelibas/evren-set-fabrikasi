@@ -476,15 +476,9 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-13T13:29:30Z",
+ "son_calisma": "2026-12-13T15:31:41Z",
  "bu_calismada_yapilanlar": [
-  "yangin_izi: karşılaştırma eğitimi başladı (yolov8s-seg)",
-  "iha_open_cities_bina: karşılaştırma eğitimi başladı (yolov8s-seg)",
-  "naip_mezarlik: karşılaştırma eğitimi başladı (yolov8s-seg)",
-  "arazi_kullanimi_osm_siniflandirma: karşılaştırma eğitimi başladı (yolov8s-cls)",
-  "naip_depolama_tanki: karşılaştırma eğitimi başladı (yolov8s-seg)",
-  "başlangıç modelleri gece penceresini bekliyor: ['naip_silo']",
-  "karşılaştırma yayımı gece penceresini bekliyor: ['futbol_sahasi:yolo11m-seg', 'atiksu_aritma:yolo11m-seg', 'arazi_ortusu_siniflandirma:yolov8s-cls', 'naip_tenis_kortu:yolo11m-seg', 'naip_tenis_kortu:yolov8s-seg', 'naip_akaryakit_istasyonu:yolo11m-seg', 'naip_havaalani_apron:yolo11m-seg', 'naip_golet:yolo11m-seg']"
+  "depo kapısı: EVREN deposu dolu, yükleme ve eğitim başlatma atlandı"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 56,
@@ -544,5 +538,5 @@
   }
  },
  "kuyruk_uyari_kalan": 0,
- "depo_dolu": false
+ "depo_dolu": true
 }

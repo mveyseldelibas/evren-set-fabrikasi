@@ -1723,11 +1723,12 @@
      "neden": "FAILED UNKNOWN Slurm: FAILED"
     },
     "yolov8s-seg": {
-     "durum": "egitimde",
+     "durum": "platform_hata",
      "is_id": "01a26f97-dd4b-70f3-9b63-a5c8f786dd5f",
      "model_adi": "iha-bina-seg-opencities-yolov8s-seg",
      "zaman": "2026-12-13T13:29:13Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "neden": "FAILED TRAINER_ERROR EVREN: Epoch 46/50 — loss: 4.4503, mA"
     }
    }
   },
@@ -6599,11 +6600,12 @@
      "neden": "FAILED UNKNOWN Slurm: FAILED"
     },
     "yolov8s-cls": {
-     "durum": "egitimde",
+     "durum": "platform_hata",
      "is_id": "01a26f97-fd05-72f2-9ef6-a77a3db03dd4",
      "model_adi": "tr-arazi-kullanimi-osm-cls-sentinel2-yolov8s-cls",
      "zaman": "2026-12-13T13:29:22Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "neden": "FAILED TRAINER_ERROR EVREN: Epoch 25/40 — loss: 0.3685, t"
     }
    }
   },
@@ -6714,11 +6716,12 @@
      "neden": "FAILED DATA_PREP Veri hazirlama hatasi: [Errno 28] No space left on device: '…'"
     },
     "yolov8s-seg": {
-     "durum": "egitimde",
+     "durum": "platform_hata",
      "is_id": "01a26f98-0d8e-7e71-a695-5203b1824b7b",
      "model_adi": "abd-depolama-tanki-seg-naip-yolov8s-seg",
      "zaman": "2026-12-13T13:29:26Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "neden": "FAILED TRAINER_ERROR EVREN: Epoch 46/50 — loss: 4.2706, mA"
     }
    }
   },
@@ -7712,11 +7715,12 @@
      "neden": "FAILED TRAINER_ERROR EVREN: Epoch 46/50 — loss"
     },
     "yolov8s-seg": {
-     "durum": "egitimde",
+     "durum": "platform_hata",
      "is_id": "01a26f97-eb0e-7412-9cca-16b06d3f96ba",
      "model_adi": "abd-mezarlik-seg-naip-yolov8s-seg",
      "zaman": "2026-12-13T13:29:17Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "neden": "FAILED TRAINER_ERROR EVREN: Epoch 46/50 — loss: 6.3262, mA"
     }
    }
   },
@@ -7959,11 +7963,12 @@
      "neden": "FAILED TRAINER_ERROR EVREN: Epoch 56/60 — los"
     },
     "yolov8s-seg": {
-     "durum": "egitimde",
+     "durum": "hata",
      "is_id": "01a26f97-c1cf-76a1-a6c7-5e7f88f4f07c",
      "model_adi": "tr-yangin-izi-seg-sentinel2-yolov8s-seg",
      "zaman": "2026-12-13T13:29:07Z",
-     "tekrar": 1
+     "tekrar": 1,
+     "neden": "FAILED TRAINER_ERROR EVREN: Epoch 56/60 — loss: 4.1406, m"
     }
    }
   },

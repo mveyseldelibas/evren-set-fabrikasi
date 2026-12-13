@@ -1,6 +1,13 @@
 {
  "mesajlar": [
   {
+   "id": "2026-12-13T15:31:39Z-depo-",
+   "zaman": "2026-12-13T15:31:39Z",
+   "tur": "depo",
+   "tarif": "",
+   "mesaj": "EVREN deposu dolu (XMinioStorageFull): yeni yükleme ve eğitim başlatılmıyor, yalnız izleniyor."
+  },
+  {
    "id": "2026-12-13T13:28:31Z-depo-",
    "zaman": "2026-12-13T13:28:31Z",
    "tur": "depo",
@@ -1165,13 +1172,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-06T20:37:11Z-hata-naip_sera",
-   "zaman": "2026-12-06T20:37:11Z",
-   "tur": "hata",
-   "tarif": "naip_sera",
-   "mesaj": "Tarif başarısız: naip_sera (RuntimeError: yeterli görüntü üretilemedi: 663 < 1000)."
-  },
-  {
    "id": "2026-12-02T10:55:52Z-kuyruk-",
    "zaman": "2026-12-02T10:55:52Z",
    "tur": "kuyruk",
@@ -1583,6 +1583,13 @@
    "tur": "depo",
    "tarif": "",
    "mesaj": "EVREN deposu yeniden yazılabilir: yükleme ve eğitimler kaldığı yerden devam ediyor."
+  },
+  {
+   "id": "2026-12-13T15:31:39Z-depo-",
+   "zaman": "2026-12-13T15:31:39Z",
+   "tur": "depo",
+   "tarif": "",
+   "mesaj": "EVREN deposu dolu (XMinioStorageFull): yeni yükleme ve eğitim başlatılmıyor, yalnız izleniyor."
   }
  ]
 }

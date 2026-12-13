@@ -2359,11 +2359,23 @@
    "proje_acik": "2026-12-12T22:01:04Z",
    "karsilastirma": {
     "yolo11m-seg": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a26da8-3d6b-7490-9171-e47328857e20",
      "model_adi": "tr-futbol-sahasi-seg-sentinel2-yolo11m-seg",
      "zaman": "2026-12-13T04:27:53Z",
-     "tekrar": 1
+     "tekrar": 1,
+     "model_id": "01a26db8-090a-72b0-8649-a43c8b9f60a1",
+     "metrik": {
+      "mAP50": 0.65664,
+      "mask_mAP50": 0.55583,
+      "mAP50_95": 0.27543,
+      "mask_mAP50_95": 0.17137,
+      "precision": 0.75623,
+      "recall": 0.61029,
+      "kapi_olcusu": 0.55583
+     },
+     "cr": "2.85",
+     "yayina_hazir": true
     }
    }
   },
@@ -2750,11 +2762,12 @@
    "proje_acik": "2026-12-12T22:00:55Z",
    "karsilastirma": {
     "yolo11m-seg": {
-     "durum": "egitimde",
+     "durum": "hata",
      "is_id": "01a26da8-3612-74f2-a000-02eaf0335fb7",
      "model_adi": "tr-gunes-santrali-seg-sentinel2-yolo11m-seg",
      "zaman": "2026-12-13T04:27:50Z",
-     "tekrar": 1
+     "tekrar": 1,
+     "neden": "FAILED DATA_PREP Veri hazirlama hatasi: [Errno 28] No space left on device: '…'"
     }
    }
   },
@@ -6033,11 +6046,21 @@
      "neden": "FAILED TRAINER_ERROR EVREN: Epoch 40/40 — loss: 0.1297, top1: 92.1%, train: 3.5s, 1440 img/s, vr"
     },
     "yolov8s-cls": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a26da8-4889-7243-9fb9-7b4d763c5818",
      "model_adi": "tr-arazi-ortusu-cls-sentinel2-yolov8s-cls",
      "zaman": "2026-12-13T04:27:55Z",
-     "tekrar": 1
+     "tekrar": 1,
+     "model_id": "01a26daa-148c-7323-a159-85bc7313e7bd",
+     "metrik": {
+      "top1": 0.92729,
+      "top5": 0.99925,
+      "precision": 0.9416,
+      "recall": 0.9253,
+      "kapi_olcusu": 0.9253
+     },
+     "cr": "0.30",
+     "yayina_hazir": true
     }
    }
   },
@@ -6398,11 +6421,23 @@
      "yayina_hazir": true
     },
     "yolov8s-seg": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a26da8-56cd-7f22-82ee-b43a01acfef2",
      "model_adi": "abd-tenis-kortu-seg-naip-yolov8s-seg",
      "zaman": "2026-12-13T04:27:59Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "model_id": "01a26dad-d183-7660-98cd-a3f81d395db3",
+     "metrik": {
+      "mAP50": 0.79225,
+      "mask_mAP50": 0.79365,
+      "mAP50_95": 0.61475,
+      "mask_mAP50_95": 0.46761,
+      "precision": 0.82365,
+      "recall": 0.82967,
+      "kapi_olcusu": 0.79365
+     },
+     "cr": "0.98",
+     "yayina_hazir": true
     }
    }
   },
@@ -7896,11 +7931,12 @@
      "neden": "FAILED TRAINER_ERROR EVREN: Epoch 56/60 — los"
     },
     "yolov8s-seg": {
-     "durum": "egitimde",
+     "durum": "platform_hata",
      "is_id": "01a26da8-4e8f-7c63-9e19-686aef40d16f",
      "model_adi": "tr-yangin-izi-seg-sentinel2-yolov8s-seg",
      "zaman": "2026-12-13T04:27:57Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "neden": "FAILED TRAINER_ERROR EVREN: Epoch 56/60 — loss: 4.1343, mA"
     }
    }
   },

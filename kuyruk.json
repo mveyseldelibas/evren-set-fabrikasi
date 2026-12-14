@@ -1723,12 +1723,11 @@
      "neden": "FAILED UNKNOWN Slurm: FAILED"
     },
     "yolov8s-seg": {
-     "durum": "platform_hata",
-     "is_id": "01a26f97-dd4b-70f3-9b63-a5c8f786dd5f",
+     "durum": "egitimde",
+     "is_id": "01a273cf-60d5-7712-8536-698da3fc3cc3",
      "model_adi": "iha-bina-seg-opencities-yolov8s-seg",
-     "zaman": "2026-12-13T13:29:13Z",
-     "tekrar": 0,
-     "neden": "FAILED TRAINER_ERROR EVREN: Epoch 46/50 — loss: 4.4503, mA"
+     "zaman": "2026-12-14T09:08:21Z",
+     "tekrar": 1
     }
    }
   },
@@ -6194,6 +6193,16 @@
      "recall": 0.6901,
      "kapi_olcusu": 0.6901
     }
+   },
+   "proje_acik": "2026-12-14T09:08:32Z",
+   "karsilastirma": {
+    "yolov8s-cls": {
+     "durum": "egitimde",
+     "is_id": "01a273cf-95d8-7880-8d48-f77de0718cd7",
+     "model_adi": "tr-urun-turu-cls-sentinel2-yolov8s-cls",
+     "zaman": "2026-12-14T09:08:34Z",
+     "tekrar": 0
+    }
    }
   },
   {
@@ -6600,12 +6609,11 @@
      "neden": "FAILED UNKNOWN Slurm: FAILED"
     },
     "yolov8s-cls": {
-     "durum": "platform_hata",
-     "is_id": "01a26f97-fd05-72f2-9ef6-a77a3db03dd4",
+     "durum": "egitimde",
+     "is_id": "01a273cf-82d9-7240-b661-2bbf81a7e0a7",
      "model_adi": "tr-arazi-kullanimi-osm-cls-sentinel2-yolov8s-cls",
-     "zaman": "2026-12-13T13:29:22Z",
-     "tekrar": 0,
-     "neden": "FAILED TRAINER_ERROR EVREN: Epoch 25/40 — loss: 0.3685, t"
+     "zaman": "2026-12-14T09:08:29Z",
+     "tekrar": 1
     }
    }
   },
@@ -6716,12 +6724,11 @@
      "neden": "FAILED DATA_PREP Veri hazirlama hatasi: [Errno 28] No space left on device: '…'"
     },
     "yolov8s-seg": {
-     "durum": "platform_hata",
-     "is_id": "01a26f98-0d8e-7e71-a695-5203b1824b7b",
+     "durum": "egitimde",
+     "is_id": "01a273cf-8c1c-7b81-afc1-54189a5481e0",
      "model_adi": "abd-depolama-tanki-seg-naip-yolov8s-seg",
-     "zaman": "2026-12-13T13:29:26Z",
-     "tekrar": 0,
-     "neden": "FAILED TRAINER_ERROR EVREN: Epoch 46/50 — loss: 4.2706, mA"
+     "zaman": "2026-12-14T09:08:31Z",
+     "tekrar": 1
     }
    }
   },
@@ -7715,12 +7722,11 @@
      "neden": "FAILED TRAINER_ERROR EVREN: Epoch 46/50 — loss"
     },
     "yolov8s-seg": {
-     "durum": "platform_hata",
-     "is_id": "01a26f97-eb0e-7412-9cca-16b06d3f96ba",
+     "durum": "egitimde",
+     "is_id": "01a273cf-71f2-7a82-84f4-17cd6d3af636",
      "model_adi": "abd-mezarlik-seg-naip-yolov8s-seg",
-     "zaman": "2026-12-13T13:29:17Z",
-     "tekrar": 0,
-     "neden": "FAILED TRAINER_ERROR EVREN: Epoch 46/50 — loss: 6.3262, mA"
+     "zaman": "2026-12-14T09:08:25Z",
+     "tekrar": 1
     }
    }
   },

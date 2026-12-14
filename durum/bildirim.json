@@ -1,6 +1,13 @@
 {
  "mesajlar": [
   {
+   "id": "2026-12-14T09:07:52Z-depo-",
+   "zaman": "2026-12-14T09:07:52Z",
+   "tur": "depo",
+   "tarif": "",
+   "mesaj": "EVREN deposu yeniden yazılabilir: yükleme ve eğitimler kaldığı yerden devam ediyor."
+  },
+  {
    "id": "2026-12-13T15:31:39Z-depo-",
    "zaman": "2026-12-13T15:31:39Z",
    "tur": "depo",
@@ -1172,13 +1179,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-02T10:55:52Z-kuyruk-",
-   "zaman": "2026-12-02T10:55:52Z",
-   "tur": "kuyruk",
-   "tarif": "",
-   "mesaj": "Kuyrukta yalnız 1 tarif kaldı; yenilerini ekleyin."
-  },
-  {
    "id": "2026-12-02T13:44:27Z-kuyruk-",
    "zaman": "2026-12-02T13:44:27Z",
    "tur": "kuyruk",
@@ -1590,6 +1590,13 @@
    "tur": "depo",
    "tarif": "",
    "mesaj": "EVREN deposu dolu (XMinioStorageFull): yeni yükleme ve eğitim başlatılmıyor, yalnız izleniyor."
+  },
+  {
+   "id": "2026-12-14T09:07:52Z-depo-",
+   "zaman": "2026-12-14T09:07:52Z",
+   "tur": "depo",
+   "tarif": "",
+   "mesaj": "EVREN deposu yeniden yazılabilir: yükleme ve eğitimler kaldığı yerden devam ediyor."
   }
  ]
 }

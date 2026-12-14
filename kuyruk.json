@@ -2414,6 +2414,13 @@
      },
      "cr": "2.85",
      "yayina_hazir": true
+    },
+    "yolov8s-seg": {
+     "durum": "egitimde",
+     "is_id": "01a2752f-e993-7cc1-91c1-6c6df615bd84",
+     "model_adi": "tr-futbol-sahasi-seg-sentinel2-yolov8s-seg",
+     "zaman": "2026-12-14T15:33:25Z",
+     "tekrar": 0
     }
    }
   },
@@ -2806,6 +2813,13 @@
      "zaman": "2026-12-13T04:27:50Z",
      "tekrar": 1,
      "neden": "FAILED DATA_PREP Veri hazirlama hatasi: [Errno 28] No space left on device: '…'"
+    },
+    "yolov8s-seg": {
+     "durum": "egitimde",
+     "is_id": "01a2752f-de73-7e50-b5ee-1b43e06c4b73",
+     "model_adi": "tr-gunes-santrali-seg-sentinel2-yolov8s-seg",
+     "zaman": "2026-12-14T15:33:22Z",
+     "tekrar": 0
     }
    }
   },
@@ -6118,6 +6132,13 @@
      },
      "cr": "0.30",
      "yayina_hazir": true
+    },
+    "yolo11n-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2752f-ff6d-7611-9315-2e3a879b247a",
+     "model_adi": "tr-arazi-ortusu-cls-sentinel2-yolo11n-cls",
+     "zaman": "2026-12-14T15:33:30Z",
+     "tekrar": 0
     }
    }
   },
@@ -7749,6 +7770,13 @@
      "zaman": "2026-12-12T22:01:15Z",
      "tekrar": 0,
      "neden": "FAILED UNKNOWN Slurm: FAILED"
+    },
+    "yolov8s-seg": {
+     "durum": "egitimde",
+     "is_id": "01a2752f-f5c9-7f42-b23c-f8af3141004a",
+     "model_adi": "abd-meyve-bag-seg-naip-yolov8s-seg",
+     "zaman": "2026-12-14T15:33:28Z",
+     "tekrar": 0
     }
    }
   },
@@ -7996,6 +8024,13 @@
      "zaman": "2026-12-12T22:00:55Z",
      "tekrar": 1,
      "neden": "FAILED TRAINER_ERROR EVREN: Epoch 46/50 — loss"
+    },
+    "yolov8s-seg": {
+     "durum": "egitimde",
+     "is_id": "01a2752f-d4ae-79c0-9199-9091ea2c4f8e",
+     "model_adi": "abd-ahir-seg-naip-yolov8s-seg",
+     "zaman": "2026-12-14T15:33:19Z",
+     "tekrar": 0
     }
    }
   },

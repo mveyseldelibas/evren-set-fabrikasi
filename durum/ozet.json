@@ -481,8 +481,10 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-14T02:05:21Z",
- "bu_calismada_yapilanlar": [],
+ "son_calisma": "2026-12-14T03:47:40Z",
+ "bu_calismada_yapilanlar": [
+  "depo kapısı: EVREN deposu dolu, yükleme ve eğitim başlatma atlandı"
+ ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 56,
  "kalan_tarif": 0,

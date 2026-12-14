@@ -1723,11 +1723,23 @@
      "neden": "FAILED UNKNOWN Slurm: FAILED"
     },
     "yolov8s-seg": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a273cf-60d5-7712-8536-698da3fc3cc3",
      "model_adi": "iha-bina-seg-opencities-yolov8s-seg",
      "zaman": "2026-12-14T09:08:21Z",
-     "tekrar": 1
+     "tekrar": 1,
+     "model_id": "01a273d8-470a-72b1-8168-cbbe75571027",
+     "metrik": {
+      "mAP50": 0.78507,
+      "mask_mAP50": 0.76075,
+      "mAP50_95": 0.54562,
+      "mask_mAP50_95": 0.47369,
+      "precision": 0.77855,
+      "recall": 0.71056,
+      "kapi_olcusu": 0.76075
+     },
+     "cr": "1.61",
+     "yayina_hazir": true
     }
    }
   },
@@ -2019,6 +2031,13 @@
      "zaman": "2026-12-12T07:49:51Z",
      "tekrar": 1,
      "neden": "FAILED TRAINER_ERROR EVREN: Epoch 56/60 — loss:"
+    },
+    "yolov8s-seg": {
+     "durum": "egitimde",
+     "is_id": "01a274de-e237-7792-b410-580af8fcb717",
+     "model_adi": "tr-mezarlik-seg-sentinel2-yolov8s-seg",
+     "zaman": "2026-12-14T14:04:54Z",
+     "tekrar": 0
     }
    }
   },
@@ -4974,6 +4993,13 @@
      },
      "cr": "1.63",
      "yayina_hazir": true
+    },
+    "yolov8s-seg": {
+     "durum": "egitimde",
+     "is_id": "01a274de-e9f2-7472-870c-293f35ae9946",
+     "model_adi": "tr-atiksu-aritma-seg-sentinel2-yolov8s-seg",
+     "zaman": "2026-12-14T14:04:56Z",
+     "tekrar": 0
     }
    }
   },
@@ -6197,11 +6223,21 @@
    "proje_acik": "2026-12-14T09:08:32Z",
    "karsilastirma": {
     "yolov8s-cls": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a273cf-95d8-7880-8d48-f77de0718cd7",
      "model_adi": "tr-urun-turu-cls-sentinel2-yolov8s-cls",
      "zaman": "2026-12-14T09:08:34Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "model_id": "01a273d1-693a-7892-bb4a-5811778bcf5e",
+     "metrik": {
+      "top1": 0.78694,
+      "top5": 1.0,
+      "precision": 0.5693,
+      "recall": 0.6359,
+      "kapi_olcusu": 0.6359
+     },
+     "cr": "0.32",
+     "yayina_hazir": true
     }
    }
   },
@@ -6609,11 +6645,21 @@
      "neden": "FAILED UNKNOWN Slurm: FAILED"
     },
     "yolov8s-cls": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a273cf-82d9-7240-b661-2bbf81a7e0a7",
      "model_adi": "tr-arazi-kullanimi-osm-cls-sentinel2-yolov8s-cls",
      "zaman": "2026-12-14T09:08:29Z",
-     "tekrar": 1
+     "tekrar": 1,
+     "model_id": "01a273d0-a493-70a2-a736-262f9ce908e4",
+     "metrik": {
+      "top1": 0.74767,
+      "top5": 0.99069,
+      "precision": 0.7019,
+      "recall": 0.6947,
+      "kapi_olcusu": 0.6947
+     },
+     "cr": "0.19",
+     "yayina_hazir": true
     }
    }
   },
@@ -6724,11 +6770,23 @@
      "neden": "FAILED DATA_PREP Veri hazirlama hatasi: [Errno 28] No space left on device: '…'"
     },
     "yolov8s-seg": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a273cf-8c1c-7b81-afc1-54189a5481e0",
      "model_adi": "abd-depolama-tanki-seg-naip-yolov8s-seg",
      "zaman": "2026-12-14T09:08:31Z",
-     "tekrar": 1
+     "tekrar": 1,
+     "model_id": "01a273d4-9449-7b63-a976-a7f075524669",
+     "metrik": {
+      "mAP50": 0.73361,
+      "mask_mAP50": 0.72516,
+      "mAP50_95": 0.47442,
+      "mask_mAP50_95": 0.44814,
+      "precision": 0.79483,
+      "recall": 0.67151,
+      "kapi_olcusu": 0.72516
+     },
+     "cr": "0.90",
+     "yayina_hazir": true
     }
    }
   },
@@ -7036,6 +7094,13 @@
      },
      "cr": "3.43",
      "yayina_hazir": true
+    },
+    "yolov8s-seg": {
+     "durum": "egitimde",
+     "is_id": "01a274de-fd57-7711-bb42-29740b5e6623",
+     "model_adi": "abd-akaryakit-istasyonu-seg-naip-yolov8s-seg",
+     "zaman": "2026-12-14T14:05:02Z",
+     "tekrar": 0
     }
    }
   },
@@ -7368,6 +7433,13 @@
      },
      "cr": "1.61",
      "yayina_hazir": true
+    },
+    "yolov8s-seg": {
+     "durum": "egitimde",
+     "is_id": "01a274df-087b-7901-badb-064228e78332",
+     "model_adi": "abd-apron-helipad-seg-naip-yolov8s-seg",
+     "zaman": "2026-12-14T14:05:03Z",
+     "tekrar": 0
     }
    }
   },
@@ -7492,6 +7564,13 @@
      },
      "cr": "1.48",
      "yayina_hazir": true
+    },
+    "yolov8s-seg": {
+     "durum": "egitimde",
+     "is_id": "01a274de-f39b-7123-936f-d4fc27860bca",
+     "model_adi": "abd-golet-seg-naip-yolov8s-seg",
+     "zaman": "2026-12-14T14:04:59Z",
+     "tekrar": 0
     }
    }
   },
@@ -7722,11 +7801,23 @@
      "neden": "FAILED TRAINER_ERROR EVREN: Epoch 46/50 — loss"
     },
     "yolov8s-seg": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a273cf-71f2-7a82-84f4-17cd6d3af636",
      "model_adi": "abd-mezarlik-seg-naip-yolov8s-seg",
      "zaman": "2026-12-14T09:08:25Z",
-     "tekrar": 1
+     "tekrar": 1,
+     "model_id": "01a273d5-9cea-7623-8b81-741358a5ad39",
+     "metrik": {
+      "mAP50": 0.7083,
+      "mask_mAP50": 0.69925,
+      "mAP50_95": 0.37396,
+      "mask_mAP50_95": 0.34711,
+      "precision": 0.79591,
+      "recall": 0.61667,
+      "kapi_olcusu": 0.69925
+     },
+     "cr": "1.11",
+     "yayina_hazir": true
     }
    }
   },

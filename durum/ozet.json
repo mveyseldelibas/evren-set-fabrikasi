@@ -486,20 +486,8 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-15T01:28:44Z",
- "bu_calismada_yapilanlar": [
-  "futbol_sahasi: karşılaştırma bitti (yolov8s-seg %53.9)",
-  "arazi_ortusu_siniflandirma: karşılaştırma bitti (yolo11n-cls %88.6)",
-  "naip_meyve_bahcesi_bag: karşılaştırma bitti (yolov8s-seg %48.3)",
-  "naip_ahir: karşılaştırma bitti (yolov8s-seg %55.9)",
-  "gunes_enerjisi: karşılaştırma eğitimi başladı (yolov8s-seg)",
-  "yangin_izi: karşılaştırma eğitimi başladı (yolo11n-seg)",
-  "naip_tenis_kortu: karşılaştırma eğitimi başladı (yolo11n-seg)",
-  "iha_open_cities_bina: karşılaştırma eğitimi başladı (yolo11n-seg)",
-  "naip_mezarlik: karşılaştırma eğitimi başladı (yolo11n-seg)",
-  "başlangıç modelleri gece penceresini bekliyor: ['naip_silo']",
-  "karşılaştırma yayımı gece penceresini bekliyor: ['iha_open_cities_bina:yolov8s-seg', 'mezarlik:yolov8s-seg', 'futbol_sahasi:yolo11m-seg', 'futbol_sahasi:yolov8s-seg', 'atiksu_aritma:yolo11m-seg', 'atiksu_aritma:yolov8s-seg', 'arazi_ortusu_siniflandirma:yolov8s-cls', 'arazi_ortusu_siniflandirma:yolo11n-cls', 'urun_turu_siniflandirma:yolov8s-cls', 'naip_tenis_kortu:yolo11m-seg', 'naip_tenis_kortu:yolov8s-seg', 'arazi_kullanimi_osm_siniflandirma:yolov8s-cls', 'naip_depolama_tanki:yolov8s-seg', 'naip_akaryakit_istasyonu:yolo11m-seg', 'naip_akaryakit_istasyonu:yolov8s-seg', 'naip_havaalani_apron:yolo11m-seg', 'naip_havaalani_apron:yolov8s-seg', 'naip_golet:yolo11m-seg', 'naip_golet:yolov8s-seg', 'naip_mezarlik:yolov8s-seg', 'naip_ahir:yolov8s-seg']"
- ],
+ "son_calisma": "2026-12-15T07:51:46Z",
+ "bu_calismada_yapilanlar": [],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 56,
  "kalan_tarif": 0,

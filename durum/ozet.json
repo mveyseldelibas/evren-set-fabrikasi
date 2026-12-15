@@ -486,13 +486,17 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-15T15:33:05Z",
+ "son_calisma": "2026-12-15T15:33:14Z",
  "bu_calismada_yapilanlar": [
   "futbol_sahasi: karşılaştırma bitti (yolo11n-seg %51.6)",
   "arazi_ortusu_siniflandirma: karşılaştırma bitti (yolo26s-cls %90.4)",
   "naip_tenis_kortu: karşılaştırma bitti (yolo26s-seg %80.3)",
   "naip_meyve_bahcesi_bag: karşılaştırma bitti (yolo11n-seg %52.3)",
-  "yangin_izi: karşılaştırma bitti (yolo26s-seg %83.7)"
+  "yangin_izi: karşılaştırma bitti (yolo26s-seg %83.7)",
+  "iyileştirme: boş hak yok (bugün 20, çalışan 0)",
+  "karşılaştırma: boş hak yok (bugün 20, çalışan 0)",
+  "başlangıç modelleri gece penceresini bekliyor: ['naip_silo']",
+  "karşılaştırma yayımı gece penceresini bekliyor: ['iha_open_cities_bina:yolov8s-seg', 'iha_open_cities_bina:yolo11n-seg', 'mezarlik:yolov8s-seg', 'mezarlik:yolo11n-seg', 'futbol_sahasi:yolo11m-seg', 'futbol_sahasi:yolov8s-seg', 'futbol_sahasi:yolo11n-seg', 'gunes_enerjisi:yolov8s-seg', 'gunes_enerjisi:yolo11n-seg', 'atiksu_aritma:yolo11m-seg', 'atiksu_aritma:yolov8s-seg', 'atiksu_aritma:yolo11n-seg', 'arazi_ortusu_siniflandirma:yolov8s-cls', 'arazi_ortusu_siniflandirma:yolo11n-cls', 'arazi_ortusu_siniflandirma:yolo26s-cls', 'urun_turu_siniflandirma:yolov8s-cls', 'urun_turu_siniflandirma:yolo11n-cls', 'naip_tenis_kortu:yolo11m-seg', 'naip_tenis_kortu:yolov8s-seg', 'naip_tenis_kortu:yolo11n-seg', 'naip_tenis_kortu:yolo26s-seg', 'arazi_kullanimi_osm_siniflandirma:yolov8s-cls', 'arazi_kullanimi_osm_siniflandirma:yolo11n-cls', 'naip_depolama_tanki:yolov8s-seg', 'naip_depolama_tanki:yolo11n-seg', 'naip_akaryakit_istasyonu:yolo11m-seg', 'naip_akaryakit_istasyonu:yolov8s-seg', 'naip_akaryakit_istasyonu:yolo11n-seg', 'naip_havaalani_apron:yolo11m-seg', 'naip_havaalani_apron:yolov8s-seg', 'naip_havaalani_apron:yolo11n-seg', 'naip_golet:yolo11m-seg', 'naip_golet:yolov8s-seg', 'naip_golet:yolo11n-seg', 'naip_meyve_bahcesi_bag:yolo11n-seg', 'naip_mezarlik:yolov8s-seg', 'naip_mezarlik:yolo11n-seg', 'naip_ahir:yolov8s-seg', 'naip_ahir:yolo11n-seg', 'yangin_izi:yolo11n-seg', 'yangin_izi:yolo26s-seg']"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 56,

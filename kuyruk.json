@@ -1742,11 +1742,23 @@
      "yayina_hazir": true
     },
     "yolo11n-seg": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a27750-cb2c-71a3-9d40-2e330ff9d6d9",
      "model_adi": "iha-bina-seg-opencities-yolo11n-seg",
      "zaman": "2026-12-15T01:28:34Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "model_id": "01a27759-ed93-77b0-b337-f65fc5c55d8d",
+     "metrik": {
+      "mAP50": 0.7664,
+      "mask_mAP50": 0.73817,
+      "mAP50_95": 0.52157,
+      "mask_mAP50_95": 0.44916,
+      "precision": 0.7586,
+      "recall": 0.68782,
+      "kapi_olcusu": 0.73817
+     },
+     "cr": "1.65",
+     "yayina_hazir": true
     }
    }
   },
@@ -2057,6 +2069,13 @@
      },
      "cr": "2.39",
      "yayina_hazir": true
+    },
+    "yolo11n-seg": {
+     "durum": "egitimde",
+     "is_id": "01a2792a-914a-7620-8560-1788142fcfff",
+     "model_adi": "tr-mezarlik-seg-sentinel2-yolo11n-seg",
+     "zaman": "2026-12-15T10:06:03Z",
+     "tekrar": 0
     }
    }
   },
@@ -2834,11 +2853,23 @@
      "neden": "FAILED DATA_PREP Veri hazirlama hatasi: [Errno 28] No space left on device: '…'"
     },
     "yolov8s-seg": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a27750-aa29-7e41-b2ad-a1a1de385ee0",
      "model_adi": "tr-gunes-santrali-seg-sentinel2-yolov8s-seg",
      "zaman": "2026-12-15T01:28:26Z",
-     "tekrar": 1
+     "tekrar": 1,
+     "model_id": "01a2775b-d4bb-7892-a2e7-141b23540312",
+     "metrik": {
+      "mAP50": 0.58271,
+      "mask_mAP50": 0.55421,
+      "mAP50_95": 0.33269,
+      "mask_mAP50_95": 0.2631,
+      "precision": 0.69142,
+      "recall": 0.5535,
+      "kapi_olcusu": 0.55421
+     },
+     "cr": "2.02",
+     "yayina_hazir": true
     }
    }
   },
@@ -5057,6 +5088,13 @@
      },
      "cr": "1.19",
      "yayina_hazir": true
+    },
+    "yolo11n-seg": {
+     "durum": "egitimde",
+     "is_id": "01a2792a-99ba-73b3-9309-ea99cb52be53",
+     "model_adi": "tr-atiksu-aritma-seg-sentinel2-yolo11n-seg",
+     "zaman": "2026-12-15T10:06:05Z",
+     "tekrar": 0
     }
    }
   },
@@ -6312,6 +6350,13 @@
      },
      "cr": "0.32",
      "yayina_hazir": true
+    },
+    "yolo11n-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2792a-86d5-7433-a581-8391b60e4c61",
+     "model_adi": "tr-urun-turu-cls-sentinel2-yolo11n-cls",
+     "zaman": "2026-12-15T10:06:01Z",
+     "tekrar": 0
     }
    }
   },
@@ -6567,11 +6612,23 @@
      "yayina_hazir": true
     },
     "yolo11n-seg": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a27750-c221-73d1-9e00-db63a429d40f",
      "model_adi": "abd-tenis-kortu-seg-naip-yolo11n-seg",
      "zaman": "2026-12-15T01:28:32Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "model_id": "01a27757-16a2-7240-8ecd-26f349afeb9c",
+     "metrik": {
+      "mAP50": 0.80314,
+      "mask_mAP50": 0.80316,
+      "mAP50_95": 0.59279,
+      "mask_mAP50_95": 0.44245,
+      "precision": 0.82256,
+      "recall": 0.82462,
+      "kapi_olcusu": 0.80316
+     },
+     "cr": "1.14",
+     "yayina_hazir": true
     }
    }
   },
@@ -6741,6 +6798,13 @@
      },
      "cr": "0.19",
      "yayina_hazir": true
+    },
+    "yolo11n-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2792a-74c9-7101-92e0-bcc310bbfc8f",
+     "model_adi": "tr-arazi-kullanimi-osm-cls-sentinel2-yolo11n-cls",
+     "zaman": "2026-12-15T10:05:56Z",
+     "tekrar": 0
     }
    }
   },
@@ -6868,6 +6932,13 @@
      },
      "cr": "0.90",
      "yayina_hazir": true
+    },
+    "yolo11n-seg": {
+     "durum": "egitimde",
+     "is_id": "01a2792a-7d2b-7bf0-b376-c1bc0ef27e5c",
+     "model_adi": "abd-depolama-tanki-seg-naip-yolo11n-seg",
+     "zaman": "2026-12-15T10:05:58Z",
+     "tekrar": 0
     }
    }
   },
@@ -7955,11 +8026,23 @@
      "yayina_hazir": true
     },
     "yolo11n-seg": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a27750-d36a-7b20-bd08-2ce99674c082",
      "model_adi": "abd-mezarlik-seg-naip-yolo11n-seg",
      "zaman": "2026-12-15T01:28:35Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "model_id": "01a27756-c9af-76e2-9652-43b9ea315c14",
+     "metrik": {
+      "mAP50": 0.73758,
+      "mask_mAP50": 0.74042,
+      "mAP50_95": 0.37853,
+      "mask_mAP50_95": 0.35976,
+      "precision": 0.74149,
+      "recall": 0.64,
+      "kapi_olcusu": 0.74042
+     },
+     "cr": "1.08",
+     "yayina_hazir": true
     }
    }
   },
@@ -8229,11 +8312,23 @@
      "neden": "FAILED TRAINER_ERROR EVREN: Epoch 56/60 — loss: 4.1406, m"
     },
     "yolo11n-seg": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a27750-b6a2-7783-a65a-eb2a4bd6b310",
      "model_adi": "tr-yangin-izi-seg-sentinel2-yolo11n-seg",
      "zaman": "2026-12-15T01:28:29Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "model_id": "01a2775b-db40-7cd3-9efe-ff09794e8507",
+     "metrik": {
+      "mAP50": 0.85617,
+      "mask_mAP50": 0.81222,
+      "mAP50_95": 0.62085,
+      "mask_mAP50_95": 0.49548,
+      "precision": 0.8598,
+      "recall": 0.80837,
+      "kapi_olcusu": 0.81222
+     },
+     "cr": "2.02",
+     "yayina_hazir": true
     }
    }
   },

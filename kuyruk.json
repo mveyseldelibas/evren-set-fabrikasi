@@ -2071,11 +2071,23 @@
      "yayina_hazir": true
     },
     "yolo11n-seg": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a2792a-914a-7620-8560-1788142fcfff",
      "model_adi": "tr-mezarlik-seg-sentinel2-yolo11n-seg",
      "zaman": "2026-12-15T10:06:03Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "model_id": "01a27936-fc9a-71e0-b46c-982bb668112c",
+     "metrik": {
+      "mAP50": 0.64964,
+      "mask_mAP50": 0.63167,
+      "mAP50_95": 0.25264,
+      "mask_mAP50_95": 0.21683,
+      "precision": 0.74144,
+      "recall": 0.62814,
+      "kapi_olcusu": 0.63167
+     },
+     "cr": "2.24",
+     "yayina_hazir": true
     }
    }
   },
@@ -5090,11 +5102,23 @@
      "yayina_hazir": true
     },
     "yolo11n-seg": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a2792a-99ba-73b3-9309-ea99cb52be53",
      "model_adi": "tr-atiksu-aritma-seg-sentinel2-yolo11n-seg",
      "zaman": "2026-12-15T10:06:05Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "model_id": "01a27931-a3eb-7e32-8eb2-afa34895319e",
+     "metrik": {
+      "mAP50": 0.63994,
+      "mask_mAP50": 0.63323,
+      "mAP50_95": 0.25082,
+      "mask_mAP50_95": 0.22775,
+      "precision": 0.66351,
+      "recall": 0.62442,
+      "kapi_olcusu": 0.63323
+     },
+     "cr": "1.27",
+     "yayina_hazir": true
     }
    }
   },
@@ -6352,11 +6376,21 @@
      "yayina_hazir": true
     },
     "yolo11n-cls": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a2792a-86d5-7433-a581-8391b60e4c61",
      "model_adi": "tr-urun-turu-cls-sentinel2-yolo11n-cls",
      "zaman": "2026-12-15T10:06:01Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "model_id": "01a2792b-c2a5-7730-ae8b-0cb65d6f7fdc",
+     "metrik": {
+      "top1": 0.81443,
+      "top5": 1.0,
+      "precision": 0.6399,
+      "recall": 0.6341,
+      "kapi_olcusu": 0.6341
+     },
+     "cr": "0.21",
+     "yayina_hazir": true
     }
    }
   },
@@ -6800,11 +6834,21 @@
      "yayina_hazir": true
     },
     "yolo11n-cls": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a2792a-74c9-7101-92e0-bcc310bbfc8f",
      "model_adi": "tr-arazi-kullanimi-osm-cls-sentinel2-yolo11n-cls",
      "zaman": "2026-12-15T10:05:56Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "model_id": "01a2792b-9c87-7900-a085-5ad19142800c",
+     "metrik": {
+      "top1": 0.74767,
+      "top5": 0.98552,
+      "precision": 0.7398,
+      "recall": 0.7303,
+      "kapi_olcusu": 0.7303
+     },
+     "cr": "0.20",
+     "yayina_hazir": true
     }
    }
   },
@@ -6934,11 +6978,23 @@
      "yayina_hazir": true
     },
     "yolo11n-seg": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a2792a-7d2b-7bf0-b376-c1bc0ef27e5c",
      "model_adi": "abd-depolama-tanki-seg-naip-yolo11n-seg",
      "zaman": "2026-12-15T10:05:58Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "model_id": "01a27930-07a6-7711-b72f-d005ede7bfb4",
+     "metrik": {
+      "mAP50": 0.72487,
+      "mask_mAP50": 0.71524,
+      "mAP50_95": 0.46043,
+      "mask_mAP50_95": 0.43408,
+      "precision": 0.77752,
+      "recall": 0.66788,
+      "kapi_olcusu": 0.71524
+     },
+     "cr": "1.00",
+     "yayina_hazir": true
     }
    }
   },

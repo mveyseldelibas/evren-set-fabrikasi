@@ -486,20 +486,13 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-15T10:06:08Z",
+ "son_calisma": "2026-12-15T12:10:55Z",
  "bu_calismada_yapilanlar": [
-  "iha_open_cities_bina: karşılaştırma bitti (yolo11n-seg %73.8)",
-  "gunes_enerjisi: karşılaştırma bitti (yolov8s-seg %55.4)",
-  "naip_tenis_kortu: karşılaştırma bitti (yolo11n-seg %80.3)",
-  "naip_mezarlik: karşılaştırma bitti (yolo11n-seg %74.0)",
-  "yangin_izi: karşılaştırma bitti (yolo11n-seg %81.2)",
-  "arazi_kullanimi_osm_siniflandirma: karşılaştırma eğitimi başladı (yolo11n-cls)",
-  "naip_depolama_tanki: karşılaştırma eğitimi başladı (yolo11n-seg)",
-  "urun_turu_siniflandirma: karşılaştırma eğitimi başladı (yolo11n-cls)",
-  "mezarlik: karşılaştırma eğitimi başladı (yolo11n-seg)",
-  "atiksu_aritma: karşılaştırma eğitimi başladı (yolo11n-seg)",
-  "başlangıç modelleri gece penceresini bekliyor: ['naip_silo']",
-  "karşılaştırma yayımı gece penceresini bekliyor: ['iha_open_cities_bina:yolov8s-seg', 'iha_open_cities_bina:yolo11n-seg', 'mezarlik:yolov8s-seg', 'futbol_sahasi:yolo11m-seg', 'futbol_sahasi:yolov8s-seg', 'gunes_enerjisi:yolov8s-seg', 'atiksu_aritma:yolo11m-seg', 'atiksu_aritma:yolov8s-seg', 'arazi_ortusu_siniflandirma:yolov8s-cls', 'arazi_ortusu_siniflandirma:yolo11n-cls', 'urun_turu_siniflandirma:yolov8s-cls', 'naip_tenis_kortu:yolo11m-seg', 'naip_tenis_kortu:yolov8s-seg', 'naip_tenis_kortu:yolo11n-seg', 'arazi_kullanimi_osm_siniflandirma:yolov8s-cls', 'naip_depolama_tanki:yolov8s-seg', 'naip_akaryakit_istasyonu:yolo11m-seg', 'naip_akaryakit_istasyonu:yolov8s-seg', 'naip_havaalani_apron:yolo11m-seg', 'naip_havaalani_apron:yolov8s-seg', 'naip_golet:yolo11m-seg', 'naip_golet:yolov8s-seg', 'naip_mezarlik:yolov8s-seg', 'naip_mezarlik:yolo11n-seg', 'naip_ahir:yolov8s-seg', 'yangin_izi:yolo11n-seg']"
+  "mezarlik: karşılaştırma bitti (yolo11n-seg %63.2)",
+  "atiksu_aritma: karşılaştırma bitti (yolo11n-seg %63.3)",
+  "urun_turu_siniflandirma: karşılaştırma bitti (yolo11n-cls %63.4)",
+  "arazi_kullanimi_osm_siniflandirma: karşılaştırma bitti (yolo11n-cls %73.0)",
+  "naip_depolama_tanki: karşılaştırma bitti (yolo11n-seg %71.5)"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 56,

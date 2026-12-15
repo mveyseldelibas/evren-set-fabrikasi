@@ -1740,6 +1740,13 @@
      },
      "cr": "1.61",
      "yayina_hazir": true
+    },
+    "yolo11n-seg": {
+     "durum": "egitimde",
+     "is_id": "01a27750-cb2c-71a3-9d40-2e330ff9d6d9",
+     "model_adi": "iha-bina-seg-opencities-yolo11n-seg",
+     "zaman": "2026-12-15T01:28:34Z",
+     "tekrar": 0
     }
    }
   },
@@ -2416,11 +2423,23 @@
      "yayina_hazir": true
     },
     "yolov8s-seg": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a2752f-e993-7cc1-91c1-6c6df615bd84",
      "model_adi": "tr-futbol-sahasi-seg-sentinel2-yolov8s-seg",
      "zaman": "2026-12-14T15:33:25Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "model_id": "01a27539-7c1a-7c72-bee0-5b198565502e",
+     "metrik": {
+      "mAP50": 0.68463,
+      "mask_mAP50": 0.53883,
+      "mAP50_95": 0.29045,
+      "mask_mAP50_95": 0.15531,
+      "precision": 0.74041,
+      "recall": 0.66271,
+      "kapi_olcusu": 0.53883
+     },
+     "cr": "1.73",
+     "yayina_hazir": true
     }
    }
   },
@@ -2816,10 +2835,10 @@
     },
     "yolov8s-seg": {
      "durum": "egitimde",
-     "is_id": "01a2752f-de73-7e50-b5ee-1b43e06c4b73",
+     "is_id": "01a27750-aa29-7e41-b2ad-a1a1de385ee0",
      "model_adi": "tr-gunes-santrali-seg-sentinel2-yolov8s-seg",
-     "zaman": "2026-12-14T15:33:22Z",
-     "tekrar": 0
+     "zaman": "2026-12-15T01:28:26Z",
+     "tekrar": 1
     }
    }
   },
@@ -6134,11 +6153,21 @@
      "yayina_hazir": true
     },
     "yolo11n-cls": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a2752f-ff6d-7611-9315-2e3a879b247a",
      "model_adi": "tr-arazi-ortusu-cls-sentinel2-yolo11n-cls",
      "zaman": "2026-12-14T15:33:30Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "model_id": "01a27532-6ecf-7c71-9e00-573586b18b55",
+     "metrik": {
+      "top1": 0.91379,
+      "top5": 0.99925,
+      "precision": 0.9163,
+      "recall": 0.8861,
+      "kapi_olcusu": 0.8861
+     },
+     "cr": "0.43",
+     "yayina_hazir": true
     }
    }
   },
@@ -6536,6 +6565,13 @@
      },
      "cr": "0.98",
      "yayina_hazir": true
+    },
+    "yolo11n-seg": {
+     "durum": "egitimde",
+     "is_id": "01a27750-c221-73d1-9e00-db63a429d40f",
+     "model_adi": "abd-tenis-kortu-seg-naip-yolo11n-seg",
+     "zaman": "2026-12-15T01:28:32Z",
+     "tekrar": 0
     }
    }
   },
@@ -7772,11 +7808,22 @@
      "neden": "FAILED UNKNOWN Slurm: FAILED"
     },
     "yolov8s-seg": {
-     "durum": "egitimde",
+     "durum": "bitti",
      "is_id": "01a2752f-f5c9-7f42-b23c-f8af3141004a",
      "model_adi": "abd-meyve-bag-seg-naip-yolov8s-seg",
      "zaman": "2026-12-14T15:33:28Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "model_id": "01a27536-14c2-7602-8471-8351238f6d69",
+     "metrik": {
+      "mAP50": 0.49261,
+      "mask_mAP50": 0.48284,
+      "mAP50_95": 0.33988,
+      "mask_mAP50_95": 0.31083,
+      "precision": 0.47151,
+      "recall": 0.56818,
+      "kapi_olcusu": 0.48284
+     },
+     "cr": "1.10"
     }
    }
   },
@@ -7906,6 +7953,13 @@
      },
      "cr": "1.11",
      "yayina_hazir": true
+    },
+    "yolo11n-seg": {
+     "durum": "egitimde",
+     "is_id": "01a27750-d36a-7b20-bd08-2ce99674c082",
+     "model_adi": "abd-mezarlik-seg-naip-yolo11n-seg",
+     "zaman": "2026-12-15T01:28:35Z",
+     "tekrar": 0
     }
    }
   },
@@ -8026,11 +8080,23 @@
      "neden": "FAILED TRAINER_ERROR EVREN: Epoch 46/50 — loss"
     },
     "yolov8s-seg": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a2752f-d4ae-79c0-9199-9091ea2c4f8e",
      "model_adi": "abd-ahir-seg-naip-yolov8s-seg",
      "zaman": "2026-12-14T15:33:19Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "model_id": "01a27535-7a5e-7921-aadf-c2020aa69562",
+     "metrik": {
+      "mAP50": 0.56072,
+      "mask_mAP50": 0.55862,
+      "mAP50_95": 0.28728,
+      "mask_mAP50_95": 0.2288,
+      "precision": 0.63156,
+      "recall": 0.58444,
+      "kapi_olcusu": 0.55862
+     },
+     "cr": "1.02",
+     "yayina_hazir": true
     }
    }
   },
@@ -8161,6 +8227,13 @@
      "zaman": "2026-12-13T13:29:07Z",
      "tekrar": 1,
      "neden": "FAILED TRAINER_ERROR EVREN: Epoch 56/60 — loss: 4.1406, m"
+    },
+    "yolo11n-seg": {
+     "durum": "egitimde",
+     "is_id": "01a27750-b6a2-7783-a65a-eb2a4bd6b310",
+     "model_adi": "tr-yangin-izi-seg-sentinel2-yolo11n-seg",
+     "zaman": "2026-12-15T01:28:29Z",
+     "tekrar": 0
     }
    }
   },

@@ -2882,6 +2882,13 @@
      },
      "cr": "2.02",
      "yayina_hazir": true
+    },
+    "yolo11n-seg": {
+     "durum": "egitimde",
+     "is_id": "01a2799d-994f-74a3-9c37-7c9f750a8697",
+     "model_adi": "tr-gunes-santrali-seg-sentinel2-yolo11n-seg",
+     "zaman": "2026-12-15T12:11:42Z",
+     "tekrar": 0
     }
    }
   },
@@ -7321,6 +7328,13 @@
      },
      "cr": "2.51",
      "yayina_hazir": true
+    },
+    "yolo11n-seg": {
+     "durum": "egitimde",
+     "is_id": "01a2799d-59af-7cb1-b0bb-9496dad84e20",
+     "model_adi": "abd-akaryakit-istasyonu-seg-naip-yolo11n-seg",
+     "zaman": "2026-12-15T12:11:26Z",
+     "tekrar": 0
     }
    }
   },
@@ -7672,6 +7686,13 @@
      },
      "cr": "1.07",
      "yayina_hazir": true
+    },
+    "yolo11n-seg": {
+     "durum": "egitimde",
+     "is_id": "01a2799d-6cd6-71a1-8c0c-061cb4ec82bc",
+     "model_adi": "abd-apron-helipad-seg-naip-yolo11n-seg",
+     "zaman": "2026-12-15T12:11:30Z",
+     "tekrar": 0
     }
    }
   },
@@ -7815,6 +7836,13 @@
      },
      "cr": "1.01",
      "yayina_hazir": true
+    },
+    "yolo11n-seg": {
+     "durum": "egitimde",
+     "is_id": "01a2799d-4520-7170-ac32-b7b615888bab",
+     "model_adi": "abd-golet-seg-naip-yolo11n-seg",
+     "zaman": "2026-12-15T12:11:21Z",
+     "tekrar": 0
     }
    }
   },
@@ -8236,6 +8264,13 @@
      },
      "cr": "1.02",
      "yayina_hazir": true
+    },
+    "yolo11n-seg": {
+     "durum": "egitimde",
+     "is_id": "01a2799d-8627-7c92-a548-f3561456b27f",
+     "model_adi": "abd-ahir-seg-naip-yolo11n-seg",
+     "zaman": "2026-12-15T12:11:37Z",
+     "tekrar": 0
     }
    }
   },

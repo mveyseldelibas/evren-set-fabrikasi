@@ -3805,6 +3805,13 @@
      "durum": "gecersiz",
      "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
      "zaman": "2026-12-16T09:21:59Z"
+    },
+    "yolov8s-seg": {
+     "durum": "egitimde",
+     "is_id": "01a27eac-4ca6-7750-b13e-681e76b18727",
+     "model_adi": "tr-orman-seg-sentinel2-yolov8s-seg",
+     "zaman": "2026-12-16T11:45:51Z",
+     "tekrar": 0
     }
    }
   },
@@ -4556,6 +4563,13 @@
      "durum": "gecersiz",
      "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
      "zaman": "2026-12-16T09:21:57Z"
+    },
+    "yolov8s-seg": {
+     "durum": "egitimde",
+     "is_id": "01a27eac-4116-7cf2-adc6-ccaeada619fe",
+     "model_adi": "tr-kentsel-park-seg-sentinel2-yolov8s-seg",
+     "zaman": "2026-12-16T11:45:49Z",
+     "tekrar": 0
     }
    }
   },
@@ -4691,6 +4705,13 @@
      "durum": "gecersiz",
      "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
      "zaman": "2026-12-16T09:21:56Z"
+    },
+    "yolov8s-seg": {
+     "durum": "egitimde",
+     "is_id": "01a27eac-378f-7d51-a1c0-653b8a844c86",
+     "model_adi": "tr-ic-su-seg-sentinel2-yolov8s-seg",
+     "zaman": "2026-12-16T11:45:46Z",
+     "tekrar": 0
     }
    }
   },
@@ -4803,6 +4824,13 @@
      "durum": "gecersiz",
      "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
      "zaman": "2026-12-16T09:21:46Z"
+    },
+    "yolov8s-seg": {
+     "durum": "egitimde",
+     "is_id": "01a27eac-077d-7381-ac55-dbaf0cae4e42",
+     "model_adi": "tr-hayvancilik-seg-sentinel2-yolov8s-seg",
+     "zaman": "2026-12-16T11:45:34Z",
+     "tekrar": 0
     }
    }
   },
@@ -5112,6 +5140,13 @@
      "durum": "gecersiz",
      "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
      "zaman": "2026-12-16T09:21:50Z"
+    },
+    "yolov8s-seg": {
+     "durum": "egitimde",
+     "is_id": "01a27eac-1bd5-7821-8510-d85d571470b0",
+     "model_adi": "tr-cop-depolama-seg-sentinel2-yolov8s-seg",
+     "zaman": "2026-12-16T11:45:39Z",
+     "tekrar": 0
     }
    }
   },

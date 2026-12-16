@@ -1761,11 +1761,23 @@
      "yayina_hazir": true
     },
     "yolo26s-seg": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a27ca1-fd8a-7d13-b1fc-ee56e01e98bd",
      "model_adi": "iha-bina-seg-opencities-yolo26s-seg",
      "zaman": "2026-12-16T02:15:21Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "model_id": "01a27cab-2d34-7642-b1b4-5dd2052d776a",
+     "metrik": {
+      "mAP50": 0.78913,
+      "mask_mAP50": 0.76449,
+      "mAP50_95": 0.54473,
+      "mask_mAP50_95": 0.47093,
+      "precision": 0.78415,
+      "recall": 0.70958,
+      "kapi_olcusu": 0.76449
+     },
+     "cr": "1.65",
+     "yayina_hazir": true
     }
    }
   },
@@ -2095,6 +2107,13 @@
      },
      "cr": "2.24",
      "yayina_hazir": true
+    },
+    "yolo26s-seg": {
+     "durum": "egitimde",
+     "is_id": "01a27d6e-6ed7-7053-86f5-14a443675415",
+     "model_adi": "tr-mezarlik-seg-sentinel2-yolo26s-seg",
+     "zaman": "2026-12-16T05:58:40Z",
+     "tekrar": 0
     }
    }
   },
@@ -5164,6 +5183,13 @@
      },
      "cr": "1.27",
      "yayina_hazir": true
+    },
+    "yolo26s-seg": {
+     "durum": "egitimde",
+     "is_id": "01a27d6e-7875-7562-9d93-1d0f0904d691",
+     "model_adi": "tr-atiksu-aritma-seg-sentinel2-yolo26s-seg",
+     "zaman": "2026-12-16T05:58:42Z",
+     "tekrar": 0
     }
    }
   },
@@ -6455,11 +6481,21 @@
      "yayina_hazir": true
     },
     "yolo26s-cls": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a27ca2-223e-7fa2-899c-a572126f756f",
      "model_adi": "tr-urun-turu-cls-sentinel2-yolo26s-cls",
      "zaman": "2026-12-16T02:15:31Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "model_id": "01a27ca3-aecb-7602-901a-20dcad129454",
+     "metrik": {
+      "top1": 0.78694,
+      "top5": 1.0,
+      "precision": 0.5791,
+      "recall": 0.6685,
+      "kapi_olcusu": 0.6685
+     },
+     "cr": "0.27",
+     "yayina_hazir": true
     }
    }
   },
@@ -6939,11 +6975,21 @@
      "yayina_hazir": true
     },
     "yolo26s-cls": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a27ca2-0e16-7732-98a9-65dc083eb0ca",
      "model_adi": "tr-arazi-kullanimi-osm-cls-sentinel2-yolo26s-cls",
      "zaman": "2026-12-16T02:15:26Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "model_id": "01a27ca4-22fb-7df3-875e-f07b3c6f9b2b",
+     "metrik": {
+      "top1": 0.76319,
+      "top5": 0.99276,
+      "precision": 0.7552,
+      "recall": 0.7602,
+      "kapi_olcusu": 0.7602
+     },
+     "cr": "0.36",
+     "yayina_hazir": true
     }
    }
   },
@@ -7092,11 +7138,23 @@
      "yayina_hazir": true
     },
     "yolo26s-seg": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a27ca2-1856-7833-914c-93cdc498553a",
      "model_adi": "abd-depolama-tanki-seg-naip-yolo26s-seg",
      "zaman": "2026-12-16T02:15:28Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "model_id": "01a27ca8-1c8c-7040-95b5-34ead72b84b5",
+     "metrik": {
+      "mAP50": 0.73733,
+      "mask_mAP50": 0.72749,
+      "mAP50_95": 0.46629,
+      "mask_mAP50_95": 0.43701,
+      "precision": 0.7709,
+      "recall": 0.68889,
+      "kapi_olcusu": 0.72749
+     },
+     "cr": "1.08",
+     "yayina_hazir": true
     }
    }
   },
@@ -7442,6 +7500,13 @@
      },
      "cr": "2.95",
      "yayina_hazir": true
+    },
+    "yolo26s-seg": {
+     "durum": "egitimde",
+     "is_id": "01a27d6e-8941-7dd2-9fc9-6fe20a05c7ce",
+     "model_adi": "abd-akaryakit-istasyonu-seg-naip-yolo26s-seg",
+     "zaman": "2026-12-16T05:58:46Z",
+     "tekrar": 0
     }
    }
   },
@@ -7812,6 +7877,13 @@
      },
      "cr": "1.16",
      "yayina_hazir": true
+    },
+    "yolo26s-seg": {
+     "durum": "egitimde",
+     "is_id": "01a27d6e-9289-7cc0-8aa1-161d356b01cf",
+     "model_adi": "abd-apron-helipad-seg-naip-yolo26s-seg",
+     "zaman": "2026-12-16T05:58:49Z",
+     "tekrar": 0
     }
    }
   },
@@ -7974,6 +8046,13 @@
      },
      "cr": "0.86",
      "yayina_hazir": true
+    },
+    "yolo26s-seg": {
+     "durum": "egitimde",
+     "is_id": "01a27d6e-81d2-7640-9475-185635b1c109",
+     "model_adi": "abd-golet-seg-naip-yolo26s-seg",
+     "zaman": "2026-12-16T05:58:44Z",
+     "tekrar": 0
     }
    }
   },
@@ -8279,11 +8358,23 @@
      "yayina_hazir": true
     },
     "yolo26s-seg": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a27ca2-06a2-7de1-a3bd-33dee2051207",
      "model_adi": "abd-mezarlik-seg-naip-yolo26s-seg",
      "zaman": "2026-12-16T02:15:23Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "model_id": "01a27ca8-5785-71e1-9de9-ee724628c257",
+     "metrik": {
+      "mAP50": 0.77633,
+      "mask_mAP50": 0.7628,
+      "mAP50_95": 0.40546,
+      "mask_mAP50_95": 0.37775,
+      "precision": 0.78518,
+      "recall": 0.65792,
+      "kapi_olcusu": 0.7628
+     },
+     "cr": "1.14",
+     "yayina_hazir": true
     }
    }
   },

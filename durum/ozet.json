@@ -491,7 +491,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-16T21:05:58Z",
+ "son_calisma": "2026-12-16T21:06:04Z",
  "bu_calismada_yapilanlar": [
   "kumsal: karşılaştırma eğitimi başladı (yolov8s-seg)",
   "sulak_alan: karşılaştırma eğitimi başladı (yolov8s-seg)",
@@ -565,6 +565,9 @@
   },
   "2026-12-16": {
    "puan_ilk": 25875
+  },
+  "2026-12-17": {
+   "puan_ilk": 26515
   }
  },
  "kuyruk_uyari_kalan": 0,

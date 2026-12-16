@@ -491,7 +491,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-16T02:15:32Z",
+ "son_calisma": "2026-12-16T02:15:35Z",
  "bu_calismada_yapilanlar": [
   "iha_open_cities_bina: karşılaştırma eğitimi başladı (yolo26s-seg)",
   "naip_mezarlik: karşılaştırma eğitimi başladı (yolo26s-seg)",
@@ -562,6 +562,9 @@
   },
   "2026-12-15": {
    "puan_ilk": 25220
+  },
+  "2026-12-16": {
+   "puan_ilk": 25875
   }
  },
  "kuyruk_uyari_kalan": 0,

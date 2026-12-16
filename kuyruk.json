@@ -2528,6 +2528,13 @@
      },
      "cr": "1.73",
      "yayina_hazir": true
+    },
+    "yolo26s-seg": {
+     "durum": "egitimde",
+     "is_id": "01a27dc0-7545-7c12-a94f-8d456f389e64",
+     "model_adi": "tr-futbol-sahasi-seg-sentinel2-yolo26s-seg",
+     "zaman": "2026-12-16T07:28:15Z",
+     "tekrar": 0
     }
    }
   },
@@ -2789,6 +2796,13 @@
       "kapi_olcusu": 0.54307
      },
      "cr": "1.18"
+    },
+    "yolo26s-seg": {
+     "durum": "egitimde",
+     "is_id": "01a27dc0-6ca3-78b0-9e11-2e8aae18afac",
+     "model_adi": "tr-universite-kampusu-seg-sentinel2-yolo26s-seg",
+     "zaman": "2026-12-16T07:28:13Z",
+     "tekrar": 0
     }
    },
    "metrik_taban": {
@@ -2801,7 +2815,8 @@
     "kapi_olcusu": 0.48739
    },
    "mimari_taban": "yolo11s-seg",
-   "karsilastirma_gecti": "yolo11n-seg"
+   "karsilastirma_gecti": "yolo11n-seg",
+   "proje_acik": "2026-12-16T07:28:11Z"
   },
   {
    "id": "sera",
@@ -2958,6 +2973,13 @@
      },
      "cr": "2.25",
      "yayina_hazir": true
+    },
+    "yolo26s-seg": {
+     "durum": "egitimde",
+     "is_id": "01a27dc0-6143-7a70-8f7d-68e1f0337159",
+     "model_adi": "tr-gunes-santrali-seg-sentinel2-yolo26s-seg",
+     "zaman": "2026-12-16T07:28:10Z",
+     "tekrar": 0
     }
    }
   },
@@ -8268,6 +8290,13 @@
      },
      "cr": "0.96",
      "yayina_hazir": true
+    },
+    "yolo26s-seg": {
+     "durum": "egitimde",
+     "is_id": "01a27dc0-7b73-7160-91c9-10aaa77c2935",
+     "model_adi": "abd-meyve-bag-seg-naip-yolo26s-seg",
+     "zaman": "2026-12-16T07:28:17Z",
+     "tekrar": 0
     }
    }
   },
@@ -8591,6 +8620,13 @@
      },
      "cr": "0.95",
      "yayina_hazir": true
+    },
+    "yolo26s-seg": {
+     "durum": "egitimde",
+     "is_id": "01a27dc0-585a-7f10-bd20-40cf91413217",
+     "model_adi": "abd-ahir-seg-naip-yolo26s-seg",
+     "zaman": "2026-12-16T07:28:08Z",
+     "tekrar": 0
     }
    }
   },

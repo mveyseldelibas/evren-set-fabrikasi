@@ -491,13 +491,8 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-16T15:32:57Z",
+ "son_calisma": "2026-12-16T17:07:03Z",
  "bu_calismada_yapilanlar": [
-  "orman: karşılaştırma bitti (yolov8s-seg %28.6)",
-  "kentsel_park: karşılaştırma bitti (yolov8s-seg %28.8)",
-  "ic_su_yuzeyleri: karşılaştırma bitti (yolov8s-seg %31.2)",
-  "hayvancilik_tesisi: karşılaştırma bitti (yolov8s-seg %33.1)",
-  "cop_depolama: karşılaştırma bitti (yolov8s-seg %32.7)",
   "iyileştirme: boş hak yok (bugün 20, çalışan 0)",
   "karşılaştırma: boş hak yok (bugün 20, çalışan 0)",
   "başlangıç modelleri gece penceresini bekliyor: ['naip_silo']",

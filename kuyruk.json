@@ -2722,6 +2722,13 @@
      "durum": "gecersiz",
      "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
      "zaman": "2026-12-16T09:22:24Z"
+    },
+    "yolov8s-seg": {
+     "durum": "egitimde",
+     "is_id": "01a28108-af6b-7033-b907-513a6cc9fcf8",
+     "model_adi": "tr-insaat-alani-seg-sentinel2-yolov8s-seg",
+     "zaman": "2026-12-16T22:46:00Z",
+     "tekrar": 0
     }
    }
   },
@@ -4947,6 +4954,13 @@
       "kapi_olcusu": 0.33092
      },
      "cr": "1.89"
+    },
+    "yolo11n-seg": {
+     "durum": "egitimde",
+     "is_id": "01a28108-cedb-7983-9a82-4ff62c8206f9",
+     "model_adi": "tr-hayvancilik-seg-sentinel2-yolo11n-seg",
+     "zaman": "2026-12-16T22:46:08Z",
+     "tekrar": 0
     }
    }
   },
@@ -5718,6 +5732,13 @@
      "durum": "gecersiz",
      "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
      "zaman": "2026-12-16T09:22:30Z"
+    },
+    "yolo11n-seg": {
+     "durum": "egitimde",
+     "is_id": "01a28108-c822-7d22-94ac-9818583995ec",
+     "model_adi": "tr-buyuk-otopark-seg-sentinel2-yolo11n-seg",
+     "zaman": "2026-12-16T22:46:06Z",
+     "tekrar": 0
     }
    }
   },
@@ -5860,6 +5881,13 @@
      "durum": "gecersiz",
      "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
      "zaman": "2026-12-16T09:22:28Z"
+    },
+    "yolo11n-seg": {
+     "durum": "egitimde",
+     "is_id": "01a28108-b808-7a91-824e-d4612727d0a9",
+     "model_adi": "tr-hastane-okul-seg-sentinel2-yolo11n-seg",
+     "zaman": "2026-12-16T22:46:02Z",
+     "tekrar": 0
     }
    }
   },
@@ -6193,6 +6221,13 @@
      "durum": "gecersiz",
      "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
      "zaman": "2026-12-16T09:22:23Z"
+    },
+    "yolov8s-seg": {
+     "durum": "egitimde",
+     "is_id": "01a28108-9d8d-7f52-9524-62b80098fdd3",
+     "model_adi": "akdeniz-sera-seg-sentinel2-yolov8s-seg",
+     "zaman": "2026-12-16T22:45:56Z",
+     "tekrar": 0
     }
    }
   },

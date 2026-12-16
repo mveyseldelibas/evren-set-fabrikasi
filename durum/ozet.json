@@ -491,13 +491,20 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-16T22:45:32Z",
+ "son_calisma": "2026-12-16T22:46:10Z",
  "bu_calismada_yapilanlar": [
   "meyve_bahcesi_ve_bag: karşılaştırma bitti (yolov8s-seg %12.4)",
   "sulak_alan: karşılaştırma bitti (yolov8s-seg %16.9)",
   "su_gecisleri_jrc: karşılaştırma bitti (yolov8s-seg %12.8)",
   "cayir_mera: karşılaştırma bitti (yolov8s-seg %12.8)",
-  "kumsal: karşılaştırma bitti (yolov8s-seg %16.9)"
+  "kumsal: karşılaştırma bitti (yolov8s-seg %16.9)",
+  "akdeniz_sera: karşılaştırma eğitimi başladı (yolov8s-seg)",
+  "insaat_alani: karşılaştırma eğitimi başladı (yolov8s-seg)",
+  "saglik_egitim_yerleskesi: karşılaştırma eğitimi başladı (yolo11n-seg)",
+  "buyuk_otopark: karşılaştırma eğitimi başladı (yolo11n-seg)",
+  "hayvancilik_tesisi: karşılaştırma eğitimi başladı (yolo11n-seg)",
+  "başlangıç modelleri gece penceresini bekliyor: ['naip_silo']",
+  "karşılaştırma yayımı gece penceresini bekliyor: ['iha_open_cities_bina:yolov8s-seg', 'iha_open_cities_bina:yolo11n-seg', 'iha_open_cities_bina:yolo26s-seg', 'mezarlik:yolov8s-seg', 'mezarlik:yolo11n-seg', 'mezarlik:yolo26s-seg', 'futbol_sahasi:yolo11m-seg', 'futbol_sahasi:yolov8s-seg', 'futbol_sahasi:yolo11n-seg', 'futbol_sahasi:yolo26s-seg', 'gunes_enerjisi:yolov8s-seg', 'gunes_enerjisi:yolo11n-seg', 'gunes_enerjisi:yolo26s-seg', 'atiksu_aritma:yolo11m-seg', 'atiksu_aritma:yolov8s-seg', 'atiksu_aritma:yolo11n-seg', 'atiksu_aritma:yolo26s-seg', 'arazi_ortusu_siniflandirma:yolov8s-cls', 'arazi_ortusu_siniflandirma:yolo11n-cls', 'arazi_ortusu_siniflandirma:yolo26s-cls', 'urun_turu_siniflandirma:yolov8s-cls', 'urun_turu_siniflandirma:yolo11n-cls', 'urun_turu_siniflandirma:yolo26s-cls', 'naip_tenis_kortu:yolo11m-seg', 'naip_tenis_kortu:yolov8s-seg', 'naip_tenis_kortu:yolo11n-seg', 'naip_tenis_kortu:yolo26s-seg', 'arazi_kullanimi_osm_siniflandirma:yolov8s-cls', 'arazi_kullanimi_osm_siniflandirma:yolo11n-cls', 'arazi_kullanimi_osm_siniflandirma:yolo26s-cls', 'naip_depolama_tanki:yolov8s-seg', 'naip_depolama_tanki:yolo11n-seg', 'naip_depolama_tanki:yolo26s-seg', 'naip_akaryakit_istasyonu:yolo11m-seg', 'naip_akaryakit_istasyonu:yolov8s-seg', 'naip_akaryakit_istasyonu:yolo11n-seg', 'naip_akaryakit_istasyonu:yolo26s-seg', 'naip_havaalani_apron:yolo11m-seg', 'naip_havaalani_apron:yolov8s-seg', 'naip_havaalani_apron:yolo11n-seg', 'naip_havaalani_apron:yolo26s-seg', 'naip_golet:yolo11m-seg', 'naip_golet:yolov8s-seg', 'naip_golet:yolo11n-seg', 'naip_golet:yolo26s-seg', 'naip_meyve_bahcesi_bag:yolo11n-seg', 'naip_meyve_bahcesi_bag:yolo26s-seg', 'naip_mezarlik:yolov8s-seg', 'naip_mezarlik:yolo11n-seg', 'naip_mezarlik:yolo26s-seg', 'naip_ahir:yolov8s-seg', 'naip_ahir:yolo11n-seg', 'naip_ahir:yolo26s-seg', 'yangin_izi:yolo11n-seg', 'yangin_izi:yolo26s-seg']"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 56,

@@ -1759,6 +1759,13 @@
      },
      "cr": "1.65",
      "yayina_hazir": true
+    },
+    "yolo26s-seg": {
+     "durum": "egitimde",
+     "is_id": "01a27ca1-fd8a-7d13-b1fc-ee56e01e98bd",
+     "model_adi": "iha-bina-seg-opencities-yolo26s-seg",
+     "zaman": "2026-12-16T02:15:21Z",
+     "tekrar": 0
     }
    }
   },
@@ -6446,6 +6453,13 @@
      },
      "cr": "0.21",
      "yayina_hazir": true
+    },
+    "yolo26s-cls": {
+     "durum": "egitimde",
+     "is_id": "01a27ca2-223e-7fa2-899c-a572126f756f",
+     "model_adi": "tr-urun-turu-cls-sentinel2-yolo26s-cls",
+     "zaman": "2026-12-16T02:15:31Z",
+     "tekrar": 0
     }
    }
   },
@@ -6923,6 +6937,13 @@
      },
      "cr": "0.20",
      "yayina_hazir": true
+    },
+    "yolo26s-cls": {
+     "durum": "egitimde",
+     "is_id": "01a27ca2-0e16-7732-98a9-65dc083eb0ca",
+     "model_adi": "tr-arazi-kullanimi-osm-cls-sentinel2-yolo26s-cls",
+     "zaman": "2026-12-16T02:15:26Z",
+     "tekrar": 0
     }
    }
   },
@@ -7069,6 +7090,13 @@
      },
      "cr": "1.00",
      "yayina_hazir": true
+    },
+    "yolo26s-seg": {
+     "durum": "egitimde",
+     "is_id": "01a27ca2-1856-7833-914c-93cdc498553a",
+     "model_adi": "abd-depolama-tanki-seg-naip-yolo26s-seg",
+     "zaman": "2026-12-16T02:15:28Z",
+     "tekrar": 0
     }
    }
   },
@@ -8249,6 +8277,13 @@
      },
      "cr": "1.08",
      "yayina_hazir": true
+    },
+    "yolo26s-seg": {
+     "durum": "egitimde",
+     "is_id": "01a27ca2-06a2-7de1-a3bd-33dee2051207",
+     "model_adi": "abd-mezarlik-seg-naip-yolo26s-seg",
+     "zaman": "2026-12-16T02:15:23Z",
+     "tekrar": 0
     }
    }
   },

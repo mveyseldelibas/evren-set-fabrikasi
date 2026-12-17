@@ -3266,6 +3266,13 @@
      "durum": "gecersiz",
      "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
      "zaman": "2026-12-17T01:37:03Z"
+    },
+    "yolo26s-seg": {
+     "durum": "egitimde",
+     "is_id": "01a2828f-55a8-7713-b1f3-7ab5e1dc058c",
+     "model_adi": "tr-maden-ocagi-seg-sentinel2-yolo26s-seg",
+     "zaman": "2026-12-17T05:52:42Z",
+     "tekrar": 0
     }
    }
   },
@@ -3925,6 +3932,13 @@
      "durum": "gecersiz",
      "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
      "zaman": "2026-12-17T01:37:02Z"
+    },
+    "yolo26s-seg": {
+     "durum": "egitimde",
+     "is_id": "01a2828f-4083-78f0-ac90-12e1d39ecc68",
+     "model_adi": "tr-orman-seg-sentinel2-yolo26s-seg",
+     "zaman": "2026-12-17T05:52:37Z",
+     "tekrar": 0
     }
    }
   },
@@ -4727,6 +4741,13 @@
      "durum": "gecersiz",
      "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
      "zaman": "2026-12-17T01:37:01Z"
+    },
+    "yolo26s-seg": {
+     "durum": "egitimde",
+     "is_id": "01a2828f-36b8-7cf3-8312-55920f0d3d0e",
+     "model_adi": "tr-kentsel-park-seg-sentinel2-yolo26s-seg",
+     "zaman": "2026-12-17T05:52:34Z",
+     "tekrar": 0
     }
    }
   },
@@ -4885,6 +4906,13 @@
      "durum": "gecersiz",
      "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
      "zaman": "2026-12-17T01:37:01Z"
+    },
+    "yolo26s-seg": {
+     "durum": "egitimde",
+     "is_id": "01a2828f-20aa-7df3-a36c-32a5cdd656e3",
+     "model_adi": "tr-ic-su-seg-sentinel2-yolo26s-seg",
+     "zaman": "2026-12-17T05:52:29Z",
+     "tekrar": 0
     }
    }
   },
@@ -5370,6 +5398,13 @@
      "durum": "gecersiz",
      "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
      "zaman": "2026-12-17T01:37:00Z"
+    },
+    "yolo26s-seg": {
+     "durum": "egitimde",
+     "is_id": "01a2828f-15a8-7d80-b1c2-90a7e6b9f141",
+     "model_adi": "tr-cop-depolama-seg-sentinel2-yolo26s-seg",
+     "zaman": "2026-12-17T05:52:26Z",
+     "tekrar": 0
     }
    }
   },

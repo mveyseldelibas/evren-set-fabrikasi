@@ -3268,11 +3268,22 @@
      "zaman": "2026-12-17T01:37:03Z"
     },
     "yolo26s-seg": {
-     "durum": "egitimde",
+     "durum": "bitti",
      "is_id": "01a2828f-55a8-7713-b1f3-7ab5e1dc058c",
      "model_adi": "tr-maden-ocagi-seg-sentinel2-yolo26s-seg",
      "zaman": "2026-12-17T05:52:42Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "model_id": "01a2829d-e99f-7ff0-ae67-31215387e2bb",
+     "metrik": {
+      "mAP50": 0.35017,
+      "mask_mAP50": 0.29482,
+      "mAP50_95": 0.14277,
+      "mask_mAP50_95": 0.10004,
+      "precision": 0.45196,
+      "recall": 0.42138,
+      "kapi_olcusu": 0.29482
+     },
+     "cr": "2.64"
     }
    }
   },
@@ -3934,11 +3945,22 @@
      "zaman": "2026-12-17T01:37:02Z"
     },
     "yolo26s-seg": {
-     "durum": "egitimde",
+     "durum": "bitti",
      "is_id": "01a2828f-4083-78f0-ac90-12e1d39ecc68",
      "model_adi": "tr-orman-seg-sentinel2-yolo26s-seg",
      "zaman": "2026-12-17T05:52:37Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "model_id": "01a2829e-c396-7d42-93e5-1039f6052e2f",
+     "metrik": {
+      "mAP50": 0.37152,
+      "mask_mAP50": 0.28338,
+      "mAP50_95": 0.22016,
+      "mask_mAP50_95": 0.12041,
+      "precision": 0.53411,
+      "recall": 0.35123,
+      "kapi_olcusu": 0.28338
+     },
+     "cr": "2.80"
     }
    }
   },
@@ -4070,6 +4092,13 @@
      "durum": "gecersiz",
      "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
      "zaman": "2026-12-17T01:37:05Z"
+    },
+    "yolo26s-seg": {
+     "durum": "egitimde",
+     "is_id": "01a28413-9401-7523-995e-a7b906ce1b14",
+     "model_adi": "tr-tarla-seg-sentinel2-yolo26s-seg",
+     "zaman": "2026-12-17T12:56:46Z",
+     "tekrar": 0
     }
    }
   },
@@ -4743,11 +4772,22 @@
      "zaman": "2026-12-17T01:37:01Z"
     },
     "yolo26s-seg": {
-     "durum": "egitimde",
+     "durum": "bitti",
      "is_id": "01a2828f-36b8-7cf3-8312-55920f0d3d0e",
      "model_adi": "tr-kentsel-park-seg-sentinel2-yolo26s-seg",
      "zaman": "2026-12-17T05:52:34Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "model_id": "01a2829d-85fb-73e1-99d0-5e8f651856a2",
+     "metrik": {
+      "mAP50": 0.3701,
+      "mask_mAP50": 0.3183,
+      "mAP50_95": 0.15409,
+      "mask_mAP50_95": 0.09842,
+      "precision": 0.46811,
+      "recall": 0.37882,
+      "kapi_olcusu": 0.3183
+     },
+     "cr": "2.58"
     }
    }
   },
@@ -4908,11 +4948,22 @@
      "zaman": "2026-12-17T01:37:01Z"
     },
     "yolo26s-seg": {
-     "durum": "egitimde",
+     "durum": "bitti",
      "is_id": "01a2828f-20aa-7df3-a36c-32a5cdd656e3",
      "model_adi": "tr-ic-su-seg-sentinel2-yolo26s-seg",
      "zaman": "2026-12-17T05:52:29Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "model_id": "01a2829c-82b0-7790-9569-5ca32e5cac27",
+     "metrik": {
+      "mAP50": 0.38875,
+      "mask_mAP50": 0.29826,
+      "mAP50_95": 0.23892,
+      "mask_mAP50_95": 0.12816,
+      "precision": 0.44242,
+      "recall": 0.44212,
+      "kapi_olcusu": 0.29826
+     },
+     "cr": "2.42"
     }
    }
   },
@@ -5400,11 +5451,22 @@
      "zaman": "2026-12-17T01:37:00Z"
     },
     "yolo26s-seg": {
-     "durum": "egitimde",
+     "durum": "bitti",
      "is_id": "01a2828f-15a8-7d80-b1c2-90a7e6b9f141",
      "model_adi": "tr-cop-depolama-seg-sentinel2-yolo26s-seg",
      "zaman": "2026-12-17T05:52:26Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "model_id": "01a2829a-9307-7a52-8787-62631c485112",
+     "metrik": {
+      "mAP50": 0.38169,
+      "mask_mAP50": 0.34848,
+      "mAP50_95": 0.14016,
+      "mask_mAP50_95": 0.10543,
+      "precision": 0.52745,
+      "recall": 0.43376,
+      "kapi_olcusu": 0.34848
+     },
+     "cr": "2.08"
     }
    }
   },
@@ -5537,6 +5599,13 @@
      "durum": "gecersiz",
      "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
      "zaman": "2026-12-17T01:37:06Z"
+    },
+    "yolo26s-seg": {
+     "durum": "egitimde",
+     "is_id": "01a28413-a636-71b1-996b-498bdc44cf04",
+     "model_adi": "tr-kumsal-seg-sentinel2-yolo26s-seg",
+     "zaman": "2026-12-17T12:56:51Z",
+     "tekrar": 0
     }
    }
   },
@@ -6643,6 +6712,13 @@
      "durum": "gecersiz",
      "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
      "zaman": "2026-12-17T01:37:05Z"
+    },
+    "yolo26s-seg": {
+     "durum": "egitimde",
+     "is_id": "01a28413-7d71-7440-8289-1d07c94861f5",
+     "model_adi": "akdeniz-liman-marina-seg-sentinel2-yolo26s-seg",
+     "zaman": "2026-12-17T12:56:40Z",
+     "tekrar": 0
     }
    }
   },
@@ -6776,6 +6852,13 @@
      "durum": "gecersiz",
      "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
      "zaman": "2026-12-17T01:37:04Z"
+    },
+    "yolo26s-seg": {
+     "durum": "egitimde",
+     "is_id": "01a28413-604c-7d41-a3cf-d844fb7d7cc4",
+     "model_adi": "akdeniz-balik-ciftligi-seg-sentinel2-yolo26s-seg",
+     "zaman": "2026-12-17T12:56:33Z",
+     "tekrar": 0
     }
    }
   },
@@ -7275,6 +7358,13 @@
      "durum": "gecersiz",
      "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
      "zaman": "2026-12-17T01:37:03Z"
+    },
+    "yolo26s-seg": {
+     "durum": "egitimde",
+     "is_id": "01a28413-4bc8-7fd2-bd8b-10035ddbde29",
+     "model_adi": "abd-yuzme-havuzu-seg-naip-yolo26s-seg",
+     "zaman": "2026-12-17T12:56:28Z",
+     "tekrar": 0
     }
    }
   },

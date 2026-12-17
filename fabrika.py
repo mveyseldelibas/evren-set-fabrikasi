@@ -218,7 +218,7 @@ class Fabrika:
                 self._atif_yaz(mid, t2)
                 self.api.model_gorunurluk(mid, "PUBLIC")
                 self.d.artir("model_yayin")
-                for x in sorted((self._acik_modeller() - once) - {mid}):
+                for x in self._kendiliginden_acilanlar(once, mid, o.get("set_id")):
                     self.api.model_gorunurluk(x, "PRIVATE")
                     self.d.eylem(f"kendiliğinden açılan model gizlendi: {x}")
                 o["baslangic"] = {"model_id": mid, "olcu": round(v, 4), "mimari": t2["mimari"], "zaman": kq.simdi()}
@@ -265,6 +265,25 @@ class Fabrika:
     def _acik_modeller(self) -> set:
         return {m["id"] for m in self.api.modeller() if str(m.get("visibility", "")).upper() == "PUBLIC"}
 
+    def _yayinladiklarim(self) -> set:
+        """Fabrikanın kendisinin açtığı modeller: bunlar hiçbir koşulda yeniden gizlenmez (18.12 hatası)."""
+        s = set()
+        for o in self.d.kuyruk.get("ogeler", []):
+            if o.get("durum") == "yayimlandi" and o.get("model_id"):
+                s.add(o["model_id"])
+            if (o.get("baslangic") or {}).get("model_id"):
+                s.add(o["baslangic"]["model_id"])
+            s |= {k["model_id"] for k in (o.get("karsilastirma") or {}).values() if k.get("yayinda") and k.get("model_id")}
+        return s
+
+    def _kendiliginden_acilanlar(self, once: set, hedef: str, set_id) -> list:
+        """Set açılınca kendiliğinden açılan ESKİ modeller. Yalnız aynı setin modelleri (kaynağı bilinmeyen de) ve fabrikanın
+        kendi açtıkları hariç. 07.12'de liste gecikmesi yüzünden az önce açılan başka setin modeli gizlenmişti."""
+        korunan = self._yayinladiklarim() | {hedef}
+        return sorted(m["id"] for m in self.api.modeller()
+                      if str(m.get("visibility", "")).upper() == "PUBLIC" and m["id"] not in once and m["id"] not in korunan
+                      and m.get("source_dataset_id") in (None, set_id))
+
     def _yayimla(self, o, tarif, m) -> None:
         once = self._acik_modeller()
         self.api.set_gorunurluk(o["set_id"], "public")
@@ -272,8 +291,7 @@ class Fabrika:
         self.api.model_gorunurluk(m["id"], "PUBLIC")
         self.d.artir("model_yayin")
         # veri seti açılınca ona bağlı ESKİ bir model de kendiliğinden açılabilir: yeni açılanlardan hedef dışını gizle
-        sonra = self._acik_modeller()
-        for mid in sorted((sonra - once) - {m["id"]}):
+        for mid in self._kendiliginden_acilanlar(once, m["id"], o.get("set_id")):
             self.api.model_gorunurluk(mid, "PRIVATE")
             self.d.eylem(f"kendiliğinden açılan model gizlendi: {mid}")
         kq.gecis(o, "yayimlandi")

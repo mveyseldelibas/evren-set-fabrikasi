@@ -17,7 +17,7 @@ BASLA = (23, 25)
 BITIS = (23, 58)
 TAVAN_CR = 100
 ERKEN_BASLA = (20, 30)
-ETIKET_DOLU = 300
+ETIKET_DOLU = 290            # 18.12: sayaç günü çoğu zaman 294-298'de kapatıyor, 300 hiç görülmedi; erken pencere hiç açılmıyordu
 
 
 def tsi(an: datetime) -> datetime:

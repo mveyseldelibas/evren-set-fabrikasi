@@ -94,6 +94,25 @@ class EvrenApi:
         return None
 
     # -- ödül/kota -----------------------------------------------------------------------
+    def bugun_model_yayin(self) -> int:
+        """Bugün (TSİ) platformda kaç model.publish olayı oldu: puan tavanı (günde 10) fabrika dışı yayımları da sayar."""
+        from datetime import datetime, timedelta, timezone
+        tsi = timezone(timedelta(hours=3)); bas = datetime.now(tsi).replace(hour=0, minute=0, second=0, microsecond=0)
+        n, gor = 0, set()
+        for sayfa in range(1, 40):
+            r = self._tamam(self._iste("GET", "/activity-feed", headers=self.h, params={"page": sayfa, "page_size": 100}), "etkinlik akışı")
+            L = _veri(r); L = L.get("items", []) if isinstance(L, dict) else L
+            yeni = [a for a in L if a.get("id") not in gor]
+            if not yeni:
+                break
+            for a in yeni:
+                gor.add(a.get("id"))
+                if a.get("verb") == "model.publish" and datetime.fromisoformat(a["created_at"].replace("Z", "+00:00")) >= bas:
+                    n += 1
+            if min(datetime.fromisoformat(a["created_at"].replace("Z", "+00:00")) for a in yeni) < bas:
+                break
+        return n
+
     def kazanc_ozeti(self) -> dict:
         r = self._tamam(self._iste("GET", "/billing/earning/overview", headers=self.h), "kazanç özeti")
         return _veri(r).get("stats", {})

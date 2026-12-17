@@ -146,3 +146,33 @@ class KurSaklaTesti(unittest.TestCase):         # 02.12: öğleden sonra kur, s�
             self.assertFalse(any(depo.iterdir()))
         finally:
             fabrika._gh = eski
+
+
+class GizlemeTesti(unittest.TestCase):              # 18.12: başka setin az önce açılan modeli gizlenmemeli
+    def test_baska_setin_modeli_gizlenmez(self):
+        api = Api({"metrics/mAP50(M)": 0.6})
+        api.modeller_ += [{"id": "baska", "name": "b", "visibility": "PRIVATE", "source_dataset_id": "s2"},
+                          {"id": "ayni", "name": "a", "visibility": "PRIVATE", "source_dataset_id": "s"}]
+        f = kur(api, [oge("x", "yayimlandi")])
+        once = f._acik_modeller()
+        for m in api.modeller_:
+            if m["id"] in ("baska", "ayni"):
+                m["visibility"] = "PUBLIC"
+        self.assertEqual(f._kendiliginden_acilanlar(once, "m1", "s"), ["ayni"])
+
+    def test_oncelik(self):
+        o = {"metrik": {"kapi_olcusu": 0.70}}
+        L = [("yolov8s-seg", 0.69), ("yolo11n-seg", 0.66), ("yolo26s-seg", 0.75)]
+        s = sorted(L, key=lambda a: karsilastir._yayim_onceligi(o, a[0], {"metrik": {"kapi_olcusu": a[1]}}))
+        self.assertEqual([a[0] for a in s], ["yolo26s-seg", "yolo11n-seg", "yolov8s-seg"])
+
+    def test_secici_ve_platform_siniri(self):
+        api = Api({"metrics/mAP50(M)": 0.6}); api.bugun_model_yayin = lambda: 8
+        o = oge("x", "yayimlandi", 0.70)
+        o["karsilastirma"] = {m: {"yayina_hazir": True, "model_id": f"k-{m}", "metrik": {"kapi_olcusu": v}}
+                              for m, v in (("yolov8s-seg", 0.69), ("yolo11n-seg", 0.66), ("yolo26s-seg", 0.75), ("yolo11m-seg", 0.72))}
+        api.modeller_ += [{"id": f"k-{m}", "name": m, "visibility": "PRIVATE", "source_dataset_id": "s"} for m in o["karsilastirma"]]
+        f = kur(api, [o]); f._bugun_cr = lambda: 10
+        karsilastir.yayimla(f)
+        acik = [c[1] for c in api.cagrilar if c[0] == "model_gorunurluk" and c[2] == "PUBLIC"]
+        self.assertEqual(acik, ["k-yolo26s-seg", "k-yolo11m-seg"])     # platformda 8 yayım vardı: 2 hak; v8s hiç açılmaz

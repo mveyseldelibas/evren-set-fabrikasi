@@ -25,6 +25,8 @@ VARYANT = {
 EN_AZ_BAKIYE = 500.0
 EN_AZ_OLCU = 0.10           # bunun altındaki setlerde (etiket sorunu baskın) mimari değişikliği anlamlı değil
 BOLUM = "## Mimari karşılaştırması"
+SECICI = True               # 18.12 sahip: "24 model yeterli": yalnız açık tabandan iyi olan ve hafif (n) sürüm açılır
+PLATFORM_MODEL_YAYIN = 10   # platformun günlük model yayımı puan tavanı (fabrika dışı yayımlar da sayılır)
 
 
 def varyant_tarif(tarif: dict, mimari: str) -> dict:
@@ -221,6 +223,14 @@ def izle(f) -> None:
                 f.d.hata(f"{o['id']} karşılaştırma README: {type(e).__name__} {str(e)[:150]}")
 
 
+def _yayim_onceligi(o: dict, mim: str, k: dict) -> tuple:
+    """18.12: önce açık taban modelden daha iyi olan, sonra hafif (n) sürüm, sonra öteki mimariler; içte yüksek ölçü önce."""
+    v = (k.get("metrik") or {}).get("kapi_olcusu") or 0
+    taban = (o.get("metrik") or {}).get("kapi_olcusu") or 0
+    bant = 0 if v >= taban + 0.01 else (1 if mim.startswith("yolo11n") else 2)
+    return (bant, -v)
+
+
 def yayimla(f) -> None:
     """Yayımlanmış setlerde kapıyı geçen ek mimariyi (gece penceresinde, günlük model yayım hakkı varsa) açar."""
     from cekirdek import pencere
@@ -228,18 +238,28 @@ def yayimla(f) -> None:
              for m, k in (o.get("karsilastirma") or {}).items() if k.get("yayina_hazir")]
     if not hazir or not f.yayim:
         return
+    if SECICI:
+        hazir = [a for a in hazir if _yayim_onceligi(*a)[0] < 2]
+    if not hazir:
+        return
+    hazir.sort(key=lambda a: _yayim_onceligi(*a))
     cr = f._bugun_cr()
     if cr is None or cr >= 95 or not pencere.pencere_icinde(f.simdi(), getattr(f, "_bugun_etiket", None)):
         f.d.eylem(f"karşılaştırma yayımı gece penceresini bekliyor: {[o['id'] + ':' + m for o, m, _ in hazir]}")
         return
+    try:
+        platform = f.api.bugun_model_yayin() if hasattr(f.api, "bugun_model_yayin") else 0
+    except Exception:
+        platform = 0
     for o, mim, k in hazir:
-        if not f.d.hakki_var("model_yayin"):
+        if not f.d.hakki_var("model_yayin") or platform >= PLATFORM_MODEL_YAYIN:
             break
+        platform += 1
         try:
             once = f._acik_modeller()
             f.api.model_gorunurluk(k["model_id"], "PUBLIC")
             f.d.artir("model_yayin")
-            for x in sorted((f._acik_modeller() - once) - {k["model_id"]}):
+            for x in f._kendiliginden_acilanlar(once, k["model_id"], o.get("set_id")):
                 f.api.model_gorunurluk(x, "PRIVATE")
             k.pop("yayina_hazir", None)
             k["yayinda"] = kq.simdi()

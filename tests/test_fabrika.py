@@ -238,7 +238,7 @@ class PencereTesti(unittest.TestCase):
     def test_erken_pencere(self):                                       # 27.11: etiket sayacı 300 ise 20:30 TSİ
         self.assertFalse(pencere.izinli(self.U(17, 29), 50, 300)[0])     # 20:29 TSİ
         self.assertTrue(pencere.izinli(self.U(17, 30), 50, 300)[0])      # 20:30 TSİ
-        self.assertFalse(pencere.izinli(self.U(17, 30), 50, 299)[0])
+        self.assertFalse(pencere.izinli(self.U(17, 30), 50, 289)[0])
         self.assertFalse(pencere.izinli(self.U(20, 59), 50, 300)[0])     # 23:59 TSİ kapalı
         self.assertEqual(pencere.kalan_bekleme_sn(self.U(17, 0), 300), 30 * 60)
         self.assertEqual(pencere.kalan_bekleme_sn(self.U(17, 0), 10), (3 * 60 + 25) * 60)

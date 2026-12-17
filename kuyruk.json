@@ -2276,6 +2276,13 @@
      "durum": "gecersiz",
      "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
      "zaman": "2026-12-17T01:37:09Z"
+    },
+    "yolo26s-seg": {
+     "durum": "egitimde",
+     "is_id": "01a2866a-965b-7b42-bf68-67137b6c5106",
+     "model_adi": "tr-bahce-bag-seg-sentinel2-yolo26s-seg",
+     "zaman": "2026-12-17T23:51:03Z",
+     "tekrar": 0
     }
    }
   },
@@ -2408,6 +2415,13 @@
      "durum": "gecersiz",
      "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
      "zaman": "2026-12-17T01:37:07Z"
+    },
+    "yolo26s-seg": {
+     "durum": "egitimde",
+     "is_id": "01a2866a-7d30-7c22-a84e-d09b0cb2b6c6",
+     "model_adi": "tr-sulak-alan-seg-sentinel2-yolo26s-seg",
+     "zaman": "2026-12-17T23:50:56Z",
+     "tekrar": 0
     }
    }
   },
@@ -3580,6 +3594,13 @@
      "durum": "gecersiz",
      "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
      "zaman": "2026-12-17T01:37:07Z"
+    },
+    "yolo26s-seg": {
+     "durum": "egitimde",
+     "is_id": "01a2866a-83db-78e2-b8f8-095b15dc5be6",
+     "model_adi": "tr-su-degisimi-jrc-yolo26s-seg",
+     "zaman": "2026-12-17T23:50:57Z",
+     "tekrar": 0
     }
    }
   },
@@ -4532,6 +4553,13 @@
      "durum": "gecersiz",
      "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
      "zaman": "2026-12-17T01:37:08Z"
+    },
+    "yolo26s-seg": {
+     "durum": "egitimde",
+     "is_id": "01a2866a-8a95-7a63-ad1d-5a706f369f8e",
+     "model_adi": "tr-cayir-mera-seg-sentinel2-yolo26s-seg",
+     "zaman": "2026-12-17T23:51:00Z",
+     "tekrar": 0
     }
    }
   },
@@ -6489,6 +6517,13 @@
      "durum": "gecersiz",
      "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
      "zaman": "2026-12-17T01:37:09Z"
+    },
+    "yolo26s-seg": {
+     "durum": "egitimde",
+     "is_id": "01a2866a-a13d-7963-84b4-dc78a3fd5e4c",
+     "model_adi": "akdeniz-sera-seg-sentinel2-yolo26s-seg",
+     "zaman": "2026-12-17T23:51:05Z",
+     "tekrar": 0
     }
    }
   },

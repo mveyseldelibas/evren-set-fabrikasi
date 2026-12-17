@@ -496,7 +496,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-17T23:51:06Z",
+ "son_calisma": "2026-12-17T23:51:08Z",
  "bu_calismada_yapilanlar": [
   "sulak_alan: karşılaştırma eğitimi başladı (yolo26s-seg)",
   "su_gecisleri_jrc: karşılaştırma eğitimi başladı (yolo26s-seg)",
@@ -573,6 +573,9 @@
   },
   "2026-12-17": {
    "puan_ilk": 26515
+  },
+  "2026-12-18": {
+   "puan_ilk": 26957
   }
  },
  "kuyruk_uyari_kalan": 0,

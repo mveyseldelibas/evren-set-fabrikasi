@@ -119,6 +119,11 @@
    "yeni_yukleme": 0,
    "set_yayin": 0,
    "model_yayin": 0
+  },
+  "2026-12-18": {
+   "yeni_yukleme": 0,
+   "set_yayin": 0,
+   "model_yayin": 0
   }
  },
  "yayinlananlar": [
@@ -496,13 +501,18 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-17T23:51:08Z",
+ "son_calisma": "2026-12-18T05:23:21Z",
  "bu_calismada_yapilanlar": [
-  "sulak_alan: karşılaştırma eğitimi başladı (yolo26s-seg)",
-  "su_gecisleri_jrc: karşılaştırma eğitimi başladı (yolo26s-seg)",
-  "cayir_mera: karşılaştırma eğitimi başladı (yolo26s-seg)",
-  "meyve_bahcesi_ve_bag: karşılaştırma eğitimi başladı (yolo26s-seg)",
-  "akdeniz_sera: karşılaştırma eğitimi başladı (yolo26s-seg)",
+  "meyve_bahcesi_ve_bag: karşılaştırma bitti (yolo26s-seg %11.0)",
+  "sulak_alan: karşılaştırma bitti (yolo26s-seg %18.1)",
+  "su_gecisleri_jrc: karşılaştırma bitti (yolo26s-seg %12.8)",
+  "cayir_mera: karşılaştırma bitti (yolo26s-seg %12.3)",
+  "akdeniz_sera: karşılaştırma bitti (yolo26s-seg %10.4)",
+  "insaat_alani: karşılaştırma eğitimi başladı (yolo26s-seg)",
+  "saglik_egitim_yerleskesi: karşılaştırma eğitimi başladı (yolov8m-seg)",
+  "buyuk_otopark: karşılaştırma eğitimi başladı (yolov8m-seg)",
+  "hayvancilik_tesisi: karşılaştırma eğitimi başladı (yolov8m-seg)",
+  "cop_depolama: karşılaştırma eğitimi başladı (yolov8m-seg)",
   "başlangıç modelleri gece penceresini bekliyor: ['naip_silo', 'hayvancilik_tesisi']",
   "karşılaştırma yayımı gece penceresini bekliyor: ['yangin_izi:yolo26s-seg', 'mezarlik:yolo26s-seg', 'naip_akaryakit_istasyonu:yolo11m-seg', 'naip_akaryakit_istasyonu:yolo26s-seg', 'gunes_enerjisi:yolo26s-seg', 'futbol_sahasi:yolo11m-seg', 'futbol_sahasi:yolov8s-seg', 'arazi_ortusu_siniflandirma:yolo11n-cls', 'yangin_izi:yolo11n-seg', 'naip_tenis_kortu:yolo11n-seg', 'naip_mezarlik:yolo11n-seg', 'iha_open_cities_bina:yolo11n-seg', 'arazi_kullanimi_osm_siniflandirma:yolo11n-cls', 'naip_depolama_tanki:yolo11n-seg', 'naip_golet:yolo11n-seg', 'urun_turu_siniflandirma:yolo11n-cls', 'atiksu_aritma:yolo11n-seg', 'mezarlik:yolo11n-seg', 'naip_akaryakit_istasyonu:yolo11n-seg', 'naip_havaalani_apron:yolo11n-seg', 'naip_ahir:yolo11n-seg', 'gunes_enerjisi:yolo11n-seg', 'naip_meyve_bahcesi_bag:yolo11n-seg', 'futbol_sahasi:yolo11n-seg']"
  ],

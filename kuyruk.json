@@ -2444,6 +2444,13 @@
       "kapi_olcusu": 0.18106
      },
      "cr": "2.36"
+    },
+    "yolov8m-seg": {
+     "durum": "egitimde",
+     "is_id": "01a289cb-8805-7832-ae11-5b9578b88ec8",
+     "model_adi": "tr-sulak-alan-seg-sentinel2-yolov8m-seg",
+     "zaman": "2026-12-18T15:35:48Z",
+     "tekrar": 0
     }
    }
   },
@@ -4218,6 +4225,13 @@
       "kapi_olcusu": 0.21764
      },
      "cr": "2.45"
+    },
+    "yolov8m-seg": {
+     "durum": "egitimde",
+     "is_id": "01a289cb-4d63-70c0-a5c2-ef68e6b752e7",
+     "model_adi": "tr-tarla-seg-sentinel2-yolov8m-seg",
+     "zaman": "2026-12-18T15:35:33Z",
+     "tekrar": 0
     }
    }
   },
@@ -5826,6 +5840,13 @@
       "kapi_olcusu": 0.17833
      },
      "cr": "1.77"
+    },
+    "yolov8m-seg": {
+     "durum": "egitimde",
+     "is_id": "01a289cb-6fcf-73e0-8289-93cfcdd3f2f0",
+     "model_adi": "tr-kumsal-seg-sentinel2-yolov8m-seg",
+     "zaman": "2026-12-18T15:35:41Z",
+     "tekrar": 0
     }
    }
   },
@@ -7004,6 +7025,13 @@
       "kapi_olcusu": 0.23296
      },
      "cr": "1.88"
+    },
+    "yolov8m-seg": {
+     "durum": "egitimde",
+     "is_id": "01a289cb-3b7f-7a82-86b3-6c4325e5d590",
+     "model_adi": "akdeniz-liman-marina-seg-sentinel2-yolov8m-seg",
+     "zaman": "2026-12-18T15:35:28Z",
+     "tekrar": 0
     }
    }
   },
@@ -7155,6 +7183,13 @@
       "kapi_olcusu": 0.21792
      },
      "cr": "1.11"
+    },
+    "yolov8m-seg": {
+     "durum": "egitimde",
+     "is_id": "01a289cb-2949-7e12-b8b9-a90c09a6434b",
+     "model_adi": "akdeniz-balik-ciftligi-seg-sentinel2-yolov8m-seg",
+     "zaman": "2026-12-18T15:35:24Z",
+     "tekrar": 0
     }
    }
   },

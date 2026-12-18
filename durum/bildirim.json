@@ -1,6 +1,27 @@
 {
  "mesajlar": [
   {
+   "id": "2026-12-18T17:45:28Z-yayimlandi-naip_silo",
+   "zaman": "2026-12-18T17:45:28Z",
+   "tur": "yayimlandi",
+   "tarif": "naip_silo",
+   "mesaj": "Başlangıç modeli açıldı: Silo Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (%36.9, yolo26s-seg)."
+  },
+  {
+   "id": "2026-12-18T17:45:40Z-yayimlandi-hayvancilik_tesisi",
+   "zaman": "2026-12-18T17:45:40Z",
+   "tur": "yayimlandi",
+   "tarif": "hayvancilik_tesisi",
+   "mesaj": "Başlangıç modeli açıldı: Türkiye Hayvancılık Tesisi (Çiftlik Avlusu) Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (%35.8, yolo11n-seg)."
+  },
+  {
+   "id": "2026-12-18T17:45:54Z-yayimlandi-cop_depolama",
+   "zaman": "2026-12-18T17:45:54Z",
+   "tur": "yayimlandi",
+   "tarif": "cop_depolama",
+   "mesaj": "Başlangıç modeli açıldı: Türkiye Katı Atık Depolama (Çöp Sahası) Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (%35.5, yolov8m-seg)."
+  },
+  {
    "id": "2026-12-14T09:07:52Z-depo-",
    "zaman": "2026-12-14T09:07:52Z",
    "tur": "depo",
@@ -1179,27 +1200,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-02T13:44:27Z-kuyruk-",
-   "zaman": "2026-12-02T13:44:27Z",
-   "tur": "kuyruk",
-   "tarif": "",
-   "mesaj": "Kuyrukta yalnız 1 tarif kaldı; yenilerini ekleyin."
-  },
-  {
-   "id": "2026-12-02T16:07:54Z-kuyruk-",
-   "zaman": "2026-12-02T16:07:54Z",
-   "tur": "kuyruk",
-   "tarif": "",
-   "mesaj": "Kuyrukta yalnız 1 tarif kaldı; yenilerini ekleyin."
-  },
-  {
-   "id": "2026-12-02T16:25:29Z-kuyruk-",
-   "zaman": "2026-12-02T16:25:29Z",
-   "tur": "kuyruk",
-   "tarif": "",
-   "mesaj": "Kuyrukta yalnız 1 tarif kaldı; yenilerini ekleyin."
-  },
-  {
    "id": "2026-12-06T20:47:27Z-kuyruk-",
    "zaman": "2026-12-06T20:47:27Z",
    "tur": "kuyruk",
@@ -1597,6 +1597,27 @@
    "tur": "depo",
    "tarif": "",
    "mesaj": "EVREN deposu yeniden yazılabilir: yükleme ve eğitimler kaldığı yerden devam ediyor."
+  },
+  {
+   "id": "2026-12-18T17:45:28Z-yayimlandi-naip_silo",
+   "zaman": "2026-12-18T17:45:28Z",
+   "tur": "yayimlandi",
+   "tarif": "naip_silo",
+   "mesaj": "Başlangıç modeli açıldı: Silo Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (%36.9, yolo26s-seg)."
+  },
+  {
+   "id": "2026-12-18T17:45:40Z-yayimlandi-hayvancilik_tesisi",
+   "zaman": "2026-12-18T17:45:40Z",
+   "tur": "yayimlandi",
+   "tarif": "hayvancilik_tesisi",
+   "mesaj": "Başlangıç modeli açıldı: Türkiye Hayvancılık Tesisi (Çiftlik Avlusu) Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (%35.8, yolo11n-seg)."
+  },
+  {
+   "id": "2026-12-18T17:45:54Z-yayimlandi-cop_depolama",
+   "zaman": "2026-12-18T17:45:54Z",
+   "tur": "yayimlandi",
+   "tarif": "cop_depolama",
+   "mesaj": "Başlangıç modeli açıldı: Türkiye Katı Atık Depolama (Çöp Sahası) Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (%35.5, yolov8m-seg)."
   }
  ]
 }

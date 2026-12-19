@@ -231,7 +231,8 @@ def hazirla(tarif: dict, calisma: Path, pilot: int | None = None) -> dict:
         "atlanan_ve_sayaclar": dict(sayac), "uretim_zamani": time.strftime("%Y-%m-%dT%H:%MZ", time.gmtime()),
     }
     (calisma / "ozet.json").write_text(json.dumps(ozet, ensure_ascii=False, indent=1), encoding="utf-8")
-    _atif_yayimla(tarif, calisma)
+    if not pilot:                      # pilot (kuru koşu) ağa hiçbir şey yazmaz
+        _atif_yayimla(tarif, calisma)
     log(f"bitti: {ozet['goruntu_toplam']} görüntü, {len(siniflar)} sınıf, bölüm {dict(bol_img)}, düşen {len(dusen)}")
     return ozet
 

@@ -10713,7 +10713,190 @@
   },
   {
    "id": "foto_istilaci_deniz",
-   "durum": "bekliyor"
+   "durum": "yuklendi",
+   "set_id": "01a29003-ed4f-77c3-896e-96b6b7328427",
+   "set_slug": "akdeniz-ve-ege-istilaci-deniz-turleri-lesepsiyen-tur-tanima-inaturalist",
+   "veri_ozeti": {
+    "tarif": "foto_istilaci_deniz",
+    "siniflar": [
+     "Callinectes_sapidus",
+     "Cassiopea_andromeda",
+     "Diadema_setosum",
+     "Fistularia_commersonii",
+     "Mnemiopsis_leidyi",
+     "Parupeneus_forsskali",
+     "Percnon_gibbesi",
+     "Pinctada_radiata",
+     "Plotosus_lineatus",
+     "Pterois_miles",
+     "Rapana_venosa",
+     "Siganus_luridus",
+     "Siganus_rivulatus"
+    ],
+    "dusen_siniflar": [
+     "Torquigener flavimaculosus"
+    ],
+    "dusen_nedenleri": [
+     [
+      "Torquigener flavimaculosus",
+      "yalnız 38 uygun gözlem"
+     ]
+    ],
+    "goruntu_bolum": {
+     "train": 1596,
+     "val": 389,
+     "test": 276
+    },
+    "goruntu_toplam": 2261,
+    "pencere_bolum": {
+     "train": 1596,
+     "val": 389,
+     "test": 276
+    },
+    "pencere_toplam": 2261,
+    "etiket_satiri_bolum_sinif": {
+     "train": {
+      "Pterois_miles": 162,
+      "Siganus_luridus": 106,
+      "Siganus_rivulatus": 94,
+      "Fistularia_commersonii": 156,
+      "Mnemiopsis_leidyi": 99,
+      "Parupeneus_forsskali": 109,
+      "Cassiopea_andromeda": 77,
+      "Percnon_gibbesi": 145,
+      "Callinectes_sapidus": 156,
+      "Rapana_venosa": 131,
+      "Pinctada_radiata": 59,
+      "Diadema_setosum": 153,
+      "Plotosus_lineatus": 149
+     },
+     "val": {
+      "Pterois_miles": 33,
+      "Siganus_luridus": 11,
+      "Siganus_rivulatus": 17,
+      "Fistularia_commersonii": 52,
+      "Mnemiopsis_leidyi": 34,
+      "Parupeneus_forsskali": 29,
+      "Cassiopea_andromeda": 10,
+      "Percnon_gibbesi": 37,
+      "Callinectes_sapidus": 39,
+      "Rapana_venosa": 42,
+      "Pinctada_radiata": 8,
+      "Diadema_setosum": 41,
+      "Plotosus_lineatus": 36
+     },
+     "test": {
+      "Pterois_miles": 25,
+      "Siganus_luridus": 32,
+      "Siganus_rivulatus": 35,
+      "Fistularia_commersonii": 12,
+      "Mnemiopsis_leidyi": 28,
+      "Parupeneus_forsskali": 11,
+      "Cassiopea_andromeda": 12,
+      "Percnon_gibbesi": 38,
+      "Callinectes_sapidus": 25,
+      "Rapana_venosa": 3,
+      "Pinctada_radiata": 13,
+      "Diadema_setosum": 26,
+      "Plotosus_lineatus": 16
+     }
+    },
+    "goruntu_sayisi_sinifi_iceren": {
+     "train": {
+      "Pterois_miles": 162,
+      "Siganus_luridus": 106,
+      "Siganus_rivulatus": 94,
+      "Fistularia_commersonii": 156,
+      "Mnemiopsis_leidyi": 99,
+      "Parupeneus_forsskali": 109,
+      "Cassiopea_andromeda": 77,
+      "Percnon_gibbesi": 145,
+      "Callinectes_sapidus": 156,
+      "Rapana_venosa": 131,
+      "Pinctada_radiata": 59,
+      "Diadema_setosum": 153,
+      "Plotosus_lineatus": 149
+     },
+     "val": {
+      "Pterois_miles": 33,
+      "Siganus_luridus": 11,
+      "Siganus_rivulatus": 17,
+      "Fistularia_commersonii": 52,
+      "Mnemiopsis_leidyi": 34,
+      "Parupeneus_forsskali": 29,
+      "Cassiopea_andromeda": 10,
+      "Percnon_gibbesi": 37,
+      "Callinectes_sapidus": 39,
+      "Rapana_venosa": 42,
+      "Pinctada_radiata": 8,
+      "Diadema_setosum": 41,
+      "Plotosus_lineatus": 36
+     },
+     "test": {
+      "Pterois_miles": 25,
+      "Siganus_luridus": 32,
+      "Siganus_rivulatus": 35,
+      "Fistularia_commersonii": 12,
+      "Mnemiopsis_leidyi": 28,
+      "Parupeneus_forsskali": 11,
+      "Cassiopea_andromeda": 12,
+      "Percnon_gibbesi": 38,
+      "Callinectes_sapidus": 25,
+      "Rapana_venosa": 3,
+      "Pinctada_radiata": 13,
+      "Diadema_setosum": 26,
+      "Plotosus_lineatus": 16
+     }
+    },
+    "valde_ornegi_olmayan": [],
+    "lisans_dagilimi": {
+     "CC0-1.0": 343,
+     "CC-BY-4.0": 1918
+    },
+    "ulke_ilk10": {
+     "GR": 397,
+     "US": 342,
+     "EG": 313,
+     "ID": 107,
+     "PH": 71,
+     "ES": 68,
+     "TH": 61,
+     "IT": 56,
+     "AU": 54,
+     "?": 45
+    },
+    "tr_payi": 0.015,
+    "on_yil_dagilimi": {
+     "1990'lar": 5,
+     "2000'lar": 42,
+     "2010'lar": 324,
+     "2020'lar": 1890
+    },
+    "kaynak_satiri": "Kaynak: iNaturalist araştırma düzeyi gözlemleri (GBIF API ile listelendi)",
+    "atlanan_ve_sayaclar": {
+     "ham": 6032,
+     "konum_gizli_alindi": 72,
+     "iucn_tehdit_alindi": 0,
+     "lisansli_foto_yok": 897,
+     "baska_sette": 103,
+     "gozlemci_tavani": 895,
+     "uygun": 3172,
+     "kopya": 13,
+     "indirilemedi": 8
+    },
+    "uretim_zamani": "2026-12-19T19:42Z"
+   },
+   "zamanlar": {
+    "yuklendi": "2026-12-19T20:36:33Z"
+   },
+   "surum_id": "01a29005-3fee-7051-b2d4-68bde0bdd25a",
+   "item_sayisi": 2260,
+   "bolum_ayari": {
+    "train": 1595,
+    "val": 389,
+    "test": 276,
+    "unassigned": 0
+   }
   },
   {
    "id": "foto_sokan_deniz_canlilari",

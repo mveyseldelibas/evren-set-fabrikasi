@@ -1021,7 +1021,8 @@ TEMALAR = {'foto_orman_zararlilari': {'ad': 'Orman ve Kent Ağacı Zararlıları
                                     {'bilimsel': 'Rhagonycha fulva', 'tr': ''},
                                     {'bilimsel': 'Oedemera nobilis', 'tr': ''}]}}
 
-# 19.12 2. parti (koordinatör: günde 3 tarif, temaları genişlet; fotoğrafı yetmeyen tema elendi)
+# 19.12 2. parti (koordinatör: günde 3 tarif, temaları genişlet; fotoğrafı yetmeyen tema elendi: endemik bitkiler,
+# köpekbalığı-vatoz (pilotta ~1.000 uygun gözlem, eşiğin sınırında))
 TEMALAR.update({'foto_bitki_hastaliklari': {'ad': 'Bitki Hastalık Belirtileri ve Galleri - Tür Tanıma (iNaturalist)',
                              'aciklama': 'Pas, külleme, karaleke, yaprak kıvırcıklığı, mumya meyve çürüklüğü gibi mantar hastalıklarının ve böcek/akar '
                                          'gallerinin yaprak, sürgün ve meyve üzerindeki görüntüleri; etiket hastalık etmeninin ya da gal yapıcının adı.',
@@ -1517,23 +1518,6 @@ TEMALAR.update({'foto_bitki_hastaliklari': {'ad': 'Bitki Hastalık Belirtileri v
                                             {'bilimsel': 'Caulerpa racemosa', 'tr': '', 'not': 'istilacı'},
                                             {'bilimsel': 'Colpomenia sinuosa', 'tr': ''},
                                             {'bilimsel': 'Asparagopsis taxiformis', 'tr': '', 'not': 'istilacı'}]},
- 'foto_kopekbaligi_vatoz': {'ad': 'Köpekbalıkları ve Vatozlar - Tür Tanıma (iNaturalist)',
-                            'aciklama': 'Kedi balıkları, mahmuzlu camgöz, mavi köpekbalığı, vatoz, keman balıkları ve diğer kıkırdaklı balıkların '
-                                        'fotoğrafları.',
-                            'neden': 'Akdeniz köpekbalıklarının çoğu tehlike altında; balıkçı ağına takılan ve balık halinde satılan türlerin belgelenmesi '
-                                     'koruma için gerekli.',
-                            'amac': 'Türkiye denizlerinde görülen kıkırdaklı balık türleri seçildi.',
-                            'model_adi': 'tr-kopekbaligi-vatoz-inat-yolo11s-cls',
-                            'turler': [{'bilimsel': 'Scyliorhinus canicula', 'tr': 'kedi balığı'},
-                                       {'bilimsel': 'Scyliorhinus stellaris', 'tr': ''},
-                                       {'bilimsel': 'Squalus acanthias', 'tr': 'Mahmuzlu camgöz köpek balığı'},
-                                       {'bilimsel': 'Prionace glauca', 'tr': 'mavi köpekbalığı'},
-                                       {'bilimsel': 'Mustelus', 'tr': '', 'not': 'cins düzeyi'},
-                                       {'bilimsel': 'Raja clavata', 'tr': 'dikenli vatoz'},
-                                       {'bilimsel': 'Torpedo', 'tr': '', 'not': 'cins düzeyi'},
-                                       {'bilimsel': 'Myliobatis', 'tr': '', 'not': 'cins düzeyi'},
-                                       {'bilimsel': 'Gymnura altavela', 'tr': ''},
-                                       {'bilimsel': 'Squatina squatina', 'tr': ''}]},
  'foto_tatli_su_baliklari': {'ad': 'Tatlı Su Balıkları - Tür Tanıma (iNaturalist)',
                              'aciklama': 'Alabalık, tatlı su kefali, bıyıklı balık, inci balığı, kızılkanat, levrek, turna, yayın, sudak, kadife ve diğer '
                                          'tatlı su balıklarının fotoğrafları.',

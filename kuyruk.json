@@ -10366,7 +10366,17 @@
    "proje_id": "01a28ffe-7d35-77e0-ba1a-0f736cca1a00",
    "is_id": "01a28ffe-81d4-7871-98a0-f2889c3fc278",
    "epok": 40,
-   "tahmin_cr": 0.83
+   "tahmin_cr": 0.83,
+   "model_id": "01a29001-e512-7a63-a7b6-4210dc55f75c",
+   "metrik": {
+    "top1": 0.85854,
+    "top5": 0.96976,
+    "precision": 0.8554,
+    "recall": 0.8622,
+    "kapi_olcusu": 0.85854
+   },
+   "cr_gercek": "0.61",
+   "yayina_hazir": true
   },
   {
    "id": "foto_tarla_bahce_zararlilari",
@@ -10709,7 +10719,17 @@
    "proje_id": "01a29003-c573-7320-94e1-7fae384c0c86",
    "is_id": "01a29003-d693-7690-8b91-c365057d3292",
    "epok": 40,
-   "tahmin_cr": 0.83
+   "tahmin_cr": 0.83,
+   "model_id": "01a29008-13bb-74d1-8352-35d6d64d1b15",
+   "metrik": {
+    "top1": 0.81818,
+    "top5": 0.95861,
+    "precision": 0.8157,
+    "recall": 0.814,
+    "kapi_olcusu": 0.814
+   },
+   "cr_gercek": "0.76",
+   "yayina_hazir": true
   },
   {
    "id": "foto_istilaci_deniz",
@@ -10901,7 +10921,17 @@
    "proje_id": "01a29005-4e43-72d0-9dd2-a2187aad26d6",
    "is_id": "01a29005-5309-76c1-b3eb-c51819991283",
    "epok": 40,
-   "tahmin_cr": 0.83
+   "tahmin_cr": 0.83,
+   "model_id": "01a29007-14f0-7620-8837-5a3a213ae8c6",
+   "metrik": {
+    "top1": 0.85861,
+    "top5": 0.97172,
+    "precision": 0.7872,
+    "recall": 0.7831,
+    "kapi_olcusu": 0.7831
+   },
+   "cr_gercek": "0.31",
+   "yayina_hazir": true
   },
   {
    "id": "foto_sokan_deniz_canlilari",

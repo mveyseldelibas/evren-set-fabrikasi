@@ -10370,7 +10370,7 @@
   },
   {
    "id": "foto_tarla_bahce_zararlilari",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "set_id": "01a28ffe-9b2c-74a0-a248-ce295cbf0966",
    "set_slug": "tarla-ve-bahce-zararlisi-bocekler-tur-tanima-inaturalist",
    "veri_ozeti": {
@@ -10695,7 +10695,8 @@
     "uretim_zamani": "2026-12-19T19:41Z"
    },
    "zamanlar": {
-    "yuklendi": "2026-12-19T20:34:52Z"
+    "yuklendi": "2026-12-19T20:34:52Z",
+    "egitimde": "2026-12-19T20:35:00Z"
    },
    "surum_id": "01a29003-b557-7581-ac4f-5b39175d97cb",
    "item_sayisi": 7036,
@@ -10704,7 +10705,11 @@
     "val": 1353,
     "test": 690,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a29003-c573-7320-94e1-7fae384c0c86",
+   "is_id": "01a29003-d693-7690-8b91-c365057d3292",
+   "epok": 40,
+   "tahmin_cr": 0.83
   },
   {
    "id": "foto_istilaci_deniz",

@@ -10713,7 +10713,7 @@
   },
   {
    "id": "foto_istilaci_deniz",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "set_id": "01a29003-ed4f-77c3-896e-96b6b7328427",
    "set_slug": "akdeniz-ve-ege-istilaci-deniz-turleri-lesepsiyen-tur-tanima-inaturalist",
    "veri_ozeti": {
@@ -10887,7 +10887,8 @@
     "uretim_zamani": "2026-12-19T19:42Z"
    },
    "zamanlar": {
-    "yuklendi": "2026-12-19T20:36:33Z"
+    "yuklendi": "2026-12-19T20:36:33Z",
+    "egitimde": "2026-12-19T20:36:38Z"
    },
    "surum_id": "01a29005-3fee-7051-b2d4-68bde0bdd25a",
    "item_sayisi": 2260,
@@ -10896,7 +10897,11 @@
     "val": 389,
     "test": 276,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a29005-4e43-72d0-9dd2-a2187aad26d6",
+   "is_id": "01a29005-5309-76c1-b3eb-c51819991283",
+   "epok": 40,
+   "tahmin_cr": 0.83
   },
   {
    "id": "foto_sokan_deniz_canlilari",

@@ -506,7 +506,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-19T20:36:33Z",
+ "son_calisma": "2026-12-19T20:36:38Z",
  "bu_calismada_yapilanlar": [
   "foto_orman_zararlilari: veri kuruluyor",
   "foto_tarla_bahce_zararlilari: veri kuruluyor",
@@ -562,7 +562,8 @@
   "foto_tarla_bahce_zararlilari: kuru koşu epok=40 tahmin=0.83 CR (x2.4=2.0)",
   "foto_istilaci_deniz: set oluşturuldu (özel)",
   "foto_istilaci_deniz: ZIP yükleme bitti",
-  "yükleme doğrulandı: platform {'train': 1595, 'validation': 389, 'test': 276}, yerel {'train': 1596, 'val': 389, 'test': 276}, etiketsiz 0"
+  "yükleme doğrulandı: platform {'train': 1595, 'validation': 389, 'test': 276}, yerel {'train': 1596, 'val': 389, 'test': 276}, etiketsiz 0",
+  "foto_istilaci_deniz: kuru koşu epok=40 tahmin=0.83 CR (x2.4=2.0)"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 109,
@@ -571,8 +572,7 @@
   "zayif": 32,
   "yayimlandi": 18,
   "hata": 6,
-  "egitimde": 2,
-  "yuklendi": 1,
+  "egitimde": 3,
   "bekliyor": 50
  },
  "telegram_gunluk": {

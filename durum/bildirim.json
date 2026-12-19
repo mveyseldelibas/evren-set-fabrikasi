@@ -15,6 +15,13 @@
    "mesaj": "Eğitim başladı: Tarla ve Bahçe Zararlısı Böcekler - Tür Tanıma (iNaturalist) (7036 öğe, ~2 CR)."
   },
   {
+   "id": "2026-12-19T20:36:38Z-basladi-foto_istilaci_deniz",
+   "zaman": "2026-12-19T20:36:38Z",
+   "tur": "basladi",
+   "tarif": "foto_istilaci_deniz",
+   "mesaj": "Eğitim başladı: Akdeniz ve Ege İstilacı Deniz Türleri (Lesepsiyen) - Tür Tanıma (iNaturalist) (2260 öğe, ~2 CR)."
+  },
+  {
    "id": "2026-12-18T17:45:28Z-yayimlandi-naip_silo",
    "zaman": "2026-12-18T17:45:28Z",
    "tur": "yayimlandi",
@@ -1214,13 +1221,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-03T17:30:33Z-yayimlandi-universite_kampusu",
-   "zaman": "2026-12-03T17:30:33Z",
-   "tur": "yayimlandi",
-   "tarif": "universite_kampusu",
-   "mesaj": "Yayımlandı: Türkiye Üniversite Kampüsü Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (ölçü %54.3, 1233 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-universite-kampusu-seg-sentinel2-yolo11n-seg"
-  },
-  {
    "id": "2026-12-03T17:31:39Z-yayimlandi-arazi_ortusu_siniflandirma",
    "zaman": "2026-12-03T17:31:39Z",
    "tur": "yayimlandi",
@@ -1632,6 +1632,13 @@
    "tur": "basladi",
    "tarif": "foto_tarla_bahce_zararlilari",
    "mesaj": "Eğitim başladı: Tarla ve Bahçe Zararlısı Böcekler - Tür Tanıma (iNaturalist) (7036 öğe, ~2 CR)."
+  },
+  {
+   "id": "2026-12-19T20:36:38Z-basladi-foto_istilaci_deniz",
+   "zaman": "2026-12-19T20:36:38Z",
+   "tur": "basladi",
+   "tarif": "foto_istilaci_deniz",
+   "mesaj": "Eğitim başladı: Akdeniz ve Ege İstilacı Deniz Türleri (Lesepsiyen) - Tür Tanıma (iNaturalist) (2260 öğe, ~2 CR)."
   }
  ]
 }

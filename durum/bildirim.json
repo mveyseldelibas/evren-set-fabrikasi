@@ -1,6 +1,13 @@
 {
  "mesajlar": [
   {
+   "id": "2026-12-19T20:29:11Z-basladi-foto_orman_zararlilari",
+   "zaman": "2026-12-19T20:29:11Z",
+   "tur": "basladi",
+   "tarif": "foto_orman_zararlilari",
+   "mesaj": "Eğitim başladı: Orman ve Kent Ağacı Zararlıları - Tür Tanıma (iNaturalist) (5339 öğe, ~2 CR)."
+  },
+  {
    "id": "2026-12-18T17:45:28Z-yayimlandi-naip_silo",
    "zaman": "2026-12-18T17:45:28Z",
    "tur": "yayimlandi",
@@ -1200,13 +1207,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-06T20:47:27Z-kuyruk-",
-   "zaman": "2026-12-06T20:47:27Z",
-   "tur": "kuyruk",
-   "tarif": "",
-   "mesaj": "Kuyrukta yalnız 4 tarif kaldı; yenilerini ekleyin."
-  },
-  {
    "id": "2026-12-03T15:38:13Z-iyilesti-universite_kampusu",
    "zaman": "2026-12-03T15:38:13Z",
    "tur": "iyilesti",
@@ -1618,6 +1618,13 @@
    "tur": "yayimlandi",
    "tarif": "cop_depolama",
    "mesaj": "Başlangıç modeli açıldı: Türkiye Katı Atık Depolama (Çöp Sahası) Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (%35.5, yolov8m-seg)."
+  },
+  {
+   "id": "2026-12-19T20:29:11Z-basladi-foto_orman_zararlilari",
+   "zaman": "2026-12-19T20:29:11Z",
+   "tur": "basladi",
+   "tarif": "foto_orman_zararlilari",
+   "mesaj": "Eğitim başladı: Orman ve Kent Ağacı Zararlıları - Tür Tanıma (iNaturalist) (5339 öğe, ~2 CR)."
   }
  ]
 }

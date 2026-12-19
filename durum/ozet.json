@@ -506,7 +506,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-19T23:28:20Z",
+ "son_calisma": "2026-12-19T23:28:25Z",
  "bu_calismada_yapilanlar": [
   "foto_orman_zararlilari: kapılar geçildi, yayım penceresini bekliyor",
   "foto_tarla_bahce_zararlilari: kapılar geçildi, yayım penceresini bekliyor",
@@ -589,6 +589,9 @@
   },
   "2026-12-19": {
    "puan_ilk": 27886
+  },
+  "2026-12-20": {
+   "puan_ilk": 28454
   }
  },
  "kuyruk_uyari_kalan": 50,

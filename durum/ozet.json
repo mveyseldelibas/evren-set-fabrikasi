@@ -506,14 +506,13 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-19T11:57:04Z",
+ "son_calisma": "2026-12-19T15:33:38Z",
  "bu_calismada_yapilanlar": [
-  "su_gecisleri_jrc: karşılaştırma eğitimi başladı (yolov8m-seg)",
-  "cayir_mera: karşılaştırma eğitimi başladı (yolov8m-seg)",
-  "meyve_bahcesi_ve_bag: karşılaştırma eğitimi başladı (yolov8m-seg)",
-  "akdeniz_sera: karşılaştırma eğitimi başladı (yolov8m-seg)",
-  "insaat_alani: karşılaştırma eğitimi başladı (yolov8m-seg)",
-  "karşılaştırma yayımı gece penceresini bekliyor: ['yangin_izi:yolo26s-seg', 'mezarlik:yolo26s-seg', 'naip_akaryakit_istasyonu:yolo11m-seg', 'naip_akaryakit_istasyonu:yolo26s-seg', 'gunes_enerjisi:yolo26s-seg', 'futbol_sahasi:yolo11m-seg', 'futbol_sahasi:yolov8s-seg', 'arazi_ortusu_siniflandirma:yolo11n-cls', 'yangin_izi:yolo11n-seg', 'naip_tenis_kortu:yolo11n-seg', 'naip_mezarlik:yolo11n-seg', 'iha_open_cities_bina:yolo11n-seg', 'arazi_kullanimi_osm_siniflandirma:yolo11n-cls', 'naip_depolama_tanki:yolo11n-seg', 'naip_golet:yolo11n-seg', 'urun_turu_siniflandirma:yolo11n-cls', 'atiksu_aritma:yolo11n-seg', 'mezarlik:yolo11n-seg', 'naip_akaryakit_istasyonu:yolo11n-seg', 'naip_havaalani_apron:yolo11n-seg', 'naip_ahir:yolo11n-seg', 'gunes_enerjisi:yolo11n-seg', 'naip_meyve_bahcesi_bag:yolo11n-seg', 'futbol_sahasi:yolo11n-seg']"
+  "meyve_bahcesi_ve_bag: karşılaştırma bitti (yolov8m-seg %12.5)",
+  "insaat_alani: karşılaştırma bitti (yolov8m-seg %12.3)",
+  "su_gecisleri_jrc: karşılaştırma bitti (yolov8m-seg %13.2)",
+  "cayir_mera: karşılaştırma bitti (yolov8m-seg %12.9)",
+  "akdeniz_sera: karşılaştırma bitti (yolov8m-seg %10.8)"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 56,

@@ -124,6 +124,11 @@
    "yeni_yukleme": 0,
    "set_yayin": 2,
    "model_yayin": 3
+  },
+  "2026-12-19": {
+   "yeni_yukleme": 0,
+   "set_yayin": 0,
+   "model_yayin": 0
   }
  },
  "yayinlananlar": [
@@ -501,26 +506,13 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-18T17:45:57Z",
+ "son_calisma": "2026-12-19T11:57:02Z",
  "bu_calismada_yapilanlar": [
-  "sulak_alan: karşılaştırma bitti (yolov8m-seg %19.9)",
-  "tarim_arazisi: karşılaştırma bitti (yolov8m-seg %22.3)",
-  "kumsal: karşılaştırma bitti (yolov8m-seg %18.9)",
-  "akdeniz_liman_marina: karşılaştırma bitti (yolov8m-seg %23.1)",
-  "akdeniz_balik_ciftligi: karşılaştırma bitti (yolov8m-seg %25.8)",
-  "iyileştirme: boş hak yok (bugün 20, çalışan 0)",
-  "karşılaştırma: boş hak yok (bugün 20, çalışan 0)",
-  "kendiliğinden açılan model gizlendi: 01a23d06-d953-7983-9e01-dccf1ac7ebc0",
-  "kendiliğinden açılan model gizlendi: 01a24e43-946a-7031-beb7-2c8f0bfc8dd5",
-  "kendiliğinden açılan model gizlendi: 01a24e45-8eb6-7651-8731-9d4c7926eb69",
-  "kendiliğinden açılan model gizlendi: 01a24f92-d1db-7862-939d-ae6158ef0dc7",
-  "kendiliğinden açılan model gizlendi: 01a25368-bafa-70d3-b569-96bafd074a4f",
-  "naip_silo: başlangıç modeli yayımlandı (01a2523f-c874-7e93-93f2-03a09ae8e840)",
-  "hayvancilik_tesisi: başlangıç modeli yayımlandı (01a28113-9ed4-7e23-9db3-b7d090bd3184)",
-  "kendiliğinden açılan model gizlendi: 01a22912-7856-7713-8dcf-31dd41b99e1e",
-  "kendiliğinden açılan model gizlendi: 01a27eb7-7de9-7223-af9f-8b26a94fcc0c",
-  "kendiliğinden açılan model gizlendi: 01a2829a-9307-7a52-8787-62631c485112",
-  "cop_depolama: başlangıç modeli yayımlandı (01a287a6-e659-77b2-b98c-196b984bc196)",
+  "su_gecisleri_jrc: karşılaştırma eğitimi başladı (yolov8m-seg)",
+  "cayir_mera: karşılaştırma eğitimi başladı (yolov8m-seg)",
+  "meyve_bahcesi_ve_bag: karşılaştırma eğitimi başladı (yolov8m-seg)",
+  "akdeniz_sera: karşılaştırma eğitimi başladı (yolov8m-seg)",
+  "insaat_alani: karşılaştırma eğitimi başladı (yolov8m-seg)",
   "karşılaştırma yayımı gece penceresini bekliyor: ['yangin_izi:yolo26s-seg', 'mezarlik:yolo26s-seg', 'naip_akaryakit_istasyonu:yolo11m-seg', 'naip_akaryakit_istasyonu:yolo26s-seg', 'gunes_enerjisi:yolo26s-seg', 'futbol_sahasi:yolo11m-seg', 'futbol_sahasi:yolov8s-seg', 'arazi_ortusu_siniflandirma:yolo11n-cls', 'yangin_izi:yolo11n-seg', 'naip_tenis_kortu:yolo11n-seg', 'naip_mezarlik:yolo11n-seg', 'iha_open_cities_bina:yolo11n-seg', 'arazi_kullanimi_osm_siniflandirma:yolo11n-cls', 'naip_depolama_tanki:yolo11n-seg', 'naip_golet:yolo11n-seg', 'urun_turu_siniflandirma:yolo11n-cls', 'atiksu_aritma:yolo11n-seg', 'mezarlik:yolo11n-seg', 'naip_akaryakit_istasyonu:yolo11n-seg', 'naip_havaalani_apron:yolo11n-seg', 'naip_ahir:yolo11n-seg', 'gunes_enerjisi:yolo11n-seg', 'naip_meyve_bahcesi_bag:yolo11n-seg', 'futbol_sahasi:yolo11n-seg']"
  ],
  "bu_calismada_hatalar": [],

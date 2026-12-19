@@ -10098,6 +10098,218 @@
    }
   },
   {
+   "id": "foto_orman_zararlilari",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "foto_tarla_bahce_zararlilari",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "foto_istilaci_deniz",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "foto_sokan_deniz_canlilari",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "foto_zehirli_bitkiler",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "foto_istilaci_bitkiler",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "foto_tarla_yabanci_otlari",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "foto_yilanlar",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "foto_akrep_orumcek",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "foto_kene_vektor",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "foto_ev_depo_zararlilari",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "foto_agac_turleri",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "foto_tibbi_aromatik",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "foto_tozlayicilar",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "foto_faydali_bocekler",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "foto_istilaci_kara_tatlisu",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "foto_sulak_alan_kuslari",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "foto_yirtici_kuslar",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "foto_kent_kuslari",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "foto_turkiye_memelileri",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "foto_kaplumbaga_kurbaga",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "foto_turkiye_deniz_baliklari",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "foto_sert_kabuklu_yumusakca",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "foto_orkideler",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "foto_kelebekler",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "foto_yusufcuklar",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "foto_kin_kanatlilar",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "foto_bitki_hastaliklari",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "foto_kertenkeleler",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "foto_deniz_kuslari",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "foto_su_bocekleri",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "foto_kiyi_kuslari",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "foto_kir_orman_kuslari",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "foto_av_kuslari",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "foto_gece_kelebekleri",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "foto_cekirgeler",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "foto_yarim_kanatlilar",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "foto_adli_sinekler",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "foto_deniz_omurgasizlari",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "foto_deniz_bitkileri_algler",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "foto_tatli_su_baliklari",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "foto_sogan_bitkileri",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "foto_bal_bitkileri",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "foto_maki_bitkileri",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "foto_cayir_mera_bitkileri",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "foto_sulak_alan_bitkileri",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "foto_kumul_bitkileri",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "foto_likenler",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "foto_egrelti_otlari",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "foto_yabani_meyveli_calilar",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "foto_agac_curukluk_mantarlari",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "foto_susleme_kent_bitkileri",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "foto_yabani_cicekler",
+   "durum": "bekliyor"
+  },
+  {
    "id": "naip_gunes_paneli",
    "durum": "bekliyor"
   },

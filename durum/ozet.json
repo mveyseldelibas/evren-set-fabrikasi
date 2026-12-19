@@ -506,7 +506,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-19T11:57:02Z",
+ "son_calisma": "2026-12-19T11:57:04Z",
  "bu_calismada_yapilanlar": [
   "su_gecisleri_jrc: karşılaştırma eğitimi başladı (yolov8m-seg)",
   "cayir_mera: karşılaştırma eğitimi başladı (yolov8m-seg)",
@@ -585,6 +585,9 @@
   },
   "2026-12-18": {
    "puan_ilk": 26957
+  },
+  "2026-12-19": {
+   "puan_ilk": 27886
   }
  },
  "kuyruk_uyari_kalan": 0,

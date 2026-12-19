@@ -22,6 +22,76 @@
    "mesaj": "Eğitim başladı: Akdeniz ve Ege İstilacı Deniz Türleri (Lesepsiyen) - Tür Tanıma (iNaturalist) (2260 öğe, ~2 CR)."
   },
   {
+   "id": "2026-12-19T20:37:05Z-yayimlandi-yangin_izi",
+   "zaman": "2026-12-19T20:37:05Z",
+   "tur": "yayimlandi",
+   "tarif": "yangin_izi",
+   "mesaj": "Ek mimari açıldı: yangin_izi yolo26s-seg (%83.7)."
+  },
+  {
+   "id": "2026-12-19T20:37:12Z-yayimlandi-mezarlik",
+   "zaman": "2026-12-19T20:37:12Z",
+   "tur": "yayimlandi",
+   "tarif": "mezarlik",
+   "mesaj": "Ek mimari açıldı: mezarlik yolo26s-seg (%71.0)."
+  },
+  {
+   "id": "2026-12-19T20:37:22Z-yayimlandi-naip_akaryakit_istasyonu",
+   "zaman": "2026-12-19T20:37:22Z",
+   "tur": "yayimlandi",
+   "tarif": "naip_akaryakit_istasyonu",
+   "mesaj": "Ek mimari açıldı: naip_akaryakit_istasyonu yolo11m-seg (%69.1)."
+  },
+  {
+   "id": "2026-12-19T20:37:29Z-yayimlandi-naip_akaryakit_istasyonu",
+   "zaman": "2026-12-19T20:37:29Z",
+   "tur": "yayimlandi",
+   "tarif": "naip_akaryakit_istasyonu",
+   "mesaj": "Ek mimari açıldı: naip_akaryakit_istasyonu yolo26s-seg (%68.7)."
+  },
+  {
+   "id": "2026-12-19T20:37:44Z-yayimlandi-gunes_enerjisi",
+   "zaman": "2026-12-19T20:37:44Z",
+   "tur": "yayimlandi",
+   "tarif": "gunes_enerjisi",
+   "mesaj": "Ek mimari açıldı: gunes_enerjisi yolo26s-seg (%56.5)."
+  },
+  {
+   "id": "2026-12-19T20:38:08Z-yayimlandi-futbol_sahasi",
+   "zaman": "2026-12-19T20:38:08Z",
+   "tur": "yayimlandi",
+   "tarif": "futbol_sahasi",
+   "mesaj": "Ek mimari açıldı: futbol_sahasi yolo11m-seg (%55.6)."
+  },
+  {
+   "id": "2026-12-19T20:38:25Z-yayimlandi-futbol_sahasi",
+   "zaman": "2026-12-19T20:38:25Z",
+   "tur": "yayimlandi",
+   "tarif": "futbol_sahasi",
+   "mesaj": "Ek mimari açıldı: futbol_sahasi yolov8s-seg (%53.9)."
+  },
+  {
+   "id": "2026-12-19T20:38:39Z-yayimlandi-arazi_ortusu_siniflandirma",
+   "zaman": "2026-12-19T20:38:39Z",
+   "tur": "yayimlandi",
+   "tarif": "arazi_ortusu_siniflandirma",
+   "mesaj": "Ek mimari açıldı: arazi_ortusu_siniflandirma yolo11n-cls (%88.6)."
+  },
+  {
+   "id": "2026-12-19T20:38:51Z-yayimlandi-yangin_izi",
+   "zaman": "2026-12-19T20:38:51Z",
+   "tur": "yayimlandi",
+   "tarif": "yangin_izi",
+   "mesaj": "Ek mimari açıldı: yangin_izi yolo11n-seg (%81.2)."
+  },
+  {
+   "id": "2026-12-19T20:39:02Z-yayimlandi-naip_tenis_kortu",
+   "zaman": "2026-12-19T20:39:02Z",
+   "tur": "yayimlandi",
+   "tarif": "naip_tenis_kortu",
+   "mesaj": "Ek mimari açıldı: naip_tenis_kortu yolo11n-seg (%80.3)."
+  },
+  {
    "id": "2026-12-18T17:45:28Z-yayimlandi-naip_silo",
    "zaman": "2026-12-18T17:45:28Z",
    "tur": "yayimlandi",
@@ -1221,76 +1291,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-03T17:31:39Z-yayimlandi-arazi_ortusu_siniflandirma",
-   "zaman": "2026-12-03T17:31:39Z",
-   "tur": "yayimlandi",
-   "tarif": "arazi_ortusu_siniflandirma",
-   "mesaj": "Yayımlandı: Türkiye Arazi Örtüsü Sınıflandırma (EuroSAT tarzı) - Sentinel-2 2021 + ESA WorldCover (ölçü %92.0, 7006 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-arazi-ortusu-cls-sentinel2-yolo11s-cls"
-  },
-  {
-   "id": "2026-12-03T17:32:28Z-yayimlandi-urun_turu_siniflandirma",
-   "zaman": "2026-12-03T17:32:28Z",
-   "tur": "yayimlandi",
-   "tarif": "urun_turu_siniflandirma",
-   "mesaj": "Yayımlandı: Türkiye Tarla Ürünü Sınıflandırma (kışlık tahıl, mısır, diğer) - Sentinel-2 2021 + ESA WorldCereal (ölçü %69.0, 3260 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-urun-turu-cls-sentinel2-yolo11m-cls"
-  },
-  {
-   "id": "2026-12-03T17:33:19Z-yayimlandi-naip_tenis_kortu",
-   "zaman": "2026-12-03T17:33:19Z",
-   "tur": "yayimlandi",
-   "tarif": "naip_tenis_kortu",
-   "mesaj": "Yayımlandı: Tenis Kortu Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (ölçü %80.5, 1295 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/abd-tenis-kortu-seg-naip-yolo11s-seg"
-  },
-  {
-   "id": "2026-12-03T17:37:04Z-basladi-arazi_kullanimi_osm_siniflandirma",
-   "zaman": "2026-12-03T17:37:04Z",
-   "tur": "basladi",
-   "tarif": "arazi_kullanimi_osm_siniflandirma",
-   "mesaj": "Eğitim başladı: Türkiye Arazi Kullanımı Sınıflandırma (yama) - Sentinel-2 + OpenStreetMap (4897 öğe, ~1 CR)."
-  },
-  {
-   "id": "2026-12-06T22:28:08Z-kuyruk-",
-   "zaman": "2026-12-06T22:28:08Z",
-   "tur": "kuyruk",
-   "tarif": "",
-   "mesaj": "Kuyrukta yalnız 4 tarif kaldı; yenilerini ekleyin."
-  },
-  {
-   "id": "2026-12-07T02:03:07Z-zayif-naip_silo",
-   "zaman": "2026-12-07T02:03:07Z",
-   "tur": "zayif",
-   "tarif": "naip_silo",
-   "mesaj": "Zayıf kaldı, gizli tutuldu: Silo Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (başarı ölçüsü 0.368 < 0.50)."
-  },
-  {
-   "id": "2026-12-07T20:26:13Z-yayimlandi-arazi_kullanimi_osm_siniflandirma",
-   "zaman": "2026-12-07T20:26:13Z",
-   "tur": "yayimlandi",
-   "tarif": "arazi_kullanimi_osm_siniflandirma",
-   "mesaj": "Yayımlandı: Türkiye Arazi Kullanımı Sınıflandırma (yama) - Sentinel-2 + OpenStreetMap (ölçü %75.5, 4897 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-arazi-kullanimi-osm-cls-sentinel2-yolo11s-cls"
-  },
-  {
-   "id": "2026-12-07T20:27:21Z-yayimlandi-naip_depolama_tanki",
-   "zaman": "2026-12-07T20:27:21Z",
-   "tur": "yayimlandi",
-   "tarif": "naip_depolama_tanki",
-   "mesaj": "Yayımlandı: Depolama Tankı Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (ölçü %72.0, 1082 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/abd-depolama-tanki-seg-naip-yolo11s-seg"
-  },
-  {
-   "id": "2026-12-07T20:29:58Z-basladi-naip_golet",
-   "zaman": "2026-12-07T20:29:58Z",
-   "tur": "basladi",
-   "tarif": "naip_golet",
-   "mesaj": "Eğitim başladı: Gölet Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (1294 öğe, ~3 CR)."
-  },
-  {
-   "id": "2026-12-07T20:32:49Z-basladi-naip_meyve_bahcesi_bag",
-   "zaman": "2026-12-07T20:32:49Z",
-   "tur": "basladi",
-   "tarif": "naip_meyve_bahcesi_bag",
-   "mesaj": "Eğitim başladı: Meyve Bahçesi ve Bağ Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (1296 öğe, ~3 CR)."
-  },
-  {
    "id": "2026-12-07T20:35:40Z-basladi-naip_mezarlik",
    "zaman": "2026-12-07T20:35:40Z",
    "tur": "basladi",
@@ -1639,6 +1639,76 @@
    "tur": "basladi",
    "tarif": "foto_istilaci_deniz",
    "mesaj": "Eğitim başladı: Akdeniz ve Ege İstilacı Deniz Türleri (Lesepsiyen) - Tür Tanıma (iNaturalist) (2260 öğe, ~2 CR)."
+  },
+  {
+   "id": "2026-12-19T20:37:05Z-yayimlandi-yangin_izi",
+   "zaman": "2026-12-19T20:37:05Z",
+   "tur": "yayimlandi",
+   "tarif": "yangin_izi",
+   "mesaj": "Ek mimari açıldı: yangin_izi yolo26s-seg (%83.7)."
+  },
+  {
+   "id": "2026-12-19T20:37:12Z-yayimlandi-mezarlik",
+   "zaman": "2026-12-19T20:37:12Z",
+   "tur": "yayimlandi",
+   "tarif": "mezarlik",
+   "mesaj": "Ek mimari açıldı: mezarlik yolo26s-seg (%71.0)."
+  },
+  {
+   "id": "2026-12-19T20:37:22Z-yayimlandi-naip_akaryakit_istasyonu",
+   "zaman": "2026-12-19T20:37:22Z",
+   "tur": "yayimlandi",
+   "tarif": "naip_akaryakit_istasyonu",
+   "mesaj": "Ek mimari açıldı: naip_akaryakit_istasyonu yolo11m-seg (%69.1)."
+  },
+  {
+   "id": "2026-12-19T20:37:29Z-yayimlandi-naip_akaryakit_istasyonu",
+   "zaman": "2026-12-19T20:37:29Z",
+   "tur": "yayimlandi",
+   "tarif": "naip_akaryakit_istasyonu",
+   "mesaj": "Ek mimari açıldı: naip_akaryakit_istasyonu yolo26s-seg (%68.7)."
+  },
+  {
+   "id": "2026-12-19T20:37:44Z-yayimlandi-gunes_enerjisi",
+   "zaman": "2026-12-19T20:37:44Z",
+   "tur": "yayimlandi",
+   "tarif": "gunes_enerjisi",
+   "mesaj": "Ek mimari açıldı: gunes_enerjisi yolo26s-seg (%56.5)."
+  },
+  {
+   "id": "2026-12-19T20:38:08Z-yayimlandi-futbol_sahasi",
+   "zaman": "2026-12-19T20:38:08Z",
+   "tur": "yayimlandi",
+   "tarif": "futbol_sahasi",
+   "mesaj": "Ek mimari açıldı: futbol_sahasi yolo11m-seg (%55.6)."
+  },
+  {
+   "id": "2026-12-19T20:38:25Z-yayimlandi-futbol_sahasi",
+   "zaman": "2026-12-19T20:38:25Z",
+   "tur": "yayimlandi",
+   "tarif": "futbol_sahasi",
+   "mesaj": "Ek mimari açıldı: futbol_sahasi yolov8s-seg (%53.9)."
+  },
+  {
+   "id": "2026-12-19T20:38:39Z-yayimlandi-arazi_ortusu_siniflandirma",
+   "zaman": "2026-12-19T20:38:39Z",
+   "tur": "yayimlandi",
+   "tarif": "arazi_ortusu_siniflandirma",
+   "mesaj": "Ek mimari açıldı: arazi_ortusu_siniflandirma yolo11n-cls (%88.6)."
+  },
+  {
+   "id": "2026-12-19T20:38:51Z-yayimlandi-yangin_izi",
+   "zaman": "2026-12-19T20:38:51Z",
+   "tur": "yayimlandi",
+   "tarif": "yangin_izi",
+   "mesaj": "Ek mimari açıldı: yangin_izi yolo11n-seg (%81.2)."
+  },
+  {
+   "id": "2026-12-19T20:39:02Z-yayimlandi-naip_tenis_kortu",
+   "zaman": "2026-12-19T20:39:02Z",
+   "tur": "yayimlandi",
+   "tarif": "naip_tenis_kortu",
+   "mesaj": "Ek mimari açıldı: naip_tenis_kortu yolo11n-seg (%80.3)."
   }
  ]
 }

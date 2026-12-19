@@ -128,7 +128,7 @@
   "2026-12-19": {
    "yeni_yukleme": 3,
    "set_yayin": 0,
-   "model_yayin": 0
+   "model_yayin": 10
   }
  },
  "yayinlananlar": [
@@ -506,7 +506,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-19T20:36:38Z",
+ "son_calisma": "2026-12-19T20:39:02Z",
  "bu_calismada_yapilanlar": [
   "foto_orman_zararlilari: veri kuruluyor",
   "foto_tarla_bahce_zararlilari: veri kuruluyor",
@@ -642,6 +642,6 @@
    "puan_ilk": 27886
   }
  },
- "kuyruk_uyari_kalan": 0,
+ "kuyruk_uyari_kalan": 50,
  "depo_dolu": false
 }

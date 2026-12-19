@@ -116,7 +116,7 @@ def model_karti(tarif: dict, ozet: dict, m: dict, is_bilgi: dict, baslangic: boo
     kaynaklar = "; ".join(f"{k['ad']} ({k['lisans']})" for k in tarif["kaynaklar"])
     return f"""# {tarif['ad']} modeli ({tarif['mimari']})
 
-{baslangic_notu(deger) if baslangic else ''}{tarif['aciklama']} {'Model her yama için tek bir sınıf ve olasılık verir.' if gorev == 'classify' else 'Model her nesne için hem kutu hem maske üretir.'} Sınıflar: {', '.join(ozet['siniflar'])}.
+{baslangic_notu(deger) if baslangic else ''}{tarif['aciklama']} {('Model her ' + tarif.get('cls_birim', 'yama') + ' için tek bir sınıf ve olasılık verir.') if gorev == 'classify' else 'Model her nesne için hem kutu hem maske üretir.'} Sınıflar: {', '.join(ozet['siniflar'])}.
 
 ## Ölçüm (platform doğrulama bölümü, {_n(ozet['goruntu_bolum'].get('val', 0))} görüntü)
 

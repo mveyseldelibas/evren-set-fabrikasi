@@ -124,7 +124,8 @@ def izle(f) -> None:
             f.api.model_karti(m["id"], kart)
             f._atif_yaz(m["id"], t2)
             readme = kartlar.set_readme(t, o["veri_ozeti"], t["yontem"](t, o["veri_ozeti"]))
-            gecti, nedenler = kapilar.degerlendir(t2["gorev"], o.get("item_sayisi"), metrik, t2["lisans"], readme, kart)
+            gecti, nedenler = kapilar.degerlendir(t2["gorev"], o.get("item_sayisi"), metrik, t2["lisans"], readme, kart,
+                                                  esik=kapilar.esik(t2))
             iy.update(durum="gecti" if gecti else "zayif", model_id=m["id"], metrik=oz)
             if gecti:
                 o.update(model_id=m["id"], metrik=oz)

@@ -31,6 +31,17 @@ def lisans_izinli(s: str | None) -> bool:
     return n in IZINLI_LISANSLAR
 
 
+def esik(tarif: dict | None) -> float:
+    """19.12: insan sağlığı/güvenliği temalarında (yılan, akrep, kene, zehirli bitki...) yanlış tanıma zarar doğurur;
+    otomatik yayım eşiği tarifin `yayim_esigi` değeridir (bu temalarda %70)."""
+    return float((tarif or {}).get("yayim_esigi", ESIK))
+
+
+def baslangic_izinli(tarif: dict | None) -> bool:
+    """Sağlık/güvenlik temalarında %35-50 "başlangıç modeli" yayımı yapılmaz."""
+    return not (tarif or {}).get("saglik_uyarisi")
+
+
 def metrik_degeri(gorev: str, m: dict | None) -> float | None:
     """Kapı ölçüsü. segment: maske mAP50 (yoksa kutu mAP50); tespit: mAP50; sınıflandırma: top1."""
     if not m:

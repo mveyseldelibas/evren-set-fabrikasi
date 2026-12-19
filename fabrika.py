@@ -106,7 +106,8 @@ class Fabrika:
         self.api.set_readme(o["set_id"], readme)
         self.api.model_karti(m["id"], kart)
         self._atif_yaz(m["id"], tarif)
-        gecti, nedenler = kapilar.degerlendir(tarif["gorev"], o.get("item_sayisi"), metrik, tarif["lisans"], readme, kart)
+        gecti, nedenler = kapilar.degerlendir(tarif["gorev"], o.get("item_sayisi"), metrik, tarif["lisans"], readme, kart,
+                                              esik=kapilar.esik(tarif))
         if not gecti:
             kq.gecis(o, "zayif", neden="; ".join(nedenler))
             self.d.bildir("zayif", f"Zayıf kaldı, gizli tutuldu: {tarif['ad']} ({'; '.join(nedenler)}).", o["id"])
@@ -135,11 +136,11 @@ class Fabrika:
         for o in hazir:
             tarif = self.tarif_yukle(o["id"]).TARIF
             v = kapilar.metrik_degeri(tarif["gorev"], o.get("metrik"))
-            if o["durum"] == "egitimde" and o.get("metrik") and (v is None or v < kapilar.ESIK):   # 02.12: kapı kuralı sonradan sıkılaştıysa
+            if o["durum"] == "egitimde" and o.get("metrik") and (v is None or v < kapilar.esik(tarif)):   # 02.12: kapı kuralı sonradan sıkılaştıysa
                 o.pop("yayina_hazir", None)
                 if o.get("metrik"):
                     o["metrik"]["kapi_olcusu"] = v
-                kq.gecis(o, "zayif", neden=f"yayımdan önce yeniden ölçüldü: kapı ölçüsü {v} < {kapilar.ESIK}")
+                kq.gecis(o, "zayif", neden=f"yayımdan önce yeniden ölçüldü: kapı ölçüsü {v} < {kapilar.esik(tarif)}")
                 self.d.bildir("zayif", f"Yayım iptal, zayıf kaldı: {tarif['ad']} (kapı ölçüsü {v}).", o["id"])
                 continue
             if not (self.d.hakki_var("set_yayin") and self.d.hakki_var("model_yayin")):
@@ -182,7 +183,7 @@ class Fabrika:
             mid, metrik, t2 = sec
             kart = kartlar.model_karti(t2, o["veri_ozeti"], metrik, {"cr": None}, baslangic=True)
             readme = kartlar.set_readme(tarif, o["veri_ozeti"], tarif["yontem"](tarif, o["veri_ozeti"]))
-            if kapilar.baslangic_mi(tarif["gorev"], o.get("item_sayisi"), metrik, tarif["lisans"], readme, kart):
+            if kapilar.baslangic_izinli(tarif) and kapilar.baslangic_mi(tarif["gorev"], o.get("item_sayisi"), metrik, tarif["lisans"], readme, kart):
                 adaylar.append((kapilar.metrik_degeri(tarif["gorev"], metrik), o, mid, t2, kart))
         return sorted(adaylar, key=lambda a: -a[0])
 

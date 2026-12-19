@@ -45,6 +45,30 @@ class FotoTarifleri(unittest.TestCase):
         self.assertNotIn("sentinel2", g["hyperparams"]["tags"])
         self.assertEqual(g["hyperparams"]["imgsz"], 224)
 
+    def test_saglik_temalari_uyari_ve_yuksek_esik(self):
+        self.assertTrue(foto_temalari.SAGLIK)
+        for tid in foto_temalari.TEMALAR:
+            t = tarifler.yukle(tid).TARIF
+            s = [x["bilimsel"].replace(" ", "_") for x in t["turler"][:2]]
+            ozet = {"siniflar": s, "goruntu_bolum": {"train": 900, "val": 200}, "goruntu_toplam": 1100,
+                    "etiket_satiri_bolum_sinif": {}, "dusen_siniflar": []}
+            readme = kartlar.set_readme(t, ozet, t["yontem"](t, ozet))
+            m = {"top1": 0.65, "recall": 0.65}
+            kart = kartlar.model_karti(t, ozet, m, {})
+            gecti, _ = kapilar.degerlendir("classify", 1100, m, t["lisans"], readme, kart, esik=kapilar.esik(t))
+            if tid in foto_temalari.SAGLIK:
+                self.assertTrue(readme.startswith("> **UYARI"), tid)
+                self.assertTrue(kart.startswith("> **UYARI"), tid)
+                self.assertIn("112", readme); self.assertIn("114", kart)
+                self.assertFalse(gecti, tid)                      # %65 sağlık temasında yayımlanmaz
+                self.assertFalse(kapilar.baslangic_izinli(t))
+                self.assertTrue(kapilar.degerlendir("classify", 1100, {"top1": 0.72, "recall": 0.71}, t["lisans"], readme, kart,
+                                                    esik=kapilar.esik(t))[0])
+            else:
+                self.assertNotIn("UYARI", readme[:50])
+                self.assertTrue(gecti, tid)
+                self.assertTrue(kapilar.baslangic_izinli(t))
+
     def test_bolum_gozlemci_duzeyinde_kararli(self):
         self.assertEqual(gbif_foto._bolum("abc", "x"), gbif_foto._bolum("abc", "x"))
         b = [gbif_foto._bolum(f"k{i}", "x") for i in range(2000)]

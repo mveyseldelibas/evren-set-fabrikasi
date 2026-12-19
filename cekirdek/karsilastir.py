@@ -197,11 +197,12 @@ def izle(f) -> None:
                 oz = _metrik_ozeti(t2["gorev"], metrik)
                 v = oz.get("kapi_olcusu")
                 kart = kartlar.model_karti(t2, o["veri_ozeti"], metrik, {"cr": j.get("actual_cr")},
-                                           baslangic=v is not None and kapilar.BASLANGIC_ESIK <= v < kapilar.ESIK)
+                                           baslangic=kapilar.baslangic_izinli(t2) and v is not None and kapilar.BASLANGIC_ESIK <= v < kapilar.ESIK)
                 f.api.model_karti(m["id"], kart)
                 f._atif_yaz(m["id"], t2)
                 readme = kartlar.set_readme(tarif, o["veri_ozeti"], tarif["yontem"](tarif, o["veri_ozeti"]))
-                gecti, _ = kapilar.degerlendir(t2["gorev"], o.get("item_sayisi"), metrik, t2["lisans"], readme, kart)
+                gecti, _ = kapilar.degerlendir(t2["gorev"], o.get("item_sayisi"), metrik, t2["lisans"], readme, kart,
+                                               esik=kapilar.esik(t2))
                 k.update(durum="gecti" if gecti else "bitti", model_id=m["id"], metrik=oz, cr=j.get("actual_cr"))
                 degisti = True
                 onceki = (o.get("metrik") or {}).get("kapi_olcusu") or 0

@@ -11,6 +11,10 @@ ORTAK_SINIRLAR = [
     "Listede olmayan bir tür de en benzer sınıfa atanır; model 'bilmiyorum' demez. Düşük olasılıklı sonuçları uzmana sorun.",
 ]
 
+# 19.12 koordinatör: insan sağlığı ve güvenliği temaları. Kartın en başında 112/114 uyarısı, otomatik yayım eşiği %70,
+# "başlangıç modeli" yayımı yok.
+SAGLIK = {"foto_yilanlar", "foto_akrep_orumcek", "foto_kene_vektor", "foto_zehirli_bitkiler", "foto_sokan_deniz_canlilari"}
+
 TEMALAR = {'foto_orman_zararlilari': {'ad': 'Orman ve Kent Ağacı Zararlıları - Tür Tanıma (iNaturalist)',
                             'aciklama': 'Çam kese böceği, kabuk böcekleri, şimşir güvesi, meşe dantel böceği, kırmızı palmiye böceği gibi orman ve kent ağacı '
                                         'zararlılarının fotoğrafları ve tür etiketi.',
@@ -1021,4 +1025,5 @@ TEMALAR = {'foto_orman_zararlilari': {'ad': 'Orman ve Kent Ağacı Zararlıları
 def tarif(tid: str) -> dict:
     t = TEMALAR[tid]
     return gbif_foto.tarif_olustur(id=tid, ad=t["ad"], aciklama=t["aciklama"], neden=t["neden"], amac=t["amac"],
-                                   turler=t["turler"], model_adi=t["model_adi"], sinirlar=ORTAK_SINIRLAR + t.get("sinirlar", []))
+                                   turler=t["turler"], model_adi=t["model_adi"], sinirlar=ORTAK_SINIRLAR + t.get("sinirlar", []),
+                                   saglik=tid in SAGLIK)

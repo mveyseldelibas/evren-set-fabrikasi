@@ -33,6 +33,11 @@ def _sinif_tablosu(ozet: dict) -> str:
 
 
 def set_readme(tarif: dict, ozet: dict, yontem: str) -> str:
+    """19.12: tarif `uyari_ust` taşıyorsa (sağlık/güvenlik temaları) uyarı kartın EN BAŞINA konur."""
+    return tarif.get("uyari_ust", "") + _set_readme(tarif, ozet, yontem)
+
+
+def _set_readme(tarif: dict, ozet: dict, yontem: str) -> str:
     if tarif.get("readme"):          # motorun kendi README biçimi (ör. s2_yama sınıflandırma)
         return tarif["readme"](tarif, ozet, yontem)
     kaynaklar = "".join(f"- {k['ad']}: {k['url']} ({k['lisans']})\n" for k in tarif["kaynaklar"])
@@ -114,13 +119,13 @@ def model_karti(tarif: dict, ozet: dict, m: dict, is_bilgi: dict, baslangic: boo
                  f"| Kesinlik | {_s(m.get('mask_precision'))} | {_s(m.get('precision'))} |\n"
                  f"| Duyarlılık | {_s(m.get('mask_recall'))} | {_s(m.get('recall'))} |\n")
     kaynaklar = "; ".join(f"{k['ad']} ({k['lisans']})" for k in tarif["kaynaklar"])
-    return f"""# {tarif['ad']} modeli ({tarif['mimari']})
+    return tarif.get("uyari_ust", "") + f"""# {tarif['ad']} modeli ({tarif['mimari']})
 
 {baslangic_notu(deger) if baslangic else ''}{tarif['aciklama']} {('Model her ' + tarif.get('cls_birim', 'yama') + ' için tek bir sınıf ve olasılık verir.') if gorev == 'classify' else 'Model her nesne için hem kutu hem maske üretir.'} Sınıflar: {', '.join(ozet['siniflar'])}.
 
 ## Ölçüm (platform doğrulama bölümü, {_n(ozet['goruntu_bolum'].get('val', 0))} görüntü)
 
-Kapı ölçüsü: **{_yuzde(deger)}** (eşik %50).
+Kapı ölçüsü: **{_yuzde(deger)}** (eşik %{round(100 * float(tarif.get('yayim_esigi', 0.5)))}).
 
 {tablo}
 {_sinif_metrik_tablosu(m)}Eğitim: {tarif['mimari']}, {tarif['imgsz']} px, {_s(m.get('total_epochs'), 0)} tur (en iyi {_s(m.get('best_epoch'), 0)}), {is_bilgi.get('cr', '-')} CR. Test bölümü bu kartta ölçülmedi.

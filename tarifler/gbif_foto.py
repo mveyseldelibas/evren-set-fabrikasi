@@ -317,8 +317,15 @@ def set_readme(tarif: dict, ozet: dict, yontem: str) -> str:
 """
 
 
+SAGLIK_UYARISI = ("> **UYARI: Bu model zehirli/zehirsiz ayrımında ya da tıbbi kararda KULLANILMAZ. Isırık, sokma ya da "
+                  "zehirlenmede 112'yi ve Ulusal Zehir Danışma Merkezi 114'ü arayın.**\n>\n"
+                  "> *Warning: not for venomous/non-venomous decisions or any medical decision. In Türkiye call 112 and the "
+                  "National Poison Information Centre 114.*\n\n")
+SAGLIK_ESIGI = 0.70          # 19.12 koordinatör: yanlış tanıma zarar doğurabilir; otomatik yayım eşiği %70
+
+
 def tarif_olustur(id, ad, aciklama, neden, amac, turler, model_adi, sinirlar, tur_basina=220, en_az_tur=60,
-                  imgsz=224, epok=40) -> dict:
+                  imgsz=224, epok=40, saglik=False) -> dict:
     """turler: [{"bilimsel": "Tuta absoluta", "tr": "domates güvesi", "not": "..."}]."""
     return {
         "id": id, "ad": ad, "aciklama": aciklama, "neden": neden, "amac": amac, "gorev": "classify",
@@ -340,4 +347,5 @@ def tarif_olustur(id, ad, aciklama, neden, amac, turler, model_adi, sinirlar, tu
         "etiket_atfi_en": "Labels: iNaturalist research-grade community identifications.",
         "etiket_notu": "Etiketler iNaturalist topluluk kimliklendirmesidir; yakın türlerde hata olabilir, doğrulama ölçüsü bu hatayı da içerir.",
         "cls_birim": "fotoğraf", "model_etiketleri": ["inaturalist", "tur-tanima", "turkiye"],
+        **({"saglik_uyarisi": True, "uyari_ust": SAGLIK_UYARISI, "yayim_esigi": SAGLIK_ESIGI} if saglik else {}),
     }

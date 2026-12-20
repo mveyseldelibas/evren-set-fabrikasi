@@ -10935,7 +10935,218 @@
   },
   {
    "id": "foto_sokan_deniz_canlilari",
-   "durum": "bekliyor"
+   "durum": "yuklendi",
+   "set_id": "01a2951c-2785-7bf2-94cb-8c0a1a2867b0",
+   "set_slug": "sokan-ve-zehirli-deniz-canlilari-tur-tanima-inaturalist",
+   "veri_ozeti": {
+    "tarif": "foto_sokan_deniz_canlilari",
+    "siniflar": [
+     "Actinia_equina",
+     "Anemonia_viridis",
+     "Arbacia_lixula",
+     "Aurelia_aurita",
+     "Chrysaora_hysoscella",
+     "Cotylorhiza_tuberculata",
+     "Dasyatis_pastinaca",
+     "Hermodice_carunculata",
+     "Muraena_helena",
+     "Paracentrotus_lividus",
+     "Pelagia_noctiluca",
+     "Physalia_physalis",
+     "Rhizostoma_pulmo",
+     "Scorpaena_porcus",
+     "Scorpaena_scrofa",
+     "Trachinus_draco",
+     "Velella_velella"
+    ],
+    "dusen_siniflar": [
+     "Scorpaena notata"
+    ],
+    "dusen_nedenleri": [
+     [
+      "Scorpaena notata",
+      "yalnız 53 uygun gözlem"
+     ]
+    ],
+    "goruntu_bolum": {
+     "train": 2143,
+     "test": 400,
+     "val": 601
+    },
+    "goruntu_toplam": 3144,
+    "pencere_bolum": {
+     "train": 2143,
+     "test": 400,
+     "val": 601
+    },
+    "pencere_toplam": 3144,
+    "etiket_satiri_bolum_sinif": {
+     "train": {
+      "Pelagia_noctiluca": 161,
+      "Aurelia_aurita": 149,
+      "Cotylorhiza_tuberculata": 74,
+      "Rhizostoma_pulmo": 151,
+      "Physalia_physalis": 161,
+      "Chrysaora_hysoscella": 149,
+      "Velella_velella": 155,
+      "Trachinus_draco": 55,
+      "Scorpaena_porcus": 103,
+      "Scorpaena_scrofa": 33,
+      "Dasyatis_pastinaca": 71,
+      "Arbacia_lixula": 136,
+      "Paracentrotus_lividus": 166,
+      "Hermodice_carunculata": 139,
+      "Anemonia_viridis": 157,
+      "Actinia_equina": 151,
+      "Muraena_helena": 132
+     },
+     "test": {
+      "Pelagia_noctiluca": 23,
+      "Aurelia_aurita": 20,
+      "Cotylorhiza_tuberculata": 14,
+      "Rhizostoma_pulmo": 22,
+      "Physalia_physalis": 18,
+      "Chrysaora_hysoscella": 23,
+      "Velella_velella": 17,
+      "Trachinus_draco": 26,
+      "Scorpaena_porcus": 23,
+      "Scorpaena_scrofa": 16,
+      "Dasyatis_pastinaca": 17,
+      "Arbacia_lixula": 40,
+      "Paracentrotus_lividus": 23,
+      "Hermodice_carunculata": 24,
+      "Anemonia_viridis": 28,
+      "Actinia_equina": 20,
+      "Muraena_helena": 46
+     },
+     "val": {
+      "Pelagia_noctiluca": 36,
+      "Aurelia_aurita": 51,
+      "Cotylorhiza_tuberculata": 29,
+      "Rhizostoma_pulmo": 47,
+      "Physalia_physalis": 41,
+      "Chrysaora_hysoscella": 48,
+      "Velella_velella": 48,
+      "Trachinus_draco": 12,
+      "Scorpaena_porcus": 30,
+      "Scorpaena_scrofa": 11,
+      "Dasyatis_pastinaca": 3,
+      "Arbacia_lixula": 44,
+      "Paracentrotus_lividus": 31,
+      "Hermodice_carunculata": 57,
+      "Anemonia_viridis": 35,
+      "Actinia_equina": 49,
+      "Muraena_helena": 29
+     }
+    },
+    "goruntu_sayisi_sinifi_iceren": {
+     "train": {
+      "Pelagia_noctiluca": 161,
+      "Aurelia_aurita": 149,
+      "Cotylorhiza_tuberculata": 74,
+      "Rhizostoma_pulmo": 151,
+      "Physalia_physalis": 161,
+      "Chrysaora_hysoscella": 149,
+      "Velella_velella": 155,
+      "Trachinus_draco": 55,
+      "Scorpaena_porcus": 103,
+      "Scorpaena_scrofa": 33,
+      "Dasyatis_pastinaca": 71,
+      "Arbacia_lixula": 136,
+      "Paracentrotus_lividus": 166,
+      "Hermodice_carunculata": 139,
+      "Anemonia_viridis": 157,
+      "Actinia_equina": 151,
+      "Muraena_helena": 132
+     },
+     "test": {
+      "Pelagia_noctiluca": 23,
+      "Aurelia_aurita": 20,
+      "Cotylorhiza_tuberculata": 14,
+      "Rhizostoma_pulmo": 22,
+      "Physalia_physalis": 18,
+      "Chrysaora_hysoscella": 23,
+      "Velella_velella": 17,
+      "Trachinus_draco": 26,
+      "Scorpaena_porcus": 23,
+      "Scorpaena_scrofa": 16,
+      "Dasyatis_pastinaca": 17,
+      "Arbacia_lixula": 40,
+      "Paracentrotus_lividus": 23,
+      "Hermodice_carunculata": 24,
+      "Anemonia_viridis": 28,
+      "Actinia_equina": 20,
+      "Muraena_helena": 46
+     },
+     "val": {
+      "Pelagia_noctiluca": 36,
+      "Aurelia_aurita": 51,
+      "Cotylorhiza_tuberculata": 29,
+      "Rhizostoma_pulmo": 47,
+      "Physalia_physalis": 41,
+      "Chrysaora_hysoscella": 48,
+      "Velella_velella": 48,
+      "Trachinus_draco": 12,
+      "Scorpaena_porcus": 30,
+      "Scorpaena_scrofa": 11,
+      "Dasyatis_pastinaca": 3,
+      "Arbacia_lixula": 44,
+      "Paracentrotus_lividus": 31,
+      "Hermodice_carunculata": 57,
+      "Anemonia_viridis": 35,
+      "Actinia_equina": 49,
+      "Muraena_helena": 29
+     }
+    },
+    "valde_ornegi_olmayan": [],
+    "lisans_dagilimi": {
+     "CC0-1.0": 548,
+     "CC-BY-4.0": 2596
+    },
+    "ulke_ilk10": {
+     "GB": 458,
+     "ES": 393,
+     "FR": 370,
+     "GR": 345,
+     "IT": 222,
+     "US": 213,
+     "HR": 152,
+     "?": 122,
+     "PT": 81,
+     "TR": 60
+    },
+    "tr_payi": 0.019,
+    "on_yil_dagilimi": {
+     "1970'lar": 1,
+     "1980'lar": 4,
+     "1990'lar": 1,
+     "2000'lar": 42,
+     "2010'lar": 436,
+     "2020'lar": 2660
+    },
+    "kaynak_satiri": "Kaynak: iNaturalist araştırma düzeyi gözlemleri (GBIF API ile listelendi)",
+    "atlanan_ve_sayaclar": {
+     "ham": 10141,
+     "konum_gizli_alindi": 283,
+     "iucn_tehdit_alindi": 139,
+     "lisansli_foto_yok": 1651,
+     "gozlemci_tavani": 928,
+     "uygun": 6334,
+     "kopya": 4
+    },
+    "uretim_zamani": "2026-12-20T15:34Z"
+   },
+   "zamanlar": {
+    "yuklendi": "2026-12-20T20:22:33Z"
+   },
+   "surum_id": "01a2951e-cc07-7a01-a8a2-6da55e2f93d4",
+   "item_sayisi": 3143,
+   "bolum_ayari": {
+    "train": 2143,
+    "val": 600,
+    "test": 400,
+    "unassigned": 0
+   }
   },
   {
    "id": "foto_zehirli_bitkiler",

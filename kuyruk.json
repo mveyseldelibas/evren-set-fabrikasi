@@ -11155,7 +11155,7 @@
   },
   {
    "id": "foto_zehirli_bitkiler",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "set_id": "01a2951f-02d8-7743-81c6-a84b3f198ef9",
    "set_slug": "zehirli-bitkiler-tur-tanima-inaturalist",
    "veri_ozeti": {
@@ -11500,7 +11500,8 @@
     "uretim_zamani": "2026-12-20T15:44Z"
    },
    "zamanlar": {
-    "yuklendi": "2026-12-20T20:29:27Z"
+    "yuklendi": "2026-12-20T20:29:27Z",
+    "egitimde": "2026-12-20T20:29:33Z"
    },
    "surum_id": "01a29525-1c0e-75d2-84e7-d48f7f54cad1",
    "item_sayisi": 8186,
@@ -11509,7 +11510,11 @@
     "val": 1541,
     "test": 845,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a29525-2cbb-7583-966f-d61d694ee38c",
+   "is_id": "01a29525-3180-7d20-91dd-5260b4f0e88b",
+   "epok": 40,
+   "tahmin_cr": 0.83
   },
   {
    "id": "foto_istilaci_bitkiler",

@@ -8,6 +8,13 @@
    "mesaj": "Eğitim başladı: Sokan ve Zehirli Deniz Canlıları - Tür Tanıma (iNaturalist) (3143 öğe, ~2 CR)."
   },
   {
+   "id": "2026-12-20T20:29:33Z-basladi-foto_zehirli_bitkiler",
+   "zaman": "2026-12-20T20:29:33Z",
+   "tur": "basladi",
+   "tarif": "foto_zehirli_bitkiler",
+   "mesaj": "Eğitim başladı: Zehirli Bitkiler - Tür Tanıma (iNaturalist) (8186 öğe, ~2 CR)."
+  },
+  {
    "id": "2026-12-19T20:29:11Z-basladi-foto_orman_zararlilari",
    "zaman": "2026-12-19T20:29:11Z",
    "tur": "basladi",
@@ -1298,13 +1305,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-11-28T18:42:14Z-zayif-orman",
-   "zaman": "2026-11-28T18:42:14Z",
-   "tur": "zayif",
-   "tarif": "orman",
-   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Orman Alanı Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.292 < 0.50)."
-  },
-  {
    "id": "2026-11-28T18:42:20Z-zayif-tarim_arazisi",
    "zaman": "2026-11-28T18:42:20Z",
    "tur": "zayif",
@@ -1716,6 +1716,13 @@
    "tur": "basladi",
    "tarif": "foto_sokan_deniz_canlilari",
    "mesaj": "Eğitim başladı: Sokan ve Zehirli Deniz Canlıları - Tür Tanıma (iNaturalist) (3143 öğe, ~2 CR)."
+  },
+  {
+   "id": "2026-12-20T20:29:33Z-basladi-foto_zehirli_bitkiler",
+   "zaman": "2026-12-20T20:29:33Z",
+   "tur": "basladi",
+   "tarif": "foto_zehirli_bitkiler",
+   "mesaj": "Eğitim başladı: Zehirli Bitkiler - Tür Tanıma (iNaturalist) (8186 öğe, ~2 CR)."
   }
  ]
 }

@@ -10935,7 +10935,7 @@
   },
   {
    "id": "foto_sokan_deniz_canlilari",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "set_id": "01a2951c-2785-7bf2-94cb-8c0a1a2867b0",
    "set_slug": "sokan-ve-zehirli-deniz-canlilari-tur-tanima-inaturalist",
    "veri_ozeti": {
@@ -11137,7 +11137,8 @@
     "uretim_zamani": "2026-12-20T15:34Z"
    },
    "zamanlar": {
-    "yuklendi": "2026-12-20T20:22:33Z"
+    "yuklendi": "2026-12-20T20:22:33Z",
+    "egitimde": "2026-12-20T20:22:41Z"
    },
    "surum_id": "01a2951e-cc07-7a01-a8a2-6da55e2f93d4",
    "item_sayisi": 3143,
@@ -11146,7 +11147,11 @@
     "val": 600,
     "test": 400,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a2951e-e3ea-7452-b897-401224701ebc",
+   "is_id": "01a2951e-e8de-7872-878d-cf510cd16e97",
+   "epok": 40,
+   "tahmin_cr": 0.83
   },
   {
    "id": "foto_zehirli_bitkiler",

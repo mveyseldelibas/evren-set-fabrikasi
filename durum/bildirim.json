@@ -1,6 +1,13 @@
 {
  "mesajlar": [
   {
+   "id": "2026-12-20T20:22:41Z-basladi-foto_sokan_deniz_canlilari",
+   "zaman": "2026-12-20T20:22:41Z",
+   "tur": "basladi",
+   "tarif": "foto_sokan_deniz_canlilari",
+   "mesaj": "Eğitim başladı: Sokan ve Zehirli Deniz Canlıları - Tür Tanıma (iNaturalist) (3143 öğe, ~2 CR)."
+  },
+  {
    "id": "2026-12-19T20:29:11Z-basladi-foto_orman_zararlilari",
    "zaman": "2026-12-19T20:29:11Z",
    "tur": "basladi",
@@ -1291,13 +1298,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-07T20:35:40Z-basladi-naip_mezarlik",
-   "zaman": "2026-12-07T20:35:40Z",
-   "tur": "basladi",
-   "tarif": "naip_mezarlik",
-   "mesaj": "Eğitim başladı: Mezarlık Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (1297 öğe, ~3 CR)."
-  },
-  {
    "id": "2026-11-28T18:42:14Z-zayif-orman",
    "zaman": "2026-11-28T18:42:14Z",
    "tur": "zayif",
@@ -1709,6 +1709,13 @@
    "tur": "yayimlandi",
    "tarif": "naip_tenis_kortu",
    "mesaj": "Ek mimari açıldı: naip_tenis_kortu yolo11n-seg (%80.3)."
+  },
+  {
+   "id": "2026-12-20T20:22:41Z-basladi-foto_sokan_deniz_canlilari",
+   "zaman": "2026-12-20T20:22:41Z",
+   "tur": "basladi",
+   "tarif": "foto_sokan_deniz_canlilari",
+   "mesaj": "Eğitim başladı: Sokan ve Zehirli Deniz Canlıları - Tür Tanıma (iNaturalist) (3143 öğe, ~2 CR)."
   }
  ]
 }

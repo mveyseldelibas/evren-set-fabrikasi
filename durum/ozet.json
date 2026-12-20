@@ -511,12 +511,12 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-20T05:00:24Z",
+ "son_calisma": "2026-12-20T12:04:48Z",
  "bu_calismada_yapilanlar": [
   "foto_orman_zararlilari: kapılar geçildi, yayım penceresini bekliyor",
   "foto_tarla_bahce_zararlilari: kapılar geçildi, yayım penceresini bekliyor",
   "foto_istilaci_deniz: kapılar geçildi, yayım penceresini bekliyor",
-  "yayım gece penceresini bekliyor (08:00 TSİ): ['foto_orman_zararlilari', 'foto_tarla_bahce_zararlilari', 'foto_istilaci_deniz']",
+  "yayım gece penceresini bekliyor (15:04 TSİ): ['foto_orman_zararlilari', 'foto_tarla_bahce_zararlilari', 'foto_istilaci_deniz']",
   "karşılaştırma yayımı gece penceresini bekliyor: ['naip_mezarlik:yolo11n-seg', 'iha_open_cities_bina:yolo11n-seg', 'arazi_kullanimi_osm_siniflandirma:yolo11n-cls', 'naip_depolama_tanki:yolo11n-seg', 'naip_golet:yolo11n-seg', 'urun_turu_siniflandirma:yolo11n-cls', 'atiksu_aritma:yolo11n-seg', 'mezarlik:yolo11n-seg', 'naip_akaryakit_istasyonu:yolo11n-seg', 'naip_havaalani_apron:yolo11n-seg', 'naip_ahir:yolo11n-seg', 'gunes_enerjisi:yolo11n-seg', 'naip_meyve_bahcesi_bag:yolo11n-seg', 'futbol_sahasi:yolo11n-seg']"
  ],
  "bu_calismada_hatalar": [],

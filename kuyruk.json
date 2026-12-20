@@ -11518,7 +11518,7 @@
   },
   {
    "id": "foto_istilaci_bitkiler",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "set_id": "01a29525-45a3-76f1-8b18-8d6395910ce1",
    "set_slug": "istilaci-yabanci-bitkiler-tur-tanima-inaturalist",
    "veri_ozeti": {
@@ -11821,7 +11821,8 @@
     "uretim_zamani": "2026-12-20T16:19Z"
    },
    "zamanlar": {
-    "yuklendi": "2026-12-20T20:37:22Z"
+    "yuklendi": "2026-12-20T20:37:22Z",
+    "egitimde": "2026-12-20T20:37:31Z"
    },
    "surum_id": "01a2952c-5c43-7fa1-be6a-572854d84dad",
    "item_sayisi": 6980,
@@ -11830,7 +11831,11 @@
     "val": 1329,
     "test": 680,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a2952c-6d7d-7131-a4d6-9c8cfa7d1870",
+   "is_id": "01a2952c-7990-78a1-a0fd-4570da9254df",
+   "epok": 40,
+   "tahmin_cr": 0.83
   },
   {
    "id": "foto_tarla_yabanci_otlari",

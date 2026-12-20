@@ -15,6 +15,13 @@
    "mesaj": "Eğitim başladı: Zehirli Bitkiler - Tür Tanıma (iNaturalist) (8186 öğe, ~2 CR)."
   },
   {
+   "id": "2026-12-20T20:37:31Z-basladi-foto_istilaci_bitkiler",
+   "zaman": "2026-12-20T20:37:31Z",
+   "tur": "basladi",
+   "tarif": "foto_istilaci_bitkiler",
+   "mesaj": "Eğitim başladı: İstilacı Yabancı Bitkiler - Tür Tanıma (iNaturalist) (6980 öğe, ~2 CR)."
+  },
+  {
    "id": "2026-12-19T20:29:11Z-basladi-foto_orman_zararlilari",
    "zaman": "2026-12-19T20:29:11Z",
    "tur": "basladi",
@@ -1305,13 +1312,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-11-28T18:42:20Z-zayif-tarim_arazisi",
-   "zaman": "2026-11-28T18:42:20Z",
-   "tur": "zayif",
-   "tarif": "tarim_arazisi",
-   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Tarım Arazisi (Tarla) Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.228 < 0.50)."
-  },
-  {
    "id": "2026-11-28T18:42:29Z-zayif-konut_alani",
    "zaman": "2026-11-28T18:42:29Z",
    "tur": "zayif",
@@ -1723,6 +1723,13 @@
    "tur": "basladi",
    "tarif": "foto_zehirli_bitkiler",
    "mesaj": "Eğitim başladı: Zehirli Bitkiler - Tür Tanıma (iNaturalist) (8186 öğe, ~2 CR)."
+  },
+  {
+   "id": "2026-12-20T20:37:31Z-basladi-foto_istilaci_bitkiler",
+   "zaman": "2026-12-20T20:37:31Z",
+   "tur": "basladi",
+   "tarif": "foto_istilaci_bitkiler",
+   "mesaj": "Eğitim başladı: İstilacı Yabancı Bitkiler - Tür Tanıma (iNaturalist) (6980 öğe, ~2 CR)."
   }
  ]
 }

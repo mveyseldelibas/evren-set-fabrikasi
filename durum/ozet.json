@@ -511,7 +511,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-20T20:37:22Z",
+ "son_calisma": "2026-12-20T20:37:31Z",
  "bu_calismada_yapilanlar": [
   "foto_orman_zararlilari: kapılar geçildi, yayım penceresini bekliyor",
   "foto_tarla_bahce_zararlilari: kapılar geçildi, yayım penceresini bekliyor",
@@ -761,7 +761,8 @@
   "yayım ertelendi (bugün CR 110.0; tavan dolu ya da okunamadı): ['foto_orman_zararlilari', 'foto_tarla_bahce_zararlilari', 'foto_istilaci_deniz']",
   "foto_istilaci_bitkiler: set oluşturuldu (özel)",
   "foto_istilaci_bitkiler: ZIP yükleme bitti",
-  "yükleme doğrulandı: platform {'train': 4971, 'validation': 1329, 'test': 680}, yerel {'train': 4971, 'val': 1329, 'test': 680}, etiketsiz 0"
+  "yükleme doğrulandı: platform {'train': 4971, 'validation': 1329, 'test': 680}, yerel {'train': 4971, 'val': 1329, 'test': 680}, etiketsiz 0",
+  "foto_istilaci_bitkiler: kuru koşu epok=40 tahmin=0.83 CR (x2.4=2.0)"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 109,
@@ -770,8 +771,7 @@
   "zayif": 32,
   "yayimlandi": 18,
   "hata": 6,
-  "egitimde": 5,
-  "yuklendi": 1,
+  "egitimde": 6,
   "bekliyor": 47
  },
  "telegram_gunluk": {

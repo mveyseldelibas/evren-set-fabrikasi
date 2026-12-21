@@ -1,6 +1,48 @@
 {
  "mesajlar": [
   {
+   "id": "2026-12-21T20:20:19Z-yayimlandi-foto_orman_zararlilari",
+   "zaman": "2026-12-21T20:20:19Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_orman_zararlilari",
+   "mesaj": "Yayımlandı: Orman ve Kent Ağacı Zararlıları - Tür Tanıma (iNaturalist) (ölçü %85.9, 5339 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-orman-zararlilari-inat-yolo11s-cls"
+  },
+  {
+   "id": "2026-12-21T20:20:38Z-yayimlandi-foto_tarla_bahce_zararlilari",
+   "zaman": "2026-12-21T20:20:38Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_tarla_bahce_zararlilari",
+   "mesaj": "Yayımlandı: Tarla ve Bahçe Zararlısı Böcekler - Tür Tanıma (iNaturalist) (ölçü %81.4, 7036 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-tarla-zararlilari-inat-yolo11s-cls"
+  },
+  {
+   "id": "2026-12-21T20:20:58Z-yayimlandi-foto_istilaci_deniz",
+   "zaman": "2026-12-21T20:20:58Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_istilaci_deniz",
+   "mesaj": "Yayımlandı: Akdeniz ve Ege İstilacı Deniz Türleri (Lesepsiyen) - Tür Tanıma (iNaturalist) (ölçü %78.3, 2260 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-istilaci-deniz-inat-yolo11s-cls"
+  },
+  {
+   "id": "2026-12-21T20:21:10Z-yayimlandi-foto_sokan_deniz_canlilari",
+   "zaman": "2026-12-21T20:21:10Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_sokan_deniz_canlilari",
+   "mesaj": "Yayımlandı: Sokan ve Zehirli Deniz Canlıları - Tür Tanıma (iNaturalist) (ölçü %82.4, 3143 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-sokan-deniz-inat-yolo11s-cls"
+  },
+  {
+   "id": "2026-12-21T20:21:26Z-yayimlandi-foto_zehirli_bitkiler",
+   "zaman": "2026-12-21T20:21:26Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_zehirli_bitkiler",
+   "mesaj": "Yayımlandı: Zehirli Bitkiler - Tür Tanıma (iNaturalist) (ölçü %84.2, 8186 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-zehirli-bitkiler-inat-yolo11s-cls"
+  },
+  {
+   "id": "2026-12-21T20:21:40Z-yayimlandi-foto_istilaci_bitkiler",
+   "zaman": "2026-12-21T20:21:40Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_istilaci_bitkiler",
+   "mesaj": "Yayımlandı: İstilacı Yabancı Bitkiler - Tür Tanıma (iNaturalist) (ölçü %77.3, 6980 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-istilaci-bitkiler-inat-yolo11s-cls"
+  },
+  {
    "id": "2026-12-20T20:22:41Z-basladi-foto_sokan_deniz_canlilari",
    "zaman": "2026-12-20T20:22:41Z",
    "tur": "basladi",
@@ -1312,48 +1354,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-11-28T22:14:49Z-zayif-kentsel_park",
-   "zaman": "2026-11-28T22:14:49Z",
-   "tur": "zayif",
-   "tarif": "kentsel_park",
-   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Kentsel Park Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.321 < 0.50)."
-  },
-  {
-   "id": "2026-11-29T20:27:34Z-basladi-ticari_alan",
-   "zaman": "2026-11-29T20:27:34Z",
-   "tur": "basladi",
-   "tarif": "ticari_alan",
-   "mesaj": "Eğitim başladı: Türkiye Ticari Alan ve Alışveriş Merkezi Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (2058 öğe, ~0 CR)."
-  },
-  {
-   "id": "2026-12-08T00:18:24Z-kuyruk-",
-   "zaman": "2026-12-08T00:18:24Z",
-   "tur": "kuyruk",
-   "tarif": "",
-   "mesaj": "Kuyrukta yalnız 2 tarif kaldı; yenilerini ekleyin."
-  },
-  {
-   "id": "2026-12-08T02:01:29Z-kuyruk-",
-   "zaman": "2026-12-08T02:01:29Z",
-   "tur": "kuyruk",
-   "tarif": "",
-   "mesaj": "Kuyrukta yalnız 2 tarif kaldı; yenilerini ekleyin."
-  },
-  {
-   "id": "2026-12-08T04:37:54Z-basladi-naip_ahir",
-   "zaman": "2026-12-08T04:37:54Z",
-   "tur": "basladi",
-   "tarif": "naip_ahir",
-   "mesaj": "Eğitim başladı: Ahır ve Çiftlik Binası Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (1300 öğe, ~3 CR)."
-  },
-  {
-   "id": "2026-12-08T04:40:17Z-basladi-yangin_izi",
-   "zaman": "2026-12-08T04:40:17Z",
-   "tur": "basladi",
-   "tarif": "yangin_izi",
-   "mesaj": "Eğitim başladı: Türkiye Yangın İzi Segmentasyonu - Sentinel-2 SWIR sahte renk (EFFIS etiketli) (2396 öğe, ~2 CR)."
-  },
-  {
    "id": "2026-12-08T04:40:36Z-kuyruk-",
    "zaman": "2026-12-08T04:40:36Z",
    "tur": "kuyruk",
@@ -1730,6 +1730,48 @@
    "tur": "zayif",
    "tarif": "cayir_mera",
    "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Çayır ve Mera Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.127 < 0.50)."
+  },
+  {
+   "id": "2026-12-21T20:20:19Z-yayimlandi-foto_orman_zararlilari",
+   "zaman": "2026-12-21T20:20:19Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_orman_zararlilari",
+   "mesaj": "Yayımlandı: Orman ve Kent Ağacı Zararlıları - Tür Tanıma (iNaturalist) (ölçü %85.9, 5339 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-orman-zararlilari-inat-yolo11s-cls"
+  },
+  {
+   "id": "2026-12-21T20:20:38Z-yayimlandi-foto_tarla_bahce_zararlilari",
+   "zaman": "2026-12-21T20:20:38Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_tarla_bahce_zararlilari",
+   "mesaj": "Yayımlandı: Tarla ve Bahçe Zararlısı Böcekler - Tür Tanıma (iNaturalist) (ölçü %81.4, 7036 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-tarla-zararlilari-inat-yolo11s-cls"
+  },
+  {
+   "id": "2026-12-21T20:20:58Z-yayimlandi-foto_istilaci_deniz",
+   "zaman": "2026-12-21T20:20:58Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_istilaci_deniz",
+   "mesaj": "Yayımlandı: Akdeniz ve Ege İstilacı Deniz Türleri (Lesepsiyen) - Tür Tanıma (iNaturalist) (ölçü %78.3, 2260 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-istilaci-deniz-inat-yolo11s-cls"
+  },
+  {
+   "id": "2026-12-21T20:21:10Z-yayimlandi-foto_sokan_deniz_canlilari",
+   "zaman": "2026-12-21T20:21:10Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_sokan_deniz_canlilari",
+   "mesaj": "Yayımlandı: Sokan ve Zehirli Deniz Canlıları - Tür Tanıma (iNaturalist) (ölçü %82.4, 3143 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-sokan-deniz-inat-yolo11s-cls"
+  },
+  {
+   "id": "2026-12-21T20:21:26Z-yayimlandi-foto_zehirli_bitkiler",
+   "zaman": "2026-12-21T20:21:26Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_zehirli_bitkiler",
+   "mesaj": "Yayımlandı: Zehirli Bitkiler - Tür Tanıma (iNaturalist) (ölçü %84.2, 8186 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-zehirli-bitkiler-inat-yolo11s-cls"
+  },
+  {
+   "id": "2026-12-21T20:21:40Z-yayimlandi-foto_istilaci_bitkiler",
+   "zaman": "2026-12-21T20:21:40Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_istilaci_bitkiler",
+   "mesaj": "Yayımlandı: İstilacı Yabancı Bitkiler - Tür Tanıma (iNaturalist) (ölçü %77.3, 6980 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-istilaci-bitkiler-inat-yolo11s-cls"
   }
  ]
 }

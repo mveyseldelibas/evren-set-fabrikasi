@@ -10099,7 +10099,7 @@
   },
   {
    "id": "foto_orman_zararlilari",
-   "durum": "egitimde",
+   "durum": "yayimlandi",
    "set_id": "01a28ffa-d184-7f73-a63a-a17d77de7994",
    "set_slug": "orman-ve-kent-agaci-zararlilari-tur-tanima-inaturalist",
    "veri_ozeti": {
@@ -10353,7 +10353,8 @@
    },
    "zamanlar": {
     "yuklendi": "2026-12-19T20:29:04Z",
-    "egitimde": "2026-12-19T20:29:11Z"
+    "egitimde": "2026-12-19T20:29:11Z",
+    "yayimlandi": "2026-12-21T20:20:19Z"
    },
    "surum_id": "01a28ffe-6714-7b53-96e4-4ecc5ff4d52e",
    "item_sayisi": 5339,
@@ -10375,12 +10376,11 @@
     "recall": 0.8622,
     "kapi_olcusu": 0.85854
    },
-   "cr_gercek": "0.61",
-   "yayina_hazir": true
+   "cr_gercek": "0.61"
   },
   {
    "id": "foto_tarla_bahce_zararlilari",
-   "durum": "egitimde",
+   "durum": "yayimlandi",
    "set_id": "01a28ffe-9b2c-74a0-a248-ce295cbf0966",
    "set_slug": "tarla-ve-bahce-zararlisi-bocekler-tur-tanima-inaturalist",
    "veri_ozeti": {
@@ -10706,7 +10706,8 @@
    },
    "zamanlar": {
     "yuklendi": "2026-12-19T20:34:52Z",
-    "egitimde": "2026-12-19T20:35:00Z"
+    "egitimde": "2026-12-19T20:35:00Z",
+    "yayimlandi": "2026-12-21T20:20:38Z"
    },
    "surum_id": "01a29003-b557-7581-ac4f-5b39175d97cb",
    "item_sayisi": 7036,
@@ -10728,12 +10729,11 @@
     "recall": 0.814,
     "kapi_olcusu": 0.814
    },
-   "cr_gercek": "0.76",
-   "yayina_hazir": true
+   "cr_gercek": "0.76"
   },
   {
    "id": "foto_istilaci_deniz",
-   "durum": "egitimde",
+   "durum": "yayimlandi",
    "set_id": "01a29003-ed4f-77c3-896e-96b6b7328427",
    "set_slug": "akdeniz-ve-ege-istilaci-deniz-turleri-lesepsiyen-tur-tanima-inaturalist",
    "veri_ozeti": {
@@ -10908,7 +10908,8 @@
    },
    "zamanlar": {
     "yuklendi": "2026-12-19T20:36:33Z",
-    "egitimde": "2026-12-19T20:36:38Z"
+    "egitimde": "2026-12-19T20:36:38Z",
+    "yayimlandi": "2026-12-21T20:20:58Z"
    },
    "surum_id": "01a29005-3fee-7051-b2d4-68bde0bdd25a",
    "item_sayisi": 2260,
@@ -10930,12 +10931,11 @@
     "recall": 0.7831,
     "kapi_olcusu": 0.7831
    },
-   "cr_gercek": "0.31",
-   "yayina_hazir": true
+   "cr_gercek": "0.31"
   },
   {
    "id": "foto_sokan_deniz_canlilari",
-   "durum": "egitimde",
+   "durum": "yayimlandi",
    "set_id": "01a2951c-2785-7bf2-94cb-8c0a1a2867b0",
    "set_slug": "sokan-ve-zehirli-deniz-canlilari-tur-tanima-inaturalist",
    "veri_ozeti": {
@@ -11138,7 +11138,8 @@
    },
    "zamanlar": {
     "yuklendi": "2026-12-20T20:22:33Z",
-    "egitimde": "2026-12-20T20:22:41Z"
+    "egitimde": "2026-12-20T20:22:41Z",
+    "yayimlandi": "2026-12-21T20:21:10Z"
    },
    "surum_id": "01a2951e-cc07-7a01-a8a2-6da55e2f93d4",
    "item_sayisi": 3143,
@@ -11160,12 +11161,11 @@
     "recall": 0.8244,
     "kapi_olcusu": 0.8244
    },
-   "cr_gercek": "0.42",
-   "yayina_hazir": true
+   "cr_gercek": "0.42"
   },
   {
    "id": "foto_zehirli_bitkiler",
-   "durum": "egitimde",
+   "durum": "yayimlandi",
    "set_id": "01a2951f-02d8-7743-81c6-a84b3f198ef9",
    "set_slug": "zehirli-bitkiler-tur-tanima-inaturalist",
    "veri_ozeti": {
@@ -11511,7 +11511,8 @@
    },
    "zamanlar": {
     "yuklendi": "2026-12-20T20:29:27Z",
-    "egitimde": "2026-12-20T20:29:33Z"
+    "egitimde": "2026-12-20T20:29:33Z",
+    "yayimlandi": "2026-12-21T20:21:26Z"
    },
    "surum_id": "01a29525-1c0e-75d2-84e7-d48f7f54cad1",
    "item_sayisi": 8186,
@@ -11533,12 +11534,11 @@
     "recall": 0.8459,
     "kapi_olcusu": 0.84231
    },
-   "cr_gercek": "0.88",
-   "yayina_hazir": true
+   "cr_gercek": "0.88"
   },
   {
    "id": "foto_istilaci_bitkiler",
-   "durum": "egitimde",
+   "durum": "yayimlandi",
    "set_id": "01a29525-45a3-76f1-8b18-8d6395910ce1",
    "set_slug": "istilaci-yabanci-bitkiler-tur-tanima-inaturalist",
    "veri_ozeti": {
@@ -11842,7 +11842,8 @@
    },
    "zamanlar": {
     "yuklendi": "2026-12-20T20:37:22Z",
-    "egitimde": "2026-12-20T20:37:31Z"
+    "egitimde": "2026-12-20T20:37:31Z",
+    "yayimlandi": "2026-12-21T20:21:40Z"
    },
    "surum_id": "01a2952c-5c43-7fa1-be6a-572854d84dad",
    "item_sayisi": 6980,
@@ -11864,12 +11865,357 @@
     "recall": 0.7798,
     "kapi_olcusu": 0.77276
    },
-   "cr_gercek": "0.75",
-   "yayina_hazir": true
+   "cr_gercek": "0.75"
   },
   {
    "id": "foto_tarla_yabanci_otlari",
-   "durum": "bekliyor"
+   "durum": "yuklendi",
+   "set_id": "01a29a44-5b81-7bf3-b973-efdd9ceb7972",
+   "set_slug": "tarla-yabanci-otlari-tur-tanima-inaturalist",
+   "veri_ozeti": {
+    "tarif": "foto_tarla_yabanci_otlari",
+    "siniflar": [
+     "Abutilon_theophrasti",
+     "Agrostemma_githago",
+     "Alopecurus_myosuroides",
+     "Amaranthus_retroflexus",
+     "Avena_sterilis",
+     "Bromus_tectorum",
+     "Capsella_bursa-pastoris",
+     "Cardaria_draba",
+     "Centaurea_cyanus",
+     "Chenopodium_album",
+     "Cichorium_intybus",
+     "Cirsium_arvense",
+     "Convolvulus_arvensis",
+     "Cynodon_dactylon",
+     "Echinochloa_crus-galli",
+     "Euphorbia_helioscopia",
+     "Fallopia_convolvulus",
+     "Fumaria_officinalis",
+     "Galium_aparine",
+     "Hordeum_murinum",
+     "Lamium_amplexicaule",
+     "Lolium_rigidum",
+     "Malva_sylvestris",
+     "Onopordum_acanthium",
+     "Papaver_rhoeas",
+     "Polygonum_aviculare",
+     "Portulaca_oleracea",
+     "Raphanus_raphanistrum",
+     "Rumex_crispus",
+     "Setaria_viridis",
+     "Silybum_marianum",
+     "Solanum_nigrum",
+     "Sonchus_oleraceus",
+     "Sorghum_halepense",
+     "Stellaria_media",
+     "Tribulus_terrestris",
+     "Veronica_persica"
+    ],
+    "dusen_siniflar": [],
+    "dusen_nedenleri": [],
+    "goruntu_bolum": {
+     "train": 5772,
+     "test": 778,
+     "val": 1262
+    },
+    "goruntu_toplam": 7812,
+    "pencere_bolum": {
+     "train": 5772,
+     "test": 778,
+     "val": 1262
+    },
+    "pencere_toplam": 7812,
+    "etiket_satiri_bolum_sinif": {
+     "train": {
+      "Avena_sterilis": 51,
+      "Papaver_rhoeas": 150,
+      "Convolvulus_arvensis": 162,
+      "Amaranthus_retroflexus": 150,
+      "Chenopodium_album": 163,
+      "Cirsium_arvense": 151,
+      "Sorghum_halepense": 165,
+      "Portulaca_oleracea": 157,
+      "Galium_aparine": 171,
+      "Echinochloa_crus-galli": 155,
+      "Setaria_viridis": 158,
+      "Cynodon_dactylon": 160,
+      "Raphanus_raphanistrum": 166,
+      "Capsella_bursa-pastoris": 153,
+      "Stellaria_media": 161,
+      "Fumaria_officinalis": 158,
+      "Lamium_amplexicaule": 161,
+      "Veronica_persica": 165,
+      "Sonchus_oleraceus": 158,
+      "Polygonum_aviculare": 172,
+      "Fallopia_convolvulus": 165,
+      "Abutilon_theophrasti": 159,
+      "Solanum_nigrum": 161,
+      "Tribulus_terrestris": 164,
+      "Cardaria_draba": 169,
+      "Centaurea_cyanus": 161,
+      "Agrostemma_githago": 153,
+      "Euphorbia_helioscopia": 162,
+      "Malva_sylvestris": 167,
+      "Rumex_crispus": 169,
+      "Lolium_rigidum": 47,
+      "Alopecurus_myosuroides": 142,
+      "Bromus_tectorum": 185,
+      "Hordeum_murinum": 170,
+      "Cichorium_intybus": 175,
+      "Silybum_marianum": 171,
+      "Onopordum_acanthium": 165
+     },
+     "test": {
+      "Avena_sterilis": 5,
+      "Papaver_rhoeas": 26,
+      "Convolvulus_arvensis": 25,
+      "Amaranthus_retroflexus": 19,
+      "Chenopodium_album": 20,
+      "Cirsium_arvense": 21,
+      "Sorghum_halepense": 29,
+      "Portulaca_oleracea": 19,
+      "Galium_aparine": 31,
+      "Echinochloa_crus-galli": 18,
+      "Setaria_viridis": 24,
+      "Cynodon_dactylon": 22,
+      "Raphanus_raphanistrum": 27,
+      "Capsella_bursa-pastoris": 28,
+      "Stellaria_media": 19,
+      "Fumaria_officinalis": 16,
+      "Lamium_amplexicaule": 18,
+      "Veronica_persica": 23,
+      "Sonchus_oleraceus": 26,
+      "Polygonum_aviculare": 21,
+      "Fallopia_convolvulus": 21,
+      "Abutilon_theophrasti": 25,
+      "Solanum_nigrum": 20,
+      "Tribulus_terrestris": 25,
+      "Cardaria_draba": 19,
+      "Centaurea_cyanus": 21,
+      "Agrostemma_githago": 34,
+      "Euphorbia_helioscopia": 17,
+      "Malva_sylvestris": 19,
+      "Rumex_crispus": 21,
+      "Lolium_rigidum": 17,
+      "Alopecurus_myosuroides": 9,
+      "Bromus_tectorum": 10,
+      "Hordeum_murinum": 20,
+      "Cichorium_intybus": 20,
+      "Silybum_marianum": 21,
+      "Onopordum_acanthium": 22
+     },
+     "val": {
+      "Avena_sterilis": 9,
+      "Papaver_rhoeas": 44,
+      "Convolvulus_arvensis": 33,
+      "Amaranthus_retroflexus": 51,
+      "Chenopodium_album": 37,
+      "Cirsium_arvense": 48,
+      "Sorghum_halepense": 26,
+      "Portulaca_oleracea": 44,
+      "Galium_aparine": 18,
+      "Echinochloa_crus-galli": 47,
+      "Setaria_viridis": 38,
+      "Cynodon_dactylon": 38,
+      "Raphanus_raphanistrum": 27,
+      "Capsella_bursa-pastoris": 39,
+      "Stellaria_media": 40,
+      "Fumaria_officinalis": 46,
+      "Lamium_amplexicaule": 41,
+      "Veronica_persica": 32,
+      "Sonchus_oleraceus": 36,
+      "Polygonum_aviculare": 27,
+      "Fallopia_convolvulus": 34,
+      "Abutilon_theophrasti": 36,
+      "Solanum_nigrum": 39,
+      "Tribulus_terrestris": 31,
+      "Cardaria_draba": 32,
+      "Centaurea_cyanus": 38,
+      "Agrostemma_githago": 33,
+      "Euphorbia_helioscopia": 41,
+      "Malva_sylvestris": 34,
+      "Rumex_crispus": 30,
+      "Lolium_rigidum": 11,
+      "Alopecurus_myosuroides": 41,
+      "Bromus_tectorum": 25,
+      "Hordeum_murinum": 30,
+      "Cichorium_intybus": 25,
+      "Silybum_marianum": 28,
+      "Onopordum_acanthium": 33
+     }
+    },
+    "goruntu_sayisi_sinifi_iceren": {
+     "train": {
+      "Avena_sterilis": 51,
+      "Papaver_rhoeas": 150,
+      "Convolvulus_arvensis": 162,
+      "Amaranthus_retroflexus": 150,
+      "Chenopodium_album": 163,
+      "Cirsium_arvense": 151,
+      "Sorghum_halepense": 165,
+      "Portulaca_oleracea": 157,
+      "Galium_aparine": 171,
+      "Echinochloa_crus-galli": 155,
+      "Setaria_viridis": 158,
+      "Cynodon_dactylon": 160,
+      "Raphanus_raphanistrum": 166,
+      "Capsella_bursa-pastoris": 153,
+      "Stellaria_media": 161,
+      "Fumaria_officinalis": 158,
+      "Lamium_amplexicaule": 161,
+      "Veronica_persica": 165,
+      "Sonchus_oleraceus": 158,
+      "Polygonum_aviculare": 172,
+      "Fallopia_convolvulus": 165,
+      "Abutilon_theophrasti": 159,
+      "Solanum_nigrum": 161,
+      "Tribulus_terrestris": 164,
+      "Cardaria_draba": 169,
+      "Centaurea_cyanus": 161,
+      "Agrostemma_githago": 153,
+      "Euphorbia_helioscopia": 162,
+      "Malva_sylvestris": 167,
+      "Rumex_crispus": 169,
+      "Lolium_rigidum": 47,
+      "Alopecurus_myosuroides": 142,
+      "Bromus_tectorum": 185,
+      "Hordeum_murinum": 170,
+      "Cichorium_intybus": 175,
+      "Silybum_marianum": 171,
+      "Onopordum_acanthium": 165
+     },
+     "test": {
+      "Avena_sterilis": 5,
+      "Papaver_rhoeas": 26,
+      "Convolvulus_arvensis": 25,
+      "Amaranthus_retroflexus": 19,
+      "Chenopodium_album": 20,
+      "Cirsium_arvense": 21,
+      "Sorghum_halepense": 29,
+      "Portulaca_oleracea": 19,
+      "Galium_aparine": 31,
+      "Echinochloa_crus-galli": 18,
+      "Setaria_viridis": 24,
+      "Cynodon_dactylon": 22,
+      "Raphanus_raphanistrum": 27,
+      "Capsella_bursa-pastoris": 28,
+      "Stellaria_media": 19,
+      "Fumaria_officinalis": 16,
+      "Lamium_amplexicaule": 18,
+      "Veronica_persica": 23,
+      "Sonchus_oleraceus": 26,
+      "Polygonum_aviculare": 21,
+      "Fallopia_convolvulus": 21,
+      "Abutilon_theophrasti": 25,
+      "Solanum_nigrum": 20,
+      "Tribulus_terrestris": 25,
+      "Cardaria_draba": 19,
+      "Centaurea_cyanus": 21,
+      "Agrostemma_githago": 34,
+      "Euphorbia_helioscopia": 17,
+      "Malva_sylvestris": 19,
+      "Rumex_crispus": 21,
+      "Lolium_rigidum": 17,
+      "Alopecurus_myosuroides": 9,
+      "Bromus_tectorum": 10,
+      "Hordeum_murinum": 20,
+      "Cichorium_intybus": 20,
+      "Silybum_marianum": 21,
+      "Onopordum_acanthium": 22
+     },
+     "val": {
+      "Avena_sterilis": 9,
+      "Papaver_rhoeas": 44,
+      "Convolvulus_arvensis": 33,
+      "Amaranthus_retroflexus": 51,
+      "Chenopodium_album": 37,
+      "Cirsium_arvense": 48,
+      "Sorghum_halepense": 26,
+      "Portulaca_oleracea": 44,
+      "Galium_aparine": 18,
+      "Echinochloa_crus-galli": 47,
+      "Setaria_viridis": 38,
+      "Cynodon_dactylon": 38,
+      "Raphanus_raphanistrum": 27,
+      "Capsella_bursa-pastoris": 39,
+      "Stellaria_media": 40,
+      "Fumaria_officinalis": 46,
+      "Lamium_amplexicaule": 41,
+      "Veronica_persica": 32,
+      "Sonchus_oleraceus": 36,
+      "Polygonum_aviculare": 27,
+      "Fallopia_convolvulus": 34,
+      "Abutilon_theophrasti": 36,
+      "Solanum_nigrum": 39,
+      "Tribulus_terrestris": 31,
+      "Cardaria_draba": 32,
+      "Centaurea_cyanus": 38,
+      "Agrostemma_githago": 33,
+      "Euphorbia_helioscopia": 41,
+      "Malva_sylvestris": 34,
+      "Rumex_crispus": 30,
+      "Lolium_rigidum": 11,
+      "Alopecurus_myosuroides": 41,
+      "Bromus_tectorum": 25,
+      "Hordeum_murinum": 30,
+      "Cichorium_intybus": 25,
+      "Silybum_marianum": 28,
+      "Onopordum_acanthium": 33
+     }
+    },
+    "valde_ornegi_olmayan": [],
+    "lisans_dagilimi": {
+     "CC-BY-4.0": 5941,
+     "CC0-1.0": 1871
+    },
+    "ulke_ilk10": {
+     "US": 2142,
+     "GB": 1091,
+     "RU": 887,
+     "FR": 417,
+     "NZ": 321,
+     "DE": 305,
+     "IT": 204,
+     "ES": 201,
+     "CA": 180,
+     "UA": 172
+    },
+    "tr_payi": 0.002,
+    "on_yil_dagilimi": {
+     "1960'lar": 2,
+     "1970'lar": 7,
+     "1980'lar": 5,
+     "1990'lar": 11,
+     "2000'lar": 206,
+     "2010'lar": 1713,
+     "2020'lar": 5868
+    },
+    "kaynak_satiri": "Kaynak: iNaturalist araştırma düzeyi gözlemleri (GBIF API ile listelendi)",
+    "atlanan_ve_sayaclar": {
+     "ham": 31064,
+     "konum_gizli_alindi": 715,
+     "iucn_tehdit_alindi": 0,
+     "lisansli_foto_yok": 6461,
+     "uygun": 21643,
+     "baska_sette": 102,
+     "gozlemci_tavani": 2658,
+     "kopya": 5
+    },
+    "uretim_zamani": "2026-12-21T15:46Z"
+   },
+   "zamanlar": {
+    "yuklendi": "2026-12-21T20:28:37Z"
+   },
+   "surum_id": "01a29a4a-b38f-7592-af58-151d18731e9a",
+   "item_sayisi": 7811,
+   "bolum_ayari": {
+    "train": 5772,
+    "val": 1261,
+    "test": 778,
+    "unassigned": 0
+   }
   },
   {
    "id": "foto_yilanlar",

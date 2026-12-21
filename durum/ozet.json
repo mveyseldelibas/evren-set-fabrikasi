@@ -630,10 +630,12 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-21T20:48:36Z",
+ "son_calisma": "2026-12-21T20:49:54Z",
  "bu_calismada_yapilanlar": [
   "foto_tarla_yabanci_otlari: veri kuruluyor",
-  "foto_tarla_yabanci_otlari: kuruldu ve saklandı (7812 görüntü)"
+  "foto_tarla_yabanci_otlari: kuruldu ve saklandı (7812 görüntü)",
+  "foto_yilanlar: veri kuruluyor",
+  "foto_yilanlar: kuruldu ve saklandı (1738 görüntü)"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 109,

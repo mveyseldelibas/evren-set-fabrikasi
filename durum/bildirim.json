@@ -43,6 +43,13 @@
    "mesaj": "Yayımlandı: İstilacı Yabancı Bitkiler - Tür Tanıma (iNaturalist) (ölçü %77.3, 6980 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-istilaci-bitkiler-inat-yolo11s-cls"
   },
   {
+   "id": "2026-12-21T20:28:45Z-basladi-foto_tarla_yabanci_otlari",
+   "zaman": "2026-12-21T20:28:45Z",
+   "tur": "basladi",
+   "tarif": "foto_tarla_yabanci_otlari",
+   "mesaj": "Eğitim başladı: Tarla Yabancı Otları - Tür Tanıma (iNaturalist) (7811 öğe, ~2 CR)."
+  },
+  {
    "id": "2026-12-20T20:22:41Z-basladi-foto_sokan_deniz_canlilari",
    "zaman": "2026-12-20T20:22:41Z",
    "tur": "basladi",
@@ -1354,13 +1361,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-08T04:40:36Z-kuyruk-",
-   "zaman": "2026-12-08T04:40:36Z",
-   "tur": "kuyruk",
-   "tarif": "",
-   "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
-  },
-  {
    "id": "2026-12-08T06:54:04Z-kuyruk-",
    "zaman": "2026-12-08T06:54:04Z",
    "tur": "kuyruk",
@@ -1772,6 +1772,13 @@
    "tur": "yayimlandi",
    "tarif": "foto_istilaci_bitkiler",
    "mesaj": "Yayımlandı: İstilacı Yabancı Bitkiler - Tür Tanıma (iNaturalist) (ölçü %77.3, 6980 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-istilaci-bitkiler-inat-yolo11s-cls"
+  },
+  {
+   "id": "2026-12-21T20:28:45Z-basladi-foto_tarla_yabanci_otlari",
+   "zaman": "2026-12-21T20:28:45Z",
+   "tur": "basladi",
+   "tarif": "foto_tarla_yabanci_otlari",
+   "mesaj": "Eğitim başladı: Tarla Yabancı Otları - Tür Tanıma (iNaturalist) (7811 öğe, ~2 CR)."
   }
  ]
 }

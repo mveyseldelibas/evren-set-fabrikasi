@@ -57,6 +57,13 @@
    "mesaj": "Eğitim başladı: Türkiye ve Çevresi Yılanları (Zehirli/Zehirsiz) - Tür Tanıma (iNaturalist) (1738 öğe, ~2 CR)."
   },
   {
+   "id": "2026-12-21T20:34:21Z-basladi-foto_akrep_orumcek",
+   "zaman": "2026-12-21T20:34:21Z",
+   "tur": "basladi",
+   "tarif": "foto_akrep_orumcek",
+   "mesaj": "Eğitim başladı: Akrepler, Örümcekler ve Çıyanlar - Tür Tanıma (iNaturalist) (4999 öğe, ~2 CR)."
+  },
+  {
    "id": "2026-12-20T20:22:41Z-basladi-foto_sokan_deniz_canlilari",
    "zaman": "2026-12-20T20:22:41Z",
    "tur": "basladi",
@@ -1368,13 +1375,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-08T10:56:56Z-kuyruk-",
-   "zaman": "2026-12-08T10:56:56Z",
-   "tur": "kuyruk",
-   "tarif": "",
-   "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
-  },
-  {
    "id": "2026-12-08T15:37:42Z-kuyruk-",
    "zaman": "2026-12-08T15:37:42Z",
    "tur": "kuyruk",
@@ -1786,6 +1786,13 @@
    "tur": "basladi",
    "tarif": "foto_yilanlar",
    "mesaj": "Eğitim başladı: Türkiye ve Çevresi Yılanları (Zehirli/Zehirsiz) - Tür Tanıma (iNaturalist) (1738 öğe, ~2 CR)."
+  },
+  {
+   "id": "2026-12-21T20:34:21Z-basladi-foto_akrep_orumcek",
+   "zaman": "2026-12-21T20:34:21Z",
+   "tur": "basladi",
+   "tarif": "foto_akrep_orumcek",
+   "mesaj": "Eğitim başladı: Akrepler, Örümcekler ve Çıyanlar - Tür Tanıma (iNaturalist) (4999 öğe, ~2 CR)."
   }
  ]
 }

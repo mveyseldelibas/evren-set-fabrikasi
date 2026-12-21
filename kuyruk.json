@@ -12403,7 +12403,7 @@
   },
   {
    "id": "foto_akrep_orumcek",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "set_id": "01a29a4c-716a-7ed2-b8ef-5b27e253ff6f",
    "set_slug": "akrepler-orumcekler-ve-ciyanlar-tur-tanima-inaturalist",
    "veri_ozeti": {
@@ -12668,7 +12668,8 @@
     "uretim_zamani": "2026-12-21T15:51Z"
    },
    "zamanlar": {
-    "yuklendi": "2026-12-21T20:34:08Z"
+    "yuklendi": "2026-12-21T20:34:08Z",
+    "egitimde": "2026-12-21T20:34:21Z"
    },
    "surum_id": "01a29a4f-c14f-7532-aea0-cf1019b3ea42",
    "item_sayisi": 4999,
@@ -12677,7 +12678,11 @@
     "val": 1004,
     "test": 528,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a29a4f-e0a7-7493-84ed-c9004a0bae7a",
+   "is_id": "01a29a4f-ef31-7ae0-978c-e7478f08d541",
+   "epok": 40,
+   "tahmin_cr": 0.82
   },
   {
    "id": "foto_kene_vektor",

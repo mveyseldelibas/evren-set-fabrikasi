@@ -10376,7 +10376,17 @@
     "recall": 0.8622,
     "kapi_olcusu": 0.85854
    },
-   "cr_gercek": "0.61"
+   "cr_gercek": "0.61",
+   "proje_acik": "2026-12-21T20:34:45Z",
+   "karsilastirma": {
+    "yolo11m-cls": {
+     "durum": "egitimde",
+     "is_id": "01a29a50-5846-7b73-a6c9-72fe6c9813aa",
+     "model_adi": "tr-orman-zararlilari-inat-yolo11m-cls",
+     "zaman": "2026-12-21T20:34:48Z",
+     "tekrar": 0
+    }
+   }
   },
   {
    "id": "foto_tarla_bahce_zararlilari",
@@ -10729,7 +10739,17 @@
     "recall": 0.814,
     "kapi_olcusu": 0.814
    },
-   "cr_gercek": "0.76"
+   "cr_gercek": "0.76",
+   "proje_acik": "2026-12-21T20:35:04Z",
+   "karsilastirma": {
+    "yolo11m-cls": {
+     "durum": "egitimde",
+     "is_id": "01a29a50-a9dd-7b52-aea6-cd3db306896b",
+     "model_adi": "tr-tarla-zararlilari-inat-yolo11m-cls",
+     "zaman": "2026-12-21T20:35:07Z",
+     "tekrar": 0
+    }
+   }
   },
   {
    "id": "foto_istilaci_deniz",
@@ -10931,7 +10951,15 @@
     "recall": 0.7831,
     "kapi_olcusu": 0.7831
    },
-   "cr_gercek": "0.31"
+   "cr_gercek": "0.31",
+   "proje_acik": "2026-12-21T20:35:10Z",
+   "karsilastirma": {
+    "yolo11m-cls": {
+     "durum": "gecersiz",
+     "neden": "['Aynı anda en fazla 5 eğitim işiniz olabilir (şu an 5). Yeni iş için mevcut işlerden birinin bitmesini bekleyin veya birini durdurun.']",
+     "zaman": "2026-12-21T20:35:10Z"
+    }
+   }
   },
   {
    "id": "foto_sokan_deniz_canlilari",
@@ -11161,7 +11189,17 @@
     "recall": 0.8244,
     "kapi_olcusu": 0.8244
    },
-   "cr_gercek": "0.42"
+   "cr_gercek": "0.42",
+   "proje_acik": "2026-12-21T20:34:54Z",
+   "karsilastirma": {
+    "yolo11m-cls": {
+     "durum": "egitimde",
+     "is_id": "01a29a50-8db7-7a13-b45b-2a1fbb345ffc",
+     "model_adi": "tr-sokan-deniz-inat-yolo11m-cls",
+     "zaman": "2026-12-21T20:35:01Z",
+     "tekrar": 0
+    }
+   }
   },
   {
    "id": "foto_zehirli_bitkiler",
@@ -11534,7 +11572,17 @@
     "recall": 0.8459,
     "kapi_olcusu": 0.84231
    },
-   "cr_gercek": "0.88"
+   "cr_gercek": "0.88",
+   "proje_acik": "2026-12-21T20:34:48Z",
+   "karsilastirma": {
+    "yolo11m-cls": {
+     "durum": "egitimde",
+     "is_id": "01a29a50-64ad-7c53-8c22-80673a536d0a",
+     "model_adi": "tr-zehirli-bitkiler-inat-yolo11m-cls",
+     "zaman": "2026-12-21T20:34:51Z",
+     "tekrar": 0
+    }
+   }
   },
   {
    "id": "foto_istilaci_bitkiler",
@@ -11865,7 +11913,15 @@
     "recall": 0.7798,
     "kapi_olcusu": 0.77276
    },
-   "cr_gercek": "0.75"
+   "cr_gercek": "0.75",
+   "proje_acik": "2026-12-21T20:35:13Z",
+   "karsilastirma": {
+    "yolo11m-cls": {
+     "durum": "gecersiz",
+     "neden": "['Aynı anda en fazla 5 eğitim işiniz olabilir (şu an 5). Yeni iş için mevcut işlerden birinin bitmesini bekleyin veya birini durdurun.']",
+     "zaman": "2026-12-21T20:35:16Z"
+    }
+   }
   },
   {
    "id": "foto_tarla_yabanci_otlari",

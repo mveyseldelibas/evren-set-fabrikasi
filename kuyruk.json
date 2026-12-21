@@ -10397,11 +10397,20 @@
      "yayina_hazir": true
     },
     "yolov8s-cls": {
-     "durum": "egitimde",
+     "durum": "bitti",
      "is_id": "01a29a6d-979b-7b42-b4ac-dd9909d15ace",
      "model_adi": "tr-orman-zararlilari-inat-yolov8s-cls",
      "zaman": "2026-12-21T21:06:44Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "model_id": "01a29a72-74a8-7781-90ee-1f52580efbba",
+     "metrik": {
+      "mAP50": 0,
+      "mAP50_95": 0,
+      "precision": 0,
+      "recall": 0,
+      "kapi_olcusu": null
+     },
+     "cr": "0.79"
     }
    }
   },
@@ -12550,21 +12559,38 @@
    "cr_gercek": "0.29",
    "neden": "başarı ölçüsü 0.363 < 0.70",
    "iyi": {
-    "durum": "egitimde",
+    "durum": "zayif",
     "is_id": "01a29a6d-2e14-7bc3-af5b-26f5dc48fa9a",
     "mimari": "yolo11m-cls",
     "model_adi": "tr-yilanlar-inat-yolo11m-cls",
     "onceki_olcu": 0.3629,
-    "zaman": "2026-12-21T21:06:17Z"
+    "zaman": "2026-12-21T21:06:17Z",
+    "model_id": "01a29a6f-3dbb-75b3-ab10-f944ebfcd200",
+    "metrik": {
+     "top1": 0.45014,
+     "top5": 0.86325,
+     "precision": 0.4498,
+     "recall": 0.4266,
+     "kapi_olcusu": 0.4266
+    }
    },
    "proje_acik": "2026-12-21T21:06:37Z",
    "karsilastirma": {
     "yolov8s-cls": {
-     "durum": "egitimde",
+     "durum": "bitti",
      "is_id": "01a29a6d-8501-7703-a6c8-935148da5bf1",
      "model_adi": "tr-yilanlar-inat-yolov8s-cls",
      "zaman": "2026-12-21T21:06:39Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "model_id": "01a29a6e-c684-7d33-bd64-d1035112a59c",
+     "metrik": {
+      "top1": 0.4302,
+      "top5": 0.83191,
+      "precision": 0.4611,
+      "recall": 0.3989,
+      "kapi_olcusu": 0.3989
+     },
+     "cr": "0.21"
     }
    }
   },

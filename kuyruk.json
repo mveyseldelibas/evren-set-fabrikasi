@@ -10411,6 +10411,13 @@
       "kapi_olcusu": null
      },
      "cr": "0.79"
+    },
+    "yolo11n-cls": {
+     "durum": "egitimde",
+     "is_id": "01a29ac5-d937-72a0-92aa-a5a2ff1fbfa7",
+     "model_adi": "tr-orman-zararlilari-inat-yolo11n-cls",
+     "zaman": "2026-12-21T22:43:07Z",
+     "tekrar": 0
     }
    }
   },
@@ -10789,6 +10796,13 @@
      "durum": "gecersiz",
      "neden": "['Son 1 saat içinde en fazla 10 eğitim işi başlatılabilir (şu an 10). Lütfen daha sonra tekrar deneyin.']",
      "zaman": "2026-12-21T21:06:48Z"
+    },
+    "yolo11n-cls": {
+     "durum": "egitimde",
+     "is_id": "01a29ac5-ef17-77e3-a3e4-42997cfe43db",
+     "model_adi": "tr-tarla-zararlilari-inat-yolo11n-cls",
+     "zaman": "2026-12-21T22:43:13Z",
+     "tekrar": 0
     }
    }
   },
@@ -11259,6 +11273,13 @@
      "durum": "gecersiz",
      "neden": "['Son 1 saat içinde en fazla 10 eğitim işi başlatılabilir (şu an 10). Lütfen daha sonra tekrar deneyin.']",
      "zaman": "2026-12-21T21:06:47Z"
+    },
+    "yolo11n-cls": {
+     "durum": "egitimde",
+     "is_id": "01a29ac5-e5a5-7301-816e-e6135f7f53c3",
+     "model_adi": "tr-sokan-deniz-inat-yolo11n-cls",
+     "zaman": "2026-12-21T22:43:11Z",
+     "tekrar": 0
     }
    }
   },
@@ -11657,6 +11678,13 @@
      "durum": "gecersiz",
      "neden": "['Son 1 saat içinde en fazla 10 eğitim işi başlatılabilir (şu an 10). Lütfen daha sonra tekrar deneyin.']",
      "zaman": "2026-12-21T21:06:46Z"
+    },
+    "yolo11n-cls": {
+     "durum": "egitimde",
+     "is_id": "01a29ac5-df45-71d1-85e9-b89880198c7c",
+     "model_adi": "tr-zehirli-bitkiler-inat-yolo11n-cls",
+     "zaman": "2026-12-21T22:43:09Z",
+     "tekrar": 0
     }
    }
   },
@@ -12591,6 +12619,13 @@
       "kapi_olcusu": 0.3989
      },
      "cr": "0.21"
+    },
+    "yolo11n-cls": {
+     "durum": "egitimde",
+     "is_id": "01a29ac5-cff9-75a2-8bb1-656b9daa837f",
+     "model_adi": "tr-yilanlar-inat-yolo11n-cls",
+     "zaman": "2026-12-21T22:43:06Z",
+     "tekrar": 0
     }
    }
   },

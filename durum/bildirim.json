@@ -1,6 +1,13 @@
 {
  "mesajlar": [
   {
+   "id": "2026-12-21T21:04:48Z-zayif-foto_yilanlar",
+   "zaman": "2026-12-21T21:04:48Z",
+   "tur": "zayif",
+   "tarif": "foto_yilanlar",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye ve Çevresi Yılanları (Zehirli/Zehirsiz) - Tür Tanıma (iNaturalist) (başarı ölçüsü 0.363 < 0.70)."
+  },
+  {
    "id": "2026-12-21T20:20:19Z-yayimlandi-foto_orman_zararlilari",
    "zaman": "2026-12-21T20:20:19Z",
    "tur": "yayimlandi",
@@ -1375,13 +1382,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-19T20:37:44Z-yayimlandi-gunes_enerjisi",
-   "zaman": "2026-12-19T20:37:44Z",
-   "tur": "yayimlandi",
-   "tarif": "gunes_enerjisi",
-   "mesaj": "Ek mimari açıldı: gunes_enerjisi yolo26s-seg (%56.5)."
-  },
-  {
    "id": "2026-12-19T20:38:08Z-yayimlandi-futbol_sahasi",
    "zaman": "2026-12-19T20:38:08Z",
    "tur": "yayimlandi",
@@ -1793,6 +1793,13 @@
    "tur": "yayimlandi",
    "tarif": "naip_silo",
    "mesaj": "Başlangıç modeli açıldı: Silo Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (%36.9, yolo26s-seg)."
+  },
+  {
+   "id": "2026-12-21T21:04:48Z-zayif-foto_yilanlar",
+   "zaman": "2026-12-21T21:04:48Z",
+   "tur": "zayif",
+   "tarif": "foto_yilanlar",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye ve Çevresi Yılanları (Zehirli/Zehirsiz) - Tür Tanıma (iNaturalist) (başarı ölçüsü 0.363 < 0.70)."
   }
  ]
 }

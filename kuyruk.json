@@ -12224,7 +12224,7 @@
   },
   {
    "id": "foto_yilanlar",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "set_id": "01a29a4a-e967-7933-8885-8dd1c302fa4a",
    "set_slug": "turkiye-ve-cevresi-yilanlari-zehirlizehirsiz-tur-tanima-inaturalist",
    "veri_ozeti": {
@@ -12385,7 +12385,8 @@
     "uretim_zamani": "2026-12-21T15:47Z"
    },
    "zamanlar": {
-    "yuklendi": "2026-12-21T20:30:18Z"
+    "yuklendi": "2026-12-21T20:30:18Z",
+    "egitimde": "2026-12-21T20:30:27Z"
    },
    "surum_id": "01a29a4c-4160-7821-be99-01d846837137",
    "item_sayisi": 1738,
@@ -12394,7 +12395,11 @@
     "val": 351,
     "test": 181,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a29a4c-5c1c-7880-9b44-857f9f0af8e7",
+   "is_id": "01a29a4c-60e9-77e1-808c-ba6abcc36abe",
+   "epok": 40,
+   "tahmin_cr": 0.82
   },
   {
    "id": "foto_akrep_orumcek",

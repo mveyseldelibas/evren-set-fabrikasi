@@ -12224,7 +12224,177 @@
   },
   {
    "id": "foto_yilanlar",
-   "durum": "bekliyor"
+   "durum": "yuklendi",
+   "set_id": "01a29a4a-e967-7933-8885-8dd1c302fa4a",
+   "set_slug": "turkiye-ve-cevresi-yilanlari-zehirlizehirsiz-tur-tanima-inaturalist",
+   "veri_ozeti": {
+    "tarif": "foto_yilanlar",
+    "siniflar": [
+     "Dolichophis_caspius",
+     "Elaphe_quatuorlineata",
+     "Elaphe_sauromates",
+     "Malpolon_insignitus",
+     "Malpolon_monspessulanus",
+     "Natrix_natrix",
+     "Natrix_tessellata",
+     "Vipera_ammodytes",
+     "Vipera_aspis",
+     "Vipera_berus",
+     "Zamenis_longissimus"
+    ],
+    "dusen_siniflar": [
+     "Vipera ursinii"
+    ],
+    "dusen_nedenleri": [
+     [
+      "Vipera ursinii",
+      "yalnız 22 uygun gözlem"
+     ]
+    ],
+    "goruntu_bolum": {
+     "train": 1206,
+     "test": 181,
+     "val": 351
+    },
+    "goruntu_toplam": 1738,
+    "pencere_bolum": {
+     "train": 1206,
+     "test": 181,
+     "val": 351
+    },
+    "pencere_toplam": 1738,
+    "etiket_satiri_bolum_sinif": {
+     "train": {
+      "Vipera_ammodytes": 55,
+      "Vipera_berus": 158,
+      "Malpolon_insignitus": 42,
+      "Malpolon_monspessulanus": 161,
+      "Natrix_natrix": 150,
+      "Natrix_tessellata": 142,
+      "Dolichophis_caspius": 78,
+      "Zamenis_longissimus": 159,
+      "Elaphe_sauromates": 42,
+      "Elaphe_quatuorlineata": 49,
+      "Vipera_aspis": 170
+     },
+     "test": {
+      "Vipera_ammodytes": 2,
+      "Vipera_berus": 21,
+      "Malpolon_insignitus": 13,
+      "Malpolon_monspessulanus": 24,
+      "Natrix_natrix": 25,
+      "Natrix_tessellata": 27,
+      "Dolichophis_caspius": 18,
+      "Zamenis_longissimus": 26,
+      "Elaphe_sauromates": 6,
+      "Elaphe_quatuorlineata": 3,
+      "Vipera_aspis": 16
+     },
+     "val": {
+      "Vipera_ammodytes": 12,
+      "Vipera_berus": 41,
+      "Malpolon_insignitus": 25,
+      "Malpolon_monspessulanus": 35,
+      "Natrix_natrix": 45,
+      "Natrix_tessellata": 51,
+      "Dolichophis_caspius": 34,
+      "Zamenis_longissimus": 35,
+      "Elaphe_sauromates": 28,
+      "Elaphe_quatuorlineata": 11,
+      "Vipera_aspis": 34
+     }
+    },
+    "goruntu_sayisi_sinifi_iceren": {
+     "train": {
+      "Vipera_ammodytes": 55,
+      "Vipera_berus": 158,
+      "Malpolon_insignitus": 42,
+      "Malpolon_monspessulanus": 161,
+      "Natrix_natrix": 150,
+      "Natrix_tessellata": 142,
+      "Dolichophis_caspius": 78,
+      "Zamenis_longissimus": 159,
+      "Elaphe_sauromates": 42,
+      "Elaphe_quatuorlineata": 49,
+      "Vipera_aspis": 170
+     },
+     "test": {
+      "Vipera_ammodytes": 2,
+      "Vipera_berus": 21,
+      "Malpolon_insignitus": 13,
+      "Malpolon_monspessulanus": 24,
+      "Natrix_natrix": 25,
+      "Natrix_tessellata": 27,
+      "Dolichophis_caspius": 18,
+      "Zamenis_longissimus": 26,
+      "Elaphe_sauromates": 6,
+      "Elaphe_quatuorlineata": 3,
+      "Vipera_aspis": 16
+     },
+     "val": {
+      "Vipera_ammodytes": 12,
+      "Vipera_berus": 41,
+      "Malpolon_insignitus": 25,
+      "Malpolon_monspessulanus": 35,
+      "Natrix_natrix": 45,
+      "Natrix_tessellata": 51,
+      "Dolichophis_caspius": 34,
+      "Zamenis_longissimus": 35,
+      "Elaphe_sauromates": 28,
+      "Elaphe_quatuorlineata": 11,
+      "Vipera_aspis": 34
+     }
+    },
+    "valde_ornegi_olmayan": [],
+    "lisans_dagilimi": {
+     "CC-BY-4.0": 1506,
+     "CC0-1.0": 232
+    },
+    "ulke_ilk10": {
+     "?": 229,
+     "RU": 192,
+     "UA": 165,
+     "IT": 151,
+     "FR": 144,
+     "AT": 125,
+     "ES": 104,
+     "HR": 83,
+     "GR": 70,
+     "GB": 48
+    },
+    "tr_payi": 0.011,
+    "on_yil_dagilimi": {
+     "1980'lar": 1,
+     "1990'lar": 2,
+     "2000'lar": 44,
+     "2010'lar": 270,
+     "2020'lar": 1421
+    },
+    "kaynak_satiri": "Kaynak: iNaturalist araştırma düzeyi gözlemleri (GBIF API ile listelendi)",
+    "atlanan_ve_sayaclar": {
+     "ham": 5530,
+     "konum_gizli_alindi": 816,
+     "iucn_tehdit_alindi": 388,
+     "lisansli_foto_yok": 899,
+     "uygun": 3487,
+     "gozlemci_tavani": 788,
+     "baska_sette": 21,
+     "indirilemedi": 8,
+     "kopya": 3
+    },
+    "uretim_zamani": "2026-12-21T15:47Z"
+   },
+   "zamanlar": {
+    "yuklendi": "2026-12-21T20:30:18Z"
+   },
+   "surum_id": "01a29a4c-4160-7821-be99-01d846837137",
+   "item_sayisi": 1738,
+   "bolum_ayari": {
+    "train": 1206,
+    "val": 351,
+    "test": 181,
+    "unassigned": 0
+   }
   },
   {
    "id": "foto_akrep_orumcek",

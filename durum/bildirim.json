@@ -1375,69 +1375,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-18T17:45:40Z-yayimlandi-hayvancilik_tesisi",
-   "zaman": "2026-12-18T17:45:40Z",
-   "tur": "yayimlandi",
-   "tarif": "hayvancilik_tesisi",
-   "mesaj": "Başlangıç modeli açıldı: Türkiye Hayvancılık Tesisi (Çiftlik Avlusu) Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (%35.8, yolo11n-seg)."
-  },
-  {
-   "id": "2026-12-18T17:45:54Z-yayimlandi-cop_depolama",
-   "zaman": "2026-12-18T17:45:54Z",
-   "tur": "yayimlandi",
-   "tarif": "cop_depolama",
-   "mesaj": "Başlangıç modeli açıldı: Türkiye Katı Atık Depolama (Çöp Sahası) Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (%35.5, yolov8m-seg)."
-  },
-  {
-   "id": "2026-12-19T20:29:11Z-basladi-foto_orman_zararlilari",
-   "zaman": "2026-12-19T20:29:11Z",
-   "tur": "basladi",
-   "tarif": "foto_orman_zararlilari",
-   "mesaj": "Eğitim başladı: Orman ve Kent Ağacı Zararlıları - Tür Tanıma (iNaturalist) (5339 öğe, ~2 CR)."
-  },
-  {
-   "id": "2026-12-19T20:35:00Z-basladi-foto_tarla_bahce_zararlilari",
-   "zaman": "2026-12-19T20:35:00Z",
-   "tur": "basladi",
-   "tarif": "foto_tarla_bahce_zararlilari",
-   "mesaj": "Eğitim başladı: Tarla ve Bahçe Zararlısı Böcekler - Tür Tanıma (iNaturalist) (7036 öğe, ~2 CR)."
-  },
-  {
-   "id": "2026-12-19T20:36:38Z-basladi-foto_istilaci_deniz",
-   "zaman": "2026-12-19T20:36:38Z",
-   "tur": "basladi",
-   "tarif": "foto_istilaci_deniz",
-   "mesaj": "Eğitim başladı: Akdeniz ve Ege İstilacı Deniz Türleri (Lesepsiyen) - Tür Tanıma (iNaturalist) (2260 öğe, ~2 CR)."
-  },
-  {
-   "id": "2026-12-19T20:37:05Z-yayimlandi-yangin_izi",
-   "zaman": "2026-12-19T20:37:05Z",
-   "tur": "yayimlandi",
-   "tarif": "yangin_izi",
-   "mesaj": "Ek mimari açıldı: yangin_izi yolo26s-seg (%83.7)."
-  },
-  {
-   "id": "2026-12-19T20:37:12Z-yayimlandi-mezarlik",
-   "zaman": "2026-12-19T20:37:12Z",
-   "tur": "yayimlandi",
-   "tarif": "mezarlik",
-   "mesaj": "Ek mimari açıldı: mezarlik yolo26s-seg (%71.0)."
-  },
-  {
-   "id": "2026-12-19T20:37:22Z-yayimlandi-naip_akaryakit_istasyonu",
-   "zaman": "2026-12-19T20:37:22Z",
-   "tur": "yayimlandi",
-   "tarif": "naip_akaryakit_istasyonu",
-   "mesaj": "Ek mimari açıldı: naip_akaryakit_istasyonu yolo11m-seg (%69.1)."
-  },
-  {
-   "id": "2026-12-19T20:37:29Z-yayimlandi-naip_akaryakit_istasyonu",
-   "zaman": "2026-12-19T20:37:29Z",
-   "tur": "yayimlandi",
-   "tarif": "naip_akaryakit_istasyonu",
-   "mesaj": "Ek mimari açıldı: naip_akaryakit_istasyonu yolo26s-seg (%68.7)."
-  },
-  {
    "id": "2026-12-19T20:37:44Z-yayimlandi-gunes_enerjisi",
    "zaman": "2026-12-19T20:37:44Z",
    "tur": "yayimlandi",
@@ -1793,6 +1730,69 @@
    "tur": "kuyruk",
    "tarif": "",
    "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
+  },
+  {
+   "id": "2026-12-10T14:28:46Z-kuyruk-",
+   "zaman": "2026-12-10T14:28:46Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
+  },
+  {
+   "id": "2026-12-10T15:37:00Z-kuyruk-",
+   "zaman": "2026-12-10T15:37:00Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
+  },
+  {
+   "id": "2026-12-10T22:31:23Z-kuyruk-",
+   "zaman": "2026-12-10T22:31:23Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Tarif kuyruğu bitti. Fabrika iyileştirme ve yayıma devam ediyor; o da bitince günlük özette uyarırım."
+  },
+  {
+   "id": "2026-12-13T04:27:36Z-depo-",
+   "zaman": "2026-12-13T04:27:36Z",
+   "tur": "depo",
+   "tarif": "",
+   "mesaj": "EVREN deposu yeniden yazılabilir: yükleme ve eğitimler kaldığı yerden devam ediyor."
+  },
+  {
+   "id": "2026-12-13T06:03:20Z-depo-",
+   "zaman": "2026-12-13T06:03:20Z",
+   "tur": "depo",
+   "tarif": "",
+   "mesaj": "EVREN deposu dolu (XMinioStorageFull): yeni yükleme ve eğitim başlatılmıyor, yalnız izleniyor."
+  },
+  {
+   "id": "2026-12-13T13:28:31Z-depo-",
+   "zaman": "2026-12-13T13:28:31Z",
+   "tur": "depo",
+   "tarif": "",
+   "mesaj": "EVREN deposu yeniden yazılabilir: yükleme ve eğitimler kaldığı yerden devam ediyor."
+  },
+  {
+   "id": "2026-12-13T15:31:39Z-depo-",
+   "zaman": "2026-12-13T15:31:39Z",
+   "tur": "depo",
+   "tarif": "",
+   "mesaj": "EVREN deposu dolu (XMinioStorageFull): yeni yükleme ve eğitim başlatılmıyor, yalnız izleniyor."
+  },
+  {
+   "id": "2026-12-14T09:07:52Z-depo-",
+   "zaman": "2026-12-14T09:07:52Z",
+   "tur": "depo",
+   "tarif": "",
+   "mesaj": "EVREN deposu yeniden yazılabilir: yükleme ve eğitimler kaldığı yerden devam ediyor."
+  },
+  {
+   "id": "2026-12-18T17:45:28Z-yayimlandi-naip_silo",
+   "zaman": "2026-12-18T17:45:28Z",
+   "tur": "yayimlandi",
+   "tarif": "naip_silo",
+   "mesaj": "Başlangıç modeli açıldı: Silo Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (%36.9, yolo26s-seg)."
   }
  ]
 }

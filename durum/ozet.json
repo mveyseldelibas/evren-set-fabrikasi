@@ -673,7 +673,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-22T20:38:19Z",
+ "son_calisma": "2026-12-22T20:54:04Z",
  "bu_calismada_yapilanlar": [
   "foto_tarla_yabanci_otlari: kapılar geçildi, yayım penceresini bekliyor",
   "foto_akrep_orumcek: kapılar geçildi, yayım penceresini bekliyor",
@@ -955,18 +955,20 @@
   "pencere dışı (23:24 TSİ) ve bugünkü kazanç 21.92 < 100; pencereye 1 dk var, bekleniyor",
   "foto_tarla_yabanci_otlari: yayımlandı",
   "foto_akrep_orumcek: yayımlandı",
-  "foto_kene_vektor: set oluşturuldu (özel)"
+  "foto_kene_vektor: set oluşturuldu (özel)",
+  "foto_ev_depo_zararlilari: set oluşturuldu (özel)"
  ],
  "bu_calismada_hatalar": [
-  "foto_kene_vektor: RuntimeError train-00000 yüklenemedi"
+  "foto_kene_vektor: RuntimeError train-00000 yüklenemedi",
+  "foto_ev_depo_zararlilari: RuntimeError train-00300 yüklenemedi"
  ],
  "kuyruk_uzunlugu": 109,
- "kalan_tarif": 43,
+ "kalan_tarif": 42,
  "durum_sayilari": {
   "zayif": 33,
   "yayimlandi": 26,
-  "hata": 7,
-  "bekliyor": 43
+  "hata": 8,
+  "bekliyor": 42
  },
  "telegram_gunluk": {
   "2026-11-30": {

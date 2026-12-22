@@ -12571,7 +12571,17 @@
     "recall": 0.7923,
     "kapi_olcusu": 0.7923
    },
-   "cr_gercek": "0.85"
+   "cr_gercek": "0.85",
+   "proje_acik": "2026-12-22T22:31:36Z",
+   "karsilastirma": {
+    "yolov8s-cls": {
+     "durum": "egitimde",
+     "is_id": "01a29fe1-c7a0-7f83-bc0c-603b88302936",
+     "model_adi": "tr-yabanci-ot-inat-yolov8s-cls",
+     "zaman": "2026-12-22T22:31:44Z",
+     "tekrar": 0
+    }
+   }
   },
   {
    "id": "foto_yilanlar",
@@ -13121,7 +13131,17 @@
     "recall": 0.7789,
     "kapi_olcusu": 0.7789
    },
-   "cr_gercek": "0.54"
+   "cr_gercek": "0.54",
+   "proje_acik": "2026-12-22T22:31:45Z",
+   "karsilastirma": {
+    "yolov8s-cls": {
+     "durum": "egitimde",
+     "is_id": "01a29fe1-dfc3-7fe2-a27f-ad6f737ee9a6",
+     "model_adi": "tr-akrep-orumcek-inat-yolov8s-cls",
+     "zaman": "2026-12-22T22:31:50Z",
+     "tekrar": 0
+    }
+   }
   },
   {
    "id": "foto_kene_vektor",

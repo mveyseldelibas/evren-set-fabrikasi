@@ -1417,13 +1417,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-20T20:29:33Z-basladi-foto_zehirli_bitkiler",
-   "zaman": "2026-12-20T20:29:33Z",
-   "tur": "basladi",
-   "tarif": "foto_zehirli_bitkiler",
-   "mesaj": "Eğitim başladı: Zehirli Bitkiler - Tür Tanıma (iNaturalist) (8186 öğe, ~2 CR)."
-  },
-  {
    "id": "2026-12-20T20:37:31Z-basladi-foto_istilaci_bitkiler",
    "zaman": "2026-12-20T20:37:31Z",
    "tur": "basladi",
@@ -1835,6 +1828,13 @@
    "tur": "yayimlandi",
    "tarif": "naip_tenis_kortu",
    "mesaj": "Ek mimari açıldı: naip_tenis_kortu yolo11n-seg (%80.3)."
+  },
+  {
+   "id": "2026-12-20T20:22:41Z-basladi-foto_sokan_deniz_canlilari",
+   "zaman": "2026-12-20T20:22:41Z",
+   "tur": "basladi",
+   "tarif": "foto_sokan_deniz_canlilari",
+   "mesaj": "Eğitim başladı: Sokan ve Zehirli Deniz Canlıları - Tür Tanıma (iNaturalist) (3143 öğe, ~2 CR)."
   }
  ]
 }

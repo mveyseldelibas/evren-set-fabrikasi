@@ -10842,11 +10842,21 @@
      "yayina_hazir": true
     },
     "yolo26s-cls": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a29c82-a5ef-72f3-b941-faa7271ea88c",
      "model_adi": "tr-tarla-zararlilari-inat-yolo26s-cls",
      "zaman": "2026-12-22T06:48:59Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "model_id": "01a29c85-88db-70d1-b100-5be9fb828e35",
+     "metrik": {
+      "top1": 0.82483,
+      "top5": 0.96157,
+      "precision": 0.8231,
+      "recall": 0.8155,
+      "kapi_olcusu": 0.8155
+     },
+     "cr": "0.51",
+     "yayina_hazir": true
     }
    }
   },
@@ -11081,11 +11091,21 @@
      "yayina_hazir": true
     },
     "yolo26s-cls": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a29c82-ba5f-7db1-b4e0-392da7c1f84d",
      "model_adi": "tr-istilaci-deniz-inat-yolo26s-cls",
      "zaman": "2026-12-22T06:49:04Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "model_id": "01a29c84-45ab-7ca0-b469-4036766c2fba",
+     "metrik": {
+      "top1": 0.87918,
+      "top5": 0.96658,
+      "precision": 0.8238,
+      "recall": 0.8393,
+      "kapi_olcusu": 0.8393
+     },
+     "cr": "0.25",
+     "yayina_hazir": true
     }
    }
   },
@@ -11360,11 +11380,21 @@
      "yayina_hazir": true
     },
     "yolo26s-cls": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a29c82-8ff2-7581-83b4-9a8c44d74136",
      "model_adi": "tr-sokan-deniz-inat-yolo26s-cls",
      "zaman": "2026-12-22T06:48:53Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "model_id": "01a29c84-3f0d-7842-8959-b8acf1d7a41a",
+     "metrik": {
+      "top1": 0.875,
+      "top5": 0.98167,
+      "precision": 0.8416,
+      "recall": 0.8156,
+      "kapi_olcusu": 0.8156
+     },
+     "cr": "0.29",
+     "yayina_hazir": true
     }
    }
   },
@@ -12160,11 +12190,21 @@
      "yayina_hazir": true
     },
     "yolo26s-cls": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a29c82-d75b-79c0-be8d-628d3e2d3446",
      "model_adi": "tr-istilaci-bitkiler-inat-yolo26s-cls",
      "zaman": "2026-12-22T06:49:11Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "model_id": "01a29c85-9c09-7e40-8c95-11a74750b000",
+     "metrik": {
+      "top1": 0.79007,
+      "top5": 0.9398,
+      "precision": 0.7992,
+      "recall": 0.798,
+      "kapi_olcusu": 0.79007
+     },
+     "cr": "0.49",
+     "yayina_hazir": true
     }
    }
   },

@@ -139,6 +139,11 @@
    "yeni_yukleme": 3,
    "set_yayin": 6,
    "model_yayin": 6
+  },
+  "2026-12-22": {
+   "yeni_yukleme": 0,
+   "set_yayin": 0,
+   "model_yayin": 0
   }
  },
  "yayinlananlar": [
@@ -630,20 +635,22 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-21T22:43:14Z",
+ "son_calisma": "2026-12-22T02:27:17Z",
  "bu_calismada_yapilanlar": [
   "foto_tarla_yabanci_otlari: kapılar geçildi, yayım penceresini bekliyor",
   "foto_akrep_orumcek: kapılar geçildi, yayım penceresini bekliyor",
-  "foto_yilanlar: iyileştirme de zayıf (%42.7)",
-  "foto_orman_zararlilari: karşılaştırma bitti (yolov8s-cls %0.0)",
-  "foto_yilanlar: karşılaştırma bitti (yolov8s-cls %39.9)",
-  "foto_yilanlar: karşılaştırma eğitimi başladı (yolo11n-cls)",
-  "foto_orman_zararlilari: karşılaştırma eğitimi başladı (yolo11n-cls)",
-  "foto_zehirli_bitkiler: karşılaştırma eğitimi başladı (yolo11n-cls)",
-  "foto_sokan_deniz_canlilari: karşılaştırma eğitimi başladı (yolo11n-cls)",
-  "foto_tarla_bahce_zararlilari: karşılaştırma eğitimi başladı (yolo11n-cls)",
-  "yayım gece penceresini bekliyor (01:43 TSİ): ['foto_tarla_yabanci_otlari', 'foto_akrep_orumcek']",
-  "karşılaştırma yayımı gece penceresini bekliyor: ['foto_zehirli_bitkiler:yolo11m-cls', 'foto_tarla_bahce_zararlilari:yolo11m-cls', 'naip_mezarlik:yolo11n-seg', 'iha_open_cities_bina:yolo11n-seg', 'arazi_kullanimi_osm_siniflandirma:yolo11n-cls', 'naip_depolama_tanki:yolo11n-seg', 'naip_golet:yolo11n-seg', 'urun_turu_siniflandirma:yolo11n-cls', 'atiksu_aritma:yolo11n-seg', 'mezarlik:yolo11n-seg', 'naip_akaryakit_istasyonu:yolo11n-seg', 'naip_havaalani_apron:yolo11n-seg', 'naip_ahir:yolo11n-seg', 'gunes_enerjisi:yolo11n-seg', 'naip_meyve_bahcesi_bag:yolo11n-seg', 'futbol_sahasi:yolo11n-seg']"
+  "foto_orman_zararlilari: karşılaştırma bitti (yolo11n-cls %83.1)",
+  "foto_tarla_bahce_zararlilari: karşılaştırma bitti (yolo11n-cls %78.4)",
+  "foto_sokan_deniz_canlilari: karşılaştırma bitti (yolo11n-cls %78.5)",
+  "foto_zehirli_bitkiler: karşılaştırma bitti (yolo11n-cls %81.0)",
+  "foto_yilanlar: karşılaştırma bitti (yolo11n-cls %37.4)",
+  "foto_yilanlar: karşılaştırma eğitimi başladı (yolo26s-cls)",
+  "foto_istilaci_deniz: karşılaştırma eğitimi başladı (yolo11n-cls)",
+  "foto_istilaci_bitkiler: karşılaştırma eğitimi başladı (yolo11n-cls)",
+  "foto_orman_zararlilari: karşılaştırma eğitimi başladı (yolo26s-cls)",
+  "foto_zehirli_bitkiler: karşılaştırma eğitimi başladı (yolo26s-cls)",
+  "yayım gece penceresini bekliyor (05:27 TSİ): ['foto_tarla_yabanci_otlari', 'foto_akrep_orumcek']",
+  "karşılaştırma yayımı gece penceresini bekliyor: ['foto_zehirli_bitkiler:yolo11m-cls', 'foto_tarla_bahce_zararlilari:yolo11m-cls', 'foto_orman_zararlilari:yolo11n-cls', 'foto_zehirli_bitkiler:yolo11n-cls', 'foto_sokan_deniz_canlilari:yolo11n-cls', 'foto_tarla_bahce_zararlilari:yolo11n-cls', 'naip_mezarlik:yolo11n-seg', 'iha_open_cities_bina:yolo11n-seg', 'arazi_kullanimi_osm_siniflandirma:yolo11n-cls', 'naip_depolama_tanki:yolo11n-seg', 'naip_golet:yolo11n-seg', 'urun_turu_siniflandirma:yolo11n-cls', 'atiksu_aritma:yolo11n-seg', 'mezarlik:yolo11n-seg', 'naip_akaryakit_istasyonu:yolo11n-seg', 'naip_havaalani_apron:yolo11n-seg', 'naip_ahir:yolo11n-seg', 'gunes_enerjisi:yolo11n-seg', 'naip_meyve_bahcesi_bag:yolo11n-seg', 'futbol_sahasi:yolo11n-seg']"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 109,

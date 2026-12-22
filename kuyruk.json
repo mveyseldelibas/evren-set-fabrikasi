@@ -10413,10 +10413,27 @@
      "cr": "0.79"
     },
     "yolo11n-cls": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a29ac5-d937-72a0-92aa-a5a2ff1fbfa7",
      "model_adi": "tr-orman-zararlilari-inat-yolo11n-cls",
      "zaman": "2026-12-21T22:43:07Z",
+     "tekrar": 0,
+     "model_id": "01a29ac8-3076-74b3-9a33-558f1886144d",
+     "metrik": {
+      "top1": 0.83122,
+      "top5": 0.96195,
+      "precision": 0.8295,
+      "recall": 0.8381,
+      "kapi_olcusu": 0.83122
+     },
+     "cr": "0.41",
+     "yayina_hazir": true
+    },
+    "yolo26s-cls": {
+     "durum": "egitimde",
+     "is_id": "01a29b92-dec1-71e1-86e8-bd2bef83081b",
+     "model_adi": "tr-orman-zararlilari-inat-yolo26s-cls",
+     "zaman": "2026-12-22T02:27:04Z",
      "tekrar": 0
     }
    }
@@ -10798,11 +10815,21 @@
      "zaman": "2026-12-21T21:06:48Z"
     },
     "yolo11n-cls": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a29ac5-ef17-77e3-a3e4-42997cfe43db",
      "model_adi": "tr-tarla-zararlilari-inat-yolo11n-cls",
      "zaman": "2026-12-21T22:43:13Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "model_id": "01a29ac8-56b5-7202-83c9-89f090db46ce",
+     "metrik": {
+      "top1": 0.7901,
+      "top5": 0.95639,
+      "precision": 0.7958,
+      "recall": 0.7842,
+      "kapi_olcusu": 0.7842
+     },
+     "cr": "0.42",
+     "yayina_hazir": true
     }
    }
   },
@@ -11018,6 +11045,13 @@
      "durum": "gecersiz",
      "neden": "['Son 1 saat içinde en fazla 10 eğitim işi başlatılabilir (şu an 10). Lütfen daha sonra tekrar deneyin.']",
      "zaman": "2026-12-21T21:06:48Z"
+    },
+    "yolo11n-cls": {
+     "durum": "egitimde",
+     "is_id": "01a29b92-a54b-7422-8994-c54b11bae444",
+     "model_adi": "tr-istilaci-deniz-inat-yolo11n-cls",
+     "zaman": "2026-12-22T02:26:50Z",
+     "tekrar": 0
     }
    }
   },
@@ -11275,11 +11309,21 @@
      "zaman": "2026-12-21T21:06:47Z"
     },
     "yolo11n-cls": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a29ac5-e5a5-7301-816e-e6135f7f53c3",
      "model_adi": "tr-sokan-deniz-inat-yolo11n-cls",
      "zaman": "2026-12-21T22:43:11Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "model_id": "01a29ac7-47a5-7301-96b1-808fbd6af31a",
+     "metrik": {
+      "top1": 0.84833,
+      "top5": 0.98167,
+      "precision": 0.8153,
+      "recall": 0.7846,
+      "kapi_olcusu": 0.7846
+     },
+     "cr": "0.24",
+     "yayina_hazir": true
     }
    }
   },
@@ -11680,10 +11724,27 @@
      "zaman": "2026-12-21T21:06:46Z"
     },
     "yolo11n-cls": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a29ac5-df45-71d1-85e9-b89880198c7c",
      "model_adi": "tr-zehirli-bitkiler-inat-yolo11n-cls",
      "zaman": "2026-12-21T22:43:09Z",
+     "tekrar": 0,
+     "model_id": "01a29ac8-935f-7be0-a341-94105a7f6941",
+     "metrik": {
+      "top1": 0.80986,
+      "top5": 0.95068,
+      "precision": 0.808,
+      "recall": 0.8138,
+      "kapi_olcusu": 0.80986
+     },
+     "cr": "0.48",
+     "yayina_hazir": true
+    },
+    "yolo26s-cls": {
+     "durum": "egitimde",
+     "is_id": "01a29b92-fd52-7631-b568-b38a2fc1f363",
+     "model_adi": "tr-zehirli-bitkiler-inat-yolo26s-cls",
+     "zaman": "2026-12-22T02:27:11Z",
      "tekrar": 0
     }
    }
@@ -12029,6 +12090,13 @@
      "durum": "gecersiz",
      "neden": "['Son 1 saat içinde en fazla 10 eğitim işi başlatılabilir (şu an 10). Lütfen daha sonra tekrar deneyin.']",
      "zaman": "2026-12-21T21:06:49Z"
+    },
+    "yolo11n-cls": {
+     "durum": "egitimde",
+     "is_id": "01a29b92-c17e-7c82-956e-0a18a2bd7801",
+     "model_adi": "tr-istilaci-bitkiler-inat-yolo11n-cls",
+     "zaman": "2026-12-22T02:26:57Z",
+     "tekrar": 0
     }
    }
   },
@@ -12621,10 +12689,26 @@
      "cr": "0.21"
     },
     "yolo11n-cls": {
-     "durum": "egitimde",
+     "durum": "bitti",
      "is_id": "01a29ac5-cff9-75a2-8bb1-656b9daa837f",
      "model_adi": "tr-yilanlar-inat-yolo11n-cls",
      "zaman": "2026-12-21T22:43:06Z",
+     "tekrar": 0,
+     "model_id": "01a29ac6-fb45-7e13-8c00-a9371447a789",
+     "metrik": {
+      "top1": 0.39031,
+      "top5": 0.84615,
+      "precision": 0.3975,
+      "recall": 0.3737,
+      "kapi_olcusu": 0.3737
+     },
+     "cr": "0.20"
+    },
+    "yolo26s-cls": {
+     "durum": "egitimde",
+     "is_id": "01a29b92-861e-7032-9535-cca7b7fa05a6",
+     "model_adi": "tr-yilanlar-inat-yolo26s-cls",
+     "zaman": "2026-12-22T02:26:42Z",
      "tekrar": 0
     }
    }

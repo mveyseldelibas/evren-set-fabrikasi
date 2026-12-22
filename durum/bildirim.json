@@ -1,6 +1,27 @@
 {
  "mesajlar": [
   {
+   "id": "2026-12-22T20:25:23Z-yayimlandi-foto_tarla_yabanci_otlari",
+   "zaman": "2026-12-22T20:25:23Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_tarla_yabanci_otlari",
+   "mesaj": "Yayımlandı: Tarla Yabancı Otları - Tür Tanıma (iNaturalist) (ölçü %79.2, 7811 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-yabanci-ot-inat-yolo11s-cls"
+  },
+  {
+   "id": "2026-12-22T20:25:43Z-yayimlandi-foto_akrep_orumcek",
+   "zaman": "2026-12-22T20:25:43Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_akrep_orumcek",
+   "mesaj": "Yayımlandı: Akrepler, Örümcekler ve Çıyanlar - Tür Tanıma (iNaturalist) (ölçü %77.9, 4999 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-akrep-orumcek-inat-yolo11s-cls"
+  },
+  {
+   "id": "2026-12-22T20:38:19Z-hata-foto_kene_vektor",
+   "zaman": "2026-12-22T20:38:19Z",
+   "tur": "hata",
+   "tarif": "foto_kene_vektor",
+   "mesaj": "Tarif başarısız: foto_kene_vektor (RuntimeError: train-00000 yüklenemedi)."
+  },
+  {
    "id": "2026-12-21T21:04:48Z-zayif-foto_yilanlar",
    "zaman": "2026-12-21T21:04:48Z",
    "tur": "zayif",
@@ -1382,27 +1403,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-19T20:38:08Z-yayimlandi-futbol_sahasi",
-   "zaman": "2026-12-19T20:38:08Z",
-   "tur": "yayimlandi",
-   "tarif": "futbol_sahasi",
-   "mesaj": "Ek mimari açıldı: futbol_sahasi yolo11m-seg (%55.6)."
-  },
-  {
-   "id": "2026-12-19T20:38:25Z-yayimlandi-futbol_sahasi",
-   "zaman": "2026-12-19T20:38:25Z",
-   "tur": "yayimlandi",
-   "tarif": "futbol_sahasi",
-   "mesaj": "Ek mimari açıldı: futbol_sahasi yolov8s-seg (%53.9)."
-  },
-  {
-   "id": "2026-12-19T20:38:39Z-yayimlandi-arazi_ortusu_siniflandirma",
-   "zaman": "2026-12-19T20:38:39Z",
-   "tur": "yayimlandi",
-   "tarif": "arazi_ortusu_siniflandirma",
-   "mesaj": "Ek mimari açıldı: arazi_ortusu_siniflandirma yolo11n-cls (%88.6)."
-  },
-  {
    "id": "2026-12-19T20:38:51Z-yayimlandi-yangin_izi",
    "zaman": "2026-12-19T20:38:51Z",
    "tur": "yayimlandi",
@@ -1800,6 +1800,27 @@
    "tur": "zayif",
    "tarif": "foto_yilanlar",
    "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye ve Çevresi Yılanları (Zehirli/Zehirsiz) - Tür Tanıma (iNaturalist) (başarı ölçüsü 0.363 < 0.70)."
+  },
+  {
+   "id": "2026-12-22T20:25:23Z-yayimlandi-foto_tarla_yabanci_otlari",
+   "zaman": "2026-12-22T20:25:23Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_tarla_yabanci_otlari",
+   "mesaj": "Yayımlandı: Tarla Yabancı Otları - Tür Tanıma (iNaturalist) (ölçü %79.2, 7811 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-yabanci-ot-inat-yolo11s-cls"
+  },
+  {
+   "id": "2026-12-22T20:25:43Z-yayimlandi-foto_akrep_orumcek",
+   "zaman": "2026-12-22T20:25:43Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_akrep_orumcek",
+   "mesaj": "Yayımlandı: Akrepler, Örümcekler ve Çıyanlar - Tür Tanıma (iNaturalist) (ölçü %77.9, 4999 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-akrep-orumcek-inat-yolo11s-cls"
+  },
+  {
+   "id": "2026-12-22T20:38:19Z-hata-foto_kene_vektor",
+   "zaman": "2026-12-22T20:38:19Z",
+   "tur": "hata",
+   "tarif": "foto_kene_vektor",
+   "mesaj": "Tarif başarısız: foto_kene_vektor (RuntimeError: train-00000 yüklenemedi)."
   }
  ]
 }

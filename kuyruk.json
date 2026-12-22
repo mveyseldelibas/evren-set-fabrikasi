@@ -12210,7 +12210,7 @@
   },
   {
    "id": "foto_tarla_yabanci_otlari",
-   "durum": "egitimde",
+   "durum": "yayimlandi",
    "set_id": "01a29a44-5b81-7bf3-b973-efdd9ceb7972",
    "set_slug": "tarla-yabanci-otlari-tur-tanima-inaturalist",
    "veri_ozeti": {
@@ -12548,7 +12548,8 @@
    },
    "zamanlar": {
     "yuklendi": "2026-12-21T20:28:37Z",
-    "egitimde": "2026-12-21T20:28:45Z"
+    "egitimde": "2026-12-21T20:28:45Z",
+    "yayimlandi": "2026-12-22T20:25:23Z"
    },
    "surum_id": "01a29a4a-b38f-7592-af58-151d18731e9a",
    "item_sayisi": 7811,
@@ -12570,8 +12571,7 @@
     "recall": 0.7923,
     "kapi_olcusu": 0.7923
    },
-   "cr_gercek": "0.85",
-   "yayina_hazir": true
+   "cr_gercek": "0.85"
   },
   {
    "id": "foto_yilanlar",
@@ -12832,7 +12832,7 @@
   },
   {
    "id": "foto_akrep_orumcek",
-   "durum": "egitimde",
+   "durum": "yayimlandi",
    "set_id": "01a29a4c-716a-7ed2-b8ef-5b27e253ff6f",
    "set_slug": "akrepler-orumcekler-ve-ciyanlar-tur-tanima-inaturalist",
    "veri_ozeti": {
@@ -13098,7 +13098,8 @@
    },
    "zamanlar": {
     "yuklendi": "2026-12-21T20:34:08Z",
-    "egitimde": "2026-12-21T20:34:21Z"
+    "egitimde": "2026-12-21T20:34:21Z",
+    "yayimlandi": "2026-12-22T20:25:43Z"
    },
    "surum_id": "01a29a4f-c14f-7532-aea0-cf1019b3ea42",
    "item_sayisi": 4999,
@@ -13120,12 +13121,206 @@
     "recall": 0.7789,
     "kapi_olcusu": 0.7789
    },
-   "cr_gercek": "0.54",
-   "yayina_hazir": true
+   "cr_gercek": "0.54"
   },
   {
    "id": "foto_kene_vektor",
-   "durum": "bekliyor"
+   "durum": "hata",
+   "set_id": "01a29f6e-70b8-7e53-a943-60027e661085",
+   "set_slug": "keneler-ve-hastalik-tasiyan-sinekler-tur-tanima-inaturalist",
+   "veri_ozeti": {
+    "tarif": "foto_kene_vektor",
+    "siniflar": [
+     "Aedes_aegypti",
+     "Aedes_albopictus",
+     "Aedes_japonicus",
+     "Anopheles",
+     "Cimex_lectularius",
+     "Culex_pipiens",
+     "Culiseta_annulata",
+     "Dermacentor_marginatus",
+     "Dermacentor_reticulatus",
+     "Hyalomma",
+     "Ixodes_ricinus",
+     "Musca_domestica",
+     "Pediculus_humanus",
+     "Rhipicephalus_sanguineus",
+     "Stomoxys_calcitrans"
+    ],
+    "dusen_siniflar": [
+     "Culex quinquefasciatus",
+     "Tabanus"
+    ],
+    "dusen_nedenleri": [
+     [
+      "Culex quinquefasciatus",
+      "yalnız 56 uygun gözlem"
+     ],
+     [
+      "Tabanus",
+      "GBIF'te eşleşmedi"
+     ]
+    ],
+    "goruntu_bolum": {
+     "train": 1783,
+     "val": 507,
+     "test": 248
+    },
+    "goruntu_toplam": 2538,
+    "pencere_bolum": {
+     "train": 1783,
+     "val": 507,
+     "test": 248
+    },
+    "pencere_toplam": 2538,
+    "etiket_satiri_bolum_sinif": {
+     "train": {
+      "Hyalomma": 73,
+      "Rhipicephalus_sanguineus": 46,
+      "Ixodes_ricinus": 145,
+      "Dermacentor_reticulatus": 136,
+      "Dermacentor_marginatus": 109,
+      "Aedes_albopictus": 157,
+      "Aedes_aegypti": 158,
+      "Aedes_japonicus": 161,
+      "Culex_pipiens": 34,
+      "Culiseta_annulata": 144,
+      "Anopheles": 167,
+      "Cimex_lectularius": 72,
+      "Stomoxys_calcitrans": 157,
+      "Pediculus_humanus": 76,
+      "Musca_domestica": 148
+     },
+     "val": {
+      "Hyalomma": 14,
+      "Rhipicephalus_sanguineus": 21,
+      "Ixodes_ricinus": 50,
+      "Dermacentor_reticulatus": 56,
+      "Dermacentor_marginatus": 8,
+      "Aedes_albopictus": 44,
+      "Aedes_aegypti": 46,
+      "Aedes_japonicus": 47,
+      "Culex_pipiens": 14,
+      "Culiseta_annulata": 49,
+      "Anopheles": 41,
+      "Cimex_lectularius": 7,
+      "Stomoxys_calcitrans": 43,
+      "Pediculus_humanus": 18,
+      "Musca_domestica": 49
+     },
+     "test": {
+      "Hyalomma": 12,
+      "Rhipicephalus_sanguineus": 9,
+      "Ixodes_ricinus": 25,
+      "Dermacentor_reticulatus": 28,
+      "Dermacentor_marginatus": 9,
+      "Aedes_albopictus": 19,
+      "Aedes_aegypti": 16,
+      "Aedes_japonicus": 12,
+      "Culex_pipiens": 14,
+      "Culiseta_annulata": 27,
+      "Anopheles": 12,
+      "Cimex_lectularius": 10,
+      "Stomoxys_calcitrans": 20,
+      "Pediculus_humanus": 12,
+      "Musca_domestica": 23
+     }
+    },
+    "goruntu_sayisi_sinifi_iceren": {
+     "train": {
+      "Hyalomma": 73,
+      "Rhipicephalus_sanguineus": 46,
+      "Ixodes_ricinus": 145,
+      "Dermacentor_reticulatus": 136,
+      "Dermacentor_marginatus": 109,
+      "Aedes_albopictus": 157,
+      "Aedes_aegypti": 158,
+      "Aedes_japonicus": 161,
+      "Culex_pipiens": 34,
+      "Culiseta_annulata": 144,
+      "Anopheles": 167,
+      "Cimex_lectularius": 72,
+      "Stomoxys_calcitrans": 157,
+      "Pediculus_humanus": 76,
+      "Musca_domestica": 148
+     },
+     "val": {
+      "Hyalomma": 14,
+      "Rhipicephalus_sanguineus": 21,
+      "Ixodes_ricinus": 50,
+      "Dermacentor_reticulatus": 56,
+      "Dermacentor_marginatus": 8,
+      "Aedes_albopictus": 44,
+      "Aedes_aegypti": 46,
+      "Aedes_japonicus": 47,
+      "Culex_pipiens": 14,
+      "Culiseta_annulata": 49,
+      "Anopheles": 41,
+      "Cimex_lectularius": 7,
+      "Stomoxys_calcitrans": 43,
+      "Pediculus_humanus": 18,
+      "Musca_domestica": 49
+     },
+     "test": {
+      "Hyalomma": 12,
+      "Rhipicephalus_sanguineus": 9,
+      "Ixodes_ricinus": 25,
+      "Dermacentor_reticulatus": 28,
+      "Dermacentor_marginatus": 9,
+      "Aedes_albopictus": 19,
+      "Aedes_aegypti": 16,
+      "Aedes_japonicus": 12,
+      "Culex_pipiens": 14,
+      "Culiseta_annulata": 27,
+      "Anopheles": 12,
+      "Cimex_lectularius": 10,
+      "Stomoxys_calcitrans": 20,
+      "Pediculus_humanus": 12,
+      "Musca_domestica": 23
+     }
+    },
+    "valde_ornegi_olmayan": [],
+    "lisans_dagilimi": {
+     "CC0-1.0": 461,
+     "CC-BY-4.0": 2077
+    },
+    "ulke_ilk10": {
+     "US": 641,
+     "?": 233,
+     "GB": 226,
+     "FR": 183,
+     "DE": 144,
+     "RU": 113,
+     "AT": 79,
+     "BR": 77,
+     "UA": 74,
+     "CA": 74
+    },
+    "tr_payi": 0.007,
+    "on_yil_dagilimi": {
+     "1980'lar": 1,
+     "1990'lar": 1,
+     "2000'lar": 9,
+     "2010'lar": 246,
+     "2020'lar": 2281
+    },
+    "kaynak_satiri": "Kaynak: iNaturalist araştırma düzeyi gözlemleri (GBIF API ile listelendi)",
+    "atlanan_ve_sayaclar": {
+     "ham": 7126,
+     "konum_gizli_alindi": 651,
+     "iucn_tehdit_alindi": 0,
+     "lisansli_foto_yok": 1183,
+     "uygun": 4711,
+     "gozlemci_tavani": 477,
+     "kopya": 23,
+     "indirilemedi": 2
+    },
+    "uretim_zamani": "2026-12-22T15:34Z"
+   },
+   "zamanlar": {
+    "hata": "2026-12-22T20:38:19Z"
+   },
+   "neden": "RuntimeError: train-00000 yüklenemedi"
   },
   {
    "id": "foto_ev_depo_zararlilari",

@@ -14478,7 +14478,17 @@
    "proje_id": "01a2a49a-4ae1-7b70-a0b9-60ee7989a491",
    "is_id": "01a2a49a-5229-71b1-92cd-7f095db16bb7",
    "epok": 40,
-   "tahmin_cr": 0.81
+   "tahmin_cr": 0.81,
+   "model_id": "01a2a49e-962c-7183-866a-e653bb075fa7",
+   "metrik": {
+    "top1": 0.78235,
+    "top5": 0.94241,
+    "precision": 0.7864,
+    "recall": 0.7805,
+    "kapi_olcusu": 0.7805
+   },
+   "cr_gercek": "0.77",
+   "yayina_hazir": true
   },
   {
    "id": "foto_tozlayicilar",
@@ -14768,7 +14778,17 @@
    "proje_id": "01a2a49e-c4b0-7e33-8ffa-4e56abcade12",
    "is_id": "01a2a49e-dfa9-7050-bcd2-9aa6ef7e7df7",
    "epok": 40,
-   "tahmin_cr": 0.81
+   "tahmin_cr": 0.81,
+   "model_id": "01a2a4a1-ea36-7b12-a2e3-e9c1370d520c",
+   "metrik": {
+    "top1": 0.74925,
+    "top5": 0.9393,
+    "precision": 0.7459,
+    "recall": 0.746,
+    "kapi_olcusu": 0.746
+   },
+   "cr_gercek": "0.54",
+   "yayina_hazir": true
   },
   {
    "id": "foto_faydali_bocekler",
@@ -15045,7 +15065,17 @@
    "proje_id": "01a2a4a3-c857-7c21-b283-5e84ff259f1f",
    "is_id": "01a2a4a3-cf81-7971-9400-15d15ab4883f",
    "epok": 40,
-   "tahmin_cr": 0.81
+   "tahmin_cr": 0.81,
+   "model_id": "01a2a4a6-fa1d-7a51-8d62-ca4813a7671a",
+   "metrik": {
+    "top1": 0.81485,
+    "top5": 0.95293,
+    "precision": 0.8159,
+    "recall": 0.8165,
+    "kapi_olcusu": 0.81485
+   },
+   "cr_gercek": "0.55",
+   "yayina_hazir": true
   },
   {
    "id": "foto_istilaci_kara_tatlisu",

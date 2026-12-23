@@ -1,6 +1,13 @@
 {
  "mesajlar": [
   {
+   "id": "2026-12-23T20:31:47Z-basladi-foto_tibbi_aromatik",
+   "zaman": "2026-12-23T20:31:47Z",
+   "tur": "basladi",
+   "tarif": "foto_tibbi_aromatik",
+   "mesaj": "Eğitim başladı: Tıbbi ve Aromatik Bitkiler - Tür Tanıma (iNaturalist) (7013 öğe, ~2 CR)."
+  },
+  {
    "id": "2026-12-22T20:25:23Z-yayimlandi-foto_tarla_yabanci_otlari",
    "zaman": "2026-12-22T20:25:23Z",
    "tur": "yayimlandi",
@@ -1417,13 +1424,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-20T20:37:31Z-basladi-foto_istilaci_bitkiler",
-   "zaman": "2026-12-20T20:37:31Z",
-   "tur": "basladi",
-   "tarif": "foto_istilaci_bitkiler",
-   "mesaj": "Eğitim başladı: İstilacı Yabancı Bitkiler - Tür Tanıma (iNaturalist) (6980 öğe, ~2 CR)."
-  },
-  {
    "id": "2026-12-07T20:35:40Z-basladi-naip_mezarlik",
    "zaman": "2026-12-07T20:35:40Z",
    "tur": "basladi",
@@ -1835,6 +1835,13 @@
    "tur": "basladi",
    "tarif": "foto_sokan_deniz_canlilari",
    "mesaj": "Eğitim başladı: Sokan ve Zehirli Deniz Canlıları - Tür Tanıma (iNaturalist) (3143 öğe, ~2 CR)."
+  },
+  {
+   "id": "2026-12-23T20:31:47Z-basladi-foto_tibbi_aromatik",
+   "zaman": "2026-12-23T20:31:47Z",
+   "tur": "basladi",
+   "tarif": "foto_tibbi_aromatik",
+   "mesaj": "Eğitim başladı: Tıbbi ve Aromatik Bitkiler - Tür Tanıma (iNaturalist) (7013 öğe, ~2 CR)."
   }
  ]
 }

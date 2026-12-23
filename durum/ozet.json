@@ -678,7 +678,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-23T20:31:39Z",
+ "son_calisma": "2026-12-23T20:31:47Z",
  "bu_calismada_yapilanlar": [
   "foto_tibbi_aromatik: veri kuruluyor",
   "foto_tozlayicilar: veri kuruluyor",
@@ -796,7 +796,8 @@
   "pencere dışı (23:24 TSİ) ve bugünkü kazanç 22 < 100; pencereye 1 dk var, bekleniyor",
   "foto_tibbi_aromatik: set oluşturuldu (özel)",
   "foto_tibbi_aromatik: ZIP yükleme bitti",
-  "yükleme doğrulandı: platform {'train': 5022, 'validation': 1337, 'test': 654}, yerel {'train': 5022, 'val': 1337, 'test': 654}, etiketsiz 0"
+  "yükleme doğrulandı: platform {'train': 5022, 'validation': 1337, 'test': 654}, yerel {'train': 5022, 'val': 1337, 'test': 654}, etiketsiz 0",
+  "foto_tibbi_aromatik: kuru koşu epok=40 tahmin=0.81 CR (x2.4=1.9)"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 109,
@@ -805,7 +806,7 @@
   "zayif": 33,
   "yayimlandi": 26,
   "hata": 9,
-  "yuklendi": 1,
+  "egitimde": 1,
   "bekliyor": 40
  },
  "telegram_gunluk": {

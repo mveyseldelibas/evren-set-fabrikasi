@@ -14154,7 +14154,7 @@
   },
   {
    "id": "foto_tibbi_aromatik",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "set_id": "01a2a494-394b-7921-914e-54b29cbbae40",
    "set_slug": "tibbi-ve-aromatik-bitkiler-tur-tanima-inaturalist",
    "veri_ozeti": {
@@ -14464,7 +14464,8 @@
     "uretim_zamani": "2026-12-23T16:22Z"
    },
    "zamanlar": {
-    "yuklendi": "2026-12-23T20:31:39Z"
+    "yuklendi": "2026-12-23T20:31:39Z",
+    "egitimde": "2026-12-23T20:31:47Z"
    },
    "surum_id": "01a2a49a-33c1-7c50-a25c-819174b291b1",
    "item_sayisi": 7013,
@@ -14473,7 +14474,11 @@
     "val": 1337,
     "test": 654,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a2a49a-4ae1-7b70-a0b9-60ee7989a491",
+   "is_id": "01a2a49a-5229-71b1-92cd-7f095db16bb7",
+   "epok": 40,
+   "tahmin_cr": 0.81
   },
   {
    "id": "foto_tozlayicilar",

@@ -8,6 +8,13 @@
    "mesaj": "Eğitim başladı: Tıbbi ve Aromatik Bitkiler - Tür Tanıma (iNaturalist) (7013 öğe, ~2 CR)."
   },
   {
+   "id": "2026-12-23T20:36:46Z-basladi-foto_tozlayicilar",
+   "zaman": "2026-12-23T20:36:46Z",
+   "tur": "basladi",
+   "tarif": "foto_tozlayicilar",
+   "mesaj": "Eğitim başladı: Arılar ve Tozlayıcı Böcekler - Tür Tanıma (iNaturalist) (5206 öğe, ~2 CR)."
+  },
+  {
    "id": "2026-12-22T20:25:23Z-yayimlandi-foto_tarla_yabanci_otlari",
    "zaman": "2026-12-22T20:25:23Z",
    "tur": "yayimlandi",
@@ -1424,13 +1431,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-07T20:35:40Z-basladi-naip_mezarlik",
-   "zaman": "2026-12-07T20:35:40Z",
-   "tur": "basladi",
-   "tarif": "naip_mezarlik",
-   "mesaj": "Eğitim başladı: Mezarlık Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (1297 öğe, ~3 CR)."
-  },
-  {
    "id": "2026-11-28T18:42:14Z-zayif-orman",
    "zaman": "2026-11-28T18:42:14Z",
    "tur": "zayif",
@@ -1842,6 +1842,13 @@
    "tur": "basladi",
    "tarif": "foto_tibbi_aromatik",
    "mesaj": "Eğitim başladı: Tıbbi ve Aromatik Bitkiler - Tür Tanıma (iNaturalist) (7013 öğe, ~2 CR)."
+  },
+  {
+   "id": "2026-12-23T20:36:46Z-basladi-foto_tozlayicilar",
+   "zaman": "2026-12-23T20:36:46Z",
+   "tur": "basladi",
+   "tarif": "foto_tozlayicilar",
+   "mesaj": "Eğitim başladı: Arılar ve Tozlayıcı Böcekler - Tür Tanıma (iNaturalist) (5206 öğe, ~2 CR)."
   }
  ]
 }

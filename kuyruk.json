@@ -14482,7 +14482,7 @@
   },
   {
    "id": "foto_tozlayicilar",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "set_id": "01a2a49a-641d-7cc3-b428-23a4817d6822",
    "set_slug": "arilar-ve-tozlayici-bocekler-tur-tanima-inaturalist",
    "veri_ozeti": {
@@ -14754,7 +14754,8 @@
     "uretim_zamani": "2026-12-23T17:28Z"
    },
    "zamanlar": {
-    "yuklendi": "2026-12-23T20:36:28Z"
+    "yuklendi": "2026-12-23T20:36:28Z",
+    "egitimde": "2026-12-23T20:36:46Z"
    },
    "surum_id": "01a2a49e-9c46-7013-ac2a-db818a728d84",
    "item_sayisi": 5206,
@@ -14763,7 +14764,11 @@
     "val": 1005,
     "test": 525,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a2a49e-c4b0-7e33-8ffa-4e56abcade12",
+   "is_id": "01a2a49e-dfa9-7050-bcd2-9aa6ef7e7df7",
+   "epok": 40,
+   "tahmin_cr": 0.81
   },
   {
    "id": "foto_faydali_bocekler",

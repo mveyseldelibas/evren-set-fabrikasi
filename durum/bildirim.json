@@ -1438,27 +1438,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-11-28T18:42:43Z-zayif-cayir_mera",
-   "zaman": "2026-11-28T18:42:43Z",
-   "tur": "zayif",
-   "tarif": "cayir_mera",
-   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Çayır ve Mera Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.127 < 0.50)."
-  },
-  {
-   "id": "2026-12-21T20:20:19Z-yayimlandi-foto_orman_zararlilari",
-   "zaman": "2026-12-21T20:20:19Z",
-   "tur": "yayimlandi",
-   "tarif": "foto_orman_zararlilari",
-   "mesaj": "Yayımlandı: Orman ve Kent Ağacı Zararlıları - Tür Tanıma (iNaturalist) (ölçü %85.9, 5339 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-orman-zararlilari-inat-yolo11s-cls"
-  },
-  {
-   "id": "2026-12-21T20:20:38Z-yayimlandi-foto_tarla_bahce_zararlilari",
-   "zaman": "2026-12-21T20:20:38Z",
-   "tur": "yayimlandi",
-   "tarif": "foto_tarla_bahce_zararlilari",
-   "mesaj": "Yayımlandı: Tarla ve Bahçe Zararlısı Böcekler - Tür Tanıma (iNaturalist) (ölçü %81.4, 7036 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-tarla-zararlilari-inat-yolo11s-cls"
-  },
-  {
    "id": "2026-12-21T20:20:58Z-yayimlandi-foto_istilaci_deniz",
    "zaman": "2026-12-21T20:20:58Z",
    "tur": "yayimlandi",
@@ -1856,6 +1835,27 @@
    "tur": "zayif",
    "tarif": "orman",
    "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Orman Alanı Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.292 < 0.50)."
+  },
+  {
+   "id": "2026-11-28T18:42:20Z-zayif-tarim_arazisi",
+   "zaman": "2026-11-28T18:42:20Z",
+   "tur": "zayif",
+   "tarif": "tarim_arazisi",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Tarım Arazisi (Tarla) Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.228 < 0.50)."
+  },
+  {
+   "id": "2026-11-28T18:42:29Z-zayif-konut_alani",
+   "zaman": "2026-11-28T18:42:29Z",
+   "tur": "zayif",
+   "tarif": "konut_alani",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Konut Alanı Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.398 < 0.50)."
+  },
+  {
+   "id": "2026-11-28T18:42:37Z-zayif-calilik_ve_funda",
+   "zaman": "2026-11-28T18:42:37Z",
+   "tur": "zayif",
+   "tarif": "calilik_ve_funda",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Çalılık (Maki) ve Funda Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.039 < 0.50)."
   }
  ]
 }

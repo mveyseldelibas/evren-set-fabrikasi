@@ -678,7 +678,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-23T00:44:20Z",
+ "son_calisma": "2026-12-23T00:44:25Z",
  "bu_calismada_yapilanlar": [
   "foto_tarla_yabanci_otlari: karşılaştırma bitti (yolov8s-cls %78.9)",
   "foto_akrep_orumcek: karşılaştırma bitti (yolov8s-cls %79.1)",
@@ -769,6 +769,9 @@
   },
   "2026-12-22": {
    "puan_ilk": 29318
+  },
+  "2026-12-23": {
+   "puan_ilk": 30018
   }
  },
  "kuyruk_uyari_kalan": 41,

@@ -15,6 +15,13 @@
    "mesaj": "Eğitim başladı: Arılar ve Tozlayıcı Böcekler - Tür Tanıma (iNaturalist) (5206 öğe, ~2 CR)."
   },
   {
+   "id": "2026-12-23T20:42:10Z-basladi-foto_faydali_bocekler",
+   "zaman": "2026-12-23T20:42:10Z",
+   "tur": "basladi",
+   "tarif": "foto_faydali_bocekler",
+   "mesaj": "Eğitim başladı: Faydalı Böcekler ve Doğal Düşmanlar - Tür Tanıma (iNaturalist) (5035 öğe, ~2 CR)."
+  },
+  {
    "id": "2026-12-22T20:25:23Z-yayimlandi-foto_tarla_yabanci_otlari",
    "zaman": "2026-12-22T20:25:23Z",
    "tur": "yayimlandi",
@@ -1431,13 +1438,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-11-28T18:42:14Z-zayif-orman",
-   "zaman": "2026-11-28T18:42:14Z",
-   "tur": "zayif",
-   "tarif": "orman",
-   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Orman Alanı Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.292 < 0.50)."
-  },
-  {
    "id": "2026-11-28T18:42:20Z-zayif-tarim_arazisi",
    "zaman": "2026-11-28T18:42:20Z",
    "tur": "zayif",
@@ -1849,6 +1849,13 @@
    "tur": "basladi",
    "tarif": "foto_tozlayicilar",
    "mesaj": "Eğitim başladı: Arılar ve Tozlayıcı Böcekler - Tür Tanıma (iNaturalist) (5206 öğe, ~2 CR)."
+  },
+  {
+   "id": "2026-12-23T20:42:10Z-basladi-foto_faydali_bocekler",
+   "zaman": "2026-12-23T20:42:10Z",
+   "tur": "basladi",
+   "tarif": "foto_faydali_bocekler",
+   "mesaj": "Eğitim başladı: Faydalı Böcekler ve Doğal Düşmanlar - Tür Tanıma (iNaturalist) (5035 öğe, ~2 CR)."
   }
  ]
 }

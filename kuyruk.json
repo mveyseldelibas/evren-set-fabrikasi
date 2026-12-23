@@ -14772,7 +14772,7 @@
   },
   {
    "id": "foto_faydali_bocekler",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "set_id": "01a2a49f-1047-7172-b96f-95f6acea2178",
    "set_slug": "faydali-bocekler-ve-dogal-dusmanlar-tur-tanima-inaturalist",
    "veri_ozeti": {
@@ -15031,7 +15031,8 @@
     "uretim_zamani": "2026-12-23T18:28Z"
    },
    "zamanlar": {
-    "yuklendi": "2026-12-23T20:41:59Z"
+    "yuklendi": "2026-12-23T20:41:59Z",
+    "egitimde": "2026-12-23T20:42:10Z"
    },
    "surum_id": "01a2a4a3-a8ec-7b53-b1f4-6eaf42b0c405",
    "item_sayisi": 5035,
@@ -15040,7 +15041,11 @@
     "val": 956,
     "test": 445,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a2a4a3-c857-7c21-b283-5e84ff259f1f",
+   "is_id": "01a2a4a3-cf81-7971-9400-15d15ab4883f",
+   "epok": 40,
+   "tahmin_cr": 0.81
   },
   {
    "id": "foto_istilaci_kara_tatlisu",

@@ -1438,27 +1438,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-11-28T18:42:20Z-zayif-tarim_arazisi",
-   "zaman": "2026-11-28T18:42:20Z",
-   "tur": "zayif",
-   "tarif": "tarim_arazisi",
-   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Tarım Arazisi (Tarla) Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.228 < 0.50)."
-  },
-  {
-   "id": "2026-11-28T18:42:29Z-zayif-konut_alani",
-   "zaman": "2026-11-28T18:42:29Z",
-   "tur": "zayif",
-   "tarif": "konut_alani",
-   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Konut Alanı Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.398 < 0.50)."
-  },
-  {
-   "id": "2026-11-28T18:42:37Z-zayif-calilik_ve_funda",
-   "zaman": "2026-11-28T18:42:37Z",
-   "tur": "zayif",
-   "tarif": "calilik_ve_funda",
-   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Çalılık (Maki) ve Funda Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.039 < 0.50)."
-  },
-  {
    "id": "2026-11-28T18:42:43Z-zayif-cayir_mera",
    "zaman": "2026-11-28T18:42:43Z",
    "tur": "zayif",
@@ -1856,6 +1835,27 @@
    "tur": "basladi",
    "tarif": "foto_faydali_bocekler",
    "mesaj": "Eğitim başladı: Faydalı Böcekler ve Doğal Düşmanlar - Tür Tanıma (iNaturalist) (5035 öğe, ~2 CR)."
+  },
+  {
+   "id": "2026-12-20T20:37:31Z-basladi-foto_istilaci_bitkiler",
+   "zaman": "2026-12-20T20:37:31Z",
+   "tur": "basladi",
+   "tarif": "foto_istilaci_bitkiler",
+   "mesaj": "Eğitim başladı: İstilacı Yabancı Bitkiler - Tür Tanıma (iNaturalist) (6980 öğe, ~2 CR)."
+  },
+  {
+   "id": "2026-12-07T20:35:40Z-basladi-naip_mezarlik",
+   "zaman": "2026-12-07T20:35:40Z",
+   "tur": "basladi",
+   "tarif": "naip_mezarlik",
+   "mesaj": "Eğitim başladı: Mezarlık Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (1297 öğe, ~3 CR)."
+  },
+  {
+   "id": "2026-11-28T18:42:14Z-zayif-orman",
+   "zaman": "2026-11-28T18:42:14Z",
+   "tur": "zayif",
+   "tarif": "orman",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Orman Alanı Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.292 < 0.50)."
   }
  ]
 }

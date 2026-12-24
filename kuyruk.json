@@ -14154,7 +14154,7 @@
   },
   {
    "id": "foto_tibbi_aromatik",
-   "durum": "egitimde",
+   "durum": "yayimlandi",
    "set_id": "01a2a494-394b-7921-914e-54b29cbbae40",
    "set_slug": "tibbi-ve-aromatik-bitkiler-tur-tanima-inaturalist",
    "veri_ozeti": {
@@ -14465,7 +14465,8 @@
    },
    "zamanlar": {
     "yuklendi": "2026-12-23T20:31:39Z",
-    "egitimde": "2026-12-23T20:31:47Z"
+    "egitimde": "2026-12-23T20:31:47Z",
+    "yayimlandi": "2026-12-24T20:25:48Z"
    },
    "surum_id": "01a2a49a-33c1-7c50-a25c-819174b291b1",
    "item_sayisi": 7013,
@@ -14487,12 +14488,11 @@
     "recall": 0.7805,
     "kapi_olcusu": 0.7805
    },
-   "cr_gercek": "0.77",
-   "yayina_hazir": true
+   "cr_gercek": "0.77"
   },
   {
    "id": "foto_tozlayicilar",
-   "durum": "egitimde",
+   "durum": "yayimlandi",
    "set_id": "01a2a49a-641d-7cc3-b428-23a4817d6822",
    "set_slug": "arilar-ve-tozlayici-bocekler-tur-tanima-inaturalist",
    "veri_ozeti": {
@@ -14765,7 +14765,8 @@
    },
    "zamanlar": {
     "yuklendi": "2026-12-23T20:36:28Z",
-    "egitimde": "2026-12-23T20:36:46Z"
+    "egitimde": "2026-12-23T20:36:46Z",
+    "yayimlandi": "2026-12-24T20:26:06Z"
    },
    "surum_id": "01a2a49e-9c46-7013-ac2a-db818a728d84",
    "item_sayisi": 5206,
@@ -14787,12 +14788,11 @@
     "recall": 0.746,
     "kapi_olcusu": 0.746
    },
-   "cr_gercek": "0.54",
-   "yayina_hazir": true
+   "cr_gercek": "0.54"
   },
   {
    "id": "foto_faydali_bocekler",
-   "durum": "egitimde",
+   "durum": "yayimlandi",
    "set_id": "01a2a49f-1047-7172-b96f-95f6acea2178",
    "set_slug": "faydali-bocekler-ve-dogal-dusmanlar-tur-tanima-inaturalist",
    "veri_ozeti": {
@@ -15052,7 +15052,8 @@
    },
    "zamanlar": {
     "yuklendi": "2026-12-23T20:41:59Z",
-    "egitimde": "2026-12-23T20:42:10Z"
+    "egitimde": "2026-12-23T20:42:10Z",
+    "yayimlandi": "2026-12-24T20:26:27Z"
    },
    "surum_id": "01a2a4a3-a8ec-7b53-b1f4-6eaf42b0c405",
    "item_sayisi": 5035,
@@ -15074,12 +15075,196 @@
     "recall": 0.8165,
     "kapi_olcusu": 0.81485
    },
-   "cr_gercek": "0.55",
-   "yayina_hazir": true
+   "cr_gercek": "0.55"
   },
   {
    "id": "foto_istilaci_kara_tatlisu",
-   "durum": "bekliyor"
+   "durum": "yuklendi",
+   "set_id": "01a2a9bb-d56e-7881-9ca2-ec181fd9d7f6",
+   "set_slug": "istilaci-kara-ve-tatli-su-hayvanlari-tur-tanima-inaturalist",
+   "veri_ozeti": {
+    "tarif": "foto_istilaci_kara_tatlisu",
+    "siniflar": [
+     "Acridotheres_tristis",
+     "Alopochen_aegyptiaca",
+     "Carassius_gibelio",
+     "Corbicula_fluminea",
+     "Gambusia_holbrooki",
+     "Lepomis_gibbosus",
+     "Myocastor_coypus",
+     "Ondatra_zibethicus",
+     "Oreochromis_niloticus",
+     "Procambarus_clarkii",
+     "Pseudorasbora_parva",
+     "Psittacula_krameri",
+     "Threskiornis_aethiopicus",
+     "Trachemys_scripta"
+    ],
+    "dusen_siniflar": [],
+    "dusen_nedenleri": [],
+    "goruntu_bolum": {
+     "train": 2077,
+     "val": 608,
+     "test": 305
+    },
+    "goruntu_toplam": 2990,
+    "pencere_bolum": {
+     "train": 2077,
+     "val": 608,
+     "test": 305
+    },
+    "pencere_toplam": 2990,
+    "etiket_satiri_bolum_sinif": {
+     "train": {
+      "Procambarus_clarkii": 151,
+      "Trachemys_scripta": 166,
+      "Psittacula_krameri": 148,
+      "Acridotheres_tristis": 172,
+      "Myocastor_coypus": 159,
+      "Carassius_gibelio": 128,
+      "Gambusia_holbrooki": 153,
+      "Pseudorasbora_parva": 82,
+      "Lepomis_gibbosus": 145,
+      "Oreochromis_niloticus": 156,
+      "Ondatra_zibethicus": 151,
+      "Corbicula_fluminea": 155,
+      "Alopochen_aegyptiaca": 155,
+      "Threskiornis_aethiopicus": 156
+     },
+     "val": {
+      "Procambarus_clarkii": 54,
+      "Trachemys_scripta": 35,
+      "Psittacula_krameri": 55,
+      "Acridotheres_tristis": 33,
+      "Myocastor_coypus": 43,
+      "Carassius_gibelio": 57,
+      "Gambusia_holbrooki": 47,
+      "Pseudorasbora_parva": 22,
+      "Lepomis_gibbosus": 46,
+      "Oreochromis_niloticus": 44,
+      "Ondatra_zibethicus": 47,
+      "Corbicula_fluminea": 38,
+      "Alopochen_aegyptiaca": 36,
+      "Threskiornis_aethiopicus": 51
+     },
+     "test": {
+      "Procambarus_clarkii": 15,
+      "Trachemys_scripta": 19,
+      "Psittacula_krameri": 17,
+      "Acridotheres_tristis": 15,
+      "Myocastor_coypus": 18,
+      "Carassius_gibelio": 35,
+      "Gambusia_holbrooki": 20,
+      "Pseudorasbora_parva": 26,
+      "Lepomis_gibbosus": 29,
+      "Oreochromis_niloticus": 20,
+      "Ondatra_zibethicus": 22,
+      "Corbicula_fluminea": 27,
+      "Alopochen_aegyptiaca": 29,
+      "Threskiornis_aethiopicus": 13
+     }
+    },
+    "goruntu_sayisi_sinifi_iceren": {
+     "train": {
+      "Procambarus_clarkii": 151,
+      "Trachemys_scripta": 166,
+      "Psittacula_krameri": 148,
+      "Acridotheres_tristis": 172,
+      "Myocastor_coypus": 159,
+      "Carassius_gibelio": 128,
+      "Gambusia_holbrooki": 153,
+      "Pseudorasbora_parva": 82,
+      "Lepomis_gibbosus": 145,
+      "Oreochromis_niloticus": 156,
+      "Ondatra_zibethicus": 151,
+      "Corbicula_fluminea": 155,
+      "Alopochen_aegyptiaca": 155,
+      "Threskiornis_aethiopicus": 156
+     },
+     "val": {
+      "Procambarus_clarkii": 54,
+      "Trachemys_scripta": 35,
+      "Psittacula_krameri": 55,
+      "Acridotheres_tristis": 33,
+      "Myocastor_coypus": 43,
+      "Carassius_gibelio": 57,
+      "Gambusia_holbrooki": 47,
+      "Pseudorasbora_parva": 22,
+      "Lepomis_gibbosus": 46,
+      "Oreochromis_niloticus": 44,
+      "Ondatra_zibethicus": 47,
+      "Corbicula_fluminea": 38,
+      "Alopochen_aegyptiaca": 36,
+      "Threskiornis_aethiopicus": 51
+     },
+     "test": {
+      "Procambarus_clarkii": 15,
+      "Trachemys_scripta": 19,
+      "Psittacula_krameri": 17,
+      "Acridotheres_tristis": 15,
+      "Myocastor_coypus": 18,
+      "Carassius_gibelio": 35,
+      "Gambusia_holbrooki": 20,
+      "Pseudorasbora_parva": 26,
+      "Lepomis_gibbosus": 29,
+      "Oreochromis_niloticus": 20,
+      "Ondatra_zibethicus": 22,
+      "Corbicula_fluminea": 27,
+      "Alopochen_aegyptiaca": 29,
+      "Threskiornis_aethiopicus": 13
+     }
+    },
+    "valde_ornegi_olmayan": [],
+    "lisans_dagilimi": {
+     "CC-BY-4.0": 2456,
+     "CC0-1.0": 534
+    },
+    "ulke_ilk10": {
+     "US": 874,
+     "IT": 153,
+     "FR": 143,
+     "RU": 139,
+     "GB": 135,
+     "ZA": 135,
+     "CA": 112,
+     "IN": 102,
+     "?": 88,
+     "UA": 73
+    },
+    "tr_payi": 0.0,
+    "on_yil_dagilimi": {
+     "1970'lar": 1,
+     "1980'lar": 3,
+     "1990'lar": 4,
+     "2000'lar": 110,
+     "2010'lar": 600,
+     "2020'lar": 2272
+    },
+    "kaynak_satiri": "Kaynak: iNaturalist araştırma düzeyi gözlemleri (GBIF API ile listelendi)",
+    "atlanan_ve_sayaclar": {
+     "ham": 11254,
+     "konum_gizli_alindi": 314,
+     "iucn_tehdit_alindi": 0,
+     "lisansli_foto_yok": 2144,
+     "gozlemci_tavani": 833,
+     "uygun": 7931,
+     "baska_sette": 12,
+     "indirilemedi": 2,
+     "kopya": 5
+    },
+    "uretim_zamani": "2026-12-24T15:36Z"
+   },
+   "zamanlar": {
+    "yuklendi": "2026-12-24T20:28:41Z"
+   },
+   "surum_id": "01a2a9bd-d8f1-7121-a9a3-dfd0ca6a9cfe",
+   "item_sayisi": 2990,
+   "bolum_ayari": {
+    "train": 2077,
+    "val": 608,
+    "test": 305,
+    "unassigned": 0
+   }
   },
   {
    "id": "foto_sulak_alan_kuslari",

@@ -1,6 +1,27 @@
 {
  "mesajlar": [
   {
+   "id": "2026-12-24T20:25:48Z-yayimlandi-foto_tibbi_aromatik",
+   "zaman": "2026-12-24T20:25:48Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_tibbi_aromatik",
+   "mesaj": "Yayımlandı: Tıbbi ve Aromatik Bitkiler - Tür Tanıma (iNaturalist) (ölçü %78.0, 7013 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-tibbi-aromatik-inat-yolo11s-cls"
+  },
+  {
+   "id": "2026-12-24T20:26:06Z-yayimlandi-foto_tozlayicilar",
+   "zaman": "2026-12-24T20:26:06Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_tozlayicilar",
+   "mesaj": "Yayımlandı: Arılar ve Tozlayıcı Böcekler - Tür Tanıma (iNaturalist) (ölçü %74.6, 5206 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-tozlayicilar-inat-yolo11s-cls"
+  },
+  {
+   "id": "2026-12-24T20:26:27Z-yayimlandi-foto_faydali_bocekler",
+   "zaman": "2026-12-24T20:26:27Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_faydali_bocekler",
+   "mesaj": "Yayımlandı: Faydalı Böcekler ve Doğal Düşmanlar - Tür Tanıma (iNaturalist) (ölçü %81.5, 5035 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-faydali-bocekler-inat-yolo11s-cls"
+  },
+  {
    "id": "2026-12-23T20:31:47Z-basladi-foto_tibbi_aromatik",
    "zaman": "2026-12-23T20:31:47Z",
    "tur": "basladi",
@@ -1438,27 +1459,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-21T20:20:58Z-yayimlandi-foto_istilaci_deniz",
-   "zaman": "2026-12-21T20:20:58Z",
-   "tur": "yayimlandi",
-   "tarif": "foto_istilaci_deniz",
-   "mesaj": "Yayımlandı: Akdeniz ve Ege İstilacı Deniz Türleri (Lesepsiyen) - Tür Tanıma (iNaturalist) (ölçü %78.3, 2260 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-istilaci-deniz-inat-yolo11s-cls"
-  },
-  {
-   "id": "2026-12-21T20:21:10Z-yayimlandi-foto_sokan_deniz_canlilari",
-   "zaman": "2026-12-21T20:21:10Z",
-   "tur": "yayimlandi",
-   "tarif": "foto_sokan_deniz_canlilari",
-   "mesaj": "Yayımlandı: Sokan ve Zehirli Deniz Canlıları - Tür Tanıma (iNaturalist) (ölçü %82.4, 3143 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-sokan-deniz-inat-yolo11s-cls"
-  },
-  {
-   "id": "2026-12-21T20:21:26Z-yayimlandi-foto_zehirli_bitkiler",
-   "zaman": "2026-12-21T20:21:26Z",
-   "tur": "yayimlandi",
-   "tarif": "foto_zehirli_bitkiler",
-   "mesaj": "Yayımlandı: Zehirli Bitkiler - Tür Tanıma (iNaturalist) (ölçü %84.2, 8186 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-zehirli-bitkiler-inat-yolo11s-cls"
-  },
-  {
    "id": "2026-12-21T20:21:40Z-yayimlandi-foto_istilaci_bitkiler",
    "zaman": "2026-12-21T20:21:40Z",
    "tur": "yayimlandi",
@@ -1856,6 +1856,27 @@
    "tur": "zayif",
    "tarif": "calilik_ve_funda",
    "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Çalılık (Maki) ve Funda Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.039 < 0.50)."
+  },
+  {
+   "id": "2026-12-24T20:25:48Z-yayimlandi-foto_tibbi_aromatik",
+   "zaman": "2026-12-24T20:25:48Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_tibbi_aromatik",
+   "mesaj": "Yayımlandı: Tıbbi ve Aromatik Bitkiler - Tür Tanıma (iNaturalist) (ölçü %78.0, 7013 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-tibbi-aromatik-inat-yolo11s-cls"
+  },
+  {
+   "id": "2026-12-24T20:26:06Z-yayimlandi-foto_tozlayicilar",
+   "zaman": "2026-12-24T20:26:06Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_tozlayicilar",
+   "mesaj": "Yayımlandı: Arılar ve Tozlayıcı Böcekler - Tür Tanıma (iNaturalist) (ölçü %74.6, 5206 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-tozlayicilar-inat-yolo11s-cls"
+  },
+  {
+   "id": "2026-12-24T20:26:27Z-yayimlandi-foto_faydali_bocekler",
+   "zaman": "2026-12-24T20:26:27Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_faydali_bocekler",
+   "mesaj": "Yayımlandı: Faydalı Böcekler ve Doğal Düşmanlar - Tür Tanıma (iNaturalist) (ölçü %81.5, 5035 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-faydali-bocekler-inat-yolo11s-cls"
   }
  ]
 }

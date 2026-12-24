@@ -36,6 +36,13 @@
    "mesaj": "Eğitim başladı: Sulak Alan Kuşları - Tür Tanıma (iNaturalist) (10940 öğe, ~2 CR)."
   },
   {
+   "id": "2026-12-24T20:41:26Z-basladi-foto_yirtici_kuslar",
+   "zaman": "2026-12-24T20:41:26Z",
+   "tur": "basladi",
+   "tarif": "foto_yirtici_kuslar",
+   "mesaj": "Eğitim başladı: Yırtıcı Kuşlar - Tür Tanıma (iNaturalist) (7227 öğe, ~2 CR)."
+  },
+  {
    "id": "2026-12-23T20:31:47Z-basladi-foto_tibbi_aromatik",
    "zaman": "2026-12-23T20:31:47Z",
    "tur": "basladi",
@@ -1473,13 +1480,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-21T20:30:27Z-basladi-foto_yilanlar",
-   "zaman": "2026-12-21T20:30:27Z",
-   "tur": "basladi",
-   "tarif": "foto_yilanlar",
-   "mesaj": "Eğitim başladı: Türkiye ve Çevresi Yılanları (Zehirli/Zehirsiz) - Tür Tanıma (iNaturalist) (1738 öğe, ~2 CR)."
-  },
-  {
    "id": "2026-12-21T20:34:21Z-basladi-foto_akrep_orumcek",
    "zaman": "2026-12-21T20:34:21Z",
    "tur": "basladi",
@@ -1891,6 +1891,13 @@
    "tur": "basladi",
    "tarif": "foto_sulak_alan_kuslari",
    "mesaj": "Eğitim başladı: Sulak Alan Kuşları - Tür Tanıma (iNaturalist) (10940 öğe, ~2 CR)."
+  },
+  {
+   "id": "2026-12-24T20:41:26Z-basladi-foto_yirtici_kuslar",
+   "zaman": "2026-12-24T20:41:26Z",
+   "tur": "basladi",
+   "tarif": "foto_yirtici_kuslar",
+   "mesaj": "Eğitim başladı: Yırtıcı Kuşlar - Tür Tanıma (iNaturalist) (7227 öğe, ~2 CR)."
   }
  ]
 }

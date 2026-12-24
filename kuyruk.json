@@ -15720,7 +15720,7 @@
   },
   {
    "id": "foto_yirtici_kuslar",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "set_id": "01a2a9c5-1b46-77b1-b4ef-497fb0670703",
    "set_slug": "yirtici-kuslar-tur-tanima-inaturalist",
    "veri_ozeti": {
@@ -16037,7 +16037,8 @@
     "uretim_zamani": "2026-12-24T18:09Z"
    },
    "zamanlar": {
-    "yuklendi": "2026-12-24T20:41:17Z"
+    "yuklendi": "2026-12-24T20:41:17Z",
+    "egitimde": "2026-12-24T20:41:26Z"
    },
    "surum_id": "01a2a9c9-6283-7a70-997e-ad25298a0547",
    "item_sayisi": 7227,
@@ -16046,7 +16047,11 @@
     "val": 1478,
     "test": 847,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a2a9c9-791d-7972-9f0d-5f0e6ecfd67c",
+   "is_id": "01a2a9c9-7f20-7f23-bb51-17e793756c06",
+   "epok": 40,
+   "tahmin_cr": 0.83
   },
   {
    "id": "foto_kent_kuslari",

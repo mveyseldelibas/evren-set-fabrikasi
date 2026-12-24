@@ -740,7 +740,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-24T20:41:26Z",
+ "son_calisma": "2026-12-24T20:41:56Z",
  "bu_calismada_yapilanlar": [
   "foto_tibbi_aromatik: kapılar geçildi, yayım penceresini bekliyor",
   "foto_tozlayicilar: kapılar geçildi, yayım penceresini bekliyor",
@@ -891,7 +891,11 @@
   "foto_yirtici_kuslar: set oluşturuldu (özel)",
   "foto_yirtici_kuslar: ZIP yükleme bitti",
   "yükleme doğrulandı: platform {'train': 4902, 'validation': 1478, 'test': 847}, yerel {'train': 4903, 'val': 1478, 'test': 847}, etiketsiz 0",
-  "foto_yirtici_kuslar: kuru koşu epok=40 tahmin=0.83 CR (x2.4=2.0)"
+  "foto_yirtici_kuslar: kuru koşu epok=40 tahmin=0.83 CR (x2.4=2.0)",
+  "foto_faydali_bocekler: karşılaştırma eğitimi başladı (yolo11m-cls)",
+  "foto_tibbi_aromatik: karşılaştırma eğitimi başladı (yolo11m-cls)",
+  "foto_tozlayicilar: karşılaştırma eğitimi başladı (yolo11m-cls)",
+  "karşılaştırma yayımı gece penceresini bekliyor: ['foto_zehirli_bitkiler:yolo11m-cls', 'foto_zehirli_bitkiler:yolo26s-cls', 'foto_istilaci_deniz:yolo26s-cls', 'foto_tarla_bahce_zararlilari:yolo11m-cls', 'foto_akrep_orumcek:yolov8s-cls', 'foto_istilaci_bitkiler:yolo26s-cls', 'foto_orman_zararlilari:yolo11n-cls', 'foto_zehirli_bitkiler:yolo11n-cls', 'foto_sokan_deniz_canlilari:yolo11n-cls', 'foto_tarla_bahce_zararlilari:yolo11n-cls', 'foto_istilaci_bitkiler:yolo11n-cls', 'foto_tarla_yabanci_otlari:yolo11n-cls', 'foto_istilaci_deniz:yolo11n-cls', 'naip_mezarlik:yolo11n-seg', 'iha_open_cities_bina:yolo11n-seg', 'arazi_kullanimi_osm_siniflandirma:yolo11n-cls', 'foto_akrep_orumcek:yolo11n-cls', 'naip_depolama_tanki:yolo11n-seg', 'naip_golet:yolo11n-seg', 'urun_turu_siniflandirma:yolo11n-cls', 'atiksu_aritma:yolo11n-seg', 'mezarlik:yolo11n-seg', 'naip_akaryakit_istasyonu:yolo11n-seg', 'naip_havaalani_apron:yolo11n-seg', 'naip_ahir:yolo11n-seg', 'gunes_enerjisi:yolo11n-seg', 'naip_meyve_bahcesi_bag:yolo11n-seg', 'futbol_sahasi:yolo11n-seg']"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 109,
@@ -986,6 +990,6 @@
    "puan_ilk": 30467
   }
  },
- "kuyruk_uyari_kalan": 38,
+ "kuyruk_uyari_kalan": 35,
  "depo_dolu": false
 }

@@ -14488,7 +14488,17 @@
     "recall": 0.7805,
     "kapi_olcusu": 0.7805
    },
-   "cr_gercek": "0.77"
+   "cr_gercek": "0.77",
+   "proje_acik": "2026-12-24T20:41:50Z",
+   "karsilastirma": {
+    "yolo11m-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2a9c9-ec2f-7551-9cee-7031f3c0487e",
+     "model_adi": "tr-tibbi-aromatik-inat-yolo11m-cls",
+     "zaman": "2026-12-24T20:41:53Z",
+     "tekrar": 0
+    }
+   }
   },
   {
    "id": "foto_tozlayicilar",
@@ -14788,7 +14798,17 @@
     "recall": 0.746,
     "kapi_olcusu": 0.746
    },
-   "cr_gercek": "0.54"
+   "cr_gercek": "0.54",
+   "proje_acik": "2026-12-24T20:41:53Z",
+   "karsilastirma": {
+    "yolo11m-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2a9c9-f681-74b0-9289-856fbad7432f",
+     "model_adi": "tr-tozlayicilar-inat-yolo11m-cls",
+     "zaman": "2026-12-24T20:41:55Z",
+     "tekrar": 0
+    }
+   }
   },
   {
    "id": "foto_faydali_bocekler",
@@ -15075,7 +15095,17 @@
     "recall": 0.8165,
     "kapi_olcusu": 0.81485
    },
-   "cr_gercek": "0.55"
+   "cr_gercek": "0.55",
+   "proje_acik": "2026-12-24T20:41:47Z",
+   "karsilastirma": {
+    "yolo11m-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2a9c9-dd25-7ec0-b1ea-5c21654852d2",
+     "model_adi": "tr-faydali-bocekler-inat-yolo11m-cls",
+     "zaman": "2026-12-24T20:41:50Z",
+     "tekrar": 0
+    }
+   }
   },
   {
    "id": "foto_istilaci_kara_tatlisu",

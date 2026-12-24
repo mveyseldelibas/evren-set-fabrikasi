@@ -1480,48 +1480,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-21T20:34:21Z-basladi-foto_akrep_orumcek",
-   "zaman": "2026-12-21T20:34:21Z",
-   "tur": "basladi",
-   "tarif": "foto_akrep_orumcek",
-   "mesaj": "Eğitim başladı: Akrepler, Örümcekler ve Çıyanlar - Tür Tanıma (iNaturalist) (4999 öğe, ~2 CR)."
-  },
-  {
-   "id": "2026-11-28T22:14:49Z-zayif-kentsel_park",
-   "zaman": "2026-11-28T22:14:49Z",
-   "tur": "zayif",
-   "tarif": "kentsel_park",
-   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Kentsel Park Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.321 < 0.50)."
-  },
-  {
-   "id": "2026-11-29T20:27:34Z-basladi-ticari_alan",
-   "zaman": "2026-11-29T20:27:34Z",
-   "tur": "basladi",
-   "tarif": "ticari_alan",
-   "mesaj": "Eğitim başladı: Türkiye Ticari Alan ve Alışveriş Merkezi Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (2058 öğe, ~0 CR)."
-  },
-  {
-   "id": "2026-12-08T00:18:24Z-kuyruk-",
-   "zaman": "2026-12-08T00:18:24Z",
-   "tur": "kuyruk",
-   "tarif": "",
-   "mesaj": "Kuyrukta yalnız 2 tarif kaldı; yenilerini ekleyin."
-  },
-  {
-   "id": "2026-12-08T02:01:29Z-kuyruk-",
-   "zaman": "2026-12-08T02:01:29Z",
-   "tur": "kuyruk",
-   "tarif": "",
-   "mesaj": "Kuyrukta yalnız 2 tarif kaldı; yenilerini ekleyin."
-  },
-  {
-   "id": "2026-12-08T04:37:54Z-basladi-naip_ahir",
-   "zaman": "2026-12-08T04:37:54Z",
-   "tur": "basladi",
-   "tarif": "naip_ahir",
-   "mesaj": "Eğitim başladı: Ahır ve Çiftlik Binası Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (1300 öğe, ~3 CR)."
-  },
-  {
    "id": "2026-12-08T04:40:17Z-basladi-yangin_izi",
    "zaman": "2026-12-08T04:40:17Z",
    "tur": "basladi",
@@ -1898,6 +1856,48 @@
    "tur": "basladi",
    "tarif": "foto_yirtici_kuslar",
    "mesaj": "Eğitim başladı: Yırtıcı Kuşlar - Tür Tanıma (iNaturalist) (7227 öğe, ~2 CR)."
+  },
+  {
+   "id": "2026-12-21T20:20:58Z-yayimlandi-foto_istilaci_deniz",
+   "zaman": "2026-12-21T20:20:58Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_istilaci_deniz",
+   "mesaj": "Yayımlandı: Akdeniz ve Ege İstilacı Deniz Türleri (Lesepsiyen) - Tür Tanıma (iNaturalist) (ölçü %78.3, 2260 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-istilaci-deniz-inat-yolo11s-cls"
+  },
+  {
+   "id": "2026-12-21T20:21:10Z-yayimlandi-foto_sokan_deniz_canlilari",
+   "zaman": "2026-12-21T20:21:10Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_sokan_deniz_canlilari",
+   "mesaj": "Yayımlandı: Sokan ve Zehirli Deniz Canlıları - Tür Tanıma (iNaturalist) (ölçü %82.4, 3143 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-sokan-deniz-inat-yolo11s-cls"
+  },
+  {
+   "id": "2026-12-21T20:21:26Z-yayimlandi-foto_zehirli_bitkiler",
+   "zaman": "2026-12-21T20:21:26Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_zehirli_bitkiler",
+   "mesaj": "Yayımlandı: Zehirli Bitkiler - Tür Tanıma (iNaturalist) (ölçü %84.2, 8186 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-zehirli-bitkiler-inat-yolo11s-cls"
+  },
+  {
+   "id": "2026-12-21T20:21:40Z-yayimlandi-foto_istilaci_bitkiler",
+   "zaman": "2026-12-21T20:21:40Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_istilaci_bitkiler",
+   "mesaj": "Yayımlandı: İstilacı Yabancı Bitkiler - Tür Tanıma (iNaturalist) (ölçü %77.3, 6980 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-istilaci-bitkiler-inat-yolo11s-cls"
+  },
+  {
+   "id": "2026-12-21T20:28:45Z-basladi-foto_tarla_yabanci_otlari",
+   "zaman": "2026-12-21T20:28:45Z",
+   "tur": "basladi",
+   "tarif": "foto_tarla_yabanci_otlari",
+   "mesaj": "Eğitim başladı: Tarla Yabancı Otları - Tür Tanıma (iNaturalist) (7811 öğe, ~2 CR)."
+  },
+  {
+   "id": "2026-12-21T20:30:27Z-basladi-foto_yilanlar",
+   "zaman": "2026-12-21T20:30:27Z",
+   "tur": "basladi",
+   "tarif": "foto_yilanlar",
+   "mesaj": "Eğitim başladı: Türkiye ve Çevresi Yılanları (Zehirli/Zehirsiz) - Tür Tanıma (iNaturalist) (1738 öğe, ~2 CR)."
   }
  ]
 }

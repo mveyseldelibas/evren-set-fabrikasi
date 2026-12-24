@@ -1,6 +1,13 @@
 {
  "mesajlar": [
   {
+   "id": "2026-12-24T20:48:34Z-zayif-foto_yirtici_kuslar",
+   "zaman": "2026-12-24T20:48:34Z",
+   "tur": "zayif",
+   "tarif": "foto_yirtici_kuslar",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Yırtıcı Kuşlar - Tür Tanıma (iNaturalist) (başarı ölçüsü 0.385 < 0.50)."
+  },
+  {
    "id": "2026-12-24T20:25:48Z-yayimlandi-foto_tibbi_aromatik",
    "zaman": "2026-12-24T20:25:48Z",
    "tur": "yayimlandi",
@@ -1480,13 +1487,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-08T22:00:22Z-kuyruk-",
-   "zaman": "2026-12-08T22:00:22Z",
-   "tur": "kuyruk",
-   "tarif": "",
-   "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
-  },
-  {
    "id": "2026-12-08T23:36:10Z-kuyruk-",
    "zaman": "2026-12-08T23:36:10Z",
    "tur": "kuyruk",
@@ -1898,6 +1898,13 @@
    "tur": "basladi",
    "tarif": "naip_ahir",
    "mesaj": "Eğitim başladı: Ahır ve Çiftlik Binası Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (1300 öğe, ~3 CR)."
+  },
+  {
+   "id": "2026-12-24T20:48:34Z-zayif-foto_yirtici_kuslar",
+   "zaman": "2026-12-24T20:48:34Z",
+   "tur": "zayif",
+   "tarif": "foto_yirtici_kuslar",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Yırtıcı Kuşlar - Tür Tanıma (iNaturalist) (başarı ölçüsü 0.385 < 0.50)."
   }
  ]
 }

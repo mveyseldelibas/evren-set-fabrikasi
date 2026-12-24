@@ -14492,11 +14492,21 @@
    "proje_acik": "2026-12-24T20:41:50Z",
    "karsilastirma": {
     "yolo11m-cls": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a2a9c9-ec2f-7551-9cee-7031f3c0487e",
      "model_adi": "tr-tibbi-aromatik-inat-yolo11m-cls",
      "zaman": "2026-12-24T20:41:53Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "model_id": "01a2a9cd-39a0-7db2-b0f7-790ec521535a",
+     "metrik": {
+      "top1": 0.80703,
+      "top5": 0.94166,
+      "precision": 0.8062,
+      "recall": 0.8057,
+      "kapi_olcusu": 0.8057
+     },
+     "cr": "0.59",
+     "yayina_hazir": true
     }
    }
   },
@@ -14802,11 +14812,21 @@
    "proje_acik": "2026-12-24T20:41:53Z",
    "karsilastirma": {
     "yolo11m-cls": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a2a9c9-f681-74b0-9289-856fbad7432f",
      "model_adi": "tr-tozlayicilar-inat-yolo11m-cls",
      "zaman": "2026-12-24T20:41:55Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "model_id": "01a2a9cd-8600-75d1-9503-12c89ff8c3c6",
+     "metrik": {
+      "top1": 0.78507,
+      "top5": 0.96219,
+      "precision": 0.7841,
+      "recall": 0.7839,
+      "kapi_olcusu": 0.7839
+     },
+     "cr": "0.64",
+     "yayina_hazir": true
     }
    }
   },
@@ -15099,11 +15119,21 @@
    "proje_acik": "2026-12-24T20:41:47Z",
    "karsilastirma": {
     "yolo11m-cls": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a2a9c9-dd25-7ec0-b1ea-5c21654852d2",
      "model_adi": "tr-faydali-bocekler-inat-yolo11m-cls",
      "zaman": "2026-12-24T20:41:50Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "model_id": "01a2a9cc-9783-7ae1-84a8-3bdebd111b0f",
+     "metrik": {
+      "top1": 0.82008,
+      "top5": 0.9613,
+      "precision": 0.8176,
+      "recall": 0.8184,
+      "kapi_olcusu": 0.8184
+     },
+     "cr": "0.49",
+     "yayina_hazir": true
     }
    }
   },
@@ -15299,7 +15329,17 @@
    "proje_id": "01a2a9bd-e996-7883-a9a6-f55c52c4d4b5",
    "is_id": "01a2a9bd-f013-7e12-b78d-0c91d0d4724a",
    "epok": 40,
-   "tahmin_cr": 0.83
+   "tahmin_cr": 0.83,
+   "model_id": "01a2a9c0-1cc8-7481-a1ef-9381d65221f4",
+   "metrik": {
+    "top1": 0.79441,
+    "top5": 0.97204,
+    "precision": 0.7874,
+    "recall": 0.7881,
+    "kapi_olcusu": 0.7881
+   },
+   "cr_gercek": "0.38",
+   "yayina_hazir": true
   },
   {
    "id": "foto_sulak_alan_kuslari",
@@ -15746,11 +15786,21 @@
    "proje_id": "01a2a9c5-0401-77a3-b6be-05f98b83186b",
    "is_id": "01a2a9c5-09c2-7af3-9858-46ee22d7cdcd",
    "epok": 40,
-   "tahmin_cr": 0.83
+   "tahmin_cr": 0.83,
+   "model_id": "01a2a9ca-fcf1-7181-80e2-6022be25865d",
+   "metrik": {
+    "top1": 0.59804,
+    "top5": 0.8445,
+    "precision": 0.597,
+    "recall": 0.593,
+    "kapi_olcusu": 0.593
+   },
+   "cr_gercek": "1.07",
+   "yayina_hazir": true
   },
   {
    "id": "foto_yirtici_kuslar",
-   "durum": "egitimde",
+   "durum": "zayif",
    "set_id": "01a2a9c5-1b46-77b1-b4ef-497fb0670703",
    "set_slug": "yirtici-kuslar-tur-tanima-inaturalist",
    "veri_ozeti": {
@@ -16068,7 +16118,8 @@
    },
    "zamanlar": {
     "yuklendi": "2026-12-24T20:41:17Z",
-    "egitimde": "2026-12-24T20:41:26Z"
+    "egitimde": "2026-12-24T20:41:26Z",
+    "zayif": "2026-12-24T20:48:34Z"
    },
    "surum_id": "01a2a9c9-6283-7a70-997e-ad25298a0547",
    "item_sayisi": 7227,
@@ -16081,7 +16132,17 @@
    "proje_id": "01a2a9c9-791d-7972-9f0d-5f0e6ecfd67c",
    "is_id": "01a2a9c9-7f20-7f23-bb51-17e793756c06",
    "epok": 40,
-   "tahmin_cr": 0.83
+   "tahmin_cr": 0.83,
+   "model_id": "01a2a9cd-c1bb-75b0-9684-33ad111beefc",
+   "metrik": {
+    "top1": 0.39919,
+    "top5": 0.7341,
+    "precision": 0.3899,
+    "recall": 0.3851,
+    "kapi_olcusu": 0.3851
+   },
+   "cr_gercek": "0.76",
+   "neden": "başarı ölçüsü 0.385 < 0.50"
   },
   {
    "id": "foto_kent_kuslari",

@@ -740,7 +740,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-24T20:44:01Z",
+ "son_calisma": "2026-12-24T20:44:05Z",
  "bu_calismada_yapilanlar": [
   "foto_tibbi_aromatik: kapılar geçildi, yayım penceresini bekliyor",
   "foto_tozlayicilar: kapılar geçildi, yayım penceresini bekliyor",
@@ -838,7 +838,8 @@
    "telegram": "2026-12-23T23:43+00:00"
   },
   "2026-12-24": {
-   "puan_ilk": 30467
+   "puan_ilk": 30467,
+   "telegram": "2026-12-24T23:44+00:00"
   }
  },
  "kuyruk_uyari_kalan": 38,

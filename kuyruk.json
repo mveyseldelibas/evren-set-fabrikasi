@@ -14507,6 +14507,13 @@
      },
      "cr": "0.59",
      "yayina_hazir": true
+    },
+    "yolov8s-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2a9d0-b4cf-7d92-8734-50c562080d6a",
+     "model_adi": "tr-tibbi-aromatik-inat-yolov8s-cls",
+     "zaman": "2026-12-24T20:49:17Z",
+     "tekrar": 0
     }
    }
   },
@@ -14827,6 +14834,11 @@
      },
      "cr": "0.64",
      "yayina_hazir": true
+    },
+    "yolov8s-cls": {
+     "durum": "gecersiz",
+     "neden": "['Son 1 saat içinde en fazla 10 eğitim işi başlatılabilir (şu an 10). Lütfen daha sonra tekrar deneyin.']",
+     "zaman": "2026-12-24T20:49:18Z"
     }
    }
   },
@@ -15134,6 +15146,13 @@
      },
      "cr": "0.49",
      "yayina_hazir": true
+    },
+    "yolov8s-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2a9d0-ae4b-71f1-8ed1-45464009d182",
+     "model_adi": "tr-faydali-bocekler-inat-yolov8s-cls",
+     "zaman": "2026-12-24T20:49:15Z",
+     "tekrar": 0
     }
    }
   },
@@ -16142,7 +16161,25 @@
     "kapi_olcusu": 0.3851
    },
    "cr_gercek": "0.76",
-   "neden": "başarı ölçüsü 0.385 < 0.50"
+   "neden": "başarı ölçüsü 0.385 < 0.50",
+   "iyi": {
+    "durum": "egitimde",
+    "is_id": "01a2a9d0-7bdf-79d2-b4b6-70151547020f",
+    "mimari": "yolo11m-cls",
+    "model_adi": "tr-yirtici-kuslar-inat-yolo11m-cls",
+    "onceki_olcu": 0.3851,
+    "zaman": "2026-12-24T20:49:04Z"
+   },
+   "proje_acik": "2026-12-24T20:49:12Z",
+   "karsilastirma": {
+    "yolov8s-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2a9d0-a7ba-7d12-bcbd-f938b16b0a74",
+     "model_adi": "tr-yirtici-kuslar-inat-yolov8s-cls",
+     "zaman": "2026-12-24T20:49:14Z",
+     "tekrar": 0
+    }
+   }
   },
   {
    "id": "foto_kent_kuslari",

@@ -15273,7 +15273,7 @@
   },
   {
    "id": "foto_sulak_alan_kuslari",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "set_id": "01a2a9be-0324-7870-9887-ae4b49154b1d",
    "set_slug": "sulak-alan-kuslari-tur-tanima-inaturalist",
    "veri_ozeti": {
@@ -15702,7 +15702,8 @@
     "uretim_zamani": "2026-12-24T17:44Z"
    },
    "zamanlar": {
-    "yuklendi": "2026-12-24T20:36:26Z"
+    "yuklendi": "2026-12-24T20:36:26Z",
+    "egitimde": "2026-12-24T20:36:33Z"
    },
    "surum_id": "01a2a9c4-f1d2-7360-b35c-7f42a091c285",
    "item_sayisi": 10940,
@@ -15711,7 +15712,11 @@
     "val": 2045,
     "test": 1100,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a2a9c5-0401-77a3-b6be-05f98b83186b",
+   "is_id": "01a2a9c5-09c2-7af3-9858-46ee22d7cdcd",
+   "epok": 40,
+   "tahmin_cr": 0.83
   },
   {
    "id": "foto_yirtici_kuslar",

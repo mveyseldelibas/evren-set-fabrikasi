@@ -15079,7 +15079,7 @@
   },
   {
    "id": "foto_istilaci_kara_tatlisu",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "set_id": "01a2a9bb-d56e-7881-9ca2-ec181fd9d7f6",
    "set_slug": "istilaci-kara-ve-tatli-su-hayvanlari-tur-tanima-inaturalist",
    "veri_ozeti": {
@@ -15255,7 +15255,8 @@
     "uretim_zamani": "2026-12-24T15:36Z"
    },
    "zamanlar": {
-    "yuklendi": "2026-12-24T20:28:41Z"
+    "yuklendi": "2026-12-24T20:28:41Z",
+    "egitimde": "2026-12-24T20:28:48Z"
    },
    "surum_id": "01a2a9bd-d8f1-7121-a9a3-dfd0ca6a9cfe",
    "item_sayisi": 2990,
@@ -15264,7 +15265,11 @@
     "val": 608,
     "test": 305,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a2a9bd-e996-7883-a9a6-f55c52c4d4b5",
+   "is_id": "01a2a9bd-f013-7e12-b78d-0c91d0d4724a",
+   "epok": 40,
+   "tahmin_cr": 0.83
   },
   {
    "id": "foto_sulak_alan_kuslari",

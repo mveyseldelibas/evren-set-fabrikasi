@@ -16354,7 +16354,7 @@
   },
   {
    "id": "foto_kent_kuslari",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "set_id": "01a2aee2-1efc-7841-a791-ac41bd18945a",
    "set_slug": "kent-kuslari-tur-tanima-inaturalist",
    "veri_ozeti": {
@@ -16748,7 +16748,8 @@
     "uretim_zamani": "2026-12-25T17:32Z"
    },
    "zamanlar": {
-    "yuklendi": "2026-12-25T20:34:30Z"
+    "yuklendi": "2026-12-25T20:34:30Z",
+    "egitimde": "2026-12-25T20:34:40Z"
    },
    "surum_id": "01a2aee9-87b8-78e0-9ef2-1b896cfa58c9",
    "item_sayisi": 9825,
@@ -16757,7 +16758,11 @@
     "val": 1752,
     "test": 941,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a2aee9-a16a-7561-a2dc-07abbebc3648",
+   "is_id": "01a2aee9-ad7f-7592-a54c-b0529900940a",
+   "epok": 40,
+   "tahmin_cr": 0.83
   },
   {
    "id": "foto_turkiye_memelileri",

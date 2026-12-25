@@ -15480,7 +15480,17 @@
     "recall": 0.7881,
     "kapi_olcusu": 0.7881
    },
-   "cr_gercek": "0.38"
+   "cr_gercek": "0.38",
+   "proje_acik": "2026-12-25T20:43:29Z",
+   "karsilastirma": {
+    "yolo11m-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2aef1-c96c-7fa1-9ed6-dc7cf49469da",
+     "model_adi": "tr-istilaci-kara-tatlisu-inat-yolo11m-cls",
+     "zaman": "2026-12-25T20:43:31Z",
+     "tekrar": 0
+    }
+   }
   },
   {
    "id": "foto_sulak_alan_kuslari",
@@ -15937,7 +15947,17 @@
     "recall": 0.593,
     "kapi_olcusu": 0.593
    },
-   "cr_gercek": "1.07"
+   "cr_gercek": "1.07",
+   "proje_acik": "2026-12-25T20:43:32Z",
+   "karsilastirma": {
+    "yolo11m-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2aef1-dcd6-7942-9e5d-cdb57193aaee",
+     "model_adi": "tr-sulak-alan-kuslari-inat-yolo11m-cls",
+     "zaman": "2026-12-25T20:43:36Z",
+     "tekrar": 0
+    }
+   }
   },
   {
    "id": "foto_yirtici_kuslar",

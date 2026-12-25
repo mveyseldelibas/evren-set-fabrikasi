@@ -29,6 +29,13 @@
    "mesaj": "Eğitim başladı: Türkiye Memelileri - Tür Tanıma (iNaturalist) (5946 öğe, ~2 CR)."
   },
   {
+   "id": "2026-12-25T20:43:07Z-basladi-foto_kaplumbaga_kurbaga",
+   "zaman": "2026-12-25T20:43:07Z",
+   "tur": "basladi",
+   "tarif": "foto_kaplumbaga_kurbaga",
+   "mesaj": "Eğitim başladı: Kaplumbağalar ve İki Yaşamlılar - Tür Tanıma (iNaturalist) (3328 öğe, ~2 CR)."
+  },
+  {
    "id": "2026-12-24T20:48:34Z-zayif-foto_yirtici_kuslar",
    "zaman": "2026-12-24T20:48:34Z",
    "tur": "zayif",
@@ -1515,13 +1522,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-09T15:38:13Z-kuyruk-",
-   "zaman": "2026-12-09T15:38:13Z",
-   "tur": "kuyruk",
-   "tarif": "",
-   "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
-  },
-  {
    "id": "2026-12-09T20:48:02Z-yayimlandi-naip_golet",
    "zaman": "2026-12-09T20:48:02Z",
    "tur": "yayimlandi",
@@ -1933,6 +1933,13 @@
    "tur": "basladi",
    "tarif": "foto_turkiye_memelileri",
    "mesaj": "Eğitim başladı: Türkiye Memelileri - Tür Tanıma (iNaturalist) (5946 öğe, ~2 CR)."
+  },
+  {
+   "id": "2026-12-25T20:43:07Z-basladi-foto_kaplumbaga_kurbaga",
+   "zaman": "2026-12-25T20:43:07Z",
+   "tur": "basladi",
+   "tarif": "foto_kaplumbaga_kurbaga",
+   "mesaj": "Eğitim başladı: Kaplumbağalar ve İki Yaşamlılar - Tür Tanıma (iNaturalist) (3328 öğe, ~2 CR)."
   }
  ]
 }

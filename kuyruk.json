@@ -16766,7 +16766,7 @@
   },
   {
    "id": "foto_turkiye_memelileri",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "set_id": "01a2aee9-d138-7b82-90c1-8f05ab3d90b3",
    "set_slug": "turkiye-memelileri-tur-tanima-inaturalist",
    "veri_ozeti": {
@@ -17059,7 +17059,8 @@
     "uretim_zamani": "2026-12-25T17:38Z"
    },
    "zamanlar": {
-    "yuklendi": "2026-12-25T20:40:05Z"
+    "yuklendi": "2026-12-25T20:40:05Z",
+    "egitimde": "2026-12-25T20:40:18Z"
    },
    "surum_id": "01a2aeee-a3b9-7342-85c6-7cd1cf57cf7f",
    "item_sayisi": 5946,
@@ -17068,7 +17069,11 @@
     "val": 1063,
     "test": 514,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a2aeee-cec3-72e3-8da9-1b6bdc6c7e04",
+   "is_id": "01a2aeee-d3a2-7541-b7d2-b2b169c8785b",
+   "epok": 40,
+   "tahmin_cr": 0.83
   },
   {
    "id": "foto_kaplumbaga_kurbaga",

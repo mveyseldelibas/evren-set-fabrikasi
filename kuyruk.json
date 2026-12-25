@@ -14543,11 +14543,21 @@
      "yayina_hazir": true
     },
     "yolo26s-cls": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a2abc9-cf19-70e2-84e3-08fb6e03924b",
      "model_adi": "tr-tibbi-aromatik-inat-yolo26s-cls",
      "zaman": "2026-12-25T06:01:00Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "model_id": "01a2abcc-ad6d-70e2-82bf-29edc1a93c99",
+     "metrik": {
+      "top1": 0.78384,
+      "top5": 0.94465,
+      "precision": 0.7777,
+      "recall": 0.7757,
+      "kapi_olcusu": 0.7757
+     },
+     "cr": "0.51",
+     "yayina_hazir": true
     }
    }
   },
@@ -14892,11 +14902,21 @@
      "yayina_hazir": true
     },
     "yolo26s-cls": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a2abc9-e514-7011-9be5-c16c86c6be73",
      "model_adi": "tr-tozlayicilar-inat-yolo26s-cls",
      "zaman": "2026-12-25T06:01:06Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "model_id": "01a2abcc-156e-78f3-b28e-749002e0319c",
+     "metrik": {
+      "top1": 0.76517,
+      "top5": 0.94826,
+      "precision": 0.7653,
+      "recall": 0.7651,
+      "kapi_olcusu": 0.7651
+     },
+     "cr": "0.39",
+     "yayina_hazir": true
     }
    }
   },
@@ -15240,11 +15260,21 @@
      "yayina_hazir": true
     },
     "yolo26s-cls": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a2abc9-c508-7210-af93-3b15f4273cca",
      "model_adi": "tr-faydali-bocekler-inat-yolo26s-cls",
      "zaman": "2026-12-25T06:00:58Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "model_id": "01a2abcc-28e2-7340-91f1-962432d4b8cb",
+     "metrik": {
+      "top1": 0.81172,
+      "top5": 0.96444,
+      "precision": 0.813,
+      "recall": 0.8138,
+      "kapi_olcusu": 0.81172
+     },
+     "cr": "0.42",
+     "yayina_hazir": true
     }
    }
   },
@@ -16305,11 +16335,20 @@
      "cr": "0.50"
     },
     "yolo26s-cls": {
-     "durum": "egitimde",
+     "durum": "bitti",
      "is_id": "01a2abc9-b6ab-76b1-aef2-b88ac4524d1a",
      "model_adi": "tr-yirtici-kuslar-inat-yolo26s-cls",
      "zaman": "2026-12-25T06:00:55Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "model_id": "01a2abcc-64b0-74c3-a567-756fb3410fe4",
+     "metrik": {
+      "top1": 0.44452,
+      "top5": 0.76387,
+      "precision": 0.4339,
+      "recall": 0.4317,
+      "kapi_olcusu": 0.4317
+     },
+     "cr": "0.47"
     }
    }
   },

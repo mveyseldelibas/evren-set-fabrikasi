@@ -745,21 +745,17 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-25T06:01:10Z",
+ "son_calisma": "2026-12-25T13:38:48Z",
  "bu_calismada_yapilanlar": [
   "foto_istilaci_kara_tatlisu: kapılar geçildi, yayım penceresini bekliyor",
   "foto_sulak_alan_kuslari: kapılar geçildi, yayım penceresini bekliyor",
-  "foto_tibbi_aromatik: karşılaştırma bitti (yolo11n-cls %74.7)",
-  "foto_tozlayicilar: karşılaştırma bitti (yolo11n-cls %71.3)",
-  "foto_faydali_bocekler: karşılaştırma bitti (yolo11n-cls %79.0)",
-  "foto_yirtici_kuslar: karşılaştırma bitti (yolo11n-cls %36.0)",
-  "foto_yirtici_kuslar: karşılaştırma eğitimi başladı (yolo26s-cls)",
-  "foto_faydali_bocekler: karşılaştırma eğitimi başladı (yolo26s-cls)",
-  "foto_tibbi_aromatik: karşılaştırma eğitimi başladı (yolo26s-cls)",
-  "foto_tozlayicilar: karşılaştırma eğitimi başladı (yolo26s-cls)",
-  "yayım gece penceresini bekliyor (09:01 TSİ): ['foto_istilaci_kara_tatlisu', 'foto_sulak_alan_kuslari']",
+  "foto_tibbi_aromatik: karşılaştırma bitti (yolo26s-cls %77.6)",
+  "foto_tozlayicilar: karşılaştırma bitti (yolo26s-cls %76.5)",
+  "foto_faydali_bocekler: karşılaştırma bitti (yolo26s-cls %81.2)",
+  "foto_yirtici_kuslar: karşılaştırma bitti (yolo26s-cls %43.2)",
+  "yayım gece penceresini bekliyor (16:38 TSİ): ['foto_istilaci_kara_tatlisu', 'foto_sulak_alan_kuslari']",
   "başlangıç modelleri gece penceresini bekliyor: ['foto_yirtici_kuslar']",
-  "karşılaştırma yayımı gece penceresini bekliyor: ['foto_zehirli_bitkiler:yolo11m-cls', 'foto_zehirli_bitkiler:yolo26s-cls', 'foto_istilaci_deniz:yolo26s-cls', 'foto_tarla_bahce_zararlilari:yolo11m-cls', 'foto_faydali_bocekler:yolov8s-cls', 'foto_tibbi_aromatik:yolo11m-cls', 'foto_akrep_orumcek:yolov8s-cls', 'foto_istilaci_bitkiler:yolo26s-cls', 'foto_tozlayicilar:yolo11m-cls', 'foto_orman_zararlilari:yolo11n-cls', 'foto_zehirli_bitkiler:yolo11n-cls', 'foto_faydali_bocekler:yolo11n-cls', 'foto_sokan_deniz_canlilari:yolo11n-cls', 'foto_tarla_bahce_zararlilari:yolo11n-cls', 'foto_istilaci_bitkiler:yolo11n-cls', 'foto_tarla_yabanci_otlari:yolo11n-cls', 'foto_tibbi_aromatik:yolo11n-cls', 'foto_istilaci_deniz:yolo11n-cls', 'naip_mezarlik:yolo11n-seg', 'iha_open_cities_bina:yolo11n-seg', 'arazi_kullanimi_osm_siniflandirma:yolo11n-cls', 'foto_akrep_orumcek:yolo11n-cls', 'naip_depolama_tanki:yolo11n-seg', 'foto_tozlayicilar:yolo11n-cls', 'naip_golet:yolo11n-seg', 'urun_turu_siniflandirma:yolo11n-cls', 'atiksu_aritma:yolo11n-seg', 'mezarlik:yolo11n-seg', 'naip_akaryakit_istasyonu:yolo11n-seg', 'naip_havaalani_apron:yolo11n-seg', 'naip_ahir:yolo11n-seg', 'gunes_enerjisi:yolo11n-seg', 'naip_meyve_bahcesi_bag:yolo11n-seg', 'futbol_sahasi:yolo11n-seg']"
+  "karşılaştırma yayımı gece penceresini bekliyor: ['foto_zehirli_bitkiler:yolo11m-cls', 'foto_zehirli_bitkiler:yolo26s-cls', 'foto_istilaci_deniz:yolo26s-cls', 'foto_tarla_bahce_zararlilari:yolo11m-cls', 'foto_faydali_bocekler:yolov8s-cls', 'foto_tibbi_aromatik:yolo11m-cls', 'foto_akrep_orumcek:yolov8s-cls', 'foto_istilaci_bitkiler:yolo26s-cls', 'foto_tozlayicilar:yolo11m-cls', 'foto_tozlayicilar:yolo26s-cls', 'foto_orman_zararlilari:yolo11n-cls', 'foto_zehirli_bitkiler:yolo11n-cls', 'foto_faydali_bocekler:yolo11n-cls', 'foto_sokan_deniz_canlilari:yolo11n-cls', 'foto_tarla_bahce_zararlilari:yolo11n-cls', 'foto_istilaci_bitkiler:yolo11n-cls', 'foto_tarla_yabanci_otlari:yolo11n-cls', 'foto_tibbi_aromatik:yolo11n-cls', 'foto_istilaci_deniz:yolo11n-cls', 'naip_mezarlik:yolo11n-seg', 'iha_open_cities_bina:yolo11n-seg', 'arazi_kullanimi_osm_siniflandirma:yolo11n-cls', 'foto_akrep_orumcek:yolo11n-cls', 'naip_depolama_tanki:yolo11n-seg', 'foto_tozlayicilar:yolo11n-cls', 'naip_golet:yolo11n-seg', 'urun_turu_siniflandirma:yolo11n-cls', 'atiksu_aritma:yolo11n-seg', 'mezarlik:yolo11n-seg', 'naip_akaryakit_istasyonu:yolo11n-seg', 'naip_havaalani_apron:yolo11n-seg', 'naip_ahir:yolo11n-seg', 'gunes_enerjisi:yolo11n-seg', 'naip_meyve_bahcesi_bag:yolo11n-seg', 'futbol_sahasi:yolo11n-seg']"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 109,

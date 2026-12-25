@@ -14509,10 +14509,27 @@
      "yayina_hazir": true
     },
     "yolov8s-cls": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a2a9d0-b4cf-7d92-8734-50c562080d6a",
      "model_adi": "tr-tibbi-aromatik-inat-yolov8s-cls",
      "zaman": "2026-12-24T20:49:17Z",
+     "tekrar": 0,
+     "model_id": "01a2a9d3-8d06-7e21-83f2-f31d96752885",
+     "metrik": {
+      "top1": 0.78983,
+      "top5": 0.94764,
+      "precision": 0.7837,
+      "recall": 0.7837,
+      "kapi_olcusu": 0.7837
+     },
+     "cr": "0.51",
+     "yayina_hazir": true
+    },
+    "yolo11n-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2aaa5-d0ff-7ca2-8a80-7c0a820a4363",
+     "model_adi": "tr-tibbi-aromatik-inat-yolo11n-cls",
+     "zaman": "2026-12-25T00:42:04Z",
      "tekrar": 0
     }
    }
@@ -14839,6 +14856,13 @@
      "durum": "gecersiz",
      "neden": "['Son 1 saat içinde en fazla 10 eğitim işi başlatılabilir (şu an 10). Lütfen daha sonra tekrar deneyin.']",
      "zaman": "2026-12-24T20:49:18Z"
+    },
+    "yolo11n-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2aaa5-d78f-7062-8b85-22e765824051",
+     "model_adi": "tr-tozlayicilar-inat-yolo11n-cls",
+     "zaman": "2026-12-25T00:42:05Z",
+     "tekrar": 0
     }
    }
   },
@@ -15148,10 +15172,27 @@
      "yayina_hazir": true
     },
     "yolov8s-cls": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a2a9d0-ae4b-71f1-8ed1-45464009d182",
      "model_adi": "tr-faydali-bocekler-inat-yolov8s-cls",
      "zaman": "2026-12-24T20:49:15Z",
+     "tekrar": 0,
+     "model_id": "01a2a9d2-cbde-74f3-9b7e-c476195143a8",
+     "metrik": {
+      "top1": 0.82741,
+      "top5": 0.96339,
+      "precision": 0.8245,
+      "recall": 0.827,
+      "kapi_olcusu": 0.827
+     },
+     "cr": "0.38",
+     "yayina_hazir": true
+    },
+    "yolo11n-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2aaa5-c5d5-7cb2-a9d0-194041d72d44",
+     "model_adi": "tr-faydali-bocekler-inat-yolo11n-cls",
+     "zaman": "2026-12-25T00:42:02Z",
      "tekrar": 0
     }
    }
@@ -16163,20 +16204,44 @@
    "cr_gercek": "0.76",
    "neden": "başarı ölçüsü 0.385 < 0.50",
    "iyi": {
-    "durum": "egitimde",
+    "durum": "zayif",
     "is_id": "01a2a9d0-7bdf-79d2-b4b6-70151547020f",
     "mimari": "yolo11m-cls",
     "model_adi": "tr-yirtici-kuslar-inat-yolo11m-cls",
     "onceki_olcu": 0.3851,
-    "zaman": "2026-12-24T20:49:04Z"
+    "zaman": "2026-12-24T20:49:04Z",
+    "model_id": "01a2a9d3-8836-7940-b543-d9ed2ce56ee6",
+    "metrik": {
+     "top1": 0.41678,
+     "top5": 0.75169,
+     "precision": 0.4112,
+     "recall": 0.4032,
+     "kapi_olcusu": 0.4032
+    }
    },
    "proje_acik": "2026-12-24T20:49:12Z",
    "karsilastirma": {
     "yolov8s-cls": {
-     "durum": "egitimde",
+     "durum": "bitti",
      "is_id": "01a2a9d0-a7ba-7d12-bcbd-f938b16b0a74",
      "model_adi": "tr-yirtici-kuslar-inat-yolov8s-cls",
      "zaman": "2026-12-24T20:49:14Z",
+     "tekrar": 0,
+     "model_id": "01a2a9d3-3968-76f0-ba20-5c8f1f09c40b",
+     "metrik": {
+      "top1": 0.44046,
+      "top5": 0.76116,
+      "precision": 0.431,
+      "recall": 0.4234,
+      "kapi_olcusu": 0.4234
+     },
+     "cr": "0.45"
+    },
+    "yolo11n-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2aaa5-be34-79c2-ae53-8ac52db6713c",
+     "model_adi": "tr-yirtici-kuslar-inat-yolo11n-cls",
+     "zaman": "2026-12-25T00:41:59Z",
      "tekrar": 0
     }
    }

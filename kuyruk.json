@@ -17077,7 +17077,212 @@
   },
   {
    "id": "foto_kaplumbaga_kurbaga",
-   "durum": "bekliyor"
+   "durum": "yuklendi",
+   "set_id": "01a2aeee-e34f-7a82-99ef-30c094cc8a7a",
+   "set_slug": "kaplumbagalar-ve-iki-yasamlilar-tur-tanima-inaturalist",
+   "veri_ozeti": {
+    "tarif": "foto_kaplumbaga_kurbaga",
+    "siniflar": [
+     "Bombina_bombina",
+     "Bufo_bufo",
+     "Bufotes_viridis",
+     "Caretta_caretta",
+     "Chelonia_mydas",
+     "Emys_orbicularis",
+     "Hyla_arborea",
+     "Hyla_orientalis",
+     "Lissotriton_vulgaris",
+     "Mauremys_rivulata",
+     "Pelophylax_ridibundus",
+     "Rana_dalmatina",
+     "Rana_macrocnemis",
+     "Salamandra_salamandra",
+     "Testudo_graeca",
+     "Testudo_hermanni"
+    ],
+    "dusen_siniflar": [
+     "Mauremys caspica"
+    ],
+    "dusen_nedenleri": [
+     [
+      "Mauremys caspica",
+      "yalnız 46 uygun gözlem"
+     ]
+    ],
+    "goruntu_bolum": {
+     "train": 2403,
+     "val": 590,
+     "test": 335
+    },
+    "goruntu_toplam": 3328,
+    "pencere_bolum": {
+     "train": 2403,
+     "val": 590,
+     "test": 335
+    },
+    "pencere_toplam": 3328,
+    "etiket_satiri_bolum_sinif": {
+     "train": {
+      "Caretta_caretta": 158,
+      "Chelonia_mydas": 153,
+      "Testudo_graeca": 167,
+      "Testudo_hermanni": 174,
+      "Emys_orbicularis": 155,
+      "Mauremys_rivulata": 73,
+      "Bufo_bufo": 147,
+      "Bufotes_viridis": 162,
+      "Rana_macrocnemis": 118,
+      "Rana_dalmatina": 162,
+      "Hyla_orientalis": 144,
+      "Hyla_arborea": 158,
+      "Bombina_bombina": 172,
+      "Salamandra_salamandra": 143,
+      "Lissotriton_vulgaris": 145,
+      "Pelophylax_ridibundus": 172
+     },
+     "val": {
+      "Caretta_caretta": 50,
+      "Chelonia_mydas": 44,
+      "Testudo_graeca": 41,
+      "Testudo_hermanni": 37,
+      "Emys_orbicularis": 36,
+      "Mauremys_rivulata": 17,
+      "Bufo_bufo": 41,
+      "Bufotes_viridis": 34,
+      "Rana_macrocnemis": 30,
+      "Rana_dalmatina": 45,
+      "Hyla_orientalis": 39,
+      "Hyla_arborea": 35,
+      "Bombina_bombina": 27,
+      "Salamandra_salamandra": 52,
+      "Lissotriton_vulgaris": 42,
+      "Pelophylax_ridibundus": 20
+     },
+     "test": {
+      "Caretta_caretta": 12,
+      "Chelonia_mydas": 23,
+      "Testudo_graeca": 12,
+      "Testudo_hermanni": 9,
+      "Emys_orbicularis": 29,
+      "Mauremys_rivulata": 17,
+      "Bufo_bufo": 32,
+      "Bufotes_viridis": 24,
+      "Rana_macrocnemis": 12,
+      "Rana_dalmatina": 13,
+      "Hyla_orientalis": 18,
+      "Hyla_arborea": 27,
+      "Bombina_bombina": 21,
+      "Salamandra_salamandra": 25,
+      "Lissotriton_vulgaris": 33,
+      "Pelophylax_ridibundus": 28
+     }
+    },
+    "goruntu_sayisi_sinifi_iceren": {
+     "train": {
+      "Caretta_caretta": 158,
+      "Chelonia_mydas": 153,
+      "Testudo_graeca": 167,
+      "Testudo_hermanni": 174,
+      "Emys_orbicularis": 155,
+      "Mauremys_rivulata": 73,
+      "Bufo_bufo": 147,
+      "Bufotes_viridis": 162,
+      "Rana_macrocnemis": 118,
+      "Rana_dalmatina": 162,
+      "Hyla_orientalis": 144,
+      "Hyla_arborea": 158,
+      "Bombina_bombina": 172,
+      "Salamandra_salamandra": 143,
+      "Lissotriton_vulgaris": 145,
+      "Pelophylax_ridibundus": 172
+     },
+     "val": {
+      "Caretta_caretta": 50,
+      "Chelonia_mydas": 44,
+      "Testudo_graeca": 41,
+      "Testudo_hermanni": 37,
+      "Emys_orbicularis": 36,
+      "Mauremys_rivulata": 17,
+      "Bufo_bufo": 41,
+      "Bufotes_viridis": 34,
+      "Rana_macrocnemis": 30,
+      "Rana_dalmatina": 45,
+      "Hyla_orientalis": 39,
+      "Hyla_arborea": 35,
+      "Bombina_bombina": 27,
+      "Salamandra_salamandra": 52,
+      "Lissotriton_vulgaris": 42,
+      "Pelophylax_ridibundus": 20
+     },
+     "test": {
+      "Caretta_caretta": 12,
+      "Chelonia_mydas": 23,
+      "Testudo_graeca": 12,
+      "Testudo_hermanni": 9,
+      "Emys_orbicularis": 29,
+      "Mauremys_rivulata": 17,
+      "Bufo_bufo": 32,
+      "Bufotes_viridis": 24,
+      "Rana_macrocnemis": 12,
+      "Rana_dalmatina": 13,
+      "Hyla_orientalis": 18,
+      "Hyla_arborea": 27,
+      "Bombina_bombina": 21,
+      "Salamandra_salamandra": 25,
+      "Lissotriton_vulgaris": 33,
+      "Pelophylax_ridibundus": 28
+     }
+    },
+    "valde_ornegi_olmayan": [],
+    "lisans_dagilimi": {
+     "CC-BY-4.0": 2773,
+     "CC0-1.0": 555
+    },
+    "ulke_ilk10": {
+     "?": 1234,
+     "RU": 283,
+     "AT": 205,
+     "UA": 178,
+     "GB": 151,
+     "DE": 136,
+     "FR": 128,
+     "GR": 125,
+     "IT": 102,
+     "CZ": 83
+    },
+    "tr_payi": 0.011,
+    "on_yil_dagilimi": {
+     "1980'lar": 3,
+     "1990'lar": 6,
+     "2000'lar": 147,
+     "2010'lar": 625,
+     "2020'lar": 2547
+    },
+    "kaynak_satiri": "Kaynak: iNaturalist araştırma düzeyi gözlemleri (GBIF API ile listelendi)",
+    "atlanan_ve_sayaclar": {
+     "ham": 12868,
+     "konum_gizli_alindi": 4755,
+     "iucn_tehdit_alindi": 2624,
+     "lisansli_foto_yok": 2232,
+     "gozlemci_tavani": 2080,
+     "uygun": 7589,
+     "baska_sette": 188,
+     "indirilemedi": 3,
+     "kopya": 1
+    },
+    "uretim_zamani": "2026-12-25T17:41Z"
+   },
+   "zamanlar": {
+    "yuklendi": "2026-12-25T20:43:01Z"
+   },
+   "surum_id": "01a2aef1-5441-7b80-afcd-a76f5028059e",
+   "item_sayisi": 3328,
+   "bolum_ayari": {
+    "train": 2403,
+    "val": 590,
+    "test": 335,
+    "unassigned": 0
+   }
   },
   {
    "id": "foto_turkiye_deniz_baliklari",

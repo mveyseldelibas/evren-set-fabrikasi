@@ -15484,11 +15484,21 @@
    "proje_acik": "2026-12-25T20:43:29Z",
    "karsilastirma": {
     "yolo11m-cls": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a2aef1-c96c-7fa1-9ed6-dc7cf49469da",
      "model_adi": "tr-istilaci-kara-tatlisu-inat-yolo11m-cls",
      "zaman": "2026-12-25T20:43:31Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "model_id": "01a2aef3-e00e-7ae0-ae8d-dd9f750b8b30",
+     "metrik": {
+      "top1": 0.80263,
+      "top5": 0.98191,
+      "precision": 0.797,
+      "recall": 0.7949,
+      "kapi_olcusu": 0.7949
+     },
+     "cr": "0.37",
+     "yayina_hazir": true
     }
    }
   },
@@ -16782,7 +16792,17 @@
    "proje_id": "01a2aee9-a16a-7561-a2dc-07abbebc3648",
    "is_id": "01a2aee9-ad7f-7592-a54c-b0529900940a",
    "epok": 40,
-   "tahmin_cr": 0.83
+   "tahmin_cr": 0.83,
+   "model_id": "01a2aeef-8bc9-7332-bfeb-b2cba6eeb08b",
+   "metrik": {
+    "top1": 0.60046,
+    "top5": 0.83333,
+    "precision": 0.5921,
+    "recall": 0.5959,
+    "kapi_olcusu": 0.5959
+   },
+   "cr_gercek": "1.05",
+   "yayina_hazir": true
   },
   {
    "id": "foto_turkiye_memelileri",
@@ -17093,7 +17113,17 @@
    "proje_id": "01a2aeee-cec3-72e3-8da9-1b6bdc6c7e04",
    "is_id": "01a2aeee-d3a2-7541-b7d2-b2b169c8785b",
    "epok": 40,
-   "tahmin_cr": 0.83
+   "tahmin_cr": 0.83,
+   "model_id": "01a2aef2-bfbb-7623-b2a6-387244ad3463",
+   "metrik": {
+    "top1": 0.55127,
+    "top5": 0.84196,
+    "precision": 0.5431,
+    "recall": 0.5456,
+    "kapi_olcusu": 0.5456
+   },
+   "cr_gercek": "0.70",
+   "yayina_hazir": true
   },
   {
    "id": "foto_kaplumbaga_kurbaga",
@@ -17307,7 +17337,17 @@
    "proje_id": "01a2aef1-6490-77c0-9818-c78d32b3adc6",
    "is_id": "01a2aef1-69ed-7bd2-ac02-75d7475a15bd",
    "epok": 40,
-   "tahmin_cr": 0.83
+   "tahmin_cr": 0.83,
+   "model_id": "01a2aef3-ce78-7e11-81cd-21bd4dd06453",
+   "metrik": {
+    "top1": 0.66949,
+    "top5": 0.93051,
+    "precision": 0.6419,
+    "recall": 0.6402,
+    "kapi_olcusu": 0.6402
+   },
+   "cr_gercek": "0.43",
+   "yayina_hazir": true
   },
   {
    "id": "foto_turkiye_deniz_baliklari",

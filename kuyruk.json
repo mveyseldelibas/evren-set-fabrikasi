@@ -15499,6 +15499,13 @@
      },
      "cr": "0.37",
      "yayina_hazir": true
+    },
+    "yolov8s-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2aef5-a278-7702-851e-cd68de131fdb",
+     "model_adi": "tr-istilaci-kara-tatlisu-inat-yolov8s-cls",
+     "zaman": "2026-12-25T20:47:44Z",
+     "tekrar": 0
     }
    }
   },
@@ -15965,6 +15972,13 @@
      "is_id": "01a2aef1-dcd6-7942-9e5d-cdb57193aaee",
      "model_adi": "tr-sulak-alan-kuslari-inat-yolo11m-cls",
      "zaman": "2026-12-25T20:43:36Z",
+     "tekrar": 0
+    },
+    "yolov8s-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2aef5-b982-70e3-8f54-7bf279113d94",
+     "model_adi": "tr-sulak-alan-kuslari-inat-yolov8s-cls",
+     "zaman": "2026-12-25T20:47:50Z",
      "tekrar": 0
     }
    }

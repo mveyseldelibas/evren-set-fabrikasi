@@ -1522,41 +1522,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-13T13:28:31Z-depo-",
-   "zaman": "2026-12-13T13:28:31Z",
-   "tur": "depo",
-   "tarif": "",
-   "mesaj": "EVREN deposu yeniden yazılabilir: yükleme ve eğitimler kaldığı yerden devam ediyor."
-  },
-  {
-   "id": "2026-12-13T15:31:39Z-depo-",
-   "zaman": "2026-12-13T15:31:39Z",
-   "tur": "depo",
-   "tarif": "",
-   "mesaj": "EVREN deposu dolu (XMinioStorageFull): yeni yükleme ve eğitim başlatılmıyor, yalnız izleniyor."
-  },
-  {
-   "id": "2026-12-14T09:07:52Z-depo-",
-   "zaman": "2026-12-14T09:07:52Z",
-   "tur": "depo",
-   "tarif": "",
-   "mesaj": "EVREN deposu yeniden yazılabilir: yükleme ve eğitimler kaldığı yerden devam ediyor."
-  },
-  {
-   "id": "2026-12-18T17:45:28Z-yayimlandi-naip_silo",
-   "zaman": "2026-12-18T17:45:28Z",
-   "tur": "yayimlandi",
-   "tarif": "naip_silo",
-   "mesaj": "Başlangıç modeli açıldı: Silo Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (%36.9, yolo26s-seg)."
-  },
-  {
-   "id": "2026-12-21T21:04:48Z-zayif-foto_yilanlar",
-   "zaman": "2026-12-21T21:04:48Z",
-   "tur": "zayif",
-   "tarif": "foto_yilanlar",
-   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye ve Çevresi Yılanları (Zehirli/Zehirsiz) - Tür Tanıma (iNaturalist) (başarı ölçüsü 0.363 < 0.70)."
-  },
-  {
    "id": "2026-12-22T20:25:23Z-yayimlandi-foto_tarla_yabanci_otlari",
    "zaman": "2026-12-22T20:25:23Z",
    "tur": "yayimlandi",
@@ -1940,6 +1905,41 @@
    "tur": "kuyruk",
    "tarif": "",
    "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
+  },
+  {
+   "id": "2026-12-10T14:28:46Z-kuyruk-",
+   "zaman": "2026-12-10T14:28:46Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
+  },
+  {
+   "id": "2026-12-10T15:37:00Z-kuyruk-",
+   "zaman": "2026-12-10T15:37:00Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
+  },
+  {
+   "id": "2026-12-10T22:31:23Z-kuyruk-",
+   "zaman": "2026-12-10T22:31:23Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Tarif kuyruğu bitti. Fabrika iyileştirme ve yayıma devam ediyor; o da bitince günlük özette uyarırım."
+  },
+  {
+   "id": "2026-12-13T04:27:36Z-depo-",
+   "zaman": "2026-12-13T04:27:36Z",
+   "tur": "depo",
+   "tarif": "",
+   "mesaj": "EVREN deposu yeniden yazılabilir: yükleme ve eğitimler kaldığı yerden devam ediyor."
+  },
+  {
+   "id": "2026-12-13T06:03:20Z-depo-",
+   "zaman": "2026-12-13T06:03:20Z",
+   "tur": "depo",
+   "tarif": "",
+   "mesaj": "EVREN deposu dolu (XMinioStorageFull): yeni yükleme ve eğitim başlatılmıyor, yalnız izleniyor."
   }
  ]
 }

@@ -1522,41 +1522,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-09T20:52:06Z-kuyruk-",
-   "zaman": "2026-12-09T20:52:06Z",
-   "tur": "kuyruk",
-   "tarif": "",
-   "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
-  },
-  {
-   "id": "2026-12-10T01:01:50Z-kuyruk-",
-   "zaman": "2026-12-10T01:01:50Z",
-   "tur": "kuyruk",
-   "tarif": "",
-   "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
-  },
-  {
-   "id": "2026-12-10T03:02:56Z-kuyruk-",
-   "zaman": "2026-12-10T03:02:56Z",
-   "tur": "kuyruk",
-   "tarif": "",
-   "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
-  },
-  {
-   "id": "2026-12-10T05:53:58Z-kuyruk-",
-   "zaman": "2026-12-10T05:53:58Z",
-   "tur": "kuyruk",
-   "tarif": "",
-   "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
-  },
-  {
-   "id": "2026-12-10T09:00:09Z-kuyruk-",
-   "zaman": "2026-12-10T09:00:09Z",
-   "tur": "kuyruk",
-   "tarif": "",
-   "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
-  },
-  {
    "id": "2026-12-10T14:28:46Z-kuyruk-",
    "zaman": "2026-12-10T14:28:46Z",
    "tur": "kuyruk",
@@ -1940,6 +1905,41 @@
    "tur": "kuyruk",
    "tarif": "",
    "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
+  },
+  {
+   "id": "2026-12-09T20:48:02Z-yayimlandi-naip_golet",
+   "zaman": "2026-12-09T20:48:02Z",
+   "tur": "yayimlandi",
+   "tarif": "naip_golet",
+   "mesaj": "Yayımlandı: Gölet Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (ölçü %65.4, 1294 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/abd-golet-seg-naip-yolo11s-seg"
+  },
+  {
+   "id": "2026-12-09T20:49:02Z-yayimlandi-naip_meyve_bahcesi_bag",
+   "zaman": "2026-12-09T20:49:02Z",
+   "tur": "yayimlandi",
+   "tarif": "naip_meyve_bahcesi_bag",
+   "mesaj": "Yayımlandı: Meyve Bahçesi ve Bağ Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (ölçü %51.8, 1296 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/abd-meyve-bag-seg-naip-yolo11s-seg"
+  },
+  {
+   "id": "2026-12-09T20:50:10Z-yayimlandi-naip_mezarlik",
+   "zaman": "2026-12-09T20:50:10Z",
+   "tur": "yayimlandi",
+   "tarif": "naip_mezarlik",
+   "mesaj": "Yayımlandı: Mezarlık Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (ölçü %75.8, 1297 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/abd-mezarlik-seg-naip-yolo11s-seg"
+  },
+  {
+   "id": "2026-12-09T20:51:10Z-yayimlandi-naip_ahir",
+   "zaman": "2026-12-09T20:51:10Z",
+   "tur": "yayimlandi",
+   "tarif": "naip_ahir",
+   "mesaj": "Yayımlandı: Ahır ve Çiftlik Binası Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (ölçü %61.8, 1300 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/abd-ahir-seg-naip-yolo11s-seg"
+  },
+  {
+   "id": "2026-12-09T20:52:06Z-yayimlandi-yangin_izi",
+   "zaman": "2026-12-09T20:52:06Z",
+   "tur": "yayimlandi",
+   "tarif": "yangin_izi",
+   "mesaj": "Yayımlandı: Türkiye Yangın İzi Segmentasyonu - Sentinel-2 SWIR sahte renk (EFFIS etiketli) (ölçü %81.0, 2396 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-yangin-izi-seg-sentinel2-yolo11s-seg"
   }
  ]
 }

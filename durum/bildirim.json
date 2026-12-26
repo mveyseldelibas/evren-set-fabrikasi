@@ -1564,48 +1564,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-20T20:22:41Z-basladi-foto_sokan_deniz_canlilari",
-   "zaman": "2026-12-20T20:22:41Z",
-   "tur": "basladi",
-   "tarif": "foto_sokan_deniz_canlilari",
-   "mesaj": "Eğitim başladı: Sokan ve Zehirli Deniz Canlıları - Tür Tanıma (iNaturalist) (3143 öğe, ~2 CR)."
-  },
-  {
-   "id": "2026-12-23T20:31:47Z-basladi-foto_tibbi_aromatik",
-   "zaman": "2026-12-23T20:31:47Z",
-   "tur": "basladi",
-   "tarif": "foto_tibbi_aromatik",
-   "mesaj": "Eğitim başladı: Tıbbi ve Aromatik Bitkiler - Tür Tanıma (iNaturalist) (7013 öğe, ~2 CR)."
-  },
-  {
-   "id": "2026-12-23T20:36:46Z-basladi-foto_tozlayicilar",
-   "zaman": "2026-12-23T20:36:46Z",
-   "tur": "basladi",
-   "tarif": "foto_tozlayicilar",
-   "mesaj": "Eğitim başladı: Arılar ve Tozlayıcı Böcekler - Tür Tanıma (iNaturalist) (5206 öğe, ~2 CR)."
-  },
-  {
-   "id": "2026-12-23T20:42:10Z-basladi-foto_faydali_bocekler",
-   "zaman": "2026-12-23T20:42:10Z",
-   "tur": "basladi",
-   "tarif": "foto_faydali_bocekler",
-   "mesaj": "Eğitim başladı: Faydalı Böcekler ve Doğal Düşmanlar - Tür Tanıma (iNaturalist) (5035 öğe, ~2 CR)."
-  },
-  {
-   "id": "2026-12-20T20:37:31Z-basladi-foto_istilaci_bitkiler",
-   "zaman": "2026-12-20T20:37:31Z",
-   "tur": "basladi",
-   "tarif": "foto_istilaci_bitkiler",
-   "mesaj": "Eğitim başladı: İstilacı Yabancı Bitkiler - Tür Tanıma (iNaturalist) (6980 öğe, ~2 CR)."
-  },
-  {
-   "id": "2026-12-07T20:35:40Z-basladi-naip_mezarlik",
-   "zaman": "2026-12-07T20:35:40Z",
-   "tur": "basladi",
-   "tarif": "naip_mezarlik",
-   "mesaj": "Eğitim başladı: Mezarlık Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (1297 öğe, ~3 CR)."
-  },
-  {
    "id": "2026-11-28T18:42:14Z-zayif-orman",
    "zaman": "2026-11-28T18:42:14Z",
    "tur": "zayif",
@@ -1982,6 +1940,48 @@
    "tur": "basladi",
    "tarif": "foto_orkideler",
    "mesaj": "Eğitim başladı: Yabani Orkideler (Salep Orkideleri) - Tür Tanıma (iNaturalist) (7609 öğe, ~2 CR)."
+  },
+  {
+   "id": "2026-12-22T20:25:23Z-yayimlandi-foto_tarla_yabanci_otlari",
+   "zaman": "2026-12-22T20:25:23Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_tarla_yabanci_otlari",
+   "mesaj": "Yayımlandı: Tarla Yabancı Otları - Tür Tanıma (iNaturalist) (ölçü %79.2, 7811 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-yabanci-ot-inat-yolo11s-cls"
+  },
+  {
+   "id": "2026-12-22T20:25:43Z-yayimlandi-foto_akrep_orumcek",
+   "zaman": "2026-12-22T20:25:43Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_akrep_orumcek",
+   "mesaj": "Yayımlandı: Akrepler, Örümcekler ve Çıyanlar - Tür Tanıma (iNaturalist) (ölçü %77.9, 4999 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-akrep-orumcek-inat-yolo11s-cls"
+  },
+  {
+   "id": "2026-12-22T20:38:19Z-hata-foto_kene_vektor",
+   "zaman": "2026-12-22T20:38:19Z",
+   "tur": "hata",
+   "tarif": "foto_kene_vektor",
+   "mesaj": "Tarif başarısız: foto_kene_vektor (RuntimeError: train-00000 yüklenemedi)."
+  },
+  {
+   "id": "2026-12-22T20:54:04Z-hata-foto_ev_depo_zararlilari",
+   "zaman": "2026-12-22T20:54:04Z",
+   "tur": "hata",
+   "tarif": "foto_ev_depo_zararlilari",
+   "mesaj": "Tarif başarısız: foto_ev_depo_zararlilari (RuntimeError: train-00300 yüklenemedi)."
+  },
+  {
+   "id": "2026-12-22T21:06:42Z-hata-foto_agac_turleri",
+   "zaman": "2026-12-22T21:06:42Z",
+   "tur": "hata",
+   "tarif": "foto_agac_turleri",
+   "mesaj": "Tarif başarısız: foto_agac_turleri (RuntimeError: train-00000 yüklenemedi)."
+  },
+  {
+   "id": "2026-12-19T20:39:02Z-yayimlandi-naip_tenis_kortu",
+   "zaman": "2026-12-19T20:39:02Z",
+   "tur": "yayimlandi",
+   "tarif": "naip_tenis_kortu",
+   "mesaj": "Ek mimari açıldı: naip_tenis_kortu yolo11n-seg (%80.3)."
   }
  ]
 }

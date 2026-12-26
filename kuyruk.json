@@ -17463,7 +17463,7 @@
   },
   {
    "id": "foto_turkiye_deniz_baliklari",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "set_id": "01a2b409-37a3-79c2-965a-68f7fa79d699",
    "set_slug": "turkiye-denizlerinin-baliklari-tur-tanima-inaturalist",
    "veri_ozeti": {
@@ -17741,7 +17741,8 @@
     "uretim_zamani": "2026-12-26T15:35Z"
    },
    "zamanlar": {
-    "yuklendi": "2026-12-26T20:30:34Z"
+    "yuklendi": "2026-12-26T20:30:34Z",
+    "egitimde": "2026-12-26T20:30:46Z"
    },
    "surum_id": "01a2b40c-4cbe-70d3-a2b7-0681b6ad96a8",
    "item_sayisi": 5119,
@@ -17750,7 +17751,11 @@
     "val": 803,
     "test": 405,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a2b40c-6075-7c33-b5d2-33b479bba7a5",
+   "is_id": "01a2b40c-771b-7612-935a-feb951190ef2",
+   "epok": 40,
+   "tahmin_cr": 0.84
   },
   {
    "id": "foto_sert_kabuklu_yumusakca",

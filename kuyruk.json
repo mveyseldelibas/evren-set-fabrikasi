@@ -16914,7 +16914,17 @@
     "recall": 0.5959,
     "kapi_olcusu": 0.5959
    },
-   "cr_gercek": "1.05"
+   "cr_gercek": "1.05",
+   "proje_acik": "2026-12-26T20:42:15Z",
+   "karsilastirma": {
+    "yolo11m-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2b417-0325-7012-b8d6-1e33bd1f778a",
+     "model_adi": "tr-kent-kuslari-inat-yolo11m-cls",
+     "zaman": "2026-12-26T20:42:18Z",
+     "tekrar": 0
+    }
+   }
   },
   {
    "id": "foto_turkiye_memelileri",
@@ -17235,7 +17245,17 @@
     "recall": 0.5456,
     "kapi_olcusu": 0.5456
    },
-   "cr_gercek": "0.70"
+   "cr_gercek": "0.70",
+   "proje_acik": "2026-12-26T20:42:18Z",
+   "karsilastirma": {
+    "yolo11m-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2b417-0fb7-7af1-905c-74506a49b1d0",
+     "model_adi": "tr-memeliler-inat-yolo11m-cls",
+     "zaman": "2026-12-26T20:42:21Z",
+     "tekrar": 0
+    }
+   }
   },
   {
    "id": "foto_kaplumbaga_kurbaga",
@@ -17459,7 +17479,17 @@
     "recall": 0.6402,
     "kapi_olcusu": 0.6402
    },
-   "cr_gercek": "0.43"
+   "cr_gercek": "0.43",
+   "proje_acik": "2026-12-26T20:42:10Z",
+   "karsilastirma": {
+    "yolo11m-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2b416-f9ab-7f50-83f8-a06f8f1c2906",
+     "model_adi": "tr-kaplumbaga-ikiyasamli-inat-yolo11m-cls",
+     "zaman": "2026-12-26T20:42:15Z",
+     "tekrar": 0
+    }
+   }
   },
   {
    "id": "foto_turkiye_deniz_baliklari",

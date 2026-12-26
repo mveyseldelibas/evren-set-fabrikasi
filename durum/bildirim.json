@@ -1,6 +1,27 @@
 {
  "mesajlar": [
   {
+   "id": "2026-12-26T20:25:55Z-yayimlandi-foto_kent_kuslari",
+   "zaman": "2026-12-26T20:25:55Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_kent_kuslari",
+   "mesaj": "Yayımlandı: Kent Kuşları - Tür Tanıma (iNaturalist) (ölçü %59.6, 9825 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-kent-kuslari-inat-yolo11s-cls"
+  },
+  {
+   "id": "2026-12-26T20:26:26Z-yayimlandi-foto_turkiye_memelileri",
+   "zaman": "2026-12-26T20:26:26Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_turkiye_memelileri",
+   "mesaj": "Yayımlandı: Türkiye Memelileri - Tür Tanıma (iNaturalist) (ölçü %54.6, 5946 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-memeliler-inat-yolo11s-cls"
+  },
+  {
+   "id": "2026-12-26T20:27:09Z-yayimlandi-foto_kaplumbaga_kurbaga",
+   "zaman": "2026-12-26T20:27:09Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_kaplumbaga_kurbaga",
+   "mesaj": "Yayımlandı: Kaplumbağalar ve İki Yaşamlılar - Tür Tanıma (iNaturalist) (ölçü %64.0, 3328 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-kaplumbaga-ikiyasamli-inat-yolo11s-cls"
+  },
+  {
    "id": "2026-12-25T20:25:45Z-yayimlandi-foto_istilaci_kara_tatlisu",
    "zaman": "2026-12-25T20:25:45Z",
    "tur": "yayimlandi",
@@ -1522,27 +1543,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-22T20:25:23Z-yayimlandi-foto_tarla_yabanci_otlari",
-   "zaman": "2026-12-22T20:25:23Z",
-   "tur": "yayimlandi",
-   "tarif": "foto_tarla_yabanci_otlari",
-   "mesaj": "Yayımlandı: Tarla Yabancı Otları - Tür Tanıma (iNaturalist) (ölçü %79.2, 7811 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-yabanci-ot-inat-yolo11s-cls"
-  },
-  {
-   "id": "2026-12-22T20:25:43Z-yayimlandi-foto_akrep_orumcek",
-   "zaman": "2026-12-22T20:25:43Z",
-   "tur": "yayimlandi",
-   "tarif": "foto_akrep_orumcek",
-   "mesaj": "Yayımlandı: Akrepler, Örümcekler ve Çıyanlar - Tür Tanıma (iNaturalist) (ölçü %77.9, 4999 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-akrep-orumcek-inat-yolo11s-cls"
-  },
-  {
-   "id": "2026-12-22T20:38:19Z-hata-foto_kene_vektor",
-   "zaman": "2026-12-22T20:38:19Z",
-   "tur": "hata",
-   "tarif": "foto_kene_vektor",
-   "mesaj": "Tarif başarısız: foto_kene_vektor (RuntimeError: train-00000 yüklenemedi)."
-  },
-  {
    "id": "2026-12-22T20:54:04Z-hata-foto_ev_depo_zararlilari",
    "zaman": "2026-12-22T20:54:04Z",
    "tur": "hata",
@@ -1940,6 +1940,27 @@
    "tur": "depo",
    "tarif": "",
    "mesaj": "EVREN deposu dolu (XMinioStorageFull): yeni yükleme ve eğitim başlatılmıyor, yalnız izleniyor."
+  },
+  {
+   "id": "2026-12-26T20:25:55Z-yayimlandi-foto_kent_kuslari",
+   "zaman": "2026-12-26T20:25:55Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_kent_kuslari",
+   "mesaj": "Yayımlandı: Kent Kuşları - Tür Tanıma (iNaturalist) (ölçü %59.6, 9825 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-kent-kuslari-inat-yolo11s-cls"
+  },
+  {
+   "id": "2026-12-26T20:26:26Z-yayimlandi-foto_turkiye_memelileri",
+   "zaman": "2026-12-26T20:26:26Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_turkiye_memelileri",
+   "mesaj": "Yayımlandı: Türkiye Memelileri - Tür Tanıma (iNaturalist) (ölçü %54.6, 5946 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-memeliler-inat-yolo11s-cls"
+  },
+  {
+   "id": "2026-12-26T20:27:09Z-yayimlandi-foto_kaplumbaga_kurbaga",
+   "zaman": "2026-12-26T20:27:09Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_kaplumbaga_kurbaga",
+   "mesaj": "Yayımlandı: Kaplumbağalar ve İki Yaşamlılar - Tür Tanıma (iNaturalist) (ölçü %64.0, 3328 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-kaplumbaga-ikiyasamli-inat-yolo11s-cls"
   }
  ]
 }

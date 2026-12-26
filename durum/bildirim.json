@@ -8,6 +8,13 @@
    "mesaj": "Tarif başarısız: foto_turkiye_deniz_baliklari (ApiHata: set oluşturma: HTTP 409 {\"success\":false,\"error\":{\"code\":\"CONFLICT\",\"message\":\"'turkiye-denizlerinin-baliklari-tur-tanim)."
   },
   {
+   "id": "2026-12-26T20:54:08Z-hata-foto_sert_kabuklu_yumusakca",
+   "zaman": "2026-12-26T20:54:08Z",
+   "tur": "hata",
+   "tarif": "foto_sert_kabuklu_yumusakca",
+   "mesaj": "Tarif başarısız: foto_sert_kabuklu_yumusakca (ApiHata: set oluşturma: HTTP 409 {\"success\":false,\"error\":{\"code\":\"CONFLICT\",\"message\":\"'kabuklular-ve-yumusakcalar-tur-tanima-in)."
+  },
+  {
    "id": "2026-12-26T20:25:55Z-yayimlandi-foto_kent_kuslari",
    "zaman": "2026-12-26T20:25:55Z",
    "tur": "yayimlandi",
@@ -1571,62 +1578,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-24T20:28:48Z-basladi-foto_istilaci_kara_tatlisu",
-   "zaman": "2026-12-24T20:28:48Z",
-   "tur": "basladi",
-   "tarif": "foto_istilaci_kara_tatlisu",
-   "mesaj": "Eğitim başladı: İstilacı Kara ve Tatlı Su Hayvanları - Tür Tanıma (iNaturalist) (2990 öğe, ~2 CR)."
-  },
-  {
-   "id": "2026-12-24T20:36:33Z-basladi-foto_sulak_alan_kuslari",
-   "zaman": "2026-12-24T20:36:33Z",
-   "tur": "basladi",
-   "tarif": "foto_sulak_alan_kuslari",
-   "mesaj": "Eğitim başladı: Sulak Alan Kuşları - Tür Tanıma (iNaturalist) (10940 öğe, ~2 CR)."
-  },
-  {
-   "id": "2026-12-24T20:41:26Z-basladi-foto_yirtici_kuslar",
-   "zaman": "2026-12-24T20:41:26Z",
-   "tur": "basladi",
-   "tarif": "foto_yirtici_kuslar",
-   "mesaj": "Eğitim başladı: Yırtıcı Kuşlar - Tür Tanıma (iNaturalist) (7227 öğe, ~2 CR)."
-  },
-  {
-   "id": "2026-12-21T20:20:58Z-yayimlandi-foto_istilaci_deniz",
-   "zaman": "2026-12-21T20:20:58Z",
-   "tur": "yayimlandi",
-   "tarif": "foto_istilaci_deniz",
-   "mesaj": "Yayımlandı: Akdeniz ve Ege İstilacı Deniz Türleri (Lesepsiyen) - Tür Tanıma (iNaturalist) (ölçü %78.3, 2260 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-istilaci-deniz-inat-yolo11s-cls"
-  },
-  {
-   "id": "2026-12-21T20:21:10Z-yayimlandi-foto_sokan_deniz_canlilari",
-   "zaman": "2026-12-21T20:21:10Z",
-   "tur": "yayimlandi",
-   "tarif": "foto_sokan_deniz_canlilari",
-   "mesaj": "Yayımlandı: Sokan ve Zehirli Deniz Canlıları - Tür Tanıma (iNaturalist) (ölçü %82.4, 3143 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-sokan-deniz-inat-yolo11s-cls"
-  },
-  {
-   "id": "2026-12-21T20:21:26Z-yayimlandi-foto_zehirli_bitkiler",
-   "zaman": "2026-12-21T20:21:26Z",
-   "tur": "yayimlandi",
-   "tarif": "foto_zehirli_bitkiler",
-   "mesaj": "Yayımlandı: Zehirli Bitkiler - Tür Tanıma (iNaturalist) (ölçü %84.2, 8186 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-zehirli-bitkiler-inat-yolo11s-cls"
-  },
-  {
-   "id": "2026-12-21T20:21:40Z-yayimlandi-foto_istilaci_bitkiler",
-   "zaman": "2026-12-21T20:21:40Z",
-   "tur": "yayimlandi",
-   "tarif": "foto_istilaci_bitkiler",
-   "mesaj": "Yayımlandı: İstilacı Yabancı Bitkiler - Tür Tanıma (iNaturalist) (ölçü %77.3, 6980 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-istilaci-bitkiler-inat-yolo11s-cls"
-  },
-  {
-   "id": "2026-12-21T20:28:45Z-basladi-foto_tarla_yabanci_otlari",
-   "zaman": "2026-12-21T20:28:45Z",
-   "tur": "basladi",
-   "tarif": "foto_tarla_yabanci_otlari",
-   "mesaj": "Eğitim başladı: Tarla Yabancı Otları - Tür Tanıma (iNaturalist) (7811 öğe, ~2 CR)."
-  },
-  {
    "id": "2026-12-21T20:30:27Z-basladi-foto_yilanlar",
    "zaman": "2026-12-21T20:30:27Z",
    "tur": "basladi",
@@ -1989,6 +1940,62 @@
    "tur": "hata",
    "tarif": "foto_turkiye_deniz_baliklari",
    "mesaj": "Tarif başarısız: foto_turkiye_deniz_baliklari (ApiHata: set oluşturma: HTTP 409 {\"success\":false,\"error\":{\"code\":\"CONFLICT\",\"message\":\"'turkiye-denizlerinin-baliklari-tur-tanim)."
+  },
+  {
+   "id": "2026-11-28T18:42:14Z-zayif-orman",
+   "zaman": "2026-11-28T18:42:14Z",
+   "tur": "zayif",
+   "tarif": "orman",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Orman Alanı Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.292 < 0.50)."
+  },
+  {
+   "id": "2026-11-28T18:42:20Z-zayif-tarim_arazisi",
+   "zaman": "2026-11-28T18:42:20Z",
+   "tur": "zayif",
+   "tarif": "tarim_arazisi",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Tarım Arazisi (Tarla) Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.228 < 0.50)."
+  },
+  {
+   "id": "2026-11-28T18:42:29Z-zayif-konut_alani",
+   "zaman": "2026-11-28T18:42:29Z",
+   "tur": "zayif",
+   "tarif": "konut_alani",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Konut Alanı Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.398 < 0.50)."
+  },
+  {
+   "id": "2026-11-28T18:42:37Z-zayif-calilik_ve_funda",
+   "zaman": "2026-11-28T18:42:37Z",
+   "tur": "zayif",
+   "tarif": "calilik_ve_funda",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Çalılık (Maki) ve Funda Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.039 < 0.50)."
+  },
+  {
+   "id": "2026-12-24T20:25:48Z-yayimlandi-foto_tibbi_aromatik",
+   "zaman": "2026-12-24T20:25:48Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_tibbi_aromatik",
+   "mesaj": "Yayımlandı: Tıbbi ve Aromatik Bitkiler - Tür Tanıma (iNaturalist) (ölçü %78.0, 7013 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-tibbi-aromatik-inat-yolo11s-cls"
+  },
+  {
+   "id": "2026-12-24T20:26:06Z-yayimlandi-foto_tozlayicilar",
+   "zaman": "2026-12-24T20:26:06Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_tozlayicilar",
+   "mesaj": "Yayımlandı: Arılar ve Tozlayıcı Böcekler - Tür Tanıma (iNaturalist) (ölçü %74.6, 5206 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-tozlayicilar-inat-yolo11s-cls"
+  },
+  {
+   "id": "2026-12-24T20:26:27Z-yayimlandi-foto_faydali_bocekler",
+   "zaman": "2026-12-24T20:26:27Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_faydali_bocekler",
+   "mesaj": "Yayımlandı: Faydalı Böcekler ve Doğal Düşmanlar - Tür Tanıma (iNaturalist) (ölçü %81.5, 5035 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-faydali-bocekler-inat-yolo11s-cls"
+  },
+  {
+   "id": "2026-12-26T20:54:08Z-hata-foto_sert_kabuklu_yumusakca",
+   "zaman": "2026-12-26T20:54:08Z",
+   "tur": "hata",
+   "tarif": "foto_sert_kabuklu_yumusakca",
+   "mesaj": "Tarif başarısız: foto_sert_kabuklu_yumusakca (ApiHata: set oluşturma: HTTP 409 {\"success\":false,\"error\":{\"code\":\"CONFLICT\",\"message\":\"'kabuklular-ve-yumusakcalar-tur-tanima-in)."
   }
  ]
 }

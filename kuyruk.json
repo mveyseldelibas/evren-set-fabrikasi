@@ -15518,10 +15518,27 @@
      "yayina_hazir": true
     },
     "yolo11n-cls": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a2afc3-4490-7733-8738-417f75ff33cb",
      "model_adi": "tr-istilaci-kara-tatlisu-inat-yolo11n-cls",
      "zaman": "2026-12-26T00:32:21Z",
+     "tekrar": 0,
+     "model_id": "01a2afcd-a7dd-7523-b5fe-f5b9b3861200",
+     "metrik": {
+      "top1": 0.78289,
+      "top5": 0.97204,
+      "precision": 0.789,
+      "recall": 0.7838,
+      "kapi_olcusu": 0.78289
+     },
+     "cr": "0.40",
+     "yayina_hazir": true
+    },
+    "yolo26s-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2b0e9-f0ad-7db2-8ebb-0ec3487aa9c9",
+     "model_adi": "tr-istilaci-kara-tatlisu-inat-yolo26s-cls",
+     "zaman": "2026-12-26T05:54:12Z",
      "tekrar": 0
     }
    }
@@ -16019,10 +16036,27 @@
      "yayina_hazir": true
     },
     "yolo11n-cls": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a2afc3-4f88-7fe2-a43c-2265c7d5d67a",
      "model_adi": "tr-sulak-alan-kuslari-inat-yolo11n-cls",
      "zaman": "2026-12-26T00:32:23Z",
+     "tekrar": 0,
+     "model_id": "01a2afd1-2611-79b3-81b6-bc878743e18c",
+     "metrik": {
+      "top1": 0.54083,
+      "top5": 0.81027,
+      "precision": 0.542,
+      "recall": 0.541,
+      "kapi_olcusu": 0.54083
+     },
+     "cr": "0.79",
+     "yayina_hazir": true
+    },
+    "yolo26s-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2b0e9-fac8-70d3-8b32-2bf215eb8e9e",
+     "model_adi": "tr-sulak-alan-kuslari-inat-yolo26s-cls",
+     "zaman": "2026-12-26T05:54:16Z",
      "tekrar": 0
     }
    }

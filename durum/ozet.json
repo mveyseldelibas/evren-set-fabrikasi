@@ -845,7 +845,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-26T20:36:01Z",
+ "son_calisma": "2026-12-26T20:36:12Z",
  "bu_calismada_yapilanlar": [
   "foto_kent_kuslari: kapılar geçildi, yayım penceresini bekliyor",
   "foto_turkiye_memelileri: kapılar geçildi, yayım penceresini bekliyor",
@@ -1124,7 +1124,8 @@
   "foto_turkiye_deniz_baliklari: kuru koşu epok=40 tahmin=0.84 CR (x2.4=2.0)",
   "foto_sert_kabuklu_yumusakca: set oluşturuldu (özel)",
   "foto_sert_kabuklu_yumusakca: ZIP yükleme bitti",
-  "yükleme doğrulandı: platform {'train': 4072, 'validation': 1170, 'test': 652}, yerel {'train': 4073, 'val': 1171, 'test': 652}, etiketsiz 0"
+  "yükleme doğrulandı: platform {'train': 4072, 'validation': 1170, 'test': 652}, yerel {'train': 4073, 'val': 1171, 'test': 652}, etiketsiz 0",
+  "foto_sert_kabuklu_yumusakca: kuru koşu epok=40 tahmin=0.84 CR (x2.4=2.0)"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 109,
@@ -1133,8 +1134,7 @@
   "zayif": 34,
   "yayimlandi": 34,
   "hata": 9,
-  "egitimde": 1,
-  "yuklendi": 1,
+  "egitimde": 2,
   "bekliyor": 30
  },
  "telegram_gunluk": {

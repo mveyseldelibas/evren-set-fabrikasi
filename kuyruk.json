@@ -17759,7 +17759,7 @@
   },
   {
    "id": "foto_sert_kabuklu_yumusakca",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "set_id": "01a2b40c-9746-7d20-b5cb-7775f890f250",
    "set_slug": "kabuklular-ve-yumusakcalar-tur-tanima-inaturalist",
    "veri_ozeti": {
@@ -18052,7 +18052,8 @@
     "uretim_zamani": "2026-12-26T15:47Z"
    },
    "zamanlar": {
-    "yuklendi": "2026-12-26T20:36:01Z"
+    "yuklendi": "2026-12-26T20:36:01Z",
+    "egitimde": "2026-12-26T20:36:12Z"
    },
    "surum_id": "01a2b411-48f1-7832-b007-19e4bfd75376",
    "item_sayisi": 5894,
@@ -18061,7 +18062,11 @@
     "val": 1170,
     "test": 652,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a2b411-57c3-7781-b2b6-6b9465c9f3da",
+   "is_id": "01a2b411-6fb2-7752-a646-b0719a92add5",
+   "epok": 40,
+   "tahmin_cr": 0.84
   },
   {
    "id": "foto_orkideler",

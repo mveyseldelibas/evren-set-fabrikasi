@@ -18070,7 +18070,7 @@
   },
   {
    "id": "foto_orkideler",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "set_id": "01a2b411-811e-7d03-b413-3027cc0a6e7d",
    "set_slug": "yabani-orkideler-salep-orkideleri-tur-tanima-inaturalist",
    "veri_ozeti": {
@@ -18420,7 +18420,8 @@
     "uretim_zamani": "2026-12-26T15:50Z"
    },
    "zamanlar": {
-    "yuklendi": "2026-12-26T20:41:44Z"
+    "yuklendi": "2026-12-26T20:41:44Z",
+    "egitimde": "2026-12-26T20:41:51Z"
    },
    "surum_id": "01a2b416-84f0-79c2-8b4d-19a9b2dc0ad0",
    "item_sayisi": 7609,
@@ -18429,7 +18430,11 @@
     "val": 1525,
     "test": 871,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a2b416-942e-76f2-94e9-9ecd23fc5414",
+   "is_id": "01a2b416-989d-71e2-b4f8-f22ea45bd948",
+   "epok": 40,
+   "tahmin_cr": 0.84
   },
   {
    "id": "foto_kelebekler",

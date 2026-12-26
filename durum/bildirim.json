@@ -36,6 +36,13 @@
    "mesaj": "Eğitim başladı: Kabuklular ve Yumuşakçalar - Tür Tanıma (iNaturalist) (5894 öğe, ~2 CR)."
   },
   {
+   "id": "2026-12-26T20:41:51Z-basladi-foto_orkideler",
+   "zaman": "2026-12-26T20:41:51Z",
+   "tur": "basladi",
+   "tarif": "foto_orkideler",
+   "mesaj": "Eğitim başladı: Yabani Orkideler (Salep Orkideleri) - Tür Tanıma (iNaturalist) (7609 öğe, ~2 CR)."
+  },
+  {
    "id": "2026-12-25T20:25:45Z-yayimlandi-foto_istilaci_kara_tatlisu",
    "zaman": "2026-12-25T20:25:45Z",
    "tur": "yayimlandi",
@@ -1557,13 +1564,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-19T20:39:02Z-yayimlandi-naip_tenis_kortu",
-   "zaman": "2026-12-19T20:39:02Z",
-   "tur": "yayimlandi",
-   "tarif": "naip_tenis_kortu",
-   "mesaj": "Ek mimari açıldı: naip_tenis_kortu yolo11n-seg (%80.3)."
-  },
-  {
    "id": "2026-12-20T20:22:41Z-basladi-foto_sokan_deniz_canlilari",
    "zaman": "2026-12-20T20:22:41Z",
    "tur": "basladi",
@@ -1975,6 +1975,13 @@
    "tur": "basladi",
    "tarif": "foto_sert_kabuklu_yumusakca",
    "mesaj": "Eğitim başladı: Kabuklular ve Yumuşakçalar - Tür Tanıma (iNaturalist) (5894 öğe, ~2 CR)."
+  },
+  {
+   "id": "2026-12-26T20:41:51Z-basladi-foto_orkideler",
+   "zaman": "2026-12-26T20:41:51Z",
+   "tur": "basladi",
+   "tarif": "foto_orkideler",
+   "mesaj": "Eğitim başladı: Yabani Orkideler (Salep Orkideleri) - Tür Tanıma (iNaturalist) (7609 öğe, ~2 CR)."
   }
  ]
 }

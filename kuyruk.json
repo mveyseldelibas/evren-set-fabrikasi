@@ -17978,7 +17978,17 @@
     "recall": 0.6718,
     "kapi_olcusu": 0.6718
    },
-   "cr_gercek": "0.61"
+   "cr_gercek": "0.61",
+   "proje_acik": "2026-12-27T20:44:00Z",
+   "karsilastirma": {
+    "yolo11m-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2b93e-f849-79d2-b9c6-f51eb56fdfff",
+     "model_adi": "tr-deniz-baliklari-inat-yolo11m-cls",
+     "zaman": "2026-12-27T20:44:02Z",
+     "tekrar": 0
+    }
+   }
   },
   {
    "id": "foto_sert_kabuklu_yumusakca",
@@ -18299,7 +18309,17 @@
     "recall": 0.7427,
     "kapi_olcusu": 0.7427
    },
-   "cr_gercek": "0.72"
+   "cr_gercek": "0.72",
+   "proje_acik": "2026-12-27T20:43:55Z",
+   "karsilastirma": {
+    "yolo11m-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2b93e-ecbf-7de1-b034-50ceef021847",
+     "model_adi": "tr-kabuklu-yumusakca-inat-yolo11m-cls",
+     "zaman": "2026-12-27T20:43:59Z",
+     "tekrar": 0
+    }
+   }
   },
   {
    "id": "foto_orkideler",
@@ -18677,7 +18697,17 @@
     "recall": 0.8088,
     "kapi_olcusu": 0.8088
    },
-   "cr_gercek": "0.81"
+   "cr_gercek": "0.81",
+   "proje_acik": "2026-12-27T20:43:52Z",
+   "karsilastirma": {
+    "yolo11m-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2b93e-d8e7-7012-b262-94dfa37742bc",
+     "model_adi": "tr-orkideler-inat-yolo11m-cls",
+     "zaman": "2026-12-27T20:43:54Z",
+     "tekrar": 0
+    }
+   }
   },
   {
    "id": "foto_kelebekler",

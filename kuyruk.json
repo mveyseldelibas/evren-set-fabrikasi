@@ -18681,7 +18681,7 @@
   },
   {
    "id": "foto_kelebekler",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "set_id": "01a2b92f-9b51-74f3-9325-40f84665182a",
    "set_slug": "kelebekler-tur-tanima-inaturalist",
    "veri_ozeti": {
@@ -19048,7 +19048,8 @@
     "uretim_zamani": "2026-12-27T16:54Z"
    },
    "zamanlar": {
-    "yuklendi": "2026-12-27T20:33:23Z"
+    "yuklendi": "2026-12-27T20:33:23Z",
+    "egitimde": "2026-12-27T20:33:32Z"
    },
    "surum_id": "01a2b935-3a5a-7343-9c58-9a9a0ac4d833",
    "item_sayisi": 8635,
@@ -19057,7 +19058,11 @@
     "val": 1675,
     "test": 863,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a2b935-551d-7e93-8ffb-6d8ba5d434ab",
+   "is_id": "01a2b935-5a58-7b53-8bf1-2b3a4fd9af36",
+   "epok": 40,
+   "tahmin_cr": 0.84
   },
   {
    "id": "foto_yusufcuklar",

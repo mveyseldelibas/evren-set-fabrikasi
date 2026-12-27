@@ -16918,10 +16918,27 @@
    "proje_acik": "2026-12-26T20:42:15Z",
    "karsilastirma": {
     "yolo11m-cls": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a2b417-0325-7012-b8d6-1e33bd1f778a",
      "model_adi": "tr-kent-kuslari-inat-yolo11m-cls",
      "zaman": "2026-12-26T20:42:18Z",
+     "tekrar": 0,
+     "model_id": "01a2b41c-eb75-79b3-bc0d-3467df30d797",
+     "metrik": {
+      "top1": 0.64669,
+      "top5": 0.8613,
+      "precision": 0.645,
+      "recall": 0.6442,
+      "kapi_olcusu": 0.6442
+     },
+     "cr": "1.06",
+     "yayina_hazir": true
+    },
+    "yolov8s-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2b4ce-ca55-7832-852b-501479467bb6",
+     "model_adi": "tr-kent-kuslari-inat-yolov8s-cls",
+     "zaman": "2026-12-27T00:03:01Z",
      "tekrar": 0
     }
    }
@@ -17249,10 +17266,27 @@
    "proje_acik": "2026-12-26T20:42:18Z",
    "karsilastirma": {
     "yolo11m-cls": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a2b417-0fb7-7af1-905c-74506a49b1d0",
      "model_adi": "tr-memeliler-inat-yolo11m-cls",
      "zaman": "2026-12-26T20:42:21Z",
+     "tekrar": 0,
+     "model_id": "01a2b41b-0484-7473-8e10-f52a03875513",
+     "metrik": {
+      "top1": 0.56632,
+      "top5": 0.84948,
+      "precision": 0.5488,
+      "recall": 0.5571,
+      "kapi_olcusu": 0.5571
+     },
+     "cr": "0.71",
+     "yayina_hazir": true
+    },
+    "yolov8s-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2b4ce-dda9-7ac0-ab25-91fbdd635155",
+     "model_adi": "tr-memeliler-inat-yolov8s-cls",
+     "zaman": "2026-12-27T00:03:07Z",
      "tekrar": 0
     }
    }
@@ -17483,10 +17517,27 @@
    "proje_acik": "2026-12-26T20:42:10Z",
    "karsilastirma": {
     "yolo11m-cls": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a2b416-f9ab-7f50-83f8-a06f8f1c2906",
      "model_adi": "tr-kaplumbaga-ikiyasamli-inat-yolo11m-cls",
      "zaman": "2026-12-26T20:42:15Z",
+     "tekrar": 0,
+     "model_id": "01a2b419-31db-73f1-855f-8de80d797e04",
+     "metrik": {
+      "top1": 0.67966,
+      "top5": 0.93051,
+      "precision": 0.6527,
+      "recall": 0.6505,
+      "kapi_olcusu": 0.6505
+     },
+     "cr": "0.39",
+     "yayina_hazir": true
+    },
+    "yolov8s-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2b4ce-ab9c-78e2-9cc6-a6487d223348",
+     "model_adi": "tr-kaplumbaga-ikiyasamli-inat-yolov8s-cls",
+     "zaman": "2026-12-27T00:02:54Z",
      "tekrar": 0
     }
    }
@@ -17785,7 +17836,17 @@
    "proje_id": "01a2b40c-6075-7c33-b5d2-33b479bba7a5",
    "is_id": "01a2b40c-771b-7612-935a-feb951190ef2",
    "epok": 40,
-   "tahmin_cr": 0.84
+   "tahmin_cr": 0.84,
+   "model_id": "01a2b40f-faa5-7860-8d6c-c408d8449acb",
+   "metrik": {
+    "top1": 0.69116,
+    "top5": 0.89166,
+    "precision": 0.6762,
+    "recall": 0.6718,
+    "kapi_olcusu": 0.6718
+   },
+   "cr_gercek": "0.61",
+   "yayina_hazir": true
   },
   {
    "id": "foto_sert_kabuklu_yumusakca",
@@ -18096,7 +18157,17 @@
    "proje_id": "01a2b411-57c3-7781-b2b6-6b9465c9f3da",
    "is_id": "01a2b411-6fb2-7752-a646-b0719a92add5",
    "epok": 40,
-   "tahmin_cr": 0.84
+   "tahmin_cr": 0.84,
+   "model_id": "01a2b415-8e36-7581-bbf9-7ef5e02ec20b",
+   "metrik": {
+    "top1": 0.7641,
+    "top5": 0.94872,
+    "precision": 0.7411,
+    "recall": 0.7427,
+    "kapi_olcusu": 0.7427
+   },
+   "cr_gercek": "0.72",
+   "yayina_hazir": true
   },
   {
    "id": "foto_orkideler",
@@ -18464,7 +18535,17 @@
    "proje_id": "01a2b416-942e-76f2-94e9-9ecd23fc5414",
    "is_id": "01a2b416-989d-71e2-b4f8-f22ea45bd948",
    "epok": 40,
-   "tahmin_cr": 0.84
+   "tahmin_cr": 0.84,
+   "model_id": "01a2b41b-1c30-7201-936e-2382f8af1eaf",
+   "metrik": {
+    "top1": 0.82426,
+    "top5": 0.97115,
+    "precision": 0.7957,
+    "recall": 0.8088,
+    "kapi_olcusu": 0.8088
+   },
+   "cr_gercek": "0.81",
+   "yayina_hazir": true
   },
   {
    "id": "foto_kelebekler",

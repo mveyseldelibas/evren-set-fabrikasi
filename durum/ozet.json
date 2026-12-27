@@ -845,32 +845,28 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-26T20:54:57Z",
+ "son_calisma": "2026-12-27T00:03:16Z",
  "bu_calismada_yapilanlar": [
-  "foto_kent_kuslari: kapılar geçildi, yayım penceresini bekliyor",
-  "foto_turkiye_memelileri: kapılar geçildi, yayım penceresini bekliyor",
-  "foto_kaplumbaga_kurbaga: kapılar geçildi, yayım penceresini bekliyor",
-  "foto_turkiye_deniz_baliklari: veri kuruluyor",
-  "foto_sert_kabuklu_yumusakca: veri kuruluyor",
-  "foto_orkideler: veri kuruluyor",
-  "yayım ertelendi (bugün CR 100.0; tavan dolu ya da okunamadı): ['foto_kent_kuslari', 'foto_turkiye_memelileri', 'foto_kaplumbaga_kurbaga']",
-  "yayım ertelendi (bugün CR 100.0; tavan dolu ya da okunamadı): ['foto_kent_kuslari', 'foto_turkiye_memelileri', 'foto_kaplumbaga_kurbaga']",
-  "yayım ertelendi (bugün CR 100.0; tavan dolu ya da okunamadı): ['foto_kent_kuslari', 'foto_turkiye_memelileri', 'foto_kaplumbaga_kurbaga']",
-  "yayım ertelendi (bugün CR 100.0; tavan dolu ya da okunamadı): ['foto_kent_kuslari', 'foto_turkiye_memelileri', 'foto_kaplumbaga_kurbaga']",
+  "foto_turkiye_deniz_baliklari: kapılar geçildi, yayım penceresini bekliyor",
+  "foto_sert_kabuklu_yumusakca: kapılar geçildi, yayım penceresini bekliyor",
+  "foto_orkideler: kapılar geçildi, yayım penceresini bekliyor",
+  "foto_kent_kuslari: karşılaştırma bitti (yolo11m-cls %64.4)",
+  "foto_turkiye_memelileri: karşılaştırma bitti (yolo11m-cls %55.7)",
+  "foto_kaplumbaga_kurbaga: karşılaştırma bitti (yolo11m-cls %65.0)",
+  "foto_kaplumbaga_kurbaga: karşılaştırma eğitimi başladı (yolov8s-cls)",
+  "foto_kent_kuslari: karşılaştırma eğitimi başladı (yolov8s-cls)",
+  "foto_turkiye_memelileri: karşılaştırma eğitimi başladı (yolov8s-cls)",
+  "yayım gece penceresini bekliyor (03:03 TSİ): ['foto_turkiye_deniz_baliklari', 'foto_sert_kabuklu_yumusakca', 'foto_orkideler']",
   "başlangıç modelleri gece penceresini bekliyor: ['foto_yirtici_kuslar']",
-  "karşılaştırma yayımı gece penceresini bekliyor: ['foto_zehirli_bitkiler:yolo11m-cls', 'foto_zehirli_bitkiler:yolo26s-cls', 'foto_istilaci_deniz:yolo26s-cls', 'foto_tarla_bahce_zararlilari:yolo11m-cls', 'foto_faydali_bocekler:yolov8s-cls', 'foto_istilaci_kara_tatlisu:yolov8s-cls', 'foto_tibbi_aromatik:yolo11m-cls', 'foto_akrep_orumcek:yolov8s-cls', 'foto_istilaci_bitkiler:yolo26s-cls', 'foto_tozlayicilar:yolo11m-cls', 'foto_tozlayicilar:yolo26s-cls', 'foto_sulak_alan_kuslari:yolo11m-cls', 'foto_sulak_alan_kuslari:yolo26s-cls', 'foto_sulak_alan_kuslari:yolov8s-cls', 'foto_orman_zararlilari:yolo11n-cls', 'foto_zehirli_bitkiler:yolo11n-cls', 'foto_faydali_bocekler:yolo11n-cls', 'foto_sokan_deniz_canlilari:yolo11n-cls', 'foto_tarla_bahce_zararlilari:yolo11n-cls', 'foto_istilaci_kara_tatlisu:yolo11n-cls', 'foto_istilaci_bitkiler:yolo11n-cls', 'foto_tarla_yabanci_otlari:yolo11n-cls', 'foto_tibbi_aromatik:yolo11n-cls', 'foto_istilaci_deniz:yolo11n-cls', 'naip_mezarlik:yolo11n-seg', 'iha_open_cities_bina:yolo11n-seg', 'arazi_kullanimi_osm_siniflandirma:yolo11n-cls', 'foto_akrep_orumcek:yolo11n-cls', 'naip_depolama_tanki:yolo11n-seg', 'foto_tozlayicilar:yolo11n-cls', 'naip_golet:yolo11n-seg', 'urun_turu_siniflandirma:yolo11n-cls', 'atiksu_aritma:yolo11n-seg', 'mezarlik:yolo11n-seg', 'naip_akaryakit_istasyonu:yolo11n-seg', 'naip_havaalani_apron:yolo11n-seg', 'naip_ahir:yolo11n-seg', 'foto_sulak_alan_kuslari:yolo11n-cls', 'gunes_enerjisi:yolo11n-seg', 'naip_meyve_bahcesi_bag:yolo11n-seg', 'futbol_sahasi:yolo11n-seg']"
+  "karşılaştırma yayımı gece penceresini bekliyor: ['foto_zehirli_bitkiler:yolo11m-cls', 'foto_zehirli_bitkiler:yolo26s-cls', 'foto_istilaci_deniz:yolo26s-cls', 'foto_tarla_bahce_zararlilari:yolo11m-cls', 'foto_faydali_bocekler:yolov8s-cls', 'foto_istilaci_kara_tatlisu:yolov8s-cls', 'foto_tibbi_aromatik:yolo11m-cls', 'foto_akrep_orumcek:yolov8s-cls', 'foto_istilaci_bitkiler:yolo26s-cls', 'foto_tozlayicilar:yolo11m-cls', 'foto_tozlayicilar:yolo26s-cls', 'foto_kaplumbaga_kurbaga:yolo11m-cls', 'foto_kent_kuslari:yolo11m-cls', 'foto_sulak_alan_kuslari:yolo11m-cls', 'foto_sulak_alan_kuslari:yolo26s-cls', 'foto_sulak_alan_kuslari:yolov8s-cls', 'foto_turkiye_memelileri:yolo11m-cls', 'foto_orman_zararlilari:yolo11n-cls', 'foto_zehirli_bitkiler:yolo11n-cls', 'foto_faydali_bocekler:yolo11n-cls', 'foto_sokan_deniz_canlilari:yolo11n-cls', 'foto_tarla_bahce_zararlilari:yolo11n-cls', 'foto_istilaci_kara_tatlisu:yolo11n-cls', 'foto_istilaci_bitkiler:yolo11n-cls', 'foto_tarla_yabanci_otlari:yolo11n-cls', 'foto_tibbi_aromatik:yolo11n-cls', 'foto_istilaci_deniz:yolo11n-cls', 'naip_mezarlik:yolo11n-seg', 'iha_open_cities_bina:yolo11n-seg', 'arazi_kullanimi_osm_siniflandirma:yolo11n-cls', 'foto_akrep_orumcek:yolo11n-cls', 'naip_depolama_tanki:yolo11n-seg', 'foto_tozlayicilar:yolo11n-cls', 'naip_golet:yolo11n-seg', 'urun_turu_siniflandirma:yolo11n-cls', 'atiksu_aritma:yolo11n-seg', 'mezarlik:yolo11n-seg', 'naip_akaryakit_istasyonu:yolo11n-seg', 'naip_havaalani_apron:yolo11n-seg', 'naip_ahir:yolo11n-seg', 'foto_sulak_alan_kuslari:yolo11n-cls', 'gunes_enerjisi:yolo11n-seg', 'naip_meyve_bahcesi_bag:yolo11n-seg', 'futbol_sahasi:yolo11n-seg']"
  ],
- "bu_calismada_hatalar": [
-  "foto_turkiye_deniz_baliklari: ApiHata set oluşturma: HTTP 409 {\"success\":false,\"error\":{\"code\":\"CONFLICT\",\"message\":\"'turkiye-denizlerinin-baliklari-tur-tanima-inaturalist' slug'i zaten kullanılıyor\",\"details\":null,\"request_id\":\"3efbf208-",
-  "foto_sert_kabuklu_yumusakca: ApiHata set oluşturma: HTTP 409 {\"success\":false,\"error\":{\"code\":\"CONFLICT\",\"message\":\"'kabuklular-ve-yumusakcalar-tur-tanima-inaturalist' slug'i zaten kullanılıyor\",\"details\":null,\"request_id\":\"6bdb7188-71c4",
-  "foto_orkideler: ApiHata set oluşturma: HTTP 409 {\"success\":false,\"error\":{\"code\":\"CONFLICT\",\"message\":\"'yabani-orkideler-salep-orkideleri-tur-tanima-inaturalist' slug'i zaten kullanılıyor\",\"details\":null,\"request_id\":\"731497"
- ],
+ "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 109,
  "kalan_tarif": 29,
  "durum_sayilari": {
   "zayif": 34,
-  "yayimlandi": 31,
-  "hata": 12,
+  "yayimlandi": 34,
+  "hata": 9,
   "egitimde": 3,
   "bekliyor": 29
  },

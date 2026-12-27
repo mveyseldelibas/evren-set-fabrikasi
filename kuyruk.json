@@ -16935,10 +16935,27 @@
      "yayina_hazir": true
     },
     "yolov8s-cls": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a2b4ce-ca55-7832-852b-501479467bb6",
      "model_adi": "tr-kent-kuslari-inat-yolov8s-cls",
      "zaman": "2026-12-27T00:03:01Z",
+     "tekrar": 0,
+     "model_id": "01a2b4d3-113d-7422-a4d0-7ef41f3f8951",
+     "metrik": {
+      "top1": 0.62386,
+      "top5": 0.84817,
+      "precision": 0.6124,
+      "recall": 0.6077,
+      "kapi_olcusu": 0.6077
+     },
+     "cr": "0.77",
+     "yayina_hazir": true
+    },
+    "yolo11n-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2b608-bc5a-7e11-948c-a8f75ef152ee",
+     "model_adi": "tr-kent-kuslari-inat-yolo11n-cls",
+     "zaman": "2026-12-27T05:45:57Z",
      "tekrar": 0
     }
    }
@@ -17283,10 +17300,27 @@
      "yayina_hazir": true
     },
     "yolov8s-cls": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a2b4ce-dda9-7ac0-ab25-91fbdd635155",
      "model_adi": "tr-memeliler-inat-yolov8s-cls",
      "zaman": "2026-12-27T00:03:07Z",
+     "tekrar": 0,
+     "model_id": "01a2b4d1-776e-79f3-8e37-ceaa67d18a0c",
+     "metrik": {
+      "top1": 0.57291,
+      "top5": 0.85325,
+      "precision": 0.5788,
+      "recall": 0.5787,
+      "kapi_olcusu": 0.57291
+     },
+     "cr": "0.46",
+     "yayina_hazir": true
+    },
+    "yolo11n-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2b608-c8ae-77b2-8742-b543d02ca1b0",
+     "model_adi": "tr-memeliler-inat-yolo11n-cls",
+     "zaman": "2026-12-27T05:46:00Z",
      "tekrar": 0
     }
    }
@@ -17534,10 +17568,27 @@
      "yayina_hazir": true
     },
     "yolov8s-cls": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a2b4ce-ab9c-78e2-9cc6-a6487d223348",
      "model_adi": "tr-kaplumbaga-ikiyasamli-inat-yolov8s-cls",
      "zaman": "2026-12-27T00:02:54Z",
+     "tekrar": 0,
+     "model_id": "01a2b4d0-9e2a-71e2-a855-2ea9be9c6d15",
+     "metrik": {
+      "top1": 0.69831,
+      "top5": 0.94576,
+      "precision": 0.6727,
+      "recall": 0.6711,
+      "kapi_olcusu": 0.6711
+     },
+     "cr": "0.34",
+     "yayina_hazir": true
+    },
+    "yolo11n-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2b608-afec-7983-95cc-1ea592b2b7a5",
+     "model_adi": "tr-kaplumbaga-ikiyasamli-inat-yolo11n-cls",
+     "zaman": "2026-12-27T05:45:54Z",
      "tekrar": 0
     }
    }

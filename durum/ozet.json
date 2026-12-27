@@ -845,7 +845,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-27T00:03:16Z",
+ "son_calisma": "2026-12-27T00:03:20Z",
  "bu_calismada_yapilanlar": [
   "foto_turkiye_deniz_baliklari: kapılar geçildi, yayım penceresini bekliyor",
   "foto_sert_kabuklu_yumusakca: kapılar geçildi, yayım penceresini bekliyor",
@@ -958,6 +958,9 @@
   },
   "2026-12-26": {
    "puan_ilk": 31641
+  },
+  "2026-12-27": {
+   "puan_ilk": 32135
   }
  },
  "kuyruk_uyari_kalan": 29,

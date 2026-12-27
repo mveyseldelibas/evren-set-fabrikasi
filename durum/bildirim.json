@@ -29,6 +29,13 @@
    "mesaj": "Eğitim başladı: Kelebekler - Tür Tanıma (iNaturalist) (8635 öğe, ~2 CR)."
   },
   {
+   "id": "2026-12-27T20:38:57Z-basladi-foto_yusufcuklar",
+   "zaman": "2026-12-27T20:38:57Z",
+   "tur": "basladi",
+   "tarif": "foto_yusufcuklar",
+   "mesaj": "Eğitim başladı: Kız Böcekleri ve Yusufçuklar - Tür Tanıma (iNaturalist) (7450 öğe, ~2 CR)."
+  },
+  {
    "id": "2026-12-26T20:53:55Z-hata-foto_turkiye_deniz_baliklari",
    "zaman": "2026-12-26T20:53:55Z",
    "tur": "hata",
@@ -1613,13 +1620,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-09T20:52:06Z-yayimlandi-yangin_izi",
-   "zaman": "2026-12-09T20:52:06Z",
-   "tur": "yayimlandi",
-   "tarif": "yangin_izi",
-   "mesaj": "Yayımlandı: Türkiye Yangın İzi Segmentasyonu - Sentinel-2 SWIR sahte renk (EFFIS etiketli) (ölçü %81.0, 2396 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-yangin-izi-seg-sentinel2-yolo11s-seg"
-  },
-  {
    "id": "2026-12-09T20:52:06Z-kuyruk-",
    "zaman": "2026-12-09T20:52:06Z",
    "tur": "kuyruk",
@@ -2031,6 +2031,13 @@
    "tur": "basladi",
    "tarif": "foto_kelebekler",
    "mesaj": "Eğitim başladı: Kelebekler - Tür Tanıma (iNaturalist) (8635 öğe, ~2 CR)."
+  },
+  {
+   "id": "2026-12-27T20:38:57Z-basladi-foto_yusufcuklar",
+   "zaman": "2026-12-27T20:38:57Z",
+   "tur": "basladi",
+   "tarif": "foto_yusufcuklar",
+   "mesaj": "Eğitim başladı: Kız Böcekleri ve Yusufçuklar - Tür Tanıma (iNaturalist) (7450 öğe, ~2 CR)."
   }
  ]
 }

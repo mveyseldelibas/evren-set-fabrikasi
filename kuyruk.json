@@ -19066,7 +19066,7 @@
   },
   {
    "id": "foto_yusufcuklar",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "set_id": "01a2b935-6dd8-77d2-8f89-d81009ad3958",
    "set_slug": "kiz-bocekleri-ve-yusufcuklar-tur-tanima-inaturalist",
    "veri_ozeti": {
@@ -19396,7 +19396,8 @@
     "uretim_zamani": "2026-12-27T17:00Z"
    },
    "zamanlar": {
-    "yuklendi": "2026-12-27T20:38:40Z"
+    "yuklendi": "2026-12-27T20:38:40Z",
+    "egitimde": "2026-12-27T20:38:57Z"
    },
    "surum_id": "01a2b93a-121a-7760-b7e2-82fa46b6679c",
    "item_sayisi": 7450,
@@ -19405,7 +19406,11 @@
     "val": 1392,
     "test": 956,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a2b93a-36a8-7c53-a0e6-32d9f6258476",
+   "is_id": "01a2b93a-50c4-7ad3-bdd2-0ea24e0383c7",
+   "epok": 40,
+   "tahmin_cr": 0.84
   },
   {
    "id": "foto_kin_kanatlilar",

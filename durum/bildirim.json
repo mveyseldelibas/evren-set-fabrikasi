@@ -36,6 +36,13 @@
    "mesaj": "Eğitim başladı: Kız Böcekleri ve Yusufçuklar - Tür Tanıma (iNaturalist) (7450 öğe, ~2 CR)."
   },
   {
+   "id": "2026-12-27T20:43:25Z-basladi-foto_kin_kanatlilar",
+   "zaman": "2026-12-27T20:43:25Z",
+   "tur": "basladi",
+   "tarif": "foto_kin_kanatlilar",
+   "mesaj": "Eğitim başladı: Kın Kanatlı Böcekler - Tür Tanıma (iNaturalist) (5686 öğe, ~2 CR)."
+  },
+  {
    "id": "2026-12-26T20:53:55Z-hata-foto_turkiye_deniz_baliklari",
    "zaman": "2026-12-26T20:53:55Z",
    "tur": "hata",
@@ -1620,13 +1627,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-09T20:52:06Z-kuyruk-",
-   "zaman": "2026-12-09T20:52:06Z",
-   "tur": "kuyruk",
-   "tarif": "",
-   "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
-  },
-  {
    "id": "2026-12-10T01:01:50Z-kuyruk-",
    "zaman": "2026-12-10T01:01:50Z",
    "tur": "kuyruk",
@@ -2038,6 +2038,13 @@
    "tur": "basladi",
    "tarif": "foto_yusufcuklar",
    "mesaj": "Eğitim başladı: Kız Böcekleri ve Yusufçuklar - Tür Tanıma (iNaturalist) (7450 öğe, ~2 CR)."
+  },
+  {
+   "id": "2026-12-27T20:43:25Z-basladi-foto_kin_kanatlilar",
+   "zaman": "2026-12-27T20:43:25Z",
+   "tur": "basladi",
+   "tarif": "foto_kin_kanatlilar",
+   "mesaj": "Eğitim başladı: Kın Kanatlı Böcekler - Tür Tanıma (iNaturalist) (5686 öğe, ~2 CR)."
   }
  ]
 }

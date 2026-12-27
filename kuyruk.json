@@ -19414,7 +19414,7 @@
   },
   {
    "id": "foto_kin_kanatlilar",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "set_id": "01a2b93a-720f-7750-9e1f-b07aa27504c4",
    "set_slug": "kin-kanatli-bocekler-tur-tanima-inaturalist",
    "veri_ozeti": {
@@ -19706,7 +19706,8 @@
     "uretim_zamani": "2026-12-27T17:04Z"
    },
    "zamanlar": {
-    "yuklendi": "2026-12-27T20:43:13Z"
+    "yuklendi": "2026-12-27T20:43:13Z",
+    "egitimde": "2026-12-27T20:43:25Z"
    },
    "surum_id": "01a2b93e-3d96-7810-8bd3-96dc9b291c28",
    "item_sayisi": 5686,
@@ -19715,7 +19716,11 @@
     "val": 1380,
     "test": 569,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a2b93e-5973-7973-83c2-76428c2b53ea",
+   "is_id": "01a2b93e-6673-7793-8cdc-fb9b9b5aede2",
+   "epok": 40,
+   "tahmin_cr": 0.84
   },
   {
    "id": "foto_bitki_hastaliklari",

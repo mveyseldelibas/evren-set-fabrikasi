@@ -169,6 +169,11 @@
    "yeni_yukleme": 3,
    "set_yayin": 3,
    "model_yayin": 3
+  },
+  "2026-12-28": {
+   "yeni_yukleme": 0,
+   "set_yayin": 0,
+   "model_yayin": 0
   }
  },
  "yayinlananlar": [
@@ -907,31 +912,31 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-27T23:02:09Z",
+ "son_calisma": "2026-12-28T00:16:12Z",
  "bu_calismada_yapilanlar": [
-  "foto_turkiye_deniz_baliklari: kapılar geçildi, yayım penceresini bekliyor",
-  "foto_sert_kabuklu_yumusakca: kapılar geçildi, yayım penceresini bekliyor",
-  "foto_orkideler: kapılar geçildi, yayım penceresini bekliyor",
-  "foto_kelebekler: veri kuruluyor",
-  "foto_yusufcuklar: veri kuruluyor",
-  "foto_kin_kanatlilar: veri kuruluyor",
-  "pencere dışı (02:01 TSİ) ve bugünkü kazanç 0 < 100; sonraki koşuya bırakıldı",
-  "foto_kelebekler: ertelendi (CR penceresi kaçtı; yükleme yarın gece)",
-  "foto_yusufcuklar: ertelendi (CR penceresi kaçtı; yükleme yarın gece)",
-  "foto_kin_kanatlilar: ertelendi (CR penceresi kaçtı; yükleme yarın gece)",
-  "yayım gece penceresini bekliyor (02:02 TSİ): ['foto_turkiye_deniz_baliklari', 'foto_sert_kabuklu_yumusakca', 'foto_orkideler']",
+  "depo kapısı: depo durumu ölçülemedi, normal devam",
+  "foto_kelebekler: kapılar geçildi, yayım penceresini bekliyor",
+  "foto_yusufcuklar: kapılar geçildi, yayım penceresini bekliyor",
+  "foto_kin_kanatlilar: kapılar geçildi, yayım penceresini bekliyor",
+  "foto_turkiye_deniz_baliklari: karşılaştırma bitti (yolo11m-cls %67.3)",
+  "foto_sert_kabuklu_yumusakca: karşılaştırma bitti (yolo11m-cls %78.0)",
+  "foto_orkideler: karşılaştırma bitti (yolo11m-cls %81.2)",
+  "foto_orkideler: karşılaştırma eğitimi başladı (yolov8s-cls)",
+  "foto_sert_kabuklu_yumusakca: karşılaştırma eğitimi başladı (yolov8s-cls)",
+  "foto_turkiye_deniz_baliklari: karşılaştırma eğitimi başladı (yolov8s-cls)",
+  "yayım gece penceresini bekliyor (03:16 TSİ): ['foto_kelebekler', 'foto_yusufcuklar', 'foto_kin_kanatlilar']",
   "başlangıç modelleri gece penceresini bekliyor: ['foto_yirtici_kuslar']",
-  "karşılaştırma yayımı gece penceresini bekliyor: ['foto_zehirli_bitkiler:yolo11m-cls', 'foto_zehirli_bitkiler:yolo26s-cls', 'foto_istilaci_deniz:yolo26s-cls', 'foto_tarla_bahce_zararlilari:yolo11m-cls', 'foto_faydali_bocekler:yolov8s-cls', 'foto_istilaci_kara_tatlisu:yolov8s-cls', 'foto_tibbi_aromatik:yolo11m-cls', 'foto_akrep_orumcek:yolov8s-cls', 'foto_istilaci_bitkiler:yolo26s-cls', 'foto_tozlayicilar:yolo11m-cls', 'foto_tozlayicilar:yolo26s-cls', 'foto_kaplumbaga_kurbaga:yolov8s-cls', 'foto_kaplumbaga_kurbaga:yolo11m-cls', 'foto_kent_kuslari:yolo11m-cls', 'foto_sulak_alan_kuslari:yolo11m-cls', 'foto_sulak_alan_kuslari:yolo26s-cls', 'foto_sulak_alan_kuslari:yolov8s-cls', 'foto_kent_kuslari:yolo26s-cls', 'foto_kent_kuslari:yolov8s-cls', 'foto_turkiye_memelileri:yolo26s-cls', 'foto_turkiye_memelileri:yolov8s-cls', 'foto_turkiye_memelileri:yolo11m-cls', 'foto_orman_zararlilari:yolo11n-cls', 'foto_zehirli_bitkiler:yolo11n-cls', 'foto_faydali_bocekler:yolo11n-cls', 'foto_sokan_deniz_canlilari:yolo11n-cls', 'foto_tarla_bahce_zararlilari:yolo11n-cls', 'foto_istilaci_kara_tatlisu:yolo11n-cls', 'foto_istilaci_bitkiler:yolo11n-cls', 'foto_tarla_yabanci_otlari:yolo11n-cls', 'foto_tibbi_aromatik:yolo11n-cls', 'foto_istilaci_deniz:yolo11n-cls', 'naip_mezarlik:yolo11n-seg', 'iha_open_cities_bina:yolo11n-seg', 'arazi_kullanimi_osm_siniflandirma:yolo11n-cls', 'foto_akrep_orumcek:yolo11n-cls', 'naip_depolama_tanki:yolo11n-seg', 'foto_tozlayicilar:yolo11n-cls', 'naip_golet:yolo11n-seg', 'urun_turu_siniflandirma:yolo11n-cls', 'atiksu_aritma:yolo11n-seg', 'mezarlik:yolo11n-seg', 'foto_kaplumbaga_kurbaga:yolo11n-cls', 'naip_akaryakit_istasyonu:yolo11n-seg', 'naip_havaalani_apron:yolo11n-seg', 'naip_ahir:yolo11n-seg', 'foto_sulak_alan_kuslari:yolo11n-cls', 'foto_kent_kuslari:yolo11n-cls', 'gunes_enerjisi:yolo11n-seg', 'naip_meyve_bahcesi_bag:yolo11n-seg', 'futbol_sahasi:yolo11n-seg', 'foto_turkiye_memelileri:yolo11n-cls']"
+  "karşılaştırma yayımı gece penceresini bekliyor: ['foto_zehirli_bitkiler:yolo11m-cls', 'foto_zehirli_bitkiler:yolo26s-cls', 'foto_istilaci_deniz:yolo26s-cls', 'foto_tarla_bahce_zararlilari:yolo11m-cls', 'foto_faydali_bocekler:yolov8s-cls', 'foto_istilaci_kara_tatlisu:yolov8s-cls', 'foto_tibbi_aromatik:yolo11m-cls', 'foto_akrep_orumcek:yolov8s-cls', 'foto_istilaci_bitkiler:yolo26s-cls', 'foto_tozlayicilar:yolo11m-cls', 'foto_sert_kabuklu_yumusakca:yolo11m-cls', 'foto_tozlayicilar:yolo26s-cls', 'foto_kaplumbaga_kurbaga:yolov8s-cls', 'foto_kaplumbaga_kurbaga:yolo11m-cls', 'foto_kent_kuslari:yolo11m-cls', 'foto_sulak_alan_kuslari:yolo11m-cls', 'foto_sulak_alan_kuslari:yolo26s-cls', 'foto_sulak_alan_kuslari:yolov8s-cls', 'foto_kent_kuslari:yolo26s-cls', 'foto_kent_kuslari:yolov8s-cls', 'foto_turkiye_memelileri:yolo26s-cls', 'foto_turkiye_memelileri:yolov8s-cls', 'foto_turkiye_memelileri:yolo11m-cls', 'foto_orman_zararlilari:yolo11n-cls', 'foto_zehirli_bitkiler:yolo11n-cls', 'foto_faydali_bocekler:yolo11n-cls', 'foto_sokan_deniz_canlilari:yolo11n-cls', 'foto_tarla_bahce_zararlilari:yolo11n-cls', 'foto_istilaci_kara_tatlisu:yolo11n-cls', 'foto_istilaci_bitkiler:yolo11n-cls', 'foto_tarla_yabanci_otlari:yolo11n-cls', 'foto_tibbi_aromatik:yolo11n-cls', 'foto_istilaci_deniz:yolo11n-cls', 'naip_mezarlik:yolo11n-seg', 'iha_open_cities_bina:yolo11n-seg', 'arazi_kullanimi_osm_siniflandirma:yolo11n-cls', 'foto_akrep_orumcek:yolo11n-cls', 'naip_depolama_tanki:yolo11n-seg', 'foto_tozlayicilar:yolo11n-cls', 'naip_golet:yolo11n-seg', 'urun_turu_siniflandirma:yolo11n-cls', 'atiksu_aritma:yolo11n-seg', 'mezarlik:yolo11n-seg', 'foto_kaplumbaga_kurbaga:yolo11n-cls', 'naip_akaryakit_istasyonu:yolo11n-seg', 'naip_havaalani_apron:yolo11n-seg', 'naip_ahir:yolo11n-seg', 'foto_sulak_alan_kuslari:yolo11n-cls', 'foto_kent_kuslari:yolo11n-cls', 'gunes_enerjisi:yolo11n-seg', 'naip_meyve_bahcesi_bag:yolo11n-seg', 'futbol_sahasi:yolo11n-seg', 'foto_turkiye_memelileri:yolo11n-cls']"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 109,
- "kalan_tarif": 29,
+ "kalan_tarif": 26,
  "durum_sayilari": {
   "zayif": 34,
-  "yayimlandi": 34,
+  "yayimlandi": 37,
   "hata": 9,
   "egitimde": 3,
-  "bekliyor": 29
+  "bekliyor": 26
  },
  "telegram_gunluk": {
   "2026-11-30": {
@@ -1026,6 +1031,6 @@
    "puan_ilk": 32135
   }
  },
- "kuyruk_uyari_kalan": 29,
+ "kuyruk_uyari_kalan": 26,
  "depo_dolu": false
 }

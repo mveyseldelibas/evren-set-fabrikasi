@@ -20787,7 +20787,12 @@
   },
   {
    "id": "foto_su_bocekleri",
-   "durum": "bekliyor"
+   "durum": "bekliyor",
+   "kurulum": {
+    "varlik": "foto_su_bocekleri-2026-12-28.tar",
+    "zaman": "2026-12-28T21:00:34Z",
+    "goruntu": 4582
+   }
   },
   {
    "id": "foto_kiyi_kuslari",

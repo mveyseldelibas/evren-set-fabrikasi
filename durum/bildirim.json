@@ -1,6 +1,27 @@
 {
  "mesajlar": [
   {
+   "id": "2026-12-28T20:20:18Z-yayimlandi-foto_kelebekler",
+   "zaman": "2026-12-28T20:20:18Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_kelebekler",
+   "mesaj": "Yayımlandı: Kelebekler - Tür Tanıma (iNaturalist) (ölçü %86.2, 8635 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-kelebekler-inat-yolo11s-cls"
+  },
+  {
+   "id": "2026-12-28T20:20:46Z-yayimlandi-foto_yusufcuklar",
+   "zaman": "2026-12-28T20:20:46Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_yusufcuklar",
+   "mesaj": "Yayımlandı: Kız Böcekleri ve Yusufçuklar - Tür Tanıma (iNaturalist) (ölçü %69.8, 7450 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-yusufcuklar-inat-yolo11s-cls"
+  },
+  {
+   "id": "2026-12-28T20:21:08Z-yayimlandi-foto_kin_kanatlilar",
+   "zaman": "2026-12-28T20:21:08Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_kin_kanatlilar",
+   "mesaj": "Yayımlandı: Kın Kanatlı Böcekler - Tür Tanıma (iNaturalist) (ölçü %85.7, 5686 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-kin-kanatlilar-inat-yolo11s-cls"
+  },
+  {
    "id": "2026-12-27T20:25:46Z-yayimlandi-foto_turkiye_deniz_baliklari",
    "zaman": "2026-12-27T20:25:46Z",
    "tur": "yayimlandi",
@@ -1627,27 +1648,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-26T20:30:46Z-basladi-foto_turkiye_deniz_baliklari",
-   "zaman": "2026-12-26T20:30:46Z",
-   "tur": "basladi",
-   "tarif": "foto_turkiye_deniz_baliklari",
-   "mesaj": "Eğitim başladı: Türkiye Denizlerinin Balıkları - Tür Tanıma (iNaturalist) (5119 öğe, ~2 CR)."
-  },
-  {
-   "id": "2026-12-26T20:36:12Z-basladi-foto_sert_kabuklu_yumusakca",
-   "zaman": "2026-12-26T20:36:12Z",
-   "tur": "basladi",
-   "tarif": "foto_sert_kabuklu_yumusakca",
-   "mesaj": "Eğitim başladı: Kabuklular ve Yumuşakçalar - Tür Tanıma (iNaturalist) (5894 öğe, ~2 CR)."
-  },
-  {
-   "id": "2026-12-26T20:41:51Z-basladi-foto_orkideler",
-   "zaman": "2026-12-26T20:41:51Z",
-   "tur": "basladi",
-   "tarif": "foto_orkideler",
-   "mesaj": "Eğitim başladı: Yabani Orkideler (Salep Orkideleri) - Tür Tanıma (iNaturalist) (7609 öğe, ~2 CR)."
-  },
-  {
    "id": "2026-12-22T20:25:23Z-yayimlandi-foto_tarla_yabanci_otlari",
    "zaman": "2026-12-22T20:25:23Z",
    "tur": "yayimlandi",
@@ -2045,6 +2045,27 @@
    "tur": "kuyruk",
    "tarif": "",
    "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
+  },
+  {
+   "id": "2026-12-28T20:20:18Z-yayimlandi-foto_kelebekler",
+   "zaman": "2026-12-28T20:20:18Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_kelebekler",
+   "mesaj": "Yayımlandı: Kelebekler - Tür Tanıma (iNaturalist) (ölçü %86.2, 8635 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-kelebekler-inat-yolo11s-cls"
+  },
+  {
+   "id": "2026-12-28T20:20:46Z-yayimlandi-foto_yusufcuklar",
+   "zaman": "2026-12-28T20:20:46Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_yusufcuklar",
+   "mesaj": "Yayımlandı: Kız Böcekleri ve Yusufçuklar - Tür Tanıma (iNaturalist) (ölçü %69.8, 7450 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-yusufcuklar-inat-yolo11s-cls"
+  },
+  {
+   "id": "2026-12-28T20:21:08Z-yayimlandi-foto_kin_kanatlilar",
+   "zaman": "2026-12-28T20:21:08Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_kin_kanatlilar",
+   "mesaj": "Yayımlandı: Kın Kanatlı Böcekler - Tür Tanıma (iNaturalist) (ölçü %85.7, 5686 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-kin-kanatlilar-inat-yolo11s-cls"
   }
  ]
 }

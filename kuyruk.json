@@ -18826,7 +18826,7 @@
   },
   {
    "id": "foto_kelebekler",
-   "durum": "egitimde",
+   "durum": "yayimlandi",
    "set_id": "01a2b92f-9b51-74f3-9325-40f84665182a",
    "set_slug": "kelebekler-tur-tanima-inaturalist",
    "veri_ozeti": {
@@ -19194,7 +19194,8 @@
    },
    "zamanlar": {
     "yuklendi": "2026-12-27T20:33:23Z",
-    "egitimde": "2026-12-27T20:33:32Z"
+    "egitimde": "2026-12-27T20:33:32Z",
+    "yayimlandi": "2026-12-28T20:20:18Z"
    },
    "surum_id": "01a2b935-3a5a-7343-9c58-9a9a0ac4d833",
    "item_sayisi": 8635,
@@ -19216,12 +19217,11 @@
     "recall": 0.8619,
     "kapi_olcusu": 0.8619
    },
-   "cr_gercek": "0.88",
-   "yayina_hazir": true
+   "cr_gercek": "0.88"
   },
   {
    "id": "foto_yusufcuklar",
-   "durum": "egitimde",
+   "durum": "yayimlandi",
    "set_id": "01a2b935-6dd8-77d2-8f89-d81009ad3958",
    "set_slug": "kiz-bocekleri-ve-yusufcuklar-tur-tanima-inaturalist",
    "veri_ozeti": {
@@ -19552,7 +19552,8 @@
    },
    "zamanlar": {
     "yuklendi": "2026-12-27T20:38:40Z",
-    "egitimde": "2026-12-27T20:38:57Z"
+    "egitimde": "2026-12-27T20:38:57Z",
+    "yayimlandi": "2026-12-28T20:20:46Z"
    },
    "surum_id": "01a2b93a-121a-7760-b7e2-82fa46b6679c",
    "item_sayisi": 7450,
@@ -19574,12 +19575,11 @@
     "recall": 0.6978,
     "kapi_olcusu": 0.6978
    },
-   "cr_gercek": "0.67",
-   "yayina_hazir": true
+   "cr_gercek": "0.67"
   },
   {
    "id": "foto_kin_kanatlilar",
-   "durum": "egitimde",
+   "durum": "yayimlandi",
    "set_id": "01a2b93a-720f-7750-9e1f-b07aa27504c4",
    "set_slug": "kin-kanatli-bocekler-tur-tanima-inaturalist",
    "veri_ozeti": {
@@ -19872,7 +19872,8 @@
    },
    "zamanlar": {
     "yuklendi": "2026-12-27T20:43:13Z",
-    "egitimde": "2026-12-27T20:43:25Z"
+    "egitimde": "2026-12-27T20:43:25Z",
+    "yayimlandi": "2026-12-28T20:21:08Z"
    },
    "surum_id": "01a2b93e-3d96-7810-8bd3-96dc9b291c28",
    "item_sayisi": 5686,
@@ -19894,12 +19895,296 @@
     "recall": 0.8571,
     "kapi_olcusu": 0.8571
    },
-   "cr_gercek": "0.55",
-   "yayina_hazir": true
+   "cr_gercek": "0.55"
   },
   {
    "id": "foto_bitki_hastaliklari",
-   "durum": "bekliyor"
+   "durum": "yuklendi",
+   "set_id": "01a2be50-6866-7e41-9392-75c9ef3a4400",
+   "set_slug": "bitki-hastalik-belirtileri-ve-galleri-tur-tanima-inaturalist",
+   "veri_ozeti": {
+    "tarif": "foto_bitki_hastaliklari",
+    "siniflar": [
+     "Aceria",
+     "Andricus_kollari",
+     "Andricus_quercuscalicis",
+     "Biorhiza_pallida",
+     "Claviceps_purpurea",
+     "Coleosporium",
+     "Cronartium",
+     "Cynips_quercusfolii",
+     "Dasineura",
+     "Diplolepis_rosae",
+     "Eriophyes_tiliae",
+     "Erysiphe_heraclei",
+     "Exobasidium",
+     "Golovinomyces",
+     "Gymnosporangium_clavariiforme",
+     "Gymnosporangium_sabinae",
+     "Melampsora",
+     "Pemphigus_spyrothecae",
+     "Phragmidium",
+     "Podosphaera",
+     "Puccinia_coronata",
+     "Puccinia_hieracii",
+     "Puccinia_malvacearum",
+     "Rhytisma_acerinum",
+     "Taphrina_deformans",
+     "Taphrina_pruni",
+     "Tranzschelia",
+     "Ustilago"
+    ],
+    "dusen_siniflar": [
+     "Uromyces"
+    ],
+    "dusen_nedenleri": [
+     [
+      "Uromyces",
+      "GBIF'te eşleşmedi"
+     ]
+    ],
+    "goruntu_bolum": {
+     "test": 688,
+     "val": 1031,
+     "train": 4216
+    },
+    "goruntu_toplam": 5935,
+    "pencere_bolum": {
+     "test": 688,
+     "val": 1031,
+     "train": 4216
+    },
+    "pencere_toplam": 5935,
+    "etiket_satiri_bolum_sinif": {
+     "test": {
+      "Taphrina_deformans": 32,
+      "Puccinia_malvacearum": 18,
+      "Puccinia_coronata": 29,
+      "Podosphaera": 23,
+      "Gymnosporangium_sabinae": 27,
+      "Gymnosporangium_clavariiforme": 8,
+      "Melampsora": 23,
+      "Phragmidium": 21,
+      "Rhytisma_acerinum": 30,
+      "Exobasidium": 28,
+      "Taphrina_pruni": 27,
+      "Cronartium": 24,
+      "Coleosporium": 35,
+      "Tranzschelia": 22,
+      "Erysiphe_heraclei": 23,
+      "Golovinomyces": 12,
+      "Puccinia_hieracii": 6,
+      "Ustilago": 36,
+      "Claviceps_purpurea": 23,
+      "Eriophyes_tiliae": 32,
+      "Aceria": 26,
+      "Diplolepis_rosae": 26,
+      "Cynips_quercusfolii": 24,
+      "Andricus_kollari": 24,
+      "Pemphigus_spyrothecae": 24,
+      "Biorhiza_pallida": 32,
+      "Dasineura": 28,
+      "Andricus_quercuscalicis": 25
+     },
+     "val": {
+      "Taphrina_deformans": 51,
+      "Puccinia_malvacearum": 33,
+      "Puccinia_coronata": 43,
+      "Podosphaera": 36,
+      "Gymnosporangium_sabinae": 47,
+      "Gymnosporangium_clavariiforme": 43,
+      "Melampsora": 47,
+      "Phragmidium": 45,
+      "Rhytisma_acerinum": 37,
+      "Exobasidium": 46,
+      "Taphrina_pruni": 28,
+      "Cronartium": 40,
+      "Coleosporium": 45,
+      "Tranzschelia": 41,
+      "Erysiphe_heraclei": 31,
+      "Golovinomyces": 34,
+      "Puccinia_hieracii": 13,
+      "Ustilago": 23,
+      "Claviceps_purpurea": 31,
+      "Eriophyes_tiliae": 25,
+      "Aceria": 19,
+      "Diplolepis_rosae": 44,
+      "Cynips_quercusfolii": 62,
+      "Andricus_kollari": 43,
+      "Pemphigus_spyrothecae": 28,
+      "Biorhiza_pallida": 40,
+      "Dasineura": 21,
+      "Andricus_quercuscalicis": 35
+     },
+     "train": {
+      "Taphrina_deformans": 137,
+      "Puccinia_malvacearum": 169,
+      "Puccinia_coronata": 148,
+      "Podosphaera": 161,
+      "Gymnosporangium_sabinae": 146,
+      "Gymnosporangium_clavariiforme": 129,
+      "Melampsora": 150,
+      "Phragmidium": 154,
+      "Rhytisma_acerinum": 153,
+      "Exobasidium": 146,
+      "Taphrina_pruni": 165,
+      "Cronartium": 156,
+      "Coleosporium": 140,
+      "Tranzschelia": 109,
+      "Erysiphe_heraclei": 166,
+      "Golovinomyces": 174,
+      "Puccinia_hieracii": 80,
+      "Ustilago": 161,
+      "Claviceps_purpurea": 166,
+      "Eriophyes_tiliae": 163,
+      "Aceria": 175,
+      "Diplolepis_rosae": 150,
+      "Cynips_quercusfolii": 134,
+      "Andricus_kollari": 153,
+      "Pemphigus_spyrothecae": 152,
+      "Biorhiza_pallida": 148,
+      "Dasineura": 171,
+      "Andricus_quercuscalicis": 160
+     }
+    },
+    "goruntu_sayisi_sinifi_iceren": {
+     "test": {
+      "Taphrina_deformans": 32,
+      "Puccinia_malvacearum": 18,
+      "Puccinia_coronata": 29,
+      "Podosphaera": 23,
+      "Gymnosporangium_sabinae": 27,
+      "Gymnosporangium_clavariiforme": 8,
+      "Melampsora": 23,
+      "Phragmidium": 21,
+      "Rhytisma_acerinum": 30,
+      "Exobasidium": 28,
+      "Taphrina_pruni": 27,
+      "Cronartium": 24,
+      "Coleosporium": 35,
+      "Tranzschelia": 22,
+      "Erysiphe_heraclei": 23,
+      "Golovinomyces": 12,
+      "Puccinia_hieracii": 6,
+      "Ustilago": 36,
+      "Claviceps_purpurea": 23,
+      "Eriophyes_tiliae": 32,
+      "Aceria": 26,
+      "Diplolepis_rosae": 26,
+      "Cynips_quercusfolii": 24,
+      "Andricus_kollari": 24,
+      "Pemphigus_spyrothecae": 24,
+      "Biorhiza_pallida": 32,
+      "Dasineura": 28,
+      "Andricus_quercuscalicis": 25
+     },
+     "val": {
+      "Taphrina_deformans": 51,
+      "Puccinia_malvacearum": 33,
+      "Puccinia_coronata": 43,
+      "Podosphaera": 36,
+      "Gymnosporangium_sabinae": 47,
+      "Gymnosporangium_clavariiforme": 43,
+      "Melampsora": 47,
+      "Phragmidium": 45,
+      "Rhytisma_acerinum": 37,
+      "Exobasidium": 46,
+      "Taphrina_pruni": 28,
+      "Cronartium": 40,
+      "Coleosporium": 45,
+      "Tranzschelia": 41,
+      "Erysiphe_heraclei": 31,
+      "Golovinomyces": 34,
+      "Puccinia_hieracii": 13,
+      "Ustilago": 23,
+      "Claviceps_purpurea": 31,
+      "Eriophyes_tiliae": 25,
+      "Aceria": 19,
+      "Diplolepis_rosae": 44,
+      "Cynips_quercusfolii": 62,
+      "Andricus_kollari": 43,
+      "Pemphigus_spyrothecae": 28,
+      "Biorhiza_pallida": 40,
+      "Dasineura": 21,
+      "Andricus_quercuscalicis": 35
+     },
+     "train": {
+      "Taphrina_deformans": 137,
+      "Puccinia_malvacearum": 169,
+      "Puccinia_coronata": 148,
+      "Podosphaera": 161,
+      "Gymnosporangium_sabinae": 146,
+      "Gymnosporangium_clavariiforme": 129,
+      "Melampsora": 150,
+      "Phragmidium": 154,
+      "Rhytisma_acerinum": 153,
+      "Exobasidium": 146,
+      "Taphrina_pruni": 165,
+      "Cronartium": 156,
+      "Coleosporium": 140,
+      "Tranzschelia": 109,
+      "Erysiphe_heraclei": 166,
+      "Golovinomyces": 174,
+      "Puccinia_hieracii": 80,
+      "Ustilago": 161,
+      "Claviceps_purpurea": 166,
+      "Eriophyes_tiliae": 163,
+      "Aceria": 175,
+      "Diplolepis_rosae": 150,
+      "Cynips_quercusfolii": 134,
+      "Andricus_kollari": 153,
+      "Pemphigus_spyrothecae": 152,
+      "Biorhiza_pallida": 148,
+      "Dasineura": 171,
+      "Andricus_quercuscalicis": 160
+     }
+    },
+    "valde_ornegi_olmayan": [],
+    "lisans_dagilimi": {
+     "CC0-1.0": 1320,
+     "CC-BY-4.0": 4615
+    },
+    "ulke_ilk10": {
+     "GB": 1948,
+     "US": 1157,
+     "DE": 420,
+     "FR": 250,
+     "CA": 211,
+     "RU": 204,
+     "NZ": 194,
+     "AT": 173,
+     "?": 164,
+     "UA": 120
+    },
+    "tr_payi": 0.0,
+    "on_yil_dagilimi": {
+     "1990'lar": 1,
+     "2000'lar": 31,
+     "2010'lar": 572,
+     "2020'lar": 5331
+    },
+    "kaynak_satiri": "Kaynak: iNaturalist araştırma düzeyi gözlemleri (GBIF API ile listelendi)",
+    "atlanan_ve_sayaclar": {
+     "ham": 21418,
+     "konum_gizli_alindi": 498,
+     "iucn_tehdit_alindi": 0,
+     "lisansli_foto_yok": 5575,
+     "uygun": 12159,
+     "gozlemci_tavani": 2570
+    },
+    "uretim_zamani": "2026-12-28T15:38Z"
+   },
+   "zamanlar": {
+    "yuklendi": "2026-12-28T20:26:09Z"
+   },
+   "surum_id": "01a2be54-f62a-7ea2-bb71-c58f020499aa",
+   "item_sayisi": 5934,
+   "bolum_ayari": {
+    "train": 4215,
+    "val": 1031,
+    "test": 688,
+    "unassigned": 0
+   }
   },
   {
    "id": "foto_kertenkeleler",

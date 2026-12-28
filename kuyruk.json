@@ -20796,7 +20796,12 @@
   },
   {
    "id": "foto_kiyi_kuslari",
-   "durum": "bekliyor"
+   "durum": "bekliyor",
+   "kurulum": {
+    "varlik": "foto_kiyi_kuslari-2026-12-28.tar",
+    "zaman": "2026-12-28T21:05:55Z",
+    "goruntu": 6073
+   }
   },
   {
    "id": "foto_kir_orman_kuslari",

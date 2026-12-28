@@ -969,10 +969,12 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-28T21:00:35Z",
+ "son_calisma": "2026-12-28T21:05:56Z",
  "bu_calismada_yapilanlar": [
   "foto_su_bocekleri: veri kuruluyor",
-  "foto_su_bocekleri: kuruldu ve saklandı (4582 görüntü)"
+  "foto_su_bocekleri: kuruldu ve saklandı (4582 görüntü)",
+  "foto_kiyi_kuslari: veri kuruluyor",
+  "foto_kiyi_kuslari: kuruldu ve saklandı (6073 görüntü)"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 109,

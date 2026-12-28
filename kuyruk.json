@@ -20805,7 +20805,12 @@
   },
   {
    "id": "foto_kir_orman_kuslari",
-   "durum": "bekliyor"
+   "durum": "bekliyor",
+   "kurulum": {
+    "varlik": "foto_kir_orman_kuslari-2026-12-28.tar",
+    "zaman": "2026-12-28T21:18:59Z",
+    "goruntu": 13941
+   }
   },
   {
    "id": "foto_av_kuslari",

@@ -18031,6 +18031,11 @@
      },
      "cr": "0.35",
      "yayina_hazir": true
+    },
+    "yolo26s-cls": {
+     "durum": "gecersiz",
+     "neden": "['Aynı anda en fazla 5 eğitim işiniz olabilir (şu an 5). Yeni iş için mevcut işlerden birinin bitmesini bekleyin veya birini durdurun.']",
+     "zaman": "2026-12-28T20:37:18Z"
     }
    }
   },
@@ -18389,6 +18394,13 @@
      },
      "cr": "0.39",
      "yayina_hazir": true
+    },
+    "yolo11n-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2be5f-2555-7fe1-b28e-4e9bcedd92ba",
+     "model_adi": "tr-kabuklu-yumusakca-inat-yolo11n-cls",
+     "zaman": "2026-12-28T20:37:16Z",
+     "tekrar": 0
     }
    }
   },
@@ -18821,6 +18833,11 @@
      },
      "cr": "0.49",
      "yayina_hazir": true
+    },
+    "yolo26s-cls": {
+     "durum": "gecersiz",
+     "neden": "['Aynı anda en fazla 5 eğitim işiniz olabilir (şu an 5). Yeni iş için mevcut işlerden birinin bitmesini bekleyin veya birini durdurun.']",
+     "zaman": "2026-12-28T20:37:17Z"
     }
    }
   },
@@ -19217,7 +19234,17 @@
     "recall": 0.8619,
     "kapi_olcusu": 0.8619
    },
-   "cr_gercek": "0.88"
+   "cr_gercek": "0.88",
+   "proje_acik": "2026-12-28T20:37:04Z",
+   "karsilastirma": {
+    "yolo11m-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2be5e-fd57-7d40-b278-4af052beb34b",
+     "model_adi": "tr-kelebekler-inat-yolo11m-cls",
+     "zaman": "2026-12-28T20:37:07Z",
+     "tekrar": 0
+    }
+   }
   },
   {
    "id": "foto_yusufcuklar",
@@ -19575,7 +19602,17 @@
     "recall": 0.6978,
     "kapi_olcusu": 0.6978
    },
-   "cr_gercek": "0.67"
+   "cr_gercek": "0.67",
+   "proje_acik": "2026-12-28T20:37:12Z",
+   "karsilastirma": {
+    "yolo11m-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2be5f-1cef-7093-9215-7648b395601c",
+     "model_adi": "tr-yusufcuklar-inat-yolo11m-cls",
+     "zaman": "2026-12-28T20:37:14Z",
+     "tekrar": 0
+    }
+   }
   },
   {
    "id": "foto_kin_kanatlilar",
@@ -19895,7 +19932,17 @@
     "recall": 0.8571,
     "kapi_olcusu": 0.8571
    },
-   "cr_gercek": "0.55"
+   "cr_gercek": "0.55",
+   "proje_acik": "2026-12-28T20:37:08Z",
+   "karsilastirma": {
+    "yolo11m-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2be5f-0c5c-7553-b83c-b344024f5a96",
+     "model_adi": "tr-kin-kanatlilar-inat-yolo11m-cls",
+     "zaman": "2026-12-28T20:37:11Z",
+     "tekrar": 0
+    }
+   }
   },
   {
    "id": "foto_bitki_hastaliklari",

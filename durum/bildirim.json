@@ -1669,48 +1669,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-23T20:42:10Z-basladi-foto_faydali_bocekler",
-   "zaman": "2026-12-23T20:42:10Z",
-   "tur": "basladi",
-   "tarif": "foto_faydali_bocekler",
-   "mesaj": "Eğitim başladı: Faydalı Böcekler ve Doğal Düşmanlar - Tür Tanıma (iNaturalist) (5035 öğe, ~2 CR)."
-  },
-  {
-   "id": "2026-12-20T20:37:31Z-basladi-foto_istilaci_bitkiler",
-   "zaman": "2026-12-20T20:37:31Z",
-   "tur": "basladi",
-   "tarif": "foto_istilaci_bitkiler",
-   "mesaj": "Eğitim başladı: İstilacı Yabancı Bitkiler - Tür Tanıma (iNaturalist) (6980 öğe, ~2 CR)."
-  },
-  {
-   "id": "2026-12-07T20:35:40Z-basladi-naip_mezarlik",
-   "zaman": "2026-12-07T20:35:40Z",
-   "tur": "basladi",
-   "tarif": "naip_mezarlik",
-   "mesaj": "Eğitim başladı: Mezarlık Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (1297 öğe, ~3 CR)."
-  },
-  {
-   "id": "2026-12-26T20:53:55Z-hata-foto_turkiye_deniz_baliklari",
-   "zaman": "2026-12-26T20:53:55Z",
-   "tur": "hata",
-   "tarif": "foto_turkiye_deniz_baliklari",
-   "mesaj": "Tarif başarısız: foto_turkiye_deniz_baliklari (ApiHata: set oluşturma: HTTP 409 {\"success\":false,\"error\":{\"code\":\"CONFLICT\",\"message\":\"'turkiye-denizlerinin-baliklari-tur-tanim)."
-  },
-  {
-   "id": "2026-11-28T18:42:14Z-zayif-orman",
-   "zaman": "2026-11-28T18:42:14Z",
-   "tur": "zayif",
-   "tarif": "orman",
-   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Orman Alanı Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.292 < 0.50)."
-  },
-  {
-   "id": "2026-11-28T18:42:20Z-zayif-tarim_arazisi",
-   "zaman": "2026-11-28T18:42:20Z",
-   "tur": "zayif",
-   "tarif": "tarim_arazisi",
-   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Tarım Arazisi (Tarla) Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.228 < 0.50)."
-  },
-  {
    "id": "2026-11-28T18:42:29Z-zayif-konut_alani",
    "zaman": "2026-11-28T18:42:29Z",
    "tur": "zayif",
@@ -2087,6 +2045,48 @@
    "tur": "hata",
    "tarif": "foto_kene_vektor",
    "mesaj": "Tarif başarısız: foto_kene_vektor (RuntimeError: train-00000 yüklenemedi)."
+  },
+  {
+   "id": "2026-12-22T20:54:04Z-hata-foto_ev_depo_zararlilari",
+   "zaman": "2026-12-22T20:54:04Z",
+   "tur": "hata",
+   "tarif": "foto_ev_depo_zararlilari",
+   "mesaj": "Tarif başarısız: foto_ev_depo_zararlilari (RuntimeError: train-00300 yüklenemedi)."
+  },
+  {
+   "id": "2026-12-22T21:06:42Z-hata-foto_agac_turleri",
+   "zaman": "2026-12-22T21:06:42Z",
+   "tur": "hata",
+   "tarif": "foto_agac_turleri",
+   "mesaj": "Tarif başarısız: foto_agac_turleri (RuntimeError: train-00000 yüklenemedi)."
+  },
+  {
+   "id": "2026-12-19T20:39:02Z-yayimlandi-naip_tenis_kortu",
+   "zaman": "2026-12-19T20:39:02Z",
+   "tur": "yayimlandi",
+   "tarif": "naip_tenis_kortu",
+   "mesaj": "Ek mimari açıldı: naip_tenis_kortu yolo11n-seg (%80.3)."
+  },
+  {
+   "id": "2026-12-20T20:22:41Z-basladi-foto_sokan_deniz_canlilari",
+   "zaman": "2026-12-20T20:22:41Z",
+   "tur": "basladi",
+   "tarif": "foto_sokan_deniz_canlilari",
+   "mesaj": "Eğitim başladı: Sokan ve Zehirli Deniz Canlıları - Tür Tanıma (iNaturalist) (3143 öğe, ~2 CR)."
+  },
+  {
+   "id": "2026-12-23T20:31:47Z-basladi-foto_tibbi_aromatik",
+   "zaman": "2026-12-23T20:31:47Z",
+   "tur": "basladi",
+   "tarif": "foto_tibbi_aromatik",
+   "mesaj": "Eğitim başladı: Tıbbi ve Aromatik Bitkiler - Tür Tanıma (iNaturalist) (7013 öğe, ~2 CR)."
+  },
+  {
+   "id": "2026-12-23T20:36:46Z-basladi-foto_tozlayicilar",
+   "zaman": "2026-12-23T20:36:46Z",
+   "tur": "basladi",
+   "tarif": "foto_tozlayicilar",
+   "mesaj": "Eğitim başladı: Arılar ve Tozlayıcı Böcekler - Tür Tanıma (iNaturalist) (5206 öğe, ~2 CR)."
   }
  ]
 }

@@ -912,19 +912,14 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-28T06:35:18Z",
+ "son_calisma": "2026-12-28T15:34:26Z",
  "bu_calismada_yapilanlar": [
   "foto_kelebekler: kapılar geçildi, yayım penceresini bekliyor",
   "foto_yusufcuklar: kapılar geçildi, yayım penceresini bekliyor",
   "foto_kin_kanatlilar: kapılar geçildi, yayım penceresini bekliyor",
-  "foto_turkiye_deniz_baliklari: karşılaştırma bitti (yolov8s-cls %69.4)",
-  "foto_orkideler: karşılaştırma bitti (yolov8s-cls %81.8)",
-  "foto_sert_kabuklu_yumusakca: karşılaştırma eğitimi başladı (yolov8s-cls)",
-  "foto_orkideler: karşılaştırma eğitimi başladı (yolo11n-cls)",
-  "foto_turkiye_deniz_baliklari: karşılaştırma eğitimi başladı (yolo11n-cls)",
-  "yayım gece penceresini bekliyor (09:35 TSİ): ['foto_kelebekler', 'foto_yusufcuklar', 'foto_kin_kanatlilar']",
-  "başlangıç modelleri gece penceresini bekliyor: ['foto_yirtici_kuslar']",
-  "karşılaştırma yayımı gece penceresini bekliyor: ['foto_zehirli_bitkiler:yolo11m-cls', 'foto_zehirli_bitkiler:yolo26s-cls', 'foto_istilaci_deniz:yolo26s-cls', 'foto_tarla_bahce_zararlilari:yolo11m-cls', 'foto_faydali_bocekler:yolov8s-cls', 'foto_istilaci_kara_tatlisu:yolov8s-cls', 'foto_tibbi_aromatik:yolo11m-cls', 'foto_akrep_orumcek:yolov8s-cls', 'foto_istilaci_bitkiler:yolo26s-cls', 'foto_tozlayicilar:yolo11m-cls', 'foto_sert_kabuklu_yumusakca:yolo11m-cls', 'foto_tozlayicilar:yolo26s-cls', 'foto_turkiye_deniz_baliklari:yolov8s-cls', 'foto_kaplumbaga_kurbaga:yolov8s-cls', 'foto_kaplumbaga_kurbaga:yolo11m-cls', 'foto_kent_kuslari:yolo11m-cls', 'foto_sulak_alan_kuslari:yolo11m-cls', 'foto_sulak_alan_kuslari:yolo26s-cls', 'foto_sulak_alan_kuslari:yolov8s-cls', 'foto_kent_kuslari:yolo26s-cls', 'foto_kent_kuslari:yolov8s-cls', 'foto_turkiye_memelileri:yolo26s-cls', 'foto_turkiye_memelileri:yolov8s-cls', 'foto_turkiye_memelileri:yolo11m-cls', 'foto_orman_zararlilari:yolo11n-cls', 'foto_zehirli_bitkiler:yolo11n-cls', 'foto_faydali_bocekler:yolo11n-cls', 'foto_sokan_deniz_canlilari:yolo11n-cls', 'foto_tarla_bahce_zararlilari:yolo11n-cls', 'foto_istilaci_kara_tatlisu:yolo11n-cls', 'foto_istilaci_bitkiler:yolo11n-cls', 'foto_tarla_yabanci_otlari:yolo11n-cls', 'foto_tibbi_aromatik:yolo11n-cls', 'foto_istilaci_deniz:yolo11n-cls', 'naip_mezarlik:yolo11n-seg', 'iha_open_cities_bina:yolo11n-seg', 'arazi_kullanimi_osm_siniflandirma:yolo11n-cls', 'foto_akrep_orumcek:yolo11n-cls', 'naip_depolama_tanki:yolo11n-seg', 'foto_tozlayicilar:yolo11n-cls', 'naip_golet:yolo11n-seg', 'urun_turu_siniflandirma:yolo11n-cls', 'atiksu_aritma:yolo11n-seg', 'mezarlik:yolo11n-seg', 'foto_kaplumbaga_kurbaga:yolo11n-cls', 'naip_akaryakit_istasyonu:yolo11n-seg', 'naip_havaalani_apron:yolo11n-seg', 'naip_ahir:yolo11n-seg', 'foto_sulak_alan_kuslari:yolo11n-cls', 'foto_kent_kuslari:yolo11n-cls', 'gunes_enerjisi:yolo11n-seg', 'naip_meyve_bahcesi_bag:yolo11n-seg', 'futbol_sahasi:yolo11n-seg', 'foto_turkiye_memelileri:yolo11n-cls']"
+  "foto_turkiye_deniz_baliklari: karşılaştırma bitti (yolo11n-cls %57.0)",
+  "foto_sert_kabuklu_yumusakca: karşılaştırma bitti (yolov8s-cls %78.6)",
+  "foto_orkideler: karşılaştırma bitti (yolo11n-cls %76.3)"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 109,

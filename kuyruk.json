@@ -18399,6 +18399,11 @@
      "durum": "gecersiz",
      "neden": "['Aynı anda en fazla 5 eğitim işiniz olabilir (şu an 5). Yeni iş için mevcut işlerden birinin bitmesini bekleyin veya birini durdurun.']",
      "zaman": "2026-12-28T20:39:27Z"
+    },
+    "yolo26s-cls": {
+     "durum": "gecersiz",
+     "neden": "['Aynı anda en fazla 5 eğitim işiniz olabilir (şu an 5). Yeni iş için mevcut işlerden birinin bitmesini bekleyin veya birini durdurun.']",
+     "zaman": "2026-12-28T22:30:20Z"
     }
    }
   },
@@ -19236,10 +19241,27 @@
    "proje_acik": "2026-12-28T20:37:04Z",
    "karsilastirma": {
     "yolo11m-cls": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a2be5e-fd57-7d40-b278-4af052beb34b",
      "model_adi": "tr-kelebekler-inat-yolo11m-cls",
      "zaman": "2026-12-28T20:37:07Z",
+     "tekrar": 0,
+     "model_id": "01a2be62-bd91-7d72-a944-647fc100867c",
+     "metrik": {
+      "top1": 0.88179,
+      "top5": 0.96358,
+      "precision": 0.8782,
+      "recall": 0.8724,
+      "kapi_olcusu": 0.8724
+     },
+     "cr": "0.67",
+     "yayina_hazir": true
+    },
+    "yolov8s-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2bec6-9c80-7221-862c-5cc2b7db786a",
+     "model_adi": "tr-kelebekler-inat-yolov8s-cls",
+     "zaman": "2026-12-28T22:30:18Z",
      "tekrar": 0
     }
    }
@@ -19604,11 +19626,26 @@
    "proje_acik": "2026-12-28T20:37:12Z",
    "karsilastirma": {
     "yolo11m-cls": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a2be5f-1cef-7093-9215-7648b395601c",
      "model_adi": "tr-yusufcuklar-inat-yolo11m-cls",
      "zaman": "2026-12-28T20:37:14Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "model_id": "01a2be62-4938-7730-9800-fe33ea6f7626",
+     "metrik": {
+      "top1": 0.75431,
+      "top5": 0.9454,
+      "precision": 0.7423,
+      "recall": 0.7473,
+      "kapi_olcusu": 0.7473
+     },
+     "cr": "0.56",
+     "yayina_hazir": true
+    },
+    "yolov8s-cls": {
+     "durum": "gecersiz",
+     "neden": "['Aynı anda en fazla 5 eğitim işiniz olabilir (şu an 5). Yeni iş için mevcut işlerden birinin bitmesini bekleyin veya birini durdurun.']",
+     "zaman": "2026-12-28T22:30:19Z"
     }
    }
   },
@@ -19934,11 +19971,26 @@
    "proje_acik": "2026-12-28T20:37:08Z",
    "karsilastirma": {
     "yolo11m-cls": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a2be5f-0c5c-7553-b83c-b344024f5a96",
      "model_adi": "tr-kin-kanatlilar-inat-yolo11m-cls",
      "zaman": "2026-12-28T20:37:11Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "model_id": "01a2be61-bc7a-74d3-a543-abb1d8b4a198",
+     "metrik": {
+      "top1": 0.87754,
+      "top5": 0.97754,
+      "precision": 0.871,
+      "recall": 0.8651,
+      "kapi_olcusu": 0.8651
+     },
+     "cr": "0.47",
+     "yayina_hazir": true
+    },
+    "yolov8s-cls": {
+     "durum": "gecersiz",
+     "neden": "['Aynı anda en fazla 5 eğitim işiniz olabilir (şu an 5). Yeni iş için mevcut işlerden birinin bitmesini bekleyin veya birini durdurun.']",
+     "zaman": "2026-12-28T22:30:19Z"
     }
    }
   },
@@ -20234,11 +20286,21 @@
    "proje_id": "01a2be55-0802-7e31-94a2-87fed02622d0",
    "is_id": "01a2be55-0d8d-71b3-810a-c46185a8a3bf",
    "epok": 40,
-   "tahmin_cr": 0.85
+   "tahmin_cr": 0.85,
+   "model_id": "01a2be58-bee5-7c53-99c7-a64c97ba4b55",
+   "metrik": {
+    "top1": 0.76528,
+    "top5": 0.94083,
+    "precision": 0.7402,
+    "recall": 0.747,
+    "kapi_olcusu": 0.747
+   },
+   "cr_gercek": "0.66",
+   "yayina_hazir": true
   },
   {
    "id": "foto_kertenkeleler",
-   "durum": "egitimde",
+   "durum": "zayif",
    "set_id": "01a2be55-2cc7-7842-8ea4-aaa162d489e3",
    "set_slug": "kertenkeleler-ve-kertenkele-benzeri-surungenler-tur-tanima-inaturalist",
    "veri_ozeti": {
@@ -20513,7 +20575,8 @@
    },
    "zamanlar": {
     "yuklendi": "2026-12-28T20:32:06Z",
-    "egitimde": "2026-12-28T20:32:16Z"
+    "egitimde": "2026-12-28T20:32:16Z",
+    "zayif": "2026-12-28T22:29:08Z"
    },
    "surum_id": "01a2be5a-6914-7853-a9f5-c8fdbc653fbd",
    "item_sayisi": 5060,
@@ -20526,11 +20589,39 @@
    "proje_id": "01a2be5a-8972-7733-b9ec-45fc20aecf61",
    "is_id": "01a2be5a-8f33-7910-a13c-62c2b49dc007",
    "epok": 40,
-   "tahmin_cr": 0.85
+   "tahmin_cr": 0.85,
+   "model_id": "01a2be5e-0c62-7c22-9371-409612a76f79",
+   "metrik": {
+    "top1": 0.47506,
+    "top5": 0.82185,
+    "precision": 0.4372,
+    "recall": 0.4367,
+    "kapi_olcusu": 0.4367
+   },
+   "cr_gercek": "0.63",
+   "neden": "başarı ölçüsü 0.437 < 0.50",
+   "iyi": {
+    "durum": "egitimde",
+    "is_id": "01a2bec6-3a74-7992-829a-e6ce42f3dc5f",
+    "mimari": "yolo11m-cls",
+    "model_adi": "tr-kertenkeleler-inat-yolo11m-cls",
+    "onceki_olcu": 0.4367,
+    "zaman": "2026-12-28T22:29:53Z"
+   },
+   "proje_acik": "2026-12-28T22:30:14Z",
+   "karsilastirma": {
+    "yolov8s-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2bec6-95c4-7a21-b024-46a5f892d3b3",
+     "model_adi": "tr-kertenkeleler-inat-yolov8s-cls",
+     "zaman": "2026-12-28T22:30:15Z",
+     "tekrar": 0
+    }
+   }
   },
   {
    "id": "foto_deniz_kuslari",
-   "durum": "egitimde",
+   "durum": "zayif",
    "set_id": "01a2be5a-9f95-7f11-b775-fcd62af1a0f8",
    "set_slug": "deniz-kuslari-tur-tanima-inaturalist",
    "veri_ozeti": {
@@ -20770,7 +20861,8 @@
    },
    "zamanlar": {
     "yuklendi": "2026-12-28T20:36:21Z",
-    "egitimde": "2026-12-28T20:36:29Z"
+    "egitimde": "2026-12-28T20:36:29Z",
+    "zayif": "2026-12-28T22:29:15Z"
    },
    "surum_id": "01a2be5e-4f4a-74a3-9b61-4f99ff200a60",
    "item_sayisi": 4700,
@@ -20783,7 +20875,35 @@
    "proje_id": "01a2be5e-64c1-7a72-a656-cc4355b4aca0",
    "is_id": "01a2be5e-6a97-7df3-943e-c41de63fb941",
    "epok": 40,
-   "tahmin_cr": 0.85
+   "tahmin_cr": 0.85,
+   "model_id": "01a2be61-4b6b-7260-9027-7274acaa2646",
+   "metrik": {
+    "top1": 0.49464,
+    "top5": 0.84987,
+    "precision": 0.4696,
+    "recall": 0.4828,
+    "kapi_olcusu": 0.4828
+   },
+   "cr_gercek": "0.51",
+   "neden": "başarı ölçüsü 0.483 < 0.50",
+   "iyi": {
+    "durum": "egitimde",
+    "is_id": "01a2bec6-2fe7-76c2-bea1-574f07042231",
+    "mimari": "yolo11m-cls",
+    "model_adi": "tr-deniz-kuslari-inat-yolo11m-cls",
+    "onceki_olcu": 0.4828,
+    "zaman": "2026-12-28T22:29:50Z"
+   },
+   "proje_acik": "2026-12-28T22:30:06Z",
+   "karsilastirma": {
+    "yolov8s-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2bec6-8961-7460-b67d-03af19b4361e",
+     "model_adi": "tr-deniz-kuslari-inat-yolov8s-cls",
+     "zaman": "2026-12-28T22:30:13Z",
+     "tekrar": 0
+    }
+   }
   },
   {
    "id": "foto_su_bocekleri",

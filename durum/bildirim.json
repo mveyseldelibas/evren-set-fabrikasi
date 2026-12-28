@@ -1,6 +1,20 @@
 {
  "mesajlar": [
   {
+   "id": "2026-12-28T22:29:08Z-zayif-foto_kertenkeleler",
+   "zaman": "2026-12-28T22:29:08Z",
+   "tur": "zayif",
+   "tarif": "foto_kertenkeleler",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Kertenkeleler ve Kertenkele Benzeri Sürüngenler - Tür Tanıma (iNaturalist) (başarı ölçüsü 0.437 < 0.50)."
+  },
+  {
+   "id": "2026-12-28T22:29:15Z-zayif-foto_deniz_kuslari",
+   "zaman": "2026-12-28T22:29:15Z",
+   "tur": "zayif",
+   "tarif": "foto_deniz_kuslari",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Deniz Kuşları - Tür Tanıma (iNaturalist) (başarı ölçüsü 0.483 < 0.50)."
+  },
+  {
    "id": "2026-12-28T20:20:18Z-yayimlandi-foto_kelebekler",
    "zaman": "2026-12-28T20:20:18Z",
    "tur": "yayimlandi",
@@ -1669,20 +1683,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-11-28T18:42:29Z-zayif-konut_alani",
-   "zaman": "2026-11-28T18:42:29Z",
-   "tur": "zayif",
-   "tarif": "konut_alani",
-   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Konut Alanı Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.398 < 0.50)."
-  },
-  {
-   "id": "2026-11-28T18:42:37Z-zayif-calilik_ve_funda",
-   "zaman": "2026-11-28T18:42:37Z",
-   "tur": "zayif",
-   "tarif": "calilik_ve_funda",
-   "mesaj": "Zayıf kaldı, gizli tutuldu: Türkiye Çalılık (Maki) ve Funda Segmentasyonu - Sentinel-2 çok zamanlı (OSM) (başarı ölçüsü 0.039 < 0.50)."
-  },
-  {
    "id": "2026-12-24T20:25:48Z-yayimlandi-foto_tibbi_aromatik",
    "zaman": "2026-12-24T20:25:48Z",
    "tur": "yayimlandi",
@@ -2087,6 +2087,20 @@
    "tur": "basladi",
    "tarif": "foto_tozlayicilar",
    "mesaj": "Eğitim başladı: Arılar ve Tozlayıcı Böcekler - Tür Tanıma (iNaturalist) (5206 öğe, ~2 CR)."
+  },
+  {
+   "id": "2026-12-28T22:29:08Z-zayif-foto_kertenkeleler",
+   "zaman": "2026-12-28T22:29:08Z",
+   "tur": "zayif",
+   "tarif": "foto_kertenkeleler",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Kertenkeleler ve Kertenkele Benzeri Sürüngenler - Tür Tanıma (iNaturalist) (başarı ölçüsü 0.437 < 0.50)."
+  },
+  {
+   "id": "2026-12-28T22:29:15Z-zayif-foto_deniz_kuslari",
+   "zaman": "2026-12-28T22:29:15Z",
+   "tur": "zayif",
+   "tarif": "foto_deniz_kuslari",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Deniz Kuşları - Tür Tanıma (iNaturalist) (başarı ölçüsü 0.483 < 0.50)."
   }
  ]
 }

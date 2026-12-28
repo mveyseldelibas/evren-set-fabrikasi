@@ -29,6 +29,13 @@
    "mesaj": "Eğitim başladı: Bitki Hastalık Belirtileri ve Galleri - Tür Tanıma (iNaturalist) (5934 öğe, ~2 CR)."
   },
   {
+   "id": "2026-12-28T20:32:16Z-basladi-foto_kertenkeleler",
+   "zaman": "2026-12-28T20:32:16Z",
+   "tur": "basladi",
+   "tarif": "foto_kertenkeleler",
+   "mesaj": "Eğitim başladı: Kertenkeleler ve Kertenkele Benzeri Sürüngenler - Tür Tanıma (iNaturalist) (5060 öğe, ~2 CR)."
+  },
+  {
    "id": "2026-12-27T20:25:46Z-yayimlandi-foto_turkiye_deniz_baliklari",
    "zaman": "2026-12-27T20:25:46Z",
    "tur": "yayimlandi",
@@ -1655,13 +1662,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-22T20:25:43Z-yayimlandi-foto_akrep_orumcek",
-   "zaman": "2026-12-22T20:25:43Z",
-   "tur": "yayimlandi",
-   "tarif": "foto_akrep_orumcek",
-   "mesaj": "Yayımlandı: Akrepler, Örümcekler ve Çıyanlar - Tür Tanıma (iNaturalist) (ölçü %77.9, 4999 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-akrep-orumcek-inat-yolo11s-cls"
-  },
-  {
    "id": "2026-12-22T20:38:19Z-hata-foto_kene_vektor",
    "zaman": "2026-12-22T20:38:19Z",
    "tur": "hata",
@@ -2073,6 +2073,13 @@
    "tur": "basladi",
    "tarif": "foto_bitki_hastaliklari",
    "mesaj": "Eğitim başladı: Bitki Hastalık Belirtileri ve Galleri - Tür Tanıma (iNaturalist) (5934 öğe, ~2 CR)."
+  },
+  {
+   "id": "2026-12-28T20:32:16Z-basladi-foto_kertenkeleler",
+   "zaman": "2026-12-28T20:32:16Z",
+   "tur": "basladi",
+   "tarif": "foto_kertenkeleler",
+   "mesaj": "Eğitim başladı: Kertenkeleler ve Kertenkele Benzeri Sürüngenler - Tür Tanıma (iNaturalist) (5060 öğe, ~2 CR)."
   }
  ]
 }

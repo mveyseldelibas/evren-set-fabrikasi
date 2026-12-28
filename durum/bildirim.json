@@ -36,6 +36,13 @@
    "mesaj": "Eğitim başladı: Kertenkeleler ve Kertenkele Benzeri Sürüngenler - Tür Tanıma (iNaturalist) (5060 öğe, ~2 CR)."
   },
   {
+   "id": "2026-12-28T20:36:29Z-basladi-foto_deniz_kuslari",
+   "zaman": "2026-12-28T20:36:29Z",
+   "tur": "basladi",
+   "tarif": "foto_deniz_kuslari",
+   "mesaj": "Eğitim başladı: Deniz Kuşları - Tür Tanıma (iNaturalist) (4700 öğe, ~2 CR)."
+  },
+  {
    "id": "2026-12-27T20:25:46Z-yayimlandi-foto_turkiye_deniz_baliklari",
    "zaman": "2026-12-27T20:25:46Z",
    "tur": "yayimlandi",
@@ -1662,13 +1669,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-22T20:38:19Z-hata-foto_kene_vektor",
-   "zaman": "2026-12-22T20:38:19Z",
-   "tur": "hata",
-   "tarif": "foto_kene_vektor",
-   "mesaj": "Tarif başarısız: foto_kene_vektor (RuntimeError: train-00000 yüklenemedi)."
-  },
-  {
    "id": "2026-12-22T20:54:04Z-hata-foto_ev_depo_zararlilari",
    "zaman": "2026-12-22T20:54:04Z",
    "tur": "hata",
@@ -2080,6 +2080,13 @@
    "tur": "basladi",
    "tarif": "foto_kertenkeleler",
    "mesaj": "Eğitim başladı: Kertenkeleler ve Kertenkele Benzeri Sürüngenler - Tür Tanıma (iNaturalist) (5060 öğe, ~2 CR)."
+  },
+  {
+   "id": "2026-12-28T20:36:29Z-basladi-foto_deniz_kuslari",
+   "zaman": "2026-12-28T20:36:29Z",
+   "tur": "basladi",
+   "tarif": "foto_deniz_kuslari",
+   "mesaj": "Eğitim başladı: Deniz Kuşları - Tür Tanıma (iNaturalist) (4700 öğe, ~2 CR)."
   }
  ]
 }

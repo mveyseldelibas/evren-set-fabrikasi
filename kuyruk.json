@@ -20485,7 +20485,7 @@
   },
   {
    "id": "foto_deniz_kuslari",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "set_id": "01a2be5a-9f95-7f11-b775-fcd62af1a0f8",
    "set_slug": "deniz-kuslari-tur-tanima-inaturalist",
    "veri_ozeti": {
@@ -20724,7 +20724,8 @@
     "uretim_zamani": "2026-12-28T15:45Z"
    },
    "zamanlar": {
-    "yuklendi": "2026-12-28T20:36:21Z"
+    "yuklendi": "2026-12-28T20:36:21Z",
+    "egitimde": "2026-12-28T20:36:29Z"
    },
    "surum_id": "01a2be5e-4f4a-74a3-9b61-4f99ff200a60",
    "item_sayisi": 4700,
@@ -20733,7 +20734,11 @@
     "val": 746,
     "test": 494,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a2be5e-64c1-7a72-a656-cc4355b4aca0",
+   "is_id": "01a2be5e-6a97-7df3-943e-c41de63fb941",
+   "epok": 40,
+   "tahmin_cr": 0.85
   },
   {
    "id": "foto_su_bocekleri",

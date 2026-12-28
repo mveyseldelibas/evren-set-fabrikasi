@@ -969,7 +969,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-28T22:30:21Z",
+ "son_calisma": "2026-12-28T22:30:23Z",
  "bu_calismada_yapilanlar": [
   "foto_bitki_hastaliklari: kapılar geçildi, yayım penceresini bekliyor",
   "foto_kelebekler: karşılaştırma bitti (yolo11m-cls %87.2)",
@@ -1089,6 +1089,9 @@
   "2026-12-28": {
    "puan_ilk": 32690,
    "telegram": "2026-12-28T23:39+00:00"
+  },
+  "2026-12-29": {
+   "puan_ilk": 33369
   }
  },
  "kuyruk_uyari_kalan": 23,

@@ -18035,7 +18035,7 @@
     "yolo26s-cls": {
      "durum": "gecersiz",
      "neden": "['Aynı anda en fazla 5 eğitim işiniz olabilir (şu an 5). Yeni iş için mevcut işlerden birinin bitmesini bekleyin veya birini durdurun.']",
-     "zaman": "2026-12-28T20:37:18Z"
+     "zaman": "2026-12-28T20:39:29Z"
     }
    }
   },
@@ -18396,11 +18396,9 @@
      "yayina_hazir": true
     },
     "yolo11n-cls": {
-     "durum": "egitimde",
-     "is_id": "01a2be5f-2555-7fe1-b28e-4e9bcedd92ba",
-     "model_adi": "tr-kabuklu-yumusakca-inat-yolo11n-cls",
-     "zaman": "2026-12-28T20:37:16Z",
-     "tekrar": 0
+     "durum": "gecersiz",
+     "neden": "['Aynı anda en fazla 5 eğitim işiniz olabilir (şu an 5). Yeni iş için mevcut işlerden birinin bitmesini bekleyin veya birini durdurun.']",
+     "zaman": "2026-12-28T20:39:27Z"
     }
    }
   },
@@ -18837,7 +18835,7 @@
     "yolo26s-cls": {
      "durum": "gecersiz",
      "neden": "['Aynı anda en fazla 5 eğitim işiniz olabilir (şu an 5). Yeni iş için mevcut işlerden birinin bitmesini bekleyin veya birini durdurun.']",
-     "zaman": "2026-12-28T20:37:17Z"
+     "zaman": "2026-12-28T20:39:27Z"
     }
    }
   },

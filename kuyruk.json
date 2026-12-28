@@ -19899,7 +19899,7 @@
   },
   {
    "id": "foto_bitki_hastaliklari",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "set_id": "01a2be50-6866-7e41-9392-75c9ef3a4400",
    "set_slug": "bitki-hastalik-belirtileri-ve-galleri-tur-tanima-inaturalist",
    "veri_ozeti": {
@@ -20175,7 +20175,8 @@
     "uretim_zamani": "2026-12-28T15:38Z"
    },
    "zamanlar": {
-    "yuklendi": "2026-12-28T20:26:09Z"
+    "yuklendi": "2026-12-28T20:26:09Z",
+    "egitimde": "2026-12-28T20:26:16Z"
    },
    "surum_id": "01a2be54-f62a-7ea2-bb71-c58f020499aa",
    "item_sayisi": 5934,
@@ -20184,7 +20185,11 @@
     "val": 1031,
     "test": 688,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a2be55-0802-7e31-94a2-87fed02622d0",
+   "is_id": "01a2be55-0d8d-71b3-810a-c46185a8a3bf",
+   "epok": 40,
+   "tahmin_cr": 0.85
   },
   {
    "id": "foto_kertenkeleler",

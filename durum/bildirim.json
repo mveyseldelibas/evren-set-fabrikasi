@@ -22,6 +22,13 @@
    "mesaj": "Yayımlandı: Kın Kanatlı Böcekler - Tür Tanıma (iNaturalist) (ölçü %85.7, 5686 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-kin-kanatlilar-inat-yolo11s-cls"
   },
   {
+   "id": "2026-12-28T20:26:16Z-basladi-foto_bitki_hastaliklari",
+   "zaman": "2026-12-28T20:26:16Z",
+   "tur": "basladi",
+   "tarif": "foto_bitki_hastaliklari",
+   "mesaj": "Eğitim başladı: Bitki Hastalık Belirtileri ve Galleri - Tür Tanıma (iNaturalist) (5934 öğe, ~2 CR)."
+  },
+  {
    "id": "2026-12-27T20:25:46Z-yayimlandi-foto_turkiye_deniz_baliklari",
    "zaman": "2026-12-27T20:25:46Z",
    "tur": "yayimlandi",
@@ -1648,13 +1655,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-22T20:25:23Z-yayimlandi-foto_tarla_yabanci_otlari",
-   "zaman": "2026-12-22T20:25:23Z",
-   "tur": "yayimlandi",
-   "tarif": "foto_tarla_yabanci_otlari",
-   "mesaj": "Yayımlandı: Tarla Yabancı Otları - Tür Tanıma (iNaturalist) (ölçü %79.2, 7811 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-yabanci-ot-inat-yolo11s-cls"
-  },
-  {
    "id": "2026-12-22T20:25:43Z-yayimlandi-foto_akrep_orumcek",
    "zaman": "2026-12-22T20:25:43Z",
    "tur": "yayimlandi",
@@ -2066,6 +2066,13 @@
    "tur": "yayimlandi",
    "tarif": "foto_kin_kanatlilar",
    "mesaj": "Yayımlandı: Kın Kanatlı Böcekler - Tür Tanıma (iNaturalist) (ölçü %85.7, 5686 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-kin-kanatlilar-inat-yolo11s-cls"
+  },
+  {
+   "id": "2026-12-28T20:26:16Z-basladi-foto_bitki_hastaliklari",
+   "zaman": "2026-12-28T20:26:16Z",
+   "tur": "basladi",
+   "tarif": "foto_bitki_hastaliklari",
+   "mesaj": "Eğitim başladı: Bitki Hastalık Belirtileri ve Galleri - Tür Tanıma (iNaturalist) (5934 öğe, ~2 CR)."
   }
  ]
 }

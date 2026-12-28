@@ -969,7 +969,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-28T20:26:09Z",
+ "son_calisma": "2026-12-28T20:26:16Z",
  "bu_calismada_yapilanlar": [
   "foto_kelebekler: kapılar geçildi, yayım penceresini bekliyor",
   "foto_yusufcuklar: kapılar geçildi, yayım penceresini bekliyor",
@@ -1246,7 +1246,8 @@
   "foto_kin_kanatlilar: yayımlandı",
   "foto_bitki_hastaliklari: set oluşturuldu (özel)",
   "foto_bitki_hastaliklari: ZIP yükleme bitti",
-  "yükleme doğrulandı: platform {'train': 4215, 'validation': 1031, 'test': 688}, yerel {'train': 4216, 'val': 1031, 'test': 688}, etiketsiz 0"
+  "yükleme doğrulandı: platform {'train': 4215, 'validation': 1031, 'test': 688}, yerel {'train': 4216, 'val': 1031, 'test': 688}, etiketsiz 0",
+  "foto_bitki_hastaliklari: kuru koşu epok=40 tahmin=0.85 CR (x2.4=2.0)"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 109,
@@ -1255,7 +1256,7 @@
   "zayif": 34,
   "yayimlandi": 40,
   "hata": 9,
-  "yuklendi": 1,
+  "egitimde": 1,
   "bekliyor": 25
  },
  "telegram_gunluk": {

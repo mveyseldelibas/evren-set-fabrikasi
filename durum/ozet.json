@@ -969,7 +969,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-28T21:19:01Z",
+ "son_calisma": "2026-12-28T21:19:02Z",
  "bu_calismada_yapilanlar": [
   "foto_su_bocekleri: veri kuruluyor",
   "foto_su_bocekleri: kuruldu ve saklandı (4582 görüntü)",
@@ -1085,6 +1085,6 @@
    "telegram": "2026-12-28T23:39+00:00"
   }
  },
- "kuyruk_uyari_kalan": 26,
+ "kuyruk_uyari_kalan": 23,
  "depo_dolu": false
 }

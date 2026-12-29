@@ -21403,11 +21403,12 @@
   },
   {
    "id": "foto_kiyi_kuslari",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "kurulum": {
     "varlik": "foto_kiyi_kuslari-2026-12-28.tar",
     "zaman": "2026-12-28T21:05:55Z",
-    "goruntu": 6073
+    "goruntu": 6073,
+    "silindi": "2026-12-29T20:38:13Z"
    },
    "set_id": "01a2c380-1726-7881-8676-ffa80be187bb",
    "set_slug": "kiyi-ve-camur-kuslari-yagmurcunlar-tur-tanima-inaturalist",
@@ -21682,7 +21683,8 @@
     "uretim_zamani": "2026-12-28T21:04Z"
    },
    "zamanlar": {
-    "yuklendi": "2026-12-29T20:38:04Z"
+    "yuklendi": "2026-12-29T20:38:04Z",
+    "egitimde": "2026-12-29T20:38:12Z"
    },
    "surum_id": "01a2c386-3c47-7102-94eb-3acebcf5bf02",
    "item_sayisi": 6068,
@@ -21691,7 +21693,11 @@
     "val": 1154,
     "test": 714,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a2c386-51a4-7930-a9c3-488d0d8cae0a",
+   "is_id": "01a2c386-57c4-70b2-a665-2b0d0d05ecd5",
+   "epok": 40,
+   "tahmin_cr": 0.84
   },
   {
    "id": "foto_kir_orman_kuslari",

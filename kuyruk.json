@@ -20427,6 +20427,13 @@
      },
      "cr": "0.59",
      "yayina_hazir": true
+    },
+    "yolov8s-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2c3cd-e37b-71a3-bf1a-45285133d2df",
+     "model_adi": "tr-bitki-hastalik-gal-inat-yolov8s-cls",
+     "zaman": "2026-12-29T21:56:21Z",
+     "tekrar": 0
     }
    }
   },
@@ -22325,7 +22332,25 @@
     "kapi_olcusu": 0.4977
    },
    "cr_gercek": "1.38",
-   "neden": "başarı ölçüsü 0.498 < 0.50"
+   "neden": "başarı ölçüsü 0.498 < 0.50",
+   "iyi": {
+    "durum": "egitimde",
+    "is_id": "01a2c3cd-89bb-70e1-a9ce-9686269f8118",
+    "mimari": "yolo11m-cls",
+    "model_adi": "tr-kir-orman-kuslari-inat-yolo11m-cls",
+    "onceki_olcu": 0.4977,
+    "zaman": "2026-12-29T21:55:58Z"
+   },
+   "proje_acik": "2026-12-29T21:56:09Z",
+   "karsilastirma": {
+    "yolov8s-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2c3cd-c04c-7a01-8855-a35ab51a317b",
+     "model_adi": "tr-kir-orman-kuslari-inat-yolov8s-cls",
+     "zaman": "2026-12-29T21:56:12Z",
+     "tekrar": 0
+    }
+   }
   },
   {
    "id": "foto_av_kuslari",

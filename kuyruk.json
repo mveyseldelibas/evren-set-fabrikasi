@@ -20108,7 +20108,7 @@
   },
   {
    "id": "foto_bitki_hastaliklari",
-   "durum": "egitimde",
+   "durum": "yayimlandi",
    "set_id": "01a2be50-6866-7e41-9392-75c9ef3a4400",
    "set_slug": "bitki-hastalik-belirtileri-ve-galleri-tur-tanima-inaturalist",
    "veri_ozeti": {
@@ -20385,7 +20385,8 @@
    },
    "zamanlar": {
     "yuklendi": "2026-12-28T20:26:09Z",
-    "egitimde": "2026-12-28T20:26:16Z"
+    "egitimde": "2026-12-28T20:26:16Z",
+    "yayimlandi": "2026-12-29T20:25:26Z"
    },
    "surum_id": "01a2be54-f62a-7ea2-bb71-c58f020499aa",
    "item_sayisi": 5934,
@@ -20407,8 +20408,7 @@
     "recall": 0.747,
     "kapi_olcusu": 0.747
    },
-   "cr_gercek": "0.66",
-   "yayina_hazir": true
+   "cr_gercek": "0.66"
   },
   {
    "id": "foto_kertenkeleler",
@@ -20782,7 +20782,7 @@
   },
   {
    "id": "foto_deniz_kuslari",
-   "durum": "zayif",
+   "durum": "yayimlandi",
    "set_id": "01a2be5a-9f95-7f11-b775-fcd62af1a0f8",
    "set_slug": "deniz-kuslari-tur-tanima-inaturalist",
    "veri_ozeti": {
@@ -21023,7 +21023,8 @@
    "zamanlar": {
     "yuklendi": "2026-12-28T20:36:21Z",
     "egitimde": "2026-12-28T20:36:29Z",
-    "zayif": "2026-12-28T22:29:15Z"
+    "zayif": "2026-12-28T22:29:15Z",
+    "yayimlandi": "2026-12-29T20:25:48Z"
    },
    "surum_id": "01a2be5e-4f4a-74a3-9b61-4f99ff200a60",
    "item_sayisi": 4700,
@@ -21114,7 +21115,6 @@
      "cr": "0.38"
     }
    },
-   "yayina_hazir": true,
    "metrik_taban": {
     "top1": 0.52949,
     "top5": 0.8445,
@@ -21127,11 +21127,272 @@
   },
   {
    "id": "foto_su_bocekleri",
-   "durum": "bekliyor",
+   "durum": "yuklendi",
    "kurulum": {
     "varlik": "foto_su_bocekleri-2026-12-28.tar",
     "zaman": "2026-12-28T21:00:34Z",
     "goruntu": 4582
+   },
+   "set_id": "01a2c37b-08fa-7873-a5e4-31419c34e6d3",
+   "set_slug": "su-bocekleri-ve-tatli-su-omurgasizlari-tur-tanima-inaturalist",
+   "veri_ozeti": {
+    "tarif": "foto_su_bocekleri",
+    "siniflar": [
+     "Acilius_sulcatus",
+     "Agabus",
+     "Asellus_aquaticus",
+     "Chironomus",
+     "Cybister_lateralimarginalis",
+     "Dolomedes_fimbriatus",
+     "Ephemera_danica",
+     "Ephemera_vulgata",
+     "Erpobdella",
+     "Gerris_lacustris",
+     "Gyrinus",
+     "Haemopis_sanguisuga",
+     "Hydaticus",
+     "Hydrometra_stagnorum",
+     "Hydrophilus_piceus",
+     "Ilyocoris_cimicoides",
+     "Limnephilus",
+     "Lymnaea_stagnalis",
+     "Nepa_cinerea",
+     "Notonecta_glauca",
+     "Physella_acuta",
+     "Planorbarius_corneus",
+     "Ranatra_linearis",
+     "Sialis_lutaria"
+    ],
+    "dusen_siniflar": [
+     "Velia caprai"
+    ],
+    "dusen_nedenleri": [
+     [
+      "Velia caprai",
+      "yalnız 52 uygun gözlem"
+     ]
+    ],
+    "goruntu_bolum": {
+     "train": 3254,
+     "val": 1037,
+     "test": 291
+    },
+    "goruntu_toplam": 4582,
+    "pencere_bolum": {
+     "train": 3254,
+     "val": 1037,
+     "test": 291
+    },
+    "pencere_toplam": 4582,
+    "etiket_satiri_bolum_sinif": {
+     "train": {
+      "Gerris_lacustris": 55,
+      "Notonecta_glauca": 142,
+      "Nepa_cinerea": 146,
+      "Ranatra_linearis": 147,
+      "Ilyocoris_cimicoides": 135,
+      "Hydrometra_stagnorum": 138,
+      "Acilius_sulcatus": 161,
+      "Cybister_lateralimarginalis": 128,
+      "Gyrinus": 126,
+      "Hydrophilus_piceus": 89,
+      "Ephemera_danica": 157,
+      "Ephemera_vulgata": 160,
+      "Sialis_lutaria": 61,
+      "Limnephilus": 149,
+      "Asellus_aquaticus": 140,
+      "Lymnaea_stagnalis": 144,
+      "Planorbarius_corneus": 157,
+      "Physella_acuta": 161,
+      "Haemopis_sanguisuga": 157,
+      "Dolomedes_fimbriatus": 146,
+      "Chironomus": 161,
+      "Agabus": 143,
+      "Hydaticus": 186,
+      "Erpobdella": 65
+     },
+     "val": {
+      "Gerris_lacustris": 14,
+      "Notonecta_glauca": 45,
+      "Nepa_cinerea": 51,
+      "Ranatra_linearis": 60,
+      "Ilyocoris_cimicoides": 57,
+      "Hydrometra_stagnorum": 70,
+      "Acilius_sulcatus": 44,
+      "Cybister_lateralimarginalis": 41,
+      "Gyrinus": 51,
+      "Hydrophilus_piceus": 13,
+      "Ephemera_danica": 45,
+      "Ephemera_vulgata": 44,
+      "Sialis_lutaria": 27,
+      "Limnephilus": 61,
+      "Asellus_aquaticus": 63,
+      "Lymnaea_stagnalis": 61,
+      "Planorbarius_corneus": 46,
+      "Physella_acuta": 43,
+      "Haemopis_sanguisuga": 52,
+      "Dolomedes_fimbriatus": 33,
+      "Chironomus": 45,
+      "Agabus": 31,
+      "Hydaticus": 24,
+      "Erpobdella": 16
+     },
+     "test": {
+      "Gerris_lacustris": 3,
+      "Notonecta_glauca": 17,
+      "Nepa_cinerea": 23,
+      "Ranatra_linearis": 13,
+      "Ilyocoris_cimicoides": 10,
+      "Hydrometra_stagnorum": 12,
+      "Acilius_sulcatus": 15,
+      "Cybister_lateralimarginalis": 6,
+      "Gyrinus": 7,
+      "Hydrophilus_piceus": 4,
+      "Ephemera_danica": 18,
+      "Ephemera_vulgata": 16,
+      "Sialis_lutaria": 17,
+      "Limnephilus": 10,
+      "Asellus_aquaticus": 17,
+      "Lymnaea_stagnalis": 15,
+      "Planorbarius_corneus": 17,
+      "Physella_acuta": 16,
+      "Haemopis_sanguisuga": 11,
+      "Dolomedes_fimbriatus": 10,
+      "Chironomus": 14,
+      "Agabus": 8,
+      "Hydaticus": 10,
+      "Erpobdella": 2
+     }
+    },
+    "goruntu_sayisi_sinifi_iceren": {
+     "train": {
+      "Gerris_lacustris": 55,
+      "Notonecta_glauca": 142,
+      "Nepa_cinerea": 146,
+      "Ranatra_linearis": 147,
+      "Ilyocoris_cimicoides": 135,
+      "Hydrometra_stagnorum": 138,
+      "Acilius_sulcatus": 161,
+      "Cybister_lateralimarginalis": 128,
+      "Gyrinus": 126,
+      "Hydrophilus_piceus": 89,
+      "Ephemera_danica": 157,
+      "Ephemera_vulgata": 160,
+      "Sialis_lutaria": 61,
+      "Limnephilus": 149,
+      "Asellus_aquaticus": 140,
+      "Lymnaea_stagnalis": 144,
+      "Planorbarius_corneus": 157,
+      "Physella_acuta": 161,
+      "Haemopis_sanguisuga": 157,
+      "Dolomedes_fimbriatus": 146,
+      "Chironomus": 161,
+      "Agabus": 143,
+      "Hydaticus": 186,
+      "Erpobdella": 65
+     },
+     "val": {
+      "Gerris_lacustris": 14,
+      "Notonecta_glauca": 45,
+      "Nepa_cinerea": 51,
+      "Ranatra_linearis": 60,
+      "Ilyocoris_cimicoides": 57,
+      "Hydrometra_stagnorum": 70,
+      "Acilius_sulcatus": 44,
+      "Cybister_lateralimarginalis": 41,
+      "Gyrinus": 51,
+      "Hydrophilus_piceus": 13,
+      "Ephemera_danica": 45,
+      "Ephemera_vulgata": 44,
+      "Sialis_lutaria": 27,
+      "Limnephilus": 61,
+      "Asellus_aquaticus": 63,
+      "Lymnaea_stagnalis": 61,
+      "Planorbarius_corneus": 46,
+      "Physella_acuta": 43,
+      "Haemopis_sanguisuga": 52,
+      "Dolomedes_fimbriatus": 33,
+      "Chironomus": 45,
+      "Agabus": 31,
+      "Hydaticus": 24,
+      "Erpobdella": 16
+     },
+     "test": {
+      "Gerris_lacustris": 3,
+      "Notonecta_glauca": 17,
+      "Nepa_cinerea": 23,
+      "Ranatra_linearis": 13,
+      "Ilyocoris_cimicoides": 10,
+      "Hydrometra_stagnorum": 12,
+      "Acilius_sulcatus": 15,
+      "Cybister_lateralimarginalis": 6,
+      "Gyrinus": 7,
+      "Hydrophilus_piceus": 4,
+      "Ephemera_danica": 18,
+      "Ephemera_vulgata": 16,
+      "Sialis_lutaria": 17,
+      "Limnephilus": 10,
+      "Asellus_aquaticus": 17,
+      "Lymnaea_stagnalis": 15,
+      "Planorbarius_corneus": 17,
+      "Physella_acuta": 16,
+      "Haemopis_sanguisuga": 11,
+      "Dolomedes_fimbriatus": 10,
+      "Chironomus": 14,
+      "Agabus": 8,
+      "Hydaticus": 10,
+      "Erpobdella": 2
+     }
+    },
+    "valde_ornegi_olmayan": [],
+    "lisans_dagilimi": {
+     "CC0-1.0": 855,
+     "CC-BY-4.0": 3727
+    },
+    "ulke_ilk10": {
+     "GB": 1158,
+     "US": 440,
+     "RU": 403,
+     "DE": 354,
+     "FR": 343,
+     "UA": 236,
+     "DK": 161,
+     "AT": 156,
+     "?": 139,
+     "CA": 102
+    },
+    "tr_payi": 0.001,
+    "on_yil_dagilimi": {
+     "1960'lar": 1,
+     "1970'lar": 1,
+     "1990'lar": 1,
+     "2000'lar": 31,
+     "2010'lar": 340,
+     "2020'lar": 4208
+    },
+    "kaynak_satiri": "Kaynak: iNaturalist araştırma düzeyi gözlemleri (GBIF API ile listelendi)",
+    "atlanan_ve_sayaclar": {
+     "ham": 11979,
+     "konum_gizli_alindi": 440,
+     "iucn_tehdit_alindi": 0,
+     "lisansli_foto_yok": 2297,
+     "uygun": 7998,
+     "gozlemci_tavani": 479,
+     "indirilemedi": 3,
+     "kopya": 10
+    },
+    "uretim_zamani": "2026-12-28T21:00Z"
+   },
+   "zamanlar": {
+    "yuklendi": "2026-12-29T20:31:08Z"
+   },
+   "surum_id": "01a2c37f-e395-7791-b235-c0986bebed43",
+   "item_sayisi": 4581,
+   "bolum_ayari": {
+    "train": 3253,
+    "val": 1037,
+    "test": 291,
+    "unassigned": 0
    }
   },
   {

@@ -20408,7 +20408,17 @@
     "recall": 0.747,
     "kapi_olcusu": 0.747
    },
-   "cr_gercek": "0.66"
+   "cr_gercek": "0.66",
+   "proje_acik": "2026-12-29T20:55:25Z",
+   "karsilastirma": {
+    "yolo11m-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2c396-26a2-7fd3-9e57-688b0a1be5c5",
+     "model_adi": "tr-bitki-hastalik-gal-inat-yolo11m-cls",
+     "zaman": "2026-12-29T20:55:28Z",
+     "tekrar": 0
+    }
+   }
   },
   {
    "id": "foto_kertenkeleler",

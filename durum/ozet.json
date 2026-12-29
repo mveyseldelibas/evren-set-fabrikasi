@@ -1012,7 +1012,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-29T20:57:13Z",
+ "son_calisma": "2026-12-29T20:57:18Z",
  "bu_calismada_yapilanlar": [
   "foto_bitki_hastaliklari: kapılar geçildi, yayım penceresini bekliyor",
   "yayım ertelendi (bugün CR 110.0; tavan dolu ya da okunamadı): ['foto_bitki_hastaliklari', 'foto_deniz_kuslari']",
@@ -1126,7 +1126,8 @@
    "telegram": "2026-12-28T23:39+00:00"
   },
   "2026-12-29": {
-   "puan_ilk": 33369
+   "puan_ilk": 33369,
+   "telegram": "2026-12-29T23:57+00:00"
   }
  },
  "kuyruk_uyari_kalan": 23,

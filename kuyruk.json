@@ -20412,11 +20412,21 @@
    "proje_acik": "2026-12-29T20:55:25Z",
    "karsilastirma": {
     "yolo11m-cls": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a2c396-26a2-7fd3-9e57-688b0a1be5c5",
      "model_adi": "tr-bitki-hastalik-gal-inat-yolo11m-cls",
      "zaman": "2026-12-29T20:55:28Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "model_id": "01a2c399-7017-7810-9fe8-45f245d1eff2",
+     "metrik": {
+      "top1": 0.77401,
+      "top5": 0.94374,
+      "precision": 0.7543,
+      "recall": 0.7611,
+      "kapi_olcusu": 0.7611
+     },
+     "cr": "0.59",
+     "yayina_hazir": true
     }
    }
   },
@@ -21409,7 +21419,17 @@
    "proje_id": "01a2c37f-f6cf-7f51-88eb-3577aa31ffb9",
    "is_id": "01a2c37f-fcfd-7013-be2c-d0dae5b6cf44",
    "epok": 40,
-   "tahmin_cr": 0.84
+   "tahmin_cr": 0.84,
+   "model_id": "01a2c382-f768-7963-abf3-c9b1a937ab08",
+   "metrik": {
+    "top1": 0.78496,
+    "top5": 0.95082,
+    "precision": 0.7415,
+    "recall": 0.7398,
+    "kapi_olcusu": 0.7398
+   },
+   "cr_gercek": "0.53",
+   "yayina_hazir": true
   },
   {
    "id": "foto_kiyi_kuslari",
@@ -21707,11 +21727,21 @@
    "proje_id": "01a2c386-51a4-7930-a9c3-488d0d8cae0a",
    "is_id": "01a2c386-57c4-70b2-a665-2b0d0d05ecd5",
    "epok": 40,
-   "tahmin_cr": 0.84
+   "tahmin_cr": 0.84,
+   "model_id": "01a2c38a-2e06-7eb2-bdaa-85c58e73f9cf",
+   "metrik": {
+    "top1": 0.53986,
+    "top5": 0.79203,
+    "precision": 0.5418,
+    "recall": 0.5407,
+    "kapi_olcusu": 0.53986
+   },
+   "cr_gercek": "0.68",
+   "yayina_hazir": true
   },
   {
    "id": "foto_kir_orman_kuslari",
-   "durum": "egitimde",
+   "durum": "zayif",
    "kurulum": {
     "varlik": "foto_kir_orman_kuslari-2026-12-28.tar",
     "zaman": "2026-12-28T21:18:59Z",
@@ -22271,7 +22301,8 @@
    },
    "zamanlar": {
     "yuklendi": "2026-12-29T20:54:53Z",
-    "egitimde": "2026-12-29T20:55:02Z"
+    "egitimde": "2026-12-29T20:55:02Z",
+    "zayif": "2026-12-29T21:55:31Z"
    },
    "surum_id": "01a2c395-a259-7040-8e84-16489adb68ea",
    "item_sayisi": 13825,
@@ -22284,7 +22315,17 @@
    "proje_id": "01a2c395-b990-75a1-ae04-f647959b471e",
    "is_id": "01a2c395-bf6a-7ed0-a52c-c7f55d73d373",
    "epok": 40,
-   "tahmin_cr": 0.84
+   "tahmin_cr": 0.84,
+   "model_id": "01a2c39d-67b3-7741-bd9e-a0b0ac262a45",
+   "metrik": {
+    "top1": 0.50981,
+    "top5": 0.78193,
+    "precision": 0.4998,
+    "recall": 0.4977,
+    "kapi_olcusu": 0.4977
+   },
+   "cr_gercek": "1.38",
+   "neden": "başarı ölçüsü 0.498 < 0.50"
   },
   {
    "id": "foto_av_kuslari",

@@ -19273,6 +19273,13 @@
      },
      "cr": "0.97",
      "yayina_hazir": true
+    },
+    "yolo11n-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2bf2a-81bd-77a1-b596-04ef4c83090f",
+     "model_adi": "tr-kelebekler-inat-yolo11n-cls",
+     "zaman": "2026-12-29T00:19:27Z",
+     "tekrar": 0
     }
    }
   },
@@ -19656,6 +19663,13 @@
      "durum": "gecersiz",
      "neden": "['Aynı anda en fazla 5 eğitim işiniz olabilir (şu an 5). Yeni iş için mevcut işlerden birinin bitmesini bekleyin veya birini durdurun.']",
      "zaman": "2026-12-28T22:30:19Z"
+    },
+    "yolo11n-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2bf2a-b551-7821-822a-54a8c305758f",
+     "model_adi": "tr-yusufcuklar-inat-yolo11n-cls",
+     "zaman": "2026-12-29T00:19:39Z",
+     "tekrar": 0
     }
    }
   },
@@ -20001,6 +20015,13 @@
      "durum": "gecersiz",
      "neden": "['Aynı anda en fazla 5 eğitim işiniz olabilir (şu an 5). Yeni iş için mevcut işlerden birinin bitmesini bekleyin veya birini durdurun.']",
      "zaman": "2026-12-28T22:30:19Z"
+    },
+    "yolo11n-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2bf2a-a7f6-73f0-a0ee-fee7b433de3b",
+     "model_adi": "tr-kin-kanatlilar-inat-yolo11n-cls",
+     "zaman": "2026-12-29T00:19:35Z",
+     "tekrar": 0
     }
    }
   },
@@ -20643,6 +20664,13 @@
       "kapi_olcusu": 0.4878
      },
      "cr": "0.40"
+    },
+    "yolo11n-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2bf2a-5c59-7551-93d6-889e840207e2",
+     "model_adi": "tr-kertenkeleler-inat-yolo11n-cls",
+     "zaman": "2026-12-29T00:19:17Z",
+     "tekrar": 0
     }
    }
   },
@@ -20946,6 +20974,13 @@
       "kapi_olcusu": 0.4987
      },
      "cr": "0.37"
+    },
+    "yolo11n-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2bf2a-d2ef-7232-a253-b8dbde5afdda",
+     "model_adi": "tr-deniz-kuslari-inat-yolo11n-cls",
+     "zaman": "2026-12-29T00:19:47Z",
+     "tekrar": 0
     }
    },
    "yayina_hazir": true

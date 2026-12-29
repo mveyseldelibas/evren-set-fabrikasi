@@ -29,6 +29,13 @@
    "mesaj": "Eğitim başladı: Kıyı ve Çamur Kuşları (Yağmurcunlar) - Tür Tanıma (iNaturalist) (6068 öğe, ~2 CR)."
   },
   {
+   "id": "2026-12-29T20:55:02Z-basladi-foto_kir_orman_kuslari",
+   "zaman": "2026-12-29T20:55:02Z",
+   "tur": "basladi",
+   "tarif": "foto_kir_orman_kuslari",
+   "mesaj": "Eğitim başladı: Kır, Bozkır ve Orman Kuşları - Tür Tanıma (iNaturalist) (13825 öğe, ~2 CR)."
+  },
+  {
    "id": "2026-12-29T07:08:00Z-iyilesti-foto_deniz_kuslari",
    "zaman": "2026-12-29T07:08:00Z",
    "tur": "iyilesti",
@@ -1725,13 +1732,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-24T20:41:26Z-basladi-foto_yirtici_kuslar",
-   "zaman": "2026-12-24T20:41:26Z",
-   "tur": "basladi",
-   "tarif": "foto_yirtici_kuslar",
-   "mesaj": "Eğitim başladı: Yırtıcı Kuşlar - Tür Tanıma (iNaturalist) (7227 öğe, ~2 CR)."
-  },
-  {
    "id": "2026-12-21T20:20:58Z-yayimlandi-foto_istilaci_deniz",
    "zaman": "2026-12-21T20:20:58Z",
    "tur": "yayimlandi",
@@ -2143,6 +2143,13 @@
    "tur": "basladi",
    "tarif": "foto_kiyi_kuslari",
    "mesaj": "Eğitim başladı: Kıyı ve Çamur Kuşları (Yağmurcunlar) - Tür Tanıma (iNaturalist) (6068 öğe, ~2 CR)."
+  },
+  {
+   "id": "2026-12-29T20:55:02Z-basladi-foto_kir_orman_kuslari",
+   "zaman": "2026-12-29T20:55:02Z",
+   "tur": "basladi",
+   "tarif": "foto_kir_orman_kuslari",
+   "mesaj": "Eğitim başladı: Kır, Bozkır ve Orman Kuşları - Tür Tanıma (iNaturalist) (13825 öğe, ~2 CR)."
   }
  ]
 }

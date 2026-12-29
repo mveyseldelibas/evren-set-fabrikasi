@@ -1012,7 +1012,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-29T20:31:08Z",
+ "son_calisma": "2026-12-29T20:31:17Z",
  "bu_calismada_yapilanlar": [
   "foto_bitki_hastaliklari: kapılar geçildi, yayım penceresini bekliyor",
   "foto_su_bocekleri: saklı kurulum indirildi (foto_su_bocekleri-2026-12-28.tar)",
@@ -1314,7 +1314,8 @@
   "foto_deniz_kuslari: yayımlandı",
   "foto_su_bocekleri: set oluşturuldu (özel)",
   "foto_su_bocekleri: ZIP yükleme bitti",
-  "yükleme doğrulandı: platform {'train': 3253, 'validation': 1037, 'test': 291}, yerel {'train': 3254, 'val': 1037, 'test': 291}, etiketsiz 0"
+  "yükleme doğrulandı: platform {'train': 3253, 'validation': 1037, 'test': 291}, yerel {'train': 3254, 'val': 1037, 'test': 291}, etiketsiz 0",
+  "foto_su_bocekleri: kuru koşu epok=40 tahmin=0.84 CR (x2.4=2.0)"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 109,
@@ -1323,7 +1324,7 @@
   "zayif": 35,
   "yayimlandi": 42,
   "hata": 9,
-  "yuklendi": 1,
+  "egitimde": 1,
   "bekliyor": 22
  },
  "telegram_gunluk": {

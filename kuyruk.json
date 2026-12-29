@@ -21127,11 +21127,12 @@
   },
   {
    "id": "foto_su_bocekleri",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "kurulum": {
     "varlik": "foto_su_bocekleri-2026-12-28.tar",
     "zaman": "2026-12-28T21:00:34Z",
-    "goruntu": 4582
+    "goruntu": 4582,
+    "silindi": "2026-12-29T20:31:17Z"
    },
    "set_id": "01a2c37b-08fa-7873-a5e4-31419c34e6d3",
    "set_slug": "su-bocekleri-ve-tatli-su-omurgasizlari-tur-tanima-inaturalist",
@@ -21384,7 +21385,8 @@
     "uretim_zamani": "2026-12-28T21:00Z"
    },
    "zamanlar": {
-    "yuklendi": "2026-12-29T20:31:08Z"
+    "yuklendi": "2026-12-29T20:31:08Z",
+    "egitimde": "2026-12-29T20:31:16Z"
    },
    "surum_id": "01a2c37f-e395-7791-b235-c0986bebed43",
    "item_sayisi": 4581,
@@ -21393,7 +21395,11 @@
     "val": 1037,
     "test": 291,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a2c37f-f6cf-7f51-88eb-3577aa31ffb9",
+   "is_id": "01a2c37f-fcfd-7013-be2c-d0dae5b6cf44",
+   "epok": 40,
+   "tahmin_cr": 0.84
   },
   {
    "id": "foto_kiyi_kuslari",

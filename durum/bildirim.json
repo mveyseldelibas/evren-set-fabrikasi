@@ -1,6 +1,13 @@
 {
  "mesajlar": [
   {
+   "id": "2026-12-29T07:08:00Z-iyilesti-foto_deniz_kuslari",
+   "zaman": "2026-12-29T07:08:00Z",
+   "tur": "iyilesti",
+   "tarif": "foto_deniz_kuslari",
+   "mesaj": "Karşılaştırmada kapı geçildi: Deniz Kuşları - Tür Tanıma (iNaturalist) (yolo26s-cls, %52.2); yayım penceresini bekliyor."
+  },
+  {
    "id": "2026-12-29T00:17:51Z-iyilesti-foto_deniz_kuslari",
    "zaman": "2026-12-29T00:17:51Z",
    "tur": "iyilesti",
@@ -1690,13 +1697,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-24T20:26:06Z-yayimlandi-foto_tozlayicilar",
-   "zaman": "2026-12-24T20:26:06Z",
-   "tur": "yayimlandi",
-   "tarif": "foto_tozlayicilar",
-   "mesaj": "Yayımlandı: Arılar ve Tozlayıcı Böcekler - Tür Tanıma (iNaturalist) (ölçü %74.6, 5206 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-tozlayicilar-inat-yolo11s-cls"
-  },
-  {
    "id": "2026-12-24T20:26:27Z-yayimlandi-foto_faydali_bocekler",
    "zaman": "2026-12-24T20:26:27Z",
    "tur": "yayimlandi",
@@ -2108,6 +2108,13 @@
    "tur": "iyilesti",
    "tarif": "foto_deniz_kuslari",
    "mesaj": "İyileştirme kapıyı geçti: Deniz Kuşları - Tür Tanıma (iNaturalist) (%51.9); yayım penceresini bekliyor."
+  },
+  {
+   "id": "2026-12-29T07:08:00Z-iyilesti-foto_deniz_kuslari",
+   "zaman": "2026-12-29T07:08:00Z",
+   "tur": "iyilesti",
+   "tarif": "foto_deniz_kuslari",
+   "mesaj": "Karşılaştırmada kapı geçildi: Deniz Kuşları - Tür Tanıma (iNaturalist) (yolo26s-cls, %52.2); yayım penceresini bekliyor."
   }
  ]
 }

@@ -21480,7 +21480,17 @@
     "recall": 0.7398,
     "kapi_olcusu": 0.7398
    },
-   "cr_gercek": "0.53"
+   "cr_gercek": "0.53",
+   "proje_acik": "2026-12-30T20:42:47Z",
+   "karsilastirma": {
+    "yolo11m-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2c8b0-f7e8-7102-bfc9-34274e8cec95",
+     "model_adi": "tr-su-bocekleri-inat-yolo11m-cls",
+     "zaman": "2026-12-30T20:42:52Z",
+     "tekrar": 0
+    }
+   }
   },
   {
    "id": "foto_kiyi_kuslari",
@@ -21788,7 +21798,17 @@
     "recall": 0.5407,
     "kapi_olcusu": 0.53986
    },
-   "cr_gercek": "0.68"
+   "cr_gercek": "0.68",
+   "proje_acik": "2026-12-30T20:42:53Z",
+   "karsilastirma": {
+    "yolo11m-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2c8b1-0f56-70e2-89bd-ef98c50748f4",
+     "model_adi": "tr-kiyi-kuslari-inat-yolo11m-cls",
+     "zaman": "2026-12-30T20:42:58Z",
+     "tekrar": 0
+    }
+   }
   },
   {
    "id": "foto_kir_orman_kuslari",

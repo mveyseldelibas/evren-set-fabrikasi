@@ -1,6 +1,13 @@
 {
  "mesajlar": [
   {
+   "id": "2026-12-30T01:33:33Z-iyilesti-foto_kir_orman_kuslari",
+   "zaman": "2026-12-30T01:33:33Z",
+   "tur": "iyilesti",
+   "tarif": "foto_kir_orman_kuslari",
+   "mesaj": "İyileştirme kapıyı geçti: Kır, Bozkır ve Orman Kuşları - Tür Tanıma (iNaturalist) (%55.2); yayım penceresini bekliyor."
+  },
+  {
    "id": "2026-12-29T21:55:31Z-zayif-foto_kir_orman_kuslari",
    "zaman": "2026-12-29T21:55:31Z",
    "tur": "zayif",
@@ -1739,13 +1746,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-08T02:01:29Z-kuyruk-",
-   "zaman": "2026-12-08T02:01:29Z",
-   "tur": "kuyruk",
-   "tarif": "",
-   "mesaj": "Kuyrukta yalnız 2 tarif kaldı; yenilerini ekleyin."
-  },
-  {
    "id": "2026-12-08T04:37:54Z-basladi-naip_ahir",
    "zaman": "2026-12-08T04:37:54Z",
    "tur": "basladi",
@@ -2157,6 +2157,13 @@
    "tur": "zayif",
    "tarif": "foto_kir_orman_kuslari",
    "mesaj": "Zayıf kaldı, gizli tutuldu: Kır, Bozkır ve Orman Kuşları - Tür Tanıma (iNaturalist) (başarı ölçüsü 0.498 < 0.50)."
+  },
+  {
+   "id": "2026-12-30T01:33:33Z-iyilesti-foto_kir_orman_kuslari",
+   "zaman": "2026-12-30T01:33:33Z",
+   "tur": "iyilesti",
+   "tarif": "foto_kir_orman_kuslari",
+   "mesaj": "İyileştirme kapıyı geçti: Kır, Bozkır ve Orman Kuşları - Tür Tanıma (iNaturalist) (%55.2); yayım penceresini bekliyor."
   }
  ]
 }

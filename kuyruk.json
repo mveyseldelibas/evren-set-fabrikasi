@@ -20429,10 +20429,27 @@
      "yayina_hazir": true
     },
     "yolov8s-cls": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a2c3cd-e37b-71a3-bf1a-45285133d2df",
      "model_adi": "tr-bitki-hastalik-gal-inat-yolov8s-cls",
      "zaman": "2026-12-29T21:56:21Z",
+     "tekrar": 0,
+     "model_id": "01a2c3d1-9a2a-7871-8e1d-047be6973fc5",
+     "metrik": {
+      "top1": 0.77498,
+      "top5": 0.9418,
+      "precision": 0.7518,
+      "recall": 0.757,
+      "kapi_olcusu": 0.757
+     },
+     "cr": "0.66",
+     "yayina_hazir": true
+    },
+    "yolo11n-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2c495-c9be-7861-9ebf-87e4d799c547",
+     "model_adi": "tr-bitki-hastalik-gal-inat-yolo11n-cls",
+     "zaman": "2026-12-30T01:34:42Z",
      "tekrar": 0
     }
    }
@@ -22323,34 +22340,59 @@
    "is_id": "01a2c395-bf6a-7ed0-a52c-c7f55d73d373",
    "epok": 40,
    "tahmin_cr": 0.84,
-   "model_id": "01a2c39d-67b3-7741-bd9e-a0b0ac262a45",
+   "model_id": "01a2c3d2-6de1-7383-87d2-92a1672244d5",
    "metrik": {
-    "top1": 0.50981,
-    "top5": 0.78193,
-    "precision": 0.4998,
-    "recall": 0.4977,
-    "kapi_olcusu": 0.4977
+    "top1": 0.56238,
+    "top5": 0.82081,
+    "precision": 0.5592,
+    "recall": 0.5522,
+    "kapi_olcusu": 0.5522
    },
    "cr_gercek": "1.38",
    "neden": "başarı ölçüsü 0.498 < 0.50",
    "iyi": {
-    "durum": "egitimde",
+    "durum": "gecti",
     "is_id": "01a2c3cd-89bb-70e1-a9ce-9686269f8118",
     "mimari": "yolo11m-cls",
     "model_adi": "tr-kir-orman-kuslari-inat-yolo11m-cls",
     "onceki_olcu": 0.4977,
-    "zaman": "2026-12-29T21:55:58Z"
+    "zaman": "2026-12-29T21:55:58Z",
+    "model_id": "01a2c3d2-6de1-7383-87d2-92a1672244d5",
+    "metrik": {
+     "top1": 0.56238,
+     "top5": 0.82081,
+     "precision": 0.5592,
+     "recall": 0.5522,
+     "kapi_olcusu": 0.5522
+    }
    },
    "proje_acik": "2026-12-29T21:56:09Z",
    "karsilastirma": {
     "yolov8s-cls": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a2c3cd-c04c-7a01-8855-a35ab51a317b",
      "model_adi": "tr-kir-orman-kuslari-inat-yolov8s-cls",
      "zaman": "2026-12-29T21:56:12Z",
+     "tekrar": 0,
+     "model_id": "01a2c3d1-e300-7bb1-b46e-296d07535101",
+     "metrik": {
+      "top1": 0.52832,
+      "top5": 0.80155,
+      "precision": 0.527,
+      "recall": 0.5182,
+      "kapi_olcusu": 0.5182
+     },
+     "cr": "0.74"
+    },
+    "yolo11n-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2c495-d4e1-7260-b2da-5595fad89887",
+     "model_adi": "tr-kir-orman-kuslari-inat-yolo11n-cls",
+     "zaman": "2026-12-30T01:34:44Z",
      "tekrar": 0
     }
-   }
+   },
+   "yayina_hazir": true
   },
   {
    "id": "foto_av_kuslari",

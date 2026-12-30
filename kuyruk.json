@@ -21198,7 +21198,7 @@
   },
   {
    "id": "foto_su_bocekleri",
-   "durum": "egitimde",
+   "durum": "yayimlandi",
    "kurulum": {
     "varlik": "foto_su_bocekleri-2026-12-28.tar",
     "zaman": "2026-12-28T21:00:34Z",
@@ -21457,7 +21457,8 @@
    },
    "zamanlar": {
     "yuklendi": "2026-12-29T20:31:08Z",
-    "egitimde": "2026-12-29T20:31:16Z"
+    "egitimde": "2026-12-29T20:31:16Z",
+    "yayimlandi": "2026-12-30T20:25:53Z"
    },
    "surum_id": "01a2c37f-e395-7791-b235-c0986bebed43",
    "item_sayisi": 4581,
@@ -21479,12 +21480,11 @@
     "recall": 0.7398,
     "kapi_olcusu": 0.7398
    },
-   "cr_gercek": "0.53",
-   "yayina_hazir": true
+   "cr_gercek": "0.53"
   },
   {
    "id": "foto_kiyi_kuslari",
-   "durum": "egitimde",
+   "durum": "yayimlandi",
    "kurulum": {
     "varlik": "foto_kiyi_kuslari-2026-12-28.tar",
     "zaman": "2026-12-28T21:05:55Z",
@@ -21765,7 +21765,8 @@
    },
    "zamanlar": {
     "yuklendi": "2026-12-29T20:38:04Z",
-    "egitimde": "2026-12-29T20:38:12Z"
+    "egitimde": "2026-12-29T20:38:12Z",
+    "yayimlandi": "2026-12-30T20:26:24Z"
    },
    "surum_id": "01a2c386-3c47-7102-94eb-3acebcf5bf02",
    "item_sayisi": 6068,
@@ -21787,12 +21788,11 @@
     "recall": 0.5407,
     "kapi_olcusu": 0.53986
    },
-   "cr_gercek": "0.68",
-   "yayina_hazir": true
+   "cr_gercek": "0.68"
   },
   {
    "id": "foto_kir_orman_kuslari",
-   "durum": "zayif",
+   "durum": "yayimlandi",
    "kurulum": {
     "varlik": "foto_kir_orman_kuslari-2026-12-28.tar",
     "zaman": "2026-12-28T21:18:59Z",
@@ -22353,7 +22353,8 @@
    "zamanlar": {
     "yuklendi": "2026-12-29T20:54:53Z",
     "egitimde": "2026-12-29T20:55:02Z",
-    "zayif": "2026-12-29T21:55:31Z"
+    "zayif": "2026-12-29T21:55:31Z",
+    "yayimlandi": "2026-12-30T20:26:51Z"
    },
    "surum_id": "01a2c395-a259-7040-8e84-16489adb68ea",
    "item_sayisi": 13825,
@@ -22443,12 +22444,250 @@
      },
      "cr": "0.85"
     }
-   },
-   "yayina_hazir": true
+   }
   },
   {
    "id": "foto_av_kuslari",
-   "durum": "bekliyor"
+   "durum": "yuklendi",
+   "set_id": "01a2c8a2-564e-75e1-ae02-c138cd231fcb",
+   "set_slug": "av-kuslari-ve-karistirilan-korunan-turler-tur-tanima-inaturalist",
+   "veri_ozeti": {
+    "tarif": "foto_av_kuslari",
+    "siniflar": [
+     "Alectoris_chukar",
+     "Anser_albifrons",
+     "Anser_fabalis",
+     "Aythya_marila",
+     "Branta_ruficollis",
+     "Bucephala_clangula",
+     "Clangula_hyemalis",
+     "Columba_oenas",
+     "Coturnix_coturnix",
+     "Crex_crex",
+     "Francolinus_francolinus",
+     "Melanitta_fusca",
+     "Mergellus_albellus",
+     "Mergus_merganser",
+     "Otis_tarda",
+     "Perdix_perdix",
+     "Phasianus_colchicus",
+     "Porzana_porzana",
+     "Pterocles_orientalis",
+     "Rallus_aquaticus",
+     "Streptopelia_orientalis",
+     "Tetrax_tetrax"
+    ],
+    "dusen_siniflar": [],
+    "dusen_nedenleri": [],
+    "goruntu_bolum": {
+     "train": 2760,
+     "val": 746,
+     "test": 563
+    },
+    "goruntu_toplam": 4069,
+    "pencere_bolum": {
+     "train": 2760,
+     "val": 746,
+     "test": 563
+    },
+    "pencere_toplam": 4069,
+    "etiket_satiri_bolum_sinif": {
+     "train": {
+      "Alectoris_chukar": 153,
+      "Perdix_perdix": 149,
+      "Coturnix_coturnix": 77,
+      "Phasianus_colchicus": 150,
+      "Francolinus_francolinus": 43,
+      "Otis_tarda": 159,
+      "Tetrax_tetrax": 91,
+      "Pterocles_orientalis": 53,
+      "Columba_oenas": 151,
+      "Streptopelia_orientalis": 143,
+      "Anser_albifrons": 150,
+      "Anser_fabalis": 129,
+      "Branta_ruficollis": 66,
+      "Aythya_marila": 144,
+      "Bucephala_clangula": 153,
+      "Mergellus_albellus": 152,
+      "Mergus_merganser": 147,
+      "Melanitta_fusca": 152,
+      "Clangula_hyemalis": 151,
+      "Rallus_aquaticus": 159,
+      "Crex_crex": 102,
+      "Porzana_porzana": 86
+     },
+     "val": {
+      "Alectoris_chukar": 56,
+      "Perdix_perdix": 39,
+      "Coturnix_coturnix": 13,
+      "Phasianus_colchicus": 35,
+      "Francolinus_francolinus": 21,
+      "Otis_tarda": 43,
+      "Tetrax_tetrax": 41,
+      "Pterocles_orientalis": 9,
+      "Columba_oenas": 36,
+      "Streptopelia_orientalis": 42,
+      "Anser_albifrons": 35,
+      "Anser_fabalis": 30,
+      "Branta_ruficollis": 14,
+      "Aythya_marila": 46,
+      "Bucephala_clangula": 44,
+      "Mergellus_albellus": 24,
+      "Mergus_merganser": 52,
+      "Melanitta_fusca": 43,
+      "Clangula_hyemalis": 50,
+      "Rallus_aquaticus": 34,
+      "Crex_crex": 28,
+      "Porzana_porzana": 11
+     },
+     "test": {
+      "Alectoris_chukar": 11,
+      "Perdix_perdix": 32,
+      "Coturnix_coturnix": 25,
+      "Phasianus_colchicus": 35,
+      "Francolinus_francolinus": 3,
+      "Otis_tarda": 11,
+      "Tetrax_tetrax": 13,
+      "Pterocles_orientalis": 22,
+      "Columba_oenas": 33,
+      "Streptopelia_orientalis": 35,
+      "Anser_albifrons": 35,
+      "Anser_fabalis": 61,
+      "Branta_ruficollis": 12,
+      "Aythya_marila": 30,
+      "Bucephala_clangula": 23,
+      "Mergellus_albellus": 44,
+      "Mergus_merganser": 21,
+      "Melanitta_fusca": 25,
+      "Clangula_hyemalis": 19,
+      "Rallus_aquaticus": 27,
+      "Crex_crex": 30,
+      "Porzana_porzana": 16
+     }
+    },
+    "goruntu_sayisi_sinifi_iceren": {
+     "train": {
+      "Alectoris_chukar": 153,
+      "Perdix_perdix": 149,
+      "Coturnix_coturnix": 77,
+      "Phasianus_colchicus": 150,
+      "Francolinus_francolinus": 43,
+      "Otis_tarda": 159,
+      "Tetrax_tetrax": 91,
+      "Pterocles_orientalis": 53,
+      "Columba_oenas": 151,
+      "Streptopelia_orientalis": 143,
+      "Anser_albifrons": 150,
+      "Anser_fabalis": 129,
+      "Branta_ruficollis": 66,
+      "Aythya_marila": 144,
+      "Bucephala_clangula": 153,
+      "Mergellus_albellus": 152,
+      "Mergus_merganser": 147,
+      "Melanitta_fusca": 152,
+      "Clangula_hyemalis": 151,
+      "Rallus_aquaticus": 159,
+      "Crex_crex": 102,
+      "Porzana_porzana": 86
+     },
+     "val": {
+      "Alectoris_chukar": 56,
+      "Perdix_perdix": 39,
+      "Coturnix_coturnix": 13,
+      "Phasianus_colchicus": 35,
+      "Francolinus_francolinus": 21,
+      "Otis_tarda": 43,
+      "Tetrax_tetrax": 41,
+      "Pterocles_orientalis": 9,
+      "Columba_oenas": 36,
+      "Streptopelia_orientalis": 42,
+      "Anser_albifrons": 35,
+      "Anser_fabalis": 30,
+      "Branta_ruficollis": 14,
+      "Aythya_marila": 46,
+      "Bucephala_clangula": 44,
+      "Mergellus_albellus": 24,
+      "Mergus_merganser": 52,
+      "Melanitta_fusca": 43,
+      "Clangula_hyemalis": 50,
+      "Rallus_aquaticus": 34,
+      "Crex_crex": 28,
+      "Porzana_porzana": 11
+     },
+     "test": {
+      "Alectoris_chukar": 11,
+      "Perdix_perdix": 32,
+      "Coturnix_coturnix": 25,
+      "Phasianus_colchicus": 35,
+      "Francolinus_francolinus": 3,
+      "Otis_tarda": 11,
+      "Tetrax_tetrax": 13,
+      "Pterocles_orientalis": 22,
+      "Columba_oenas": 33,
+      "Streptopelia_orientalis": 35,
+      "Anser_albifrons": 35,
+      "Anser_fabalis": 61,
+      "Branta_ruficollis": 12,
+      "Aythya_marila": 30,
+      "Bucephala_clangula": 23,
+      "Mergellus_albellus": 44,
+      "Mergus_merganser": 21,
+      "Melanitta_fusca": 25,
+      "Clangula_hyemalis": 19,
+      "Rallus_aquaticus": 27,
+      "Crex_crex": 30,
+      "Porzana_porzana": 16
+     }
+    },
+    "valde_ornegi_olmayan": [],
+    "lisans_dagilimi": {
+     "CC0-1.0": 593,
+     "CC-BY-4.0": 3476
+    },
+    "ulke_ilk10": {
+     "?": 797,
+     "US": 710,
+     "RU": 617,
+     "GB": 406,
+     "CA": 230,
+     "JP": 129,
+     "FR": 114,
+     "DE": 113,
+     "UA": 73,
+     "IT": 63
+    },
+    "tr_payi": 0.004,
+    "on_yil_dagilimi": {
+     "1980'lar": 4,
+     "1990'lar": 2,
+     "2000'lar": 114,
+     "2010'lar": 711,
+     "2020'lar": 3238
+    },
+    "kaynak_satiri": "Kaynak: iNaturalist araştırma düzeyi gözlemleri (GBIF API ile listelendi)",
+    "atlanan_ve_sayaclar": {
+     "ham": 13383,
+     "konum_gizli_alindi": 1312,
+     "iucn_tehdit_alindi": 1578,
+     "lisansli_foto_yok": 3295,
+     "gozlemci_tavani": 1159,
+     "uygun": 8361,
+     "kopya": 30,
+     "indirilemedi": 17
+    },
+    "uretim_zamani": "2026-12-30T15:36Z"
+   },
+   "zamanlar": {
+    "yuklendi": "2026-12-30T20:30:09Z"
+   },
+   "surum_id": "01a2c8a5-5990-7d00-b541-0573e0baaa27",
+   "item_sayisi": 4068,
+   "bolum_ayari": {
+    "train": 2759,
+    "val": 746,
+    "test": 563,
+    "unassigned": 0
+   }
   },
   {
    "id": "foto_gece_kelebekleri",

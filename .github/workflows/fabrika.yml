@@ -34,7 +34,7 @@ jobs:
       CI: "true"
       PYTHONUNBUFFERED: "1"
       PYTHONFAULTHANDLER: "1"
-      GUNLUK_YENI: ${{ github.event.inputs.gunluk_yeni || '3' }}
+      GUNLUK_YENI: ${{ github.event.inputs.gunluk_yeni || '5' }}
     steps:
       - uses: actions/checkout@v4
 

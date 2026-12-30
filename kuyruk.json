@@ -23117,7 +23117,7 @@
   },
   {
    "id": "foto_cekirgeler",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "set_id": "01a2c8ac-7d7e-79c1-bd5e-cd481a09126e",
    "set_slug": "cekirgeler-cali-cekirgeleri-ve-peygamber-develeri-tur-tanima-inaturalist",
    "veri_ozeti": {
@@ -23420,7 +23420,8 @@
     "uretim_zamani": "2026-12-30T16:14Z"
    },
    "zamanlar": {
-    "yuklendi": "2026-12-30T20:42:10Z"
+    "yuklendi": "2026-12-30T20:42:10Z",
+    "egitimde": "2026-12-30T20:42:22Z"
    },
    "surum_id": "01a2c8b0-5acf-7cc1-aec3-09e641d049a7",
    "item_sayisi": 5481,
@@ -23429,7 +23430,11 @@
     "val": 927,
     "test": 432,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a2c8b0-75fe-79a1-b4bf-2b90b6f17320",
+   "is_id": "01a2c8b0-8390-7aa1-bc1c-9fd0801be177",
+   "epok": 40,
+   "tahmin_cr": 0.81
   },
   {
    "id": "foto_yarim_kanatlilar",

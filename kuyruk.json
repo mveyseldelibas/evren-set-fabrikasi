@@ -22696,7 +22696,7 @@
   },
   {
    "id": "foto_gece_kelebekleri",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "set_id": "01a2c8a5-8abf-7bf3-98b4-8ddb44e3576c",
    "set_slug": "gece-kelebekleri-guveler-tur-tanima-inaturalist",
    "veri_ozeti": {
@@ -23099,7 +23099,8 @@
     "uretim_zamani": "2026-12-30T16:11Z"
    },
    "zamanlar": {
-    "yuklendi": "2026-12-30T20:37:43Z"
+    "yuklendi": "2026-12-30T20:37:43Z",
+    "egitimde": "2026-12-30T20:37:54Z"
    },
    "surum_id": "01a2c8ac-47a1-7973-bb10-f13e0e6a29fb",
    "item_sayisi": 9882,
@@ -23108,7 +23109,11 @@
     "val": 2329,
     "test": 953,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a2c8ac-599c-7413-8c9d-d905001cf161",
+   "is_id": "01a2c8ac-6b09-7e61-b52f-29bdba2eb44e",
+   "epok": 40,
+   "tahmin_cr": 0.81
   },
   {
    "id": "foto_cekirgeler",

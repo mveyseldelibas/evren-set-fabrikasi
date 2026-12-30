@@ -22448,7 +22448,7 @@
   },
   {
    "id": "foto_av_kuslari",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "set_id": "01a2c8a2-564e-75e1-ae02-c138cd231fcb",
    "set_slug": "av-kuslari-ve-karistirilan-korunan-turler-tur-tanima-inaturalist",
    "veri_ozeti": {
@@ -22678,7 +22678,8 @@
     "uretim_zamani": "2026-12-30T15:36Z"
    },
    "zamanlar": {
-    "yuklendi": "2026-12-30T20:30:09Z"
+    "yuklendi": "2026-12-30T20:30:09Z",
+    "egitimde": "2026-12-30T20:30:18Z"
    },
    "surum_id": "01a2c8a5-5990-7d00-b541-0573e0baaa27",
    "item_sayisi": 4068,
@@ -22687,7 +22688,11 @@
     "val": 746,
     "test": 563,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a2c8a5-73a5-7df0-aa67-3bac4264c838",
+   "is_id": "01a2c8a5-77df-7ec2-bd32-47591e85a23c",
+   "epok": 40,
+   "tahmin_cr": 0.81
   },
   {
    "id": "foto_gece_kelebekleri",

@@ -20463,11 +20463,21 @@
      "yayina_hazir": true
     },
     "yolo26s-cls": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a2c5a1-0247-7bd3-b2db-833523265b78",
      "model_adi": "tr-bitki-hastalik-gal-inat-yolo26s-cls",
      "zaman": "2026-12-30T06:26:35Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "model_id": "01a2c5a3-9fc7-7010-8f63-3f7a8f0ed602",
+     "metrik": {
+      "top1": 0.77983,
+      "top5": 0.93986,
+      "precision": 0.7591,
+      "recall": 0.7682,
+      "kapi_olcusu": 0.7682
+     },
+     "cr": "0.46",
+     "yayina_hazir": true
     }
    }
   },
@@ -22418,11 +22428,20 @@
      "cr": "1.33"
     },
     "yolo26s-cls": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a2c5a1-0eab-7473-a64a-faf402065de7",
      "model_adi": "tr-kir-orman-kuslari-inat-yolo26s-cls",
      "zaman": "2026-12-30T06:26:38Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "model_id": "01a2c5a5-d365-7ba3-99d4-0ee2571d07fa",
+     "metrik": {
+      "top1": 0.54054,
+      "top5": 0.80341,
+      "precision": 0.5325,
+      "recall": 0.525,
+      "kapi_olcusu": 0.525
+     },
+     "cr": "0.85"
     }
    },
    "yayina_hazir": true

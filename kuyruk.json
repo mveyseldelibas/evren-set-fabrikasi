@@ -21499,6 +21499,13 @@
      },
      "cr": "0.43",
      "yayina_hazir": true
+    },
+    "yolov8s-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2c8e7-97f6-7900-b888-4336c4aa8d7a",
+     "model_adi": "tr-su-bocekleri-inat-yolov8s-cls",
+     "zaman": "2026-12-30T21:42:31Z",
+     "tekrar": 0
     }
    }
   },
@@ -21827,6 +21834,13 @@
      },
      "cr": "0.51",
      "yayina_hazir": true
+    },
+    "yolov8s-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2c8e7-b16d-7ab2-a046-5b32c278e317",
+     "model_adi": "tr-kiyi-kuslari-inat-yolov8s-cls",
+     "zaman": "2026-12-30T21:42:37Z",
+     "tekrar": 0
     }
    }
   },

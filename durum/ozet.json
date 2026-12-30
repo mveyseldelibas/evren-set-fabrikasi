@@ -1074,23 +1074,23 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-30T20:46:01Z",
+ "son_calisma": "2026-12-30T21:36:18Z",
  "bu_calismada_yapilanlar": [
-  "foto_su_bocekleri: kapılar geçildi, yayım penceresini bekliyor",
-  "foto_kiyi_kuslari: kapılar geçildi, yayım penceresini bekliyor",
-  "yayım ertelendi (bugün CR 110.0; tavan dolu ya da okunamadı): ['foto_su_bocekleri', 'foto_kiyi_kuslari', 'foto_kir_orman_kuslari']",
-  "başlangıç modelleri gece penceresini bekliyor: ['foto_kertenkeleler', 'foto_yirtici_kuslar']",
-  "karşılaştırma yayımı gece penceresini bekliyor: ['foto_kelebekler:yolo11m-cls', 'foto_zehirli_bitkiler:yolo11m-cls', 'foto_zehirli_bitkiler:yolo26s-cls', 'foto_istilaci_deniz:yolo26s-cls', 'foto_tarla_bahce_zararlilari:yolo11m-cls', 'foto_faydali_bocekler:yolov8s-cls', 'foto_istilaci_kara_tatlisu:yolov8s-cls', 'foto_tibbi_aromatik:yolo11m-cls', 'foto_akrep_orumcek:yolov8s-cls', 'foto_istilaci_bitkiler:yolo26s-cls', 'foto_sert_kabuklu_yumusakca:yolov8s-cls', 'foto_tozlayicilar:yolo11m-cls', 'foto_sert_kabuklu_yumusakca:yolo11m-cls', 'foto_bitki_hastaliklari:yolo26s-cls', 'foto_tozlayicilar:yolo26s-cls', 'foto_bitki_hastaliklari:yolo11m-cls', 'foto_bitki_hastaliklari:yolov8s-cls', 'foto_yusufcuklar:yolo11m-cls', 'foto_yusufcuklar:yolo26s-cls', 'foto_turkiye_deniz_baliklari:yolov8s-cls', 'foto_kaplumbaga_kurbaga:yolov8s-cls', 'foto_kaplumbaga_kurbaga:yolo11m-cls', 'foto_kent_kuslari:yolo11m-cls', 'foto_sulak_alan_kuslari:yolo11m-cls', 'foto_sulak_alan_kuslari:yolo26s-cls', 'foto_sulak_alan_kuslari:yolov8s-cls', 'foto_kent_kuslari:yolo26s-cls', 'foto_kent_kuslari:yolov8s-cls', 'foto_turkiye_memelileri:yolo26s-cls', 'foto_turkiye_memelileri:yolov8s-cls', 'foto_turkiye_memelileri:yolo11m-cls', 'foto_orman_zararlilari:yolo11n-cls', 'foto_kin_kanatlilar:yolo11n-cls', 'foto_kelebekler:yolo11n-cls', 'foto_zehirli_bitkiler:yolo11n-cls', 'foto_faydali_bocekler:yolo11n-cls', 'foto_sokan_deniz_canlilari:yolo11n-cls', 'foto_tarla_bahce_zararlilari:yolo11n-cls', 'foto_istilaci_kara_tatlisu:yolo11n-cls', 'foto_orkideler:yolo11n-cls', 'foto_istilaci_bitkiler:yolo11n-cls', 'foto_tarla_yabanci_otlari:yolo11n-cls', 'foto_tibbi_aromatik:yolo11n-cls', 'foto_istilaci_deniz:yolo11n-cls', 'naip_mezarlik:yolo11n-seg', 'iha_open_cities_bina:yolo11n-seg', 'arazi_kullanimi_osm_siniflandirma:yolo11n-cls', 'foto_akrep_orumcek:yolo11n-cls', 'foto_bitki_hastaliklari:yolo11n-cls', 'naip_depolama_tanki:yolo11n-seg', 'foto_tozlayicilar:yolo11n-cls', 'naip_golet:yolo11n-seg', 'foto_yusufcuklar:yolo11n-cls', 'urun_turu_siniflandirma:yolo11n-cls', 'atiksu_aritma:yolo11n-seg', 'mezarlik:yolo11n-seg', 'foto_kaplumbaga_kurbaga:yolo11n-cls', 'naip_akaryakit_istasyonu:yolo11n-seg', 'naip_havaalani_apron:yolo11n-seg', 'naip_ahir:yolo11n-seg', 'foto_turkiye_deniz_baliklari:yolo11n-cls', 'foto_sulak_alan_kuslari:yolo11n-cls', 'foto_kent_kuslari:yolo11n-cls', 'gunes_enerjisi:yolo11n-seg', 'naip_meyve_bahcesi_bag:yolo11n-seg', 'futbol_sahasi:yolo11n-seg', 'foto_turkiye_memelileri:yolo11n-cls']"
+  "foto_av_kuslari: kapılar geçildi, yayım penceresini bekliyor",
+  "foto_gece_kelebekleri: kapılar geçildi, yayım penceresini bekliyor",
+  "foto_cekirgeler: kapılar geçildi, yayım penceresini bekliyor",
+  "foto_su_bocekleri: karşılaştırma bitti (yolo11m-cls %79.0)",
+  "foto_kiyi_kuslari: karşılaştırma bitti (yolo11m-cls %59.0)"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 109,
- "kalan_tarif": 20,
+ "kalan_tarif": 17,
  "durum_sayilari": {
-  "zayif": 36,
-  "yayimlandi": 42,
+  "zayif": 35,
+  "yayimlandi": 45,
   "hata": 9,
-  "egitimde": 2,
-  "bekliyor": 20
+  "egitimde": 3,
+  "bekliyor": 17
  },
  "telegram_gunluk": {
   "2026-11-30": {

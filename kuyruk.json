@@ -22852,10 +22852,27 @@
      "zaman": "2026-12-31T20:01:10Z"
     },
     "yolov8s-cls": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a2ce04-84f7-7a32-9b1a-631752fb571a",
      "model_adi": "tr-av-kuslari-inat-yolov8s-cls",
      "zaman": "2026-12-31T21:32:13Z",
+     "tekrar": 0,
+     "model_id": "01a2ce07-2eaa-74d0-87a7-b54bc280703b",
+     "metrik": {
+      "top1": 0.64343,
+      "top5": 0.91689,
+      "precision": 0.639,
+      "recall": 0.6217,
+      "kapi_olcusu": 0.6217
+     },
+     "cr": "0.46",
+     "yayina_hazir": true
+    },
+    "yolo11n-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2ce6c-af24-75f3-ab58-6e777539c2e5",
+     "model_adi": "tr-av-kuslari-inat-yolo11n-cls",
+     "zaman": "2026-12-31T23:26:00Z",
      "tekrar": 0
     }
    }
@@ -23310,10 +23327,27 @@
      "yayina_hazir": true
     },
     "yolov8s-cls": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a2ce04-6eb6-7fb0-a830-098891f3d503",
      "model_adi": "tr-gece-kelebekleri-inat-yolov8s-cls",
      "zaman": "2026-12-31T21:32:08Z",
+     "tekrar": 0,
+     "model_id": "01a2ce07-c6e3-7012-83e8-8bc1c466b415",
+     "metrik": {
+      "top1": 0.88235,
+      "top5": 0.96866,
+      "precision": 0.8847,
+      "recall": 0.8803,
+      "kapi_olcusu": 0.8803
+     },
+     "cr": "0.58",
+     "yayina_hazir": true
+    },
+    "yolo11n-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2ce6c-9b77-7ab2-b599-686312c9287a",
+     "model_adi": "tr-gece-kelebekleri-inat-yolo11n-cls",
+     "zaman": "2026-12-31T23:25:56Z",
      "tekrar": 0
     }
    }
@@ -23668,10 +23702,27 @@
      "yayina_hazir": true
     },
     "yolov8s-cls": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a2ce04-7a84-7d73-8aa8-f6e4e1e79889",
      "model_adi": "tr-cekirgeler-inat-yolov8s-cls",
      "zaman": "2026-12-31T21:32:11Z",
+     "tekrar": 0,
+     "model_id": "01a2ce06-e10b-7f72-b3f9-8f78439b5725",
+     "metrik": {
+      "top1": 0.67314,
+      "top5": 0.9342,
+      "precision": 0.663,
+      "recall": 0.6714,
+      "kapi_olcusu": 0.6714
+     },
+     "cr": "0.42",
+     "yayina_hazir": true
+    },
+    "yolo11n-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2ce6c-a84e-7693-b6d1-d75d092816d2",
+     "model_adi": "tr-cekirgeler-inat-yolo11n-cls",
+     "zaman": "2026-12-31T23:25:57Z",
      "tekrar": 0
     }
    }

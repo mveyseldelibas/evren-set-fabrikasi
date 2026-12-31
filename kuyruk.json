@@ -23935,7 +23935,225 @@
   },
   {
    "id": "foto_adli_sinekler",
-   "durum": "bekliyor"
+   "durum": "yuklendi",
+   "set_id": "01a2cda3-2a4b-7133-b291-7289d7b3eb8d",
+   "set_slug": "les-sinekleri-ve-les-bocekleri-adli-entomoloji-tur-tanima-inaturalist",
+   "veri_ozeti": {
+    "tarif": "foto_adli_sinekler",
+    "siniflar": [
+     "Calliphora_vicina",
+     "Calliphora_vomitoria",
+     "Chrysomya_albiceps",
+     "Chrysomya_megacephala",
+     "Creophilus_maxillosus",
+     "Cynomya_mortuorum",
+     "Dermestes_maculatus",
+     "Hermetia_illucens",
+     "Lucilia_sericata",
+     "Muscina_stabulans",
+     "Necrobia_rufipes",
+     "Necrodes_littoralis",
+     "Nicrophorus_humator",
+     "Nicrophorus_vespilloides",
+     "Ontholestes",
+     "Phormia_regina",
+     "Protophormia_terraenovae",
+     "Thanatophilus_sinuatus"
+    ],
+    "dusen_siniflar": [
+     "Sarcophaga"
+    ],
+    "dusen_nedenleri": [
+     [
+      "Sarcophaga",
+      "GBIF'te eşleşmedi"
+     ]
+    ],
+    "goruntu_bolum": {
+     "train": 2317,
+     "test": 285,
+     "val": 553
+    },
+    "goruntu_toplam": 3155,
+    "pencere_bolum": {
+     "train": 2317,
+     "test": 285,
+     "val": 553
+    },
+    "pencere_toplam": 3155,
+    "etiket_satiri_bolum_sinif": {
+     "train": {
+      "Calliphora_vicina": 154,
+      "Calliphora_vomitoria": 129,
+      "Lucilia_sericata": 175,
+      "Chrysomya_albiceps": 94,
+      "Chrysomya_megacephala": 152,
+      "Protophormia_terraenovae": 105,
+      "Phormia_regina": 130,
+      "Cynomya_mortuorum": 170,
+      "Hermetia_illucens": 155,
+      "Muscina_stabulans": 135,
+      "Necrodes_littoralis": 167,
+      "Thanatophilus_sinuatus": 97,
+      "Nicrophorus_vespilloides": 156,
+      "Nicrophorus_humator": 158,
+      "Dermestes_maculatus": 47,
+      "Creophilus_maxillosus": 147,
+      "Ontholestes": 72,
+      "Necrobia_rufipes": 74
+     },
+     "test": {
+      "Calliphora_vicina": 21,
+      "Calliphora_vomitoria": 14,
+      "Lucilia_sericata": 18,
+      "Chrysomya_albiceps": 12,
+      "Chrysomya_megacephala": 18,
+      "Protophormia_terraenovae": 9,
+      "Phormia_regina": 13,
+      "Cynomya_mortuorum": 19,
+      "Hermetia_illucens": 15,
+      "Muscina_stabulans": 8,
+      "Necrodes_littoralis": 25,
+      "Thanatophilus_sinuatus": 19,
+      "Nicrophorus_vespilloides": 17,
+      "Nicrophorus_humator": 21,
+      "Dermestes_maculatus": 7,
+      "Creophilus_maxillosus": 27,
+      "Ontholestes": 14,
+      "Necrobia_rufipes": 8
+     },
+     "val": {
+      "Calliphora_vicina": 45,
+      "Calliphora_vomitoria": 23,
+      "Lucilia_sericata": 27,
+      "Chrysomya_albiceps": 16,
+      "Chrysomya_megacephala": 50,
+      "Protophormia_terraenovae": 15,
+      "Phormia_regina": 15,
+      "Cynomya_mortuorum": 31,
+      "Hermetia_illucens": 50,
+      "Muscina_stabulans": 31,
+      "Necrodes_littoralis": 28,
+      "Thanatophilus_sinuatus": 23,
+      "Nicrophorus_vespilloides": 47,
+      "Nicrophorus_humator": 41,
+      "Dermestes_maculatus": 21,
+      "Creophilus_maxillosus": 46,
+      "Ontholestes": 27,
+      "Necrobia_rufipes": 17
+     }
+    },
+    "goruntu_sayisi_sinifi_iceren": {
+     "train": {
+      "Calliphora_vicina": 154,
+      "Calliphora_vomitoria": 129,
+      "Lucilia_sericata": 175,
+      "Chrysomya_albiceps": 94,
+      "Chrysomya_megacephala": 152,
+      "Protophormia_terraenovae": 105,
+      "Phormia_regina": 130,
+      "Cynomya_mortuorum": 170,
+      "Hermetia_illucens": 155,
+      "Muscina_stabulans": 135,
+      "Necrodes_littoralis": 167,
+      "Thanatophilus_sinuatus": 97,
+      "Nicrophorus_vespilloides": 156,
+      "Nicrophorus_humator": 158,
+      "Dermestes_maculatus": 47,
+      "Creophilus_maxillosus": 147,
+      "Ontholestes": 72,
+      "Necrobia_rufipes": 74
+     },
+     "test": {
+      "Calliphora_vicina": 21,
+      "Calliphora_vomitoria": 14,
+      "Lucilia_sericata": 18,
+      "Chrysomya_albiceps": 12,
+      "Chrysomya_megacephala": 18,
+      "Protophormia_terraenovae": 9,
+      "Phormia_regina": 13,
+      "Cynomya_mortuorum": 19,
+      "Hermetia_illucens": 15,
+      "Muscina_stabulans": 8,
+      "Necrodes_littoralis": 25,
+      "Thanatophilus_sinuatus": 19,
+      "Nicrophorus_vespilloides": 17,
+      "Nicrophorus_humator": 21,
+      "Dermestes_maculatus": 7,
+      "Creophilus_maxillosus": 27,
+      "Ontholestes": 14,
+      "Necrobia_rufipes": 8
+     },
+     "val": {
+      "Calliphora_vicina": 45,
+      "Calliphora_vomitoria": 23,
+      "Lucilia_sericata": 27,
+      "Chrysomya_albiceps": 16,
+      "Chrysomya_megacephala": 50,
+      "Protophormia_terraenovae": 15,
+      "Phormia_regina": 15,
+      "Cynomya_mortuorum": 31,
+      "Hermetia_illucens": 50,
+      "Muscina_stabulans": 31,
+      "Necrodes_littoralis": 28,
+      "Thanatophilus_sinuatus": 23,
+      "Nicrophorus_vespilloides": 47,
+      "Nicrophorus_humator": 41,
+      "Dermestes_maculatus": 21,
+      "Creophilus_maxillosus": 46,
+      "Ontholestes": 27,
+      "Necrobia_rufipes": 17
+     }
+    },
+    "valde_ornegi_olmayan": [],
+    "lisans_dagilimi": {
+     "CC-BY-4.0": 2475,
+     "CC0-1.0": 680
+    },
+    "ulke_ilk10": {
+     "US": 618,
+     "GB": 478,
+     "RU": 218,
+     "AT": 196,
+     "?": 172,
+     "DE": 157,
+     "CA": 133,
+     "NZ": 116,
+     "AR": 100,
+     "FR": 87
+    },
+    "tr_payi": 0.002,
+    "on_yil_dagilimi": {
+     "1930'lar": 1,
+     "1940'lar": 2,
+     "1990'lar": 1,
+     "2000'lar": 23,
+     "2010'lar": 485,
+     "2020'lar": 2643
+    },
+    "kaynak_satiri": "Kaynak: iNaturalist araştırma düzeyi gözlemleri (GBIF API ile listelendi)",
+    "atlanan_ve_sayaclar": {
+     "ham": 8522,
+     "konum_gizli_alindi": 505,
+     "iucn_tehdit_alindi": 0,
+     "lisansli_foto_yok": 1633,
+     "gozlemci_tavani": 541,
+     "uygun": 5225,
+     "kopya": 4
+    },
+    "uretim_zamani": "2026-12-31T15:38Z"
+   },
+   "zamanlar": {
+    "yuklendi": "2026-12-31T19:48:22Z"
+   },
+   "surum_id": "01a2cda5-7321-7352-8c70-f7da34c4e819",
+   "item_sayisi": 3155,
+   "bolum_ayari": {
+    "train": 2317,
+    "val": 553,
+    "test": 285,
+    "unassigned": 0
+   }
   },
   {
    "id": "foto_deniz_omurgasizlari",

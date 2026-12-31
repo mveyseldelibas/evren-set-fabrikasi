@@ -25117,7 +25117,12 @@
   },
   {
    "id": "foto_sogan_bitkileri",
-   "durum": "bekliyor"
+   "durum": "bekliyor",
+   "kurulum": {
+    "varlik": "foto_sogan_bitkileri-2026-12-31.tar",
+    "zaman": "2026-12-31T23:27:03Z",
+    "goruntu": 5306
+   }
   },
   {
    "id": "foto_bal_bitkileri",

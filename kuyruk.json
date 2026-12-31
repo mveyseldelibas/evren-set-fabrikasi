@@ -22850,6 +22850,13 @@
      "durum": "gecersiz",
      "neden": "['Aynı anda en fazla 5 eğitim işiniz olabilir (şu an 5). Yeni iş için mevcut işlerden birinin bitmesini bekleyin veya birini durdurun.']",
      "zaman": "2026-12-31T20:01:10Z"
+    },
+    "yolov8s-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2ce04-84f7-7a32-9b1a-631752fb571a",
+     "model_adi": "tr-av-kuslari-inat-yolov8s-cls",
+     "zaman": "2026-12-31T21:32:13Z",
+     "tekrar": 0
     }
    }
   },
@@ -23301,6 +23308,13 @@
      },
      "cr": "0.67",
      "yayina_hazir": true
+    },
+    "yolov8s-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2ce04-6eb6-7fb0-a830-098891f3d503",
+     "model_adi": "tr-gece-kelebekleri-inat-yolov8s-cls",
+     "zaman": "2026-12-31T21:32:08Z",
+     "tekrar": 0
     }
    }
   },
@@ -23652,6 +23666,13 @@
      },
      "cr": "0.46",
      "yayina_hazir": true
+    },
+    "yolov8s-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2ce04-7a84-7d73-8aa8-f6e4e1e79889",
+     "model_adi": "tr-cekirgeler-inat-yolov8s-cls",
+     "zaman": "2026-12-31T21:32:11Z",
+     "tekrar": 0
     }
    }
   },

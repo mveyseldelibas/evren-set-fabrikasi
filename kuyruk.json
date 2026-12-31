@@ -23286,11 +23286,21 @@
    "proje_acik": "2026-12-31T20:00:51Z",
    "karsilastirma": {
     "yolo11m-cls": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a2cdb0-ef45-7322-a64c-9cc6d5a4f320",
      "model_adi": "tr-gece-kelebekleri-inat-yolo11m-cls",
      "zaman": "2026-12-31T20:00:56Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "model_id": "01a2cdb2-cec3-7f72-a494-6ef538275ea9",
+     "metrik": {
+      "top1": 0.8845,
+      "top5": 0.96737,
+      "precision": 0.8856,
+      "recall": 0.8826,
+      "kapi_olcusu": 0.8826
+     },
+     "cr": "0.67",
+     "yayina_hazir": true
     }
    }
   },
@@ -23627,11 +23637,21 @@
    "proje_acik": "2026-12-31T20:00:59Z",
    "karsilastirma": {
     "yolo11m-cls": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a2cdb1-1988-7d90-9075-ebc8147bc148",
      "model_adi": "tr-cekirgeler-inat-yolo11m-cls",
      "zaman": "2026-12-31T20:01:06Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "model_id": "01a2cdb1-9cc0-76b3-bc72-1ab0ad5ca70f",
+     "metrik": {
+      "top1": 0.68824,
+      "top5": 0.93959,
+      "precision": 0.6796,
+      "recall": 0.6722,
+      "kapi_olcusu": 0.6722
+     },
+     "cr": "0.46",
+     "yayina_hazir": true
     }
    }
   },
@@ -24539,7 +24559,17 @@
    "proje_id": "01a2cda9-a02c-7372-be8d-27333f1e7b33",
    "is_id": "01a2cda9-ab9b-72d3-ba4e-806ed130a6f1",
    "epok": 40,
-   "tahmin_cr": 0.79
+   "tahmin_cr": 0.79,
+   "model_id": "01a2cdac-eea6-70b3-a5be-0c9a556d5b42",
+   "metrik": {
+    "top1": 0.77946,
+    "top5": 0.9426,
+    "precision": 0.7741,
+    "recall": 0.7623,
+    "kapi_olcusu": 0.7623
+   },
+   "cr_gercek": "0.58",
+   "yayina_hazir": true
   },
   {
    "id": "foto_deniz_bitkileri_algler",
@@ -24743,7 +24773,17 @@
    "proje_id": "01a2cdab-5d38-72e0-99ed-dc44f594ff84",
    "is_id": "01a2cdab-62a7-77c3-bd34-2dc3cc34b859",
    "epok": 40,
-   "tahmin_cr": 0.79
+   "tahmin_cr": 0.79,
+   "model_id": "01a2cdad-4e56-77c3-9bf5-7a97950eb772",
+   "metrik": {
+    "top1": 0.73308,
+    "top5": 0.96518,
+    "precision": 0.759,
+    "recall": 0.7294,
+    "kapi_olcusu": 0.7294
+   },
+   "cr_gercek": "0.33",
+   "yayina_hazir": true
   },
   {
    "id": "foto_tatli_su_baliklari",
@@ -24991,7 +25031,17 @@
    "proje_id": "01a2cdae-5841-73e2-b694-c511ee52bd21",
    "is_id": "01a2cdae-5d66-7163-9afa-cc509338fd14",
    "epok": 40,
-   "tahmin_cr": 0.79
+   "tahmin_cr": 0.79,
+   "model_id": "01a2cdb0-e849-7580-9590-2395f30a80bf",
+   "metrik": {
+    "top1": 0.50909,
+    "top5": 0.82955,
+    "precision": 0.5112,
+    "recall": 0.5121,
+    "kapi_olcusu": 0.50909
+   },
+   "cr_gercek": "0.45",
+   "yayina_hazir": true
   },
   {
    "id": "foto_sogan_bitkileri",

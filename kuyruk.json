@@ -23935,7 +23935,7 @@
   },
   {
    "id": "foto_adli_sinekler",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "set_id": "01a2cda3-2a4b-7133-b291-7289d7b3eb8d",
    "set_slug": "les-sinekleri-ve-les-bocekleri-adli-entomoloji-tur-tanima-inaturalist",
    "veri_ozeti": {
@@ -24144,7 +24144,8 @@
     "uretim_zamani": "2026-12-31T15:38Z"
    },
    "zamanlar": {
-    "yuklendi": "2026-12-31T19:48:22Z"
+    "yuklendi": "2026-12-31T19:48:22Z",
+    "egitimde": "2026-12-31T19:48:32Z"
    },
    "surum_id": "01a2cda5-7321-7352-8c70-f7da34c4e819",
    "item_sayisi": 3155,
@@ -24153,7 +24154,11 @@
     "val": 553,
     "test": 285,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a2cda5-8a37-7ff3-8d98-215bdcc1ff30",
+   "is_id": "01a2cda5-951c-7f71-b560-3d3bc68b0510",
+   "epok": 40,
+   "tahmin_cr": 0.79
   },
   {
    "id": "foto_deniz_omurgasizlari",

@@ -1,6 +1,27 @@
 {
  "mesajlar": [
   {
+   "id": "2026-12-31T19:40:12Z-yayimlandi-foto_av_kuslari",
+   "zaman": "2026-12-31T19:40:12Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_av_kuslari",
+   "mesaj": "Yayımlandı: Av Kuşları ve Karıştırılan Korunan Türler - Tür Tanıma (iNaturalist) (ölçü %58.5, 4068 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-av-kuslari-inat-yolo11s-cls"
+  },
+  {
+   "id": "2026-12-31T19:40:50Z-yayimlandi-foto_gece_kelebekleri",
+   "zaman": "2026-12-31T19:40:50Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_gece_kelebekleri",
+   "mesaj": "Yayımlandı: Gece Kelebekleri (Güveler) - Tür Tanıma (iNaturalist) (ölçü %87.2, 9882 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-gece-kelebekleri-inat-yolo11s-cls"
+  },
+  {
+   "id": "2026-12-31T19:41:14Z-yayimlandi-foto_cekirgeler",
+   "zaman": "2026-12-31T19:41:14Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_cekirgeler",
+   "mesaj": "Yayımlandı: Çekirgeler, Çalı Çekirgeleri ve Peygamber Develeri - Tür Tanıma (iNaturalist) (ölçü %64.9, 5481 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-cekirgeler-inat-yolo11s-cls"
+  },
+  {
    "id": "2026-12-30T20:25:53Z-yayimlandi-foto_su_bocekleri",
    "zaman": "2026-12-30T20:25:53Z",
    "tur": "yayimlandi",
@@ -1788,27 +1809,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-10T09:00:09Z-kuyruk-",
-   "zaman": "2026-12-10T09:00:09Z",
-   "tur": "kuyruk",
-   "tarif": "",
-   "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
-  },
-  {
-   "id": "2026-12-10T14:28:46Z-kuyruk-",
-   "zaman": "2026-12-10T14:28:46Z",
-   "tur": "kuyruk",
-   "tarif": "",
-   "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
-  },
-  {
-   "id": "2026-12-10T15:37:00Z-kuyruk-",
-   "zaman": "2026-12-10T15:37:00Z",
-   "tur": "kuyruk",
-   "tarif": "",
-   "mesaj": "Kuyrukta yalnız 0 tarif kaldı; yenilerini ekleyin."
-  },
-  {
    "id": "2026-12-28T20:20:18Z-yayimlandi-foto_kelebekler",
    "zaman": "2026-12-28T20:20:18Z",
    "tur": "yayimlandi",
@@ -2206,6 +2206,27 @@
    "tur": "yayimlandi",
    "tarif": "naip_mezarlik",
    "mesaj": "Yayımlandı: Mezarlık Segmentasyonu - NAIP 0,6 m hava fotoğrafı (ABD, OSM) (ölçü %75.8, 1297 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/abd-mezarlik-seg-naip-yolo11s-seg"
+  },
+  {
+   "id": "2026-12-31T19:40:12Z-yayimlandi-foto_av_kuslari",
+   "zaman": "2026-12-31T19:40:12Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_av_kuslari",
+   "mesaj": "Yayımlandı: Av Kuşları ve Karıştırılan Korunan Türler - Tür Tanıma (iNaturalist) (ölçü %58.5, 4068 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-av-kuslari-inat-yolo11s-cls"
+  },
+  {
+   "id": "2026-12-31T19:40:50Z-yayimlandi-foto_gece_kelebekleri",
+   "zaman": "2026-12-31T19:40:50Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_gece_kelebekleri",
+   "mesaj": "Yayımlandı: Gece Kelebekleri (Güveler) - Tür Tanıma (iNaturalist) (ölçü %87.2, 9882 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-gece-kelebekleri-inat-yolo11s-cls"
+  },
+  {
+   "id": "2026-12-31T19:41:14Z-yayimlandi-foto_cekirgeler",
+   "zaman": "2026-12-31T19:41:14Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_cekirgeler",
+   "mesaj": "Yayımlandı: Çekirgeler, Çalı Çekirgeleri ve Peygamber Develeri - Tür Tanıma (iNaturalist) (ölçü %64.9, 5481 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-cekirgeler-inat-yolo11s-cls"
   }
  ]
 }

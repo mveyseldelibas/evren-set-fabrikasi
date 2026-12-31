@@ -22589,7 +22589,7 @@
   },
   {
    "id": "foto_av_kuslari",
-   "durum": "egitimde",
+   "durum": "yayimlandi",
    "set_id": "01a2c8a2-564e-75e1-ae02-c138cd231fcb",
    "set_slug": "av-kuslari-ve-karistirilan-korunan-turler-tur-tanima-inaturalist",
    "veri_ozeti": {
@@ -22820,7 +22820,8 @@
    },
    "zamanlar": {
     "yuklendi": "2026-12-30T20:30:09Z",
-    "egitimde": "2026-12-30T20:30:18Z"
+    "egitimde": "2026-12-30T20:30:18Z",
+    "yayimlandi": "2026-12-31T19:40:12Z"
    },
    "surum_id": "01a2c8a5-5990-7d00-b541-0573e0baaa27",
    "item_sayisi": 4068,
@@ -22842,12 +22843,11 @@
     "recall": 0.5848,
     "kapi_olcusu": 0.5848
    },
-   "cr_gercek": "0.46",
-   "yayina_hazir": true
+   "cr_gercek": "0.46"
   },
   {
    "id": "foto_gece_kelebekleri",
-   "durum": "egitimde",
+   "durum": "yayimlandi",
    "set_id": "01a2c8a5-8abf-7bf3-98b4-8ddb44e3576c",
    "set_slug": "gece-kelebekleri-guveler-tur-tanima-inaturalist",
    "veri_ozeti": {
@@ -23251,7 +23251,8 @@
    },
    "zamanlar": {
     "yuklendi": "2026-12-30T20:37:43Z",
-    "egitimde": "2026-12-30T20:37:54Z"
+    "egitimde": "2026-12-30T20:37:54Z",
+    "yayimlandi": "2026-12-31T19:40:50Z"
    },
    "surum_id": "01a2c8ac-47a1-7973-bb10-f13e0e6a29fb",
    "item_sayisi": 9882,
@@ -23273,12 +23274,11 @@
     "recall": 0.8721,
     "kapi_olcusu": 0.8721
    },
-   "cr_gercek": "0.96",
-   "yayina_hazir": true
+   "cr_gercek": "0.96"
   },
   {
    "id": "foto_cekirgeler",
-   "durum": "egitimde",
+   "durum": "yayimlandi",
    "set_id": "01a2c8ac-7d7e-79c1-bd5e-cd481a09126e",
    "set_slug": "cekirgeler-cali-cekirgeleri-ve-peygamber-develeri-tur-tanima-inaturalist",
    "veri_ozeti": {
@@ -23582,7 +23582,8 @@
    },
    "zamanlar": {
     "yuklendi": "2026-12-30T20:42:10Z",
-    "egitimde": "2026-12-30T20:42:22Z"
+    "egitimde": "2026-12-30T20:42:22Z",
+    "yayimlandi": "2026-12-31T19:41:14Z"
    },
    "surum_id": "01a2c8b0-5acf-7cc1-aec3-09e641d049a7",
    "item_sayisi": 5481,
@@ -23604,12 +23605,328 @@
     "recall": 0.6493,
     "kapi_olcusu": 0.6493
    },
-   "cr_gercek": "0.62",
-   "yayina_hazir": true
+   "cr_gercek": "0.62"
   },
   {
    "id": "foto_yarim_kanatlilar",
-   "durum": "bekliyor"
+   "durum": "yuklendi",
+   "set_id": "01a2cd9e-f19c-74d1-86ed-5b5859ea1c89",
+   "set_slug": "agustos-bocekleri-ve-yarim-kanatlilar-tur-tanima-inaturalist",
+   "veri_ozeti": {
+    "tarif": "foto_yarim_kanatlilar",
+    "siniflar": [
+     "Ancyrosoma_leucogrammes",
+     "Camptopus_lateralis",
+     "Centrotus_cornuta",
+     "Cercopis_vulnerata",
+     "Cicada_orni",
+     "Cicadetta",
+     "Codophila_varia",
+     "Coreus_marginatus",
+     "Corizus_hyoscyami",
+     "Deraeocoris_ruber",
+     "Dictyophara_europaea",
+     "Eurydema_oleracea",
+     "Eurydema_ornata",
+     "Graphocephala_fennahi",
+     "Issus_coleoptratus",
+     "Ledra_aurita",
+     "Lygaeus_equestris",
+     "Lyristes_plebejus",
+     "Metcalfa_pruinosa",
+     "Pentatoma_rufipes",
+     "Philaenus_spumarius",
+     "Pyrrhocoris_apterus",
+     "Rhaphigaster_nebulosa",
+     "Ricania_speculum",
+     "Scolypopa",
+     "Spilostethus_pandurus",
+     "Spilostethus_saxatilis",
+     "Syromastus_rhombeus",
+     "Tibicina"
+    ],
+    "dusen_siniflar": [
+     "Carpocoris",
+     "Odontotarsus",
+     "Coriomeris",
+     "Rhopalus",
+     "Phytocoris"
+    ],
+    "dusen_nedenleri": [
+     [
+      "Carpocoris",
+      "GBIF'te eşleşmedi"
+     ],
+     [
+      "Odontotarsus",
+      "GBIF'te eşleşmedi"
+     ],
+     [
+      "Coriomeris",
+      "GBIF'te eşleşmedi"
+     ],
+     [
+      "Rhopalus",
+      "GBIF'te eşleşmedi"
+     ],
+     [
+      "Phytocoris",
+      "GBIF'te eşleşmedi"
+     ]
+    ],
+    "goruntu_bolum": {
+     "train": 4432,
+     "test": 776,
+     "val": 871
+    },
+    "goruntu_toplam": 6079,
+    "pencere_bolum": {
+     "train": 4432,
+     "test": 776,
+     "val": 871
+    },
+    "pencere_toplam": 6079,
+    "etiket_satiri_bolum_sinif": {
+     "train": {
+      "Cicada_orni": 164,
+      "Lyristes_plebejus": 142,
+      "Cicadetta": 81,
+      "Tibicina": 89,
+      "Pyrrhocoris_apterus": 159,
+      "Lygaeus_equestris": 147,
+      "Spilostethus_pandurus": 164,
+      "Spilostethus_saxatilis": 160,
+      "Coreus_marginatus": 168,
+      "Cercopis_vulnerata": 167,
+      "Philaenus_spumarius": 166,
+      "Centrotus_cornuta": 161,
+      "Ledra_aurita": 150,
+      "Rhaphigaster_nebulosa": 160,
+      "Pentatoma_rufipes": 147,
+      "Eurydema_ornata": 173,
+      "Eurydema_oleracea": 154,
+      "Codophila_varia": 179,
+      "Ancyrosoma_leucogrammes": 149,
+      "Syromastus_rhombeus": 165,
+      "Camptopus_lateralis": 171,
+      "Corizus_hyoscyami": 168,
+      "Deraeocoris_ruber": 168,
+      "Graphocephala_fennahi": 165,
+      "Issus_coleoptratus": 143,
+      "Dictyophara_europaea": 118,
+      "Metcalfa_pruinosa": 157,
+      "Ricania_speculum": 143,
+      "Scolypopa": 154
+     },
+     "test": {
+      "Cicada_orni": 28,
+      "Lyristes_plebejus": 27,
+      "Cicadetta": 11,
+      "Tibicina": 19,
+      "Pyrrhocoris_apterus": 31,
+      "Lygaeus_equestris": 37,
+      "Spilostethus_pandurus": 25,
+      "Spilostethus_saxatilis": 33,
+      "Coreus_marginatus": 27,
+      "Cercopis_vulnerata": 20,
+      "Philaenus_spumarius": 20,
+      "Centrotus_cornuta": 36,
+      "Ledra_aurita": 38,
+      "Rhaphigaster_nebulosa": 26,
+      "Pentatoma_rufipes": 35,
+      "Eurydema_ornata": 28,
+      "Eurydema_oleracea": 34,
+      "Codophila_varia": 23,
+      "Ancyrosoma_leucogrammes": 10,
+      "Syromastus_rhombeus": 29,
+      "Camptopus_lateralis": 28,
+      "Corizus_hyoscyami": 25,
+      "Deraeocoris_ruber": 29,
+      "Graphocephala_fennahi": 19,
+      "Issus_coleoptratus": 30,
+      "Dictyophara_europaea": 22,
+      "Metcalfa_pruinosa": 30,
+      "Ricania_speculum": 35,
+      "Scolypopa": 21
+     },
+     "val": {
+      "Cicada_orni": 28,
+      "Lyristes_plebejus": 51,
+      "Cicadetta": 28,
+      "Tibicina": 33,
+      "Pyrrhocoris_apterus": 30,
+      "Lygaeus_equestris": 36,
+      "Spilostethus_pandurus": 31,
+      "Spilostethus_saxatilis": 27,
+      "Coreus_marginatus": 25,
+      "Cercopis_vulnerata": 33,
+      "Philaenus_spumarius": 34,
+      "Centrotus_cornuta": 23,
+      "Ledra_aurita": 32,
+      "Rhaphigaster_nebulosa": 34,
+      "Pentatoma_rufipes": 38,
+      "Eurydema_ornata": 19,
+      "Eurydema_oleracea": 32,
+      "Codophila_varia": 18,
+      "Ancyrosoma_leucogrammes": 9,
+      "Syromastus_rhombeus": 26,
+      "Camptopus_lateralis": 21,
+      "Corizus_hyoscyami": 27,
+      "Deraeocoris_ruber": 23,
+      "Graphocephala_fennahi": 36,
+      "Issus_coleoptratus": 47,
+      "Dictyophara_europaea": 10,
+      "Metcalfa_pruinosa": 33,
+      "Ricania_speculum": 42,
+      "Scolypopa": 45
+     }
+    },
+    "goruntu_sayisi_sinifi_iceren": {
+     "train": {
+      "Cicada_orni": 164,
+      "Lyristes_plebejus": 142,
+      "Cicadetta": 81,
+      "Tibicina": 89,
+      "Pyrrhocoris_apterus": 159,
+      "Lygaeus_equestris": 147,
+      "Spilostethus_pandurus": 164,
+      "Spilostethus_saxatilis": 160,
+      "Coreus_marginatus": 168,
+      "Cercopis_vulnerata": 167,
+      "Philaenus_spumarius": 166,
+      "Centrotus_cornuta": 161,
+      "Ledra_aurita": 150,
+      "Rhaphigaster_nebulosa": 160,
+      "Pentatoma_rufipes": 147,
+      "Eurydema_ornata": 173,
+      "Eurydema_oleracea": 154,
+      "Codophila_varia": 179,
+      "Ancyrosoma_leucogrammes": 149,
+      "Syromastus_rhombeus": 165,
+      "Camptopus_lateralis": 171,
+      "Corizus_hyoscyami": 168,
+      "Deraeocoris_ruber": 168,
+      "Graphocephala_fennahi": 165,
+      "Issus_coleoptratus": 143,
+      "Dictyophara_europaea": 118,
+      "Metcalfa_pruinosa": 157,
+      "Ricania_speculum": 143,
+      "Scolypopa": 154
+     },
+     "test": {
+      "Cicada_orni": 28,
+      "Lyristes_plebejus": 27,
+      "Cicadetta": 11,
+      "Tibicina": 19,
+      "Pyrrhocoris_apterus": 31,
+      "Lygaeus_equestris": 37,
+      "Spilostethus_pandurus": 25,
+      "Spilostethus_saxatilis": 33,
+      "Coreus_marginatus": 27,
+      "Cercopis_vulnerata": 20,
+      "Philaenus_spumarius": 20,
+      "Centrotus_cornuta": 36,
+      "Ledra_aurita": 38,
+      "Rhaphigaster_nebulosa": 26,
+      "Pentatoma_rufipes": 35,
+      "Eurydema_ornata": 28,
+      "Eurydema_oleracea": 34,
+      "Codophila_varia": 23,
+      "Ancyrosoma_leucogrammes": 10,
+      "Syromastus_rhombeus": 29,
+      "Camptopus_lateralis": 28,
+      "Corizus_hyoscyami": 25,
+      "Deraeocoris_ruber": 29,
+      "Graphocephala_fennahi": 19,
+      "Issus_coleoptratus": 30,
+      "Dictyophara_europaea": 22,
+      "Metcalfa_pruinosa": 30,
+      "Ricania_speculum": 35,
+      "Scolypopa": 21
+     },
+     "val": {
+      "Cicada_orni": 28,
+      "Lyristes_plebejus": 51,
+      "Cicadetta": 28,
+      "Tibicina": 33,
+      "Pyrrhocoris_apterus": 30,
+      "Lygaeus_equestris": 36,
+      "Spilostethus_pandurus": 31,
+      "Spilostethus_saxatilis": 27,
+      "Coreus_marginatus": 25,
+      "Cercopis_vulnerata": 33,
+      "Philaenus_spumarius": 34,
+      "Centrotus_cornuta": 23,
+      "Ledra_aurita": 32,
+      "Rhaphigaster_nebulosa": 34,
+      "Pentatoma_rufipes": 38,
+      "Eurydema_ornata": 19,
+      "Eurydema_oleracea": 32,
+      "Codophila_varia": 18,
+      "Ancyrosoma_leucogrammes": 9,
+      "Syromastus_rhombeus": 26,
+      "Camptopus_lateralis": 21,
+      "Corizus_hyoscyami": 27,
+      "Deraeocoris_ruber": 23,
+      "Graphocephala_fennahi": 36,
+      "Issus_coleoptratus": 47,
+      "Dictyophara_europaea": 10,
+      "Metcalfa_pruinosa": 33,
+      "Ricania_speculum": 42,
+      "Scolypopa": 45
+     }
+    },
+    "valde_ornegi_olmayan": [],
+    "lisans_dagilimi": {
+     "CC-BY-4.0": 4776,
+     "CC0-1.0": 1303
+    },
+    "ulke_ilk10": {
+     "FR": 942,
+     "DE": 657,
+     "GB": 608,
+     "IT": 454,
+     "RU": 374,
+     "ES": 360,
+     "AT": 307,
+     "US": 263,
+     "?": 245,
+     "GR": 178
+    },
+    "tr_payi": 0.005,
+    "on_yil_dagilimi": {
+     "1960'lar": 1,
+     "1970'lar": 1,
+     "1990'lar": 3,
+     "2000'lar": 83,
+     "2010'lar": 897,
+     "2020'lar": 5094
+    },
+    "kaynak_satiri": "Kaynak: iNaturalist araştırma düzeyi gözlemleri (GBIF API ile listelendi)",
+    "atlanan_ve_sayaclar": {
+     "ham": 22064,
+     "konum_gizli_alindi": 925,
+     "iucn_tehdit_alindi": 0,
+     "lisansli_foto_yok": 4027,
+     "gozlemci_tavani": 2215,
+     "uygun": 14899,
+     "baska_sette": 45,
+     "indirilemedi": 2,
+     "kopya": 4
+    },
+    "uretim_zamani": "2026-12-31T15:37Z"
+   },
+   "zamanlar": {
+    "yuklendi": "2026-12-31T19:45:35Z"
+   },
+   "surum_id": "01a2cda2-e935-7a90-acc2-b888b1f08449",
+   "item_sayisi": 6077,
+   "bolum_ayari": {
+    "train": 4432,
+    "val": 869,
+    "test": 776,
+    "unassigned": 0
+   }
   },
   {
    "id": "foto_adli_sinekler",

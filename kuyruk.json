@@ -22843,7 +22843,17 @@
     "recall": 0.5848,
     "kapi_olcusu": 0.5848
    },
-   "cr_gercek": "0.46"
+   "cr_gercek": "0.46",
+   "proje_acik": "2026-12-31T19:58:45Z",
+   "karsilastirma": {
+    "yolo11m-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2cdae-fc9a-74b3-9e06-a8d40c232480",
+     "model_adi": "tr-av-kuslari-inat-yolo11m-cls",
+     "zaman": "2026-12-31T19:58:47Z",
+     "tekrar": 0
+    }
+   }
   },
   {
    "id": "foto_gece_kelebekleri",
@@ -23274,7 +23284,17 @@
     "recall": 0.8721,
     "kapi_olcusu": 0.8721
    },
-   "cr_gercek": "0.96"
+   "cr_gercek": "0.96",
+   "proje_acik": "2026-12-31T19:58:36Z",
+   "karsilastirma": {
+    "yolo11m-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2cdae-d8e4-7e32-b39c-f9c144ad2538",
+     "model_adi": "tr-gece-kelebekleri-inat-yolo11m-cls",
+     "zaman": "2026-12-31T19:58:39Z",
+     "tekrar": 0
+    }
+   }
   },
   {
    "id": "foto_cekirgeler",
@@ -23605,7 +23625,17 @@
     "recall": 0.6493,
     "kapi_olcusu": 0.6493
    },
-   "cr_gercek": "0.62"
+   "cr_gercek": "0.62",
+   "proje_acik": "2026-12-31T19:58:42Z",
+   "karsilastirma": {
+    "yolo11m-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2cdae-f0a4-7183-9c9f-950d8619b870",
+     "model_adi": "tr-cekirgeler-inat-yolo11m-cls",
+     "zaman": "2026-12-31T19:58:45Z",
+     "tekrar": 0
+    }
+   }
   },
   {
    "id": "foto_yarim_kanatlilar",

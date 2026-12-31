@@ -235,3 +235,26 @@ class AyriKurulumTesti(unittest.TestCase):         # 01.01.2027: kurulum işi g�
         f.simdi = lambda: datetime(2027, 1, 1, 15, 0, tzinfo=timezone.utc)      # 18:00 TSİ
         self.assertEqual(f.sadece_kur(10), 0)
         self.assertEqual(f.d.kuyruk["ogeler"][0]["durum"], "bekliyor")
+
+
+class SetKaydiOnceTesti(unittest.TestCase):       # 01.01.2027: bütün set kayıtları ilk yüklemeden önce açılır
+    def test_kayitlar_once_ve_tek(self):
+        from test_fabrika import SahteYuklemeApi, YuklemeYoluTesti
+        with tempfile.TemporaryDirectory() as d:
+            sira = []
+
+            class A(SahteYuklemeApi):
+                def set_olustur(self, *a, **k): sira.append("set"); return super().set_olustur(*a, **k)
+                def zip_yukle(self, *a, **k): sira.append("zip"); return super().zip_yukle(*a, **k)
+            f = YuklemeYoluTesti()._kur(A(bugun_cr=22, etiket=295), d)
+            f.gunluk_yeni = 2
+            f.yeni_baslat()
+            self.assertEqual(sira[:3], ["set", "set", "zip"])
+            self.assertEqual(sira.count("set"), 2)
+
+    def test_acilmis_set_kaydi_birlestirmede_kaybolmaz(self):
+        a = {"id": "a", "durum": "bekliyor", "set_id": "s1", "kurulum": {"zaman": "1", "varlik": "x"}}
+        c = {"id": "a", "durum": "bekliyor", "kurulum": {"zaman": "2", "varlik": "y"}}
+        for b, u in ((a, c), (c, a)):
+            r = kq.birlestir({"ogeler": [b]}, {"ogeler": [u]})["ogeler"][0]
+            self.assertEqual((r["set_id"], r["kurulum"]["varlik"]), ("s1", "y"))

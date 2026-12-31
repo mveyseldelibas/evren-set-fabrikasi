@@ -374,7 +374,17 @@ class Fabrika:
                     self._tarif_hatasi(o, e)
                 if zorla_tarif:
                     break
-            # B) yükleme + eğitim
+            # B) yükleme + eğitim. 01.01.2027: önce yayımlar, sonra BÜTÜN setlerin boş kaydı, en son yüklemeler:
+            # ilk yükleme günün CR tavanını dolduruyor; tavandan sonra oluşturulan setin puanı yanabiliyor.
+            if len(hazir) > 1 and self.pencere_izni():
+                self._yayimlar()
+                if not self.kazanc_koruma_engeli():
+                    for o, tarif, _, ozet, _ in hazir:
+                        try:
+                            self._set_kaydi(o, tarif, ozet)
+                        except Exception as e:           # yükleme adımı yeniden dener
+                            self.d.hata(f"{o['id']} set kaydı: {type(e).__name__} {str(e)[:120]}")
+                    self.gonder()
             for i, (o, tarif, calisma, ozet, readme) in enumerate(hazir):
                 try:
                     self._yukle_ve_baslat(o, tarif, calisma, ozet, readme)
@@ -489,18 +499,28 @@ class Fabrika:
             raise
         return tarif, calisma, ozet, readme
 
-    def _yukle_ve_baslat(self, o: dict, tarif: dict, calisma: Path, ozet: dict, readme: str) -> None:
-        if not self.pencere_izni():
-            raise Ertelendi("CR penceresi kaçtı; yükleme yarın gece")
+    def _yayimlar(self) -> None:
         self.yayimla_hazirlar(bekle=False)       # yayımlar da pencerede, yüklemeden önce (kısa sürer)
         from cekirdek import karsilastir         # 01.01.2027: ek mimariler de ÖNCE; yükleme günün CR tavanını doldurunca puanları yanıyordu
         karsilastir.yayimla(self)
+
+    def _set_kaydi(self, o: dict, tarif: dict, ozet: dict) -> str:
+        """Set kaydını bir kez açar; yüklemesi ertelenen öğe ertesi gece aynı kaydı kullanır."""
+        if not o.get("set_id"):
+            s = self.api.set_olustur(tarif["ad"], tarif["aciklama"], tarif["lisans"])
+            o.update(set_id=s["id"], set_slug=s.get("slug"))
+            self.d.eylem(f"{o['id']}: set oluşturuldu (özel)")
+        o["veri_ozeti"] = ozet
+        return o["set_id"]
+
+    def _yukle_ve_baslat(self, o: dict, tarif: dict, calisma: Path, ozet: dict, readme: str) -> None:
+        if not self.pencere_izni():
+            raise Ertelendi("CR penceresi kaçtı; yükleme yarın gece")
+        self._yayimlar()
         engel = self.kazanc_koruma_engeli()
         if engel:
             raise Ertelendi(engel)
-        s = self.api.set_olustur(tarif["ad"], tarif["aciklama"], tarif["lisans"])
-        o.update(set_id=s["id"], set_slug=s.get("slug"), veri_ozeti=ozet)
-        self.d.eylem(f"{o['id']}: set oluşturuldu (özel)")
+        s = {"id": self._set_kaydi(o, tarif, ozet)}
         self._zip_yukle(o["id"], s["id"], calisma)
         self._denetle(s["id"], calisma, ozet)
         self.api.set_readme(s["id"], readme)

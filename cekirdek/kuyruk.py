@@ -111,7 +111,8 @@ def birlestir(bizim: dict, uzak: dict) -> dict:
             ogeler.append(c if _yetim_hata(a) else a)
         elif c is not None and a["durum"] == c["durum"] == "bekliyor":   # 01.01.2027: kurulum işi ayrı koşar; yeni kurulum kaydı kaybolmasın
             z = lambda o: (o.get("kurulum") or {}).get("silindi") or (o.get("kurulum") or {}).get("zaman") or ""
-            ogeler.append(c if z(c) > z(a) else a)
+            y, e = (c, a) if z(c) > z(a) else (a, c)
+            ogeler.append({**y, **{n: e[n] for n in ("set_id", "set_slug") if e.get(n) and not y.get(n)}})   # açılmış boş set kaydı kaybolmasın
         elif c is None or SIRA[a["durum"]] >= SIRA[c["durum"]]:
             ogeler.append(a)
         else:

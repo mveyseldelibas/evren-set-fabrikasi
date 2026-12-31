@@ -24699,7 +24699,7 @@
   },
   {
    "id": "foto_tatli_su_baliklari",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "set_id": "01a2cdab-74e5-7692-967c-b32f3f3216ef",
    "set_slug": "tatli-su-baliklari-tur-tanima-inaturalist",
    "veri_ozeti": {
@@ -24929,7 +24929,8 @@
     "uretim_zamani": "2026-12-31T15:45Z"
    },
    "zamanlar": {
-    "yuklendi": "2026-12-31T19:57:59Z"
+    "yuklendi": "2026-12-31T19:57:59Z",
+    "egitimde": "2026-12-31T19:58:08Z"
    },
    "surum_id": "01a2cdae-421c-7fc2-bc36-0206f1f20cd2",
    "item_sayisi": 3922,
@@ -24938,7 +24939,11 @@
     "val": 880,
     "test": 375,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a2cdae-5841-73e2-b694-c511ee52bd21",
+   "is_id": "01a2cdae-5d66-7163-9afa-cc509338fd14",
+   "epok": 40,
+   "tahmin_cr": 0.79
   },
   {
    "id": "foto_sogan_bitkileri",

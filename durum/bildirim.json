@@ -50,6 +50,13 @@
    "mesaj": "Eğitim başladı: Deniz Çayırları ve Deniz Algleri - Tür Tanıma (iNaturalist) (2279 öğe, ~2 CR)."
   },
   {
+   "id": "2026-12-31T19:58:08Z-basladi-foto_tatli_su_baliklari",
+   "zaman": "2026-12-31T19:58:08Z",
+   "tur": "basladi",
+   "tarif": "foto_tatli_su_baliklari",
+   "mesaj": "Eğitim başladı: Tatlı Su Balıkları - Tür Tanıma (iNaturalist) (3922 öğe, ~2 CR)."
+  },
+  {
    "id": "2026-12-30T20:25:53Z-yayimlandi-foto_su_bocekleri",
    "zaman": "2026-12-30T20:25:53Z",
    "tur": "yayimlandi",
@@ -1837,13 +1844,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-28T20:32:16Z-basladi-foto_kertenkeleler",
-   "zaman": "2026-12-28T20:32:16Z",
-   "tur": "basladi",
-   "tarif": "foto_kertenkeleler",
-   "mesaj": "Eğitim başladı: Kertenkeleler ve Kertenkele Benzeri Sürüngenler - Tür Tanıma (iNaturalist) (5060 öğe, ~2 CR)."
-  },
-  {
    "id": "2026-12-28T20:36:29Z-basladi-foto_deniz_kuslari",
    "zaman": "2026-12-28T20:36:29Z",
    "tur": "basladi",
@@ -2255,6 +2255,13 @@
    "tur": "basladi",
    "tarif": "foto_deniz_bitkileri_algler",
    "mesaj": "Eğitim başladı: Deniz Çayırları ve Deniz Algleri - Tür Tanıma (iNaturalist) (2279 öğe, ~2 CR)."
+  },
+  {
+   "id": "2026-12-31T19:58:08Z-basladi-foto_tatli_su_baliklari",
+   "zaman": "2026-12-31T19:58:08Z",
+   "tur": "basladi",
+   "tarif": "foto_tatli_su_baliklari",
+   "mesaj": "Eğitim başladı: Tatlı Su Balıkları - Tür Tanıma (iNaturalist) (3922 öğe, ~2 CR)."
   }
  ]
 }

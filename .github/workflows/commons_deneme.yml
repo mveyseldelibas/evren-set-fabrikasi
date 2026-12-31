@@ -1,0 +1,36 @@
+name: commons-deneme
+# Commons temalarını tam ölçekte kurar, hiçbir yere yüklemez; örnek sayfaları çalıştırma çıktısı olarak bırakır.
+on:
+  push:
+    branches: [commons-deneme]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  kur:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        tema: [commons_tr_tarihi_yapilar, commons_islam_mimari_ogeleri, commons_mineraller, commons_kayaclar, commons_muzik_aletleri, commons_gemi_turleri, commons_ucak_helikopter, commons_is_makineleri, commons_tarim_makineleri, commons_mimari_uslup, commons_el_aletleri]
+    env:
+      PYTHONIOENCODING: utf-8
+      COMMONS_DENEME: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python araclar/commons_deneme.py ${{ matrix.tema }} cikti
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ${{ matrix.tema }}
+          path: |
+            cikti/*.jpg
+            cikti/*.json
+          retention-days: 7

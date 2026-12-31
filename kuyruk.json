@@ -23609,7 +23609,7 @@
   },
   {
    "id": "foto_yarim_kanatlilar",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "set_id": "01a2cd9e-f19c-74d1-86ed-5b5859ea1c89",
    "set_slug": "agustos-bocekleri-ve-yarim-kanatlilar-tur-tanima-inaturalist",
    "veri_ozeti": {
@@ -23917,7 +23917,8 @@
     "uretim_zamani": "2026-12-31T15:37Z"
    },
    "zamanlar": {
-    "yuklendi": "2026-12-31T19:45:35Z"
+    "yuklendi": "2026-12-31T19:45:35Z",
+    "egitimde": "2026-12-31T19:45:46Z"
    },
    "surum_id": "01a2cda2-e935-7a90-acc2-b888b1f08449",
    "item_sayisi": 6077,
@@ -23926,7 +23927,11 @@
     "val": 869,
     "test": 776,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a2cda2-fc53-7a73-8652-0d2190441b89",
+   "is_id": "01a2cda3-0bf0-7c00-937e-c5f84e37439e",
+   "epok": 40,
+   "tahmin_cr": 0.79
   },
   {
    "id": "foto_adli_sinekler",

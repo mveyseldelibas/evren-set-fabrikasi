@@ -22,6 +22,13 @@
    "mesaj": "Yayımlandı: Çekirgeler, Çalı Çekirgeleri ve Peygamber Develeri - Tür Tanıma (iNaturalist) (ölçü %64.9, 5481 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-cekirgeler-inat-yolo11s-cls"
   },
   {
+   "id": "2026-12-31T19:45:46Z-basladi-foto_yarim_kanatlilar",
+   "zaman": "2026-12-31T19:45:46Z",
+   "tur": "basladi",
+   "tarif": "foto_yarim_kanatlilar",
+   "mesaj": "Eğitim başladı: Ağustos Böcekleri ve Yarım Kanatlılar - Tür Tanıma (iNaturalist) (6077 öğe, ~2 CR)."
+  },
+  {
    "id": "2026-12-30T20:25:53Z-yayimlandi-foto_su_bocekleri",
    "zaman": "2026-12-30T20:25:53Z",
    "tur": "yayimlandi",
@@ -1809,13 +1816,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-28T20:20:18Z-yayimlandi-foto_kelebekler",
-   "zaman": "2026-12-28T20:20:18Z",
-   "tur": "yayimlandi",
-   "tarif": "foto_kelebekler",
-   "mesaj": "Yayımlandı: Kelebekler - Tür Tanıma (iNaturalist) (ölçü %86.2, 8635 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-kelebekler-inat-yolo11s-cls"
-  },
-  {
    "id": "2026-12-28T20:20:46Z-yayimlandi-foto_yusufcuklar",
    "zaman": "2026-12-28T20:20:46Z",
    "tur": "yayimlandi",
@@ -2227,6 +2227,13 @@
    "tur": "yayimlandi",
    "tarif": "foto_cekirgeler",
    "mesaj": "Yayımlandı: Çekirgeler, Çalı Çekirgeleri ve Peygamber Develeri - Tür Tanıma (iNaturalist) (ölçü %64.9, 5481 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-cekirgeler-inat-yolo11s-cls"
+  },
+  {
+   "id": "2026-12-31T19:45:46Z-basladi-foto_yarim_kanatlilar",
+   "zaman": "2026-12-31T19:45:46Z",
+   "tur": "basladi",
+   "tarif": "foto_yarim_kanatlilar",
+   "mesaj": "Eğitim başladı: Ağustos Böcekleri ve Yarım Kanatlılar - Tür Tanıma (iNaturalist) (6077 öğe, ~2 CR)."
   }
  ]
 }

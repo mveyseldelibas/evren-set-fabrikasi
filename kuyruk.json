@@ -24495,7 +24495,202 @@
   },
   {
    "id": "foto_deniz_bitkileri_algler",
-   "durum": "bekliyor"
+   "durum": "yuklendi",
+   "set_id": "01a2cda9-c800-7652-a38b-98168daa01a3",
+   "set_slug": "deniz-cayirlari-ve-deniz-algleri-tur-tanima-inaturalist",
+   "veri_ozeti": {
+    "tarif": "foto_deniz_bitkileri_algler",
+    "siniflar": [
+     "Acetabularia_acetabulum",
+     "Asparagopsis_taxiformis",
+     "Caulerpa_racemosa",
+     "Codium_bursa",
+     "Codium_fragile",
+     "Colpomenia_sinuosa",
+     "Cymodocea_nodosa",
+     "Cystoseira",
+     "Enteromorpha",
+     "Laurencia",
+     "Padina_pavonica",
+     "Posidonia_oceanica",
+     "Sargassum",
+     "Ulva_lactuca",
+     "Zostera_marina"
+    ],
+    "dusen_siniflar": [
+     "Zostera noltii"
+    ],
+    "dusen_nedenleri": [
+     [
+      "Zostera noltii",
+      "yalnız 47 uygun gözlem"
+     ]
+    ],
+    "goruntu_bolum": {
+     "val": 520,
+     "train": 1523,
+     "test": 273
+    },
+    "goruntu_toplam": 2316,
+    "pencere_bolum": {
+     "val": 520,
+     "train": 1523,
+     "test": 273
+    },
+    "pencere_toplam": 2316,
+    "etiket_satiri_bolum_sinif": {
+     "val": {
+      "Posidonia_oceanica": 48,
+      "Cymodocea_nodosa": 18,
+      "Zostera_marina": 56,
+      "Padina_pavonica": 22,
+      "Codium_fragile": 41,
+      "Codium_bursa": 32,
+      "Ulva_lactuca": 38,
+      "Cystoseira": 50,
+      "Acetabularia_acetabulum": 35,
+      "Sargassum": 46,
+      "Laurencia": 31,
+      "Enteromorpha": 40,
+      "Caulerpa_racemosa": 23,
+      "Colpomenia_sinuosa": 17,
+      "Asparagopsis_taxiformis": 23
+     },
+     "train": {
+      "Posidonia_oceanica": 141,
+      "Cymodocea_nodosa": 41,
+      "Zostera_marina": 138,
+      "Padina_pavonica": 43,
+      "Codium_fragile": 152,
+      "Codium_bursa": 97,
+      "Ulva_lactuca": 158,
+      "Cystoseira": 63,
+      "Acetabularia_acetabulum": 100,
+      "Sargassum": 157,
+      "Laurencia": 97,
+      "Enteromorpha": 152,
+      "Caulerpa_racemosa": 72,
+      "Colpomenia_sinuosa": 43,
+      "Asparagopsis_taxiformis": 69
+     },
+     "test": {
+      "Posidonia_oceanica": 31,
+      "Cymodocea_nodosa": 3,
+      "Zostera_marina": 26,
+      "Padina_pavonica": 10,
+      "Codium_fragile": 27,
+      "Codium_bursa": 16,
+      "Ulva_lactuca": 24,
+      "Cystoseira": 33,
+      "Acetabularia_acetabulum": 11,
+      "Sargassum": 17,
+      "Laurencia": 21,
+      "Enteromorpha": 28,
+      "Caulerpa_racemosa": 9,
+      "Colpomenia_sinuosa": 6,
+      "Asparagopsis_taxiformis": 11
+     }
+    },
+    "goruntu_sayisi_sinifi_iceren": {
+     "val": {
+      "Posidonia_oceanica": 48,
+      "Cymodocea_nodosa": 18,
+      "Zostera_marina": 56,
+      "Padina_pavonica": 22,
+      "Codium_fragile": 41,
+      "Codium_bursa": 32,
+      "Ulva_lactuca": 38,
+      "Cystoseira": 50,
+      "Acetabularia_acetabulum": 35,
+      "Sargassum": 46,
+      "Laurencia": 31,
+      "Enteromorpha": 40,
+      "Caulerpa_racemosa": 23,
+      "Colpomenia_sinuosa": 17,
+      "Asparagopsis_taxiformis": 23
+     },
+     "train": {
+      "Posidonia_oceanica": 141,
+      "Cymodocea_nodosa": 41,
+      "Zostera_marina": 138,
+      "Padina_pavonica": 43,
+      "Codium_fragile": 152,
+      "Codium_bursa": 97,
+      "Ulva_lactuca": 158,
+      "Cystoseira": 63,
+      "Acetabularia_acetabulum": 100,
+      "Sargassum": 157,
+      "Laurencia": 97,
+      "Enteromorpha": 152,
+      "Caulerpa_racemosa": 72,
+      "Colpomenia_sinuosa": 43,
+      "Asparagopsis_taxiformis": 69
+     },
+     "test": {
+      "Posidonia_oceanica": 31,
+      "Cymodocea_nodosa": 3,
+      "Zostera_marina": 26,
+      "Padina_pavonica": 10,
+      "Codium_fragile": 27,
+      "Codium_bursa": 16,
+      "Ulva_lactuca": 24,
+      "Cystoseira": 33,
+      "Acetabularia_acetabulum": 11,
+      "Sargassum": 17,
+      "Laurencia": 21,
+      "Enteromorpha": 28,
+      "Caulerpa_racemosa": 9,
+      "Colpomenia_sinuosa": 6,
+      "Asparagopsis_taxiformis": 11
+     }
+    },
+    "valde_ornegi_olmayan": [],
+    "lisans_dagilimi": {
+     "CC-BY-4.0": 1831,
+     "CC0-1.0": 485
+    },
+    "ulke_ilk10": {
+     "US": 446,
+     "GB": 259,
+     "ES": 230,
+     "FR": 220,
+     "CA": 192,
+     "NZ": 169,
+     "GR": 154,
+     "IT": 98,
+     "?": 61,
+     "HR": 51
+    },
+    "tr_payi": 0.004,
+    "on_yil_dagilimi": {
+     "1990'lar": 1,
+     "2000'lar": 21,
+     "2010'lar": 321,
+     "2020'lar": 1973
+    },
+    "kaynak_satiri": "Kaynak: iNaturalist araştırma düzeyi gözlemleri (GBIF API ile listelendi)",
+    "atlanan_ve_sayaclar": {
+     "ham": 6906,
+     "konum_gizli_alindi": 102,
+     "iucn_tehdit_alindi": 1,
+     "lisansli_foto_yok": 1654,
+     "gozlemci_tavani": 735,
+     "uygun": 4270,
+     "indirilemedi": 1
+    },
+    "uretim_zamani": "2026-12-31T15:43Z"
+   },
+   "zamanlar": {
+    "yuklendi": "2026-12-31T19:54:45Z"
+   },
+   "surum_id": "01a2cdab-4ce3-7371-b8f8-4f59e8e8e521",
+   "item_sayisi": 2279,
+   "bolum_ayari": {
+    "train": 1494,
+    "val": 517,
+    "test": 268,
+    "unassigned": 0
+   }
   },
   {
    "id": "foto_tatli_su_baliklari",

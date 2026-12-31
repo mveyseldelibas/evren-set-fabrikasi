@@ -1079,7 +1079,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2026-12-31T01:19:59Z",
+ "son_calisma": "2026-12-31T01:20:01Z",
  "bu_calismada_yapilanlar": [
   "foto_av_kuslari: kapılar geçildi, yayım penceresini bekliyor",
   "foto_gece_kelebekleri: kapılar geçildi, yayım penceresini bekliyor",
@@ -1205,6 +1205,9 @@
   "2026-12-30": {
    "puan_ilk": 34196,
    "telegram": "2026-12-30T23:45+00:00"
+  },
+  "2026-12-31": {
+   "puan_ilk": 34818
   }
  },
  "kuyruk_uyari_kalan": 17,

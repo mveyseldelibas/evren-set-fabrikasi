@@ -109,6 +109,9 @@ def birlestir(bizim: dict, uzak: dict) -> dict:
             # 07.12: paralel koşu seti yeniden kurmaya kalkıp 409 alınca set kimliksiz 'hata' yazıyordu; SIRA'da hata
             # eğitimdeden ileri olduğu için yüklenmiş/eğitimdeki gerçek ilerlemeyi eziyordu (depolama tankı, silo, arazi)
             ogeler.append(c if _yetim_hata(a) else a)
+        elif c is not None and a["durum"] == c["durum"] == "bekliyor":   # 01.01.2027: kurulum işi ayrı koşar; yeni kurulum kaydı kaybolmasın
+            z = lambda o: (o.get("kurulum") or {}).get("silindi") or (o.get("kurulum") or {}).get("zaman") or ""
+            ogeler.append(c if z(c) > z(a) else a)
         elif c is None or SIRA[a["durum"]] >= SIRA[c["durum"]]:
             ogeler.append(a)
         else:

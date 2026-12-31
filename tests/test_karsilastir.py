@@ -15,7 +15,7 @@ import fabrika  # noqa: E402
 
 
 class Api(SahteApi):
-    def __init__(self, metrik, gecersiz=(), bakiye=2000.0, bugun=0, calisan=0):
+    def __init__(self, metrik, gecersiz=(), bakiye=3000.0, bugun=0, calisan=0):
         super().__init__(metrik)
         self.gecersiz, self.bakiye_, self.baslayan = set(gecersiz), bakiye, []
         self.bugun_, self.calisan_ = bugun, calisan
@@ -134,6 +134,8 @@ class KurSaklaTesti(unittest.TestCase):         # 02.12: öğleden sonra kur, s�
                 (d / "images" / "train" / "a.jpg").write_bytes(b"x")
                 return TARIF, d, {"goruntu_toplam": 1200}, "readme metni"
             f._kur = sahte_kur
+            from datetime import datetime, timezone
+            f.simdi = lambda: datetime(2026, 11, 24, 6, 0, tzinfo=timezone.utc)      # 09:00 TSİ: kurulum gündüz yapılır
             self.assertEqual(f.sadece_kur(1), 1)
             o = f.d.kuyruk["ogeler"][0]
             self.assertTrue((depo / o["kurulum"]["varlik"]).exists())
@@ -176,3 +178,60 @@ class GizlemeTesti(unittest.TestCase):              # 18.12: başka setin az ön
         karsilastir.yayimla(f)
         acik = [c[1] for c in api.cagrilar if c[0] == "model_gorunurluk" and c[2] == "PUBLIC"]
         self.assertEqual(acik, ["k-yolo26s-seg", "k-yolo11m-seg"])     # platformda 8 yayım vardı: 2 hak; v8s hiç açılmaz
+
+
+class PuanSirasiTesti(unittest.TestCase):          # 01.01.2027: yayımlar, CR tavanını dolduran yüklemeden ÖNCE
+    def test_ek_mimari_yuklemeden_once_yayimlanir(self):
+        from test_fabrika import SahteYuklemeApi, YuklemeYoluTesti
+        with tempfile.TemporaryDirectory() as d:
+            api = SahteYuklemeApi(bugun_cr=22, etiket=295)
+            f = YuklemeYoluTesti()._kur(api, d)
+            f._en = None
+            o = oge("eski", "yayimlandi", 0.70)
+            o["karsilastirma"] = {"yolo26s-seg": {"yayina_hazir": True, "model_id": "k1", "metrik": {"kapi_olcusu": 0.75}}}
+            f.d.kuyruk["ogeler"].insert(0, o)
+            api.modeller_.append({"id": "k1", "name": "k1", "visibility": "PRIVATE", "source_dataset_id": "s"})
+            f.gunluk_yeni = 1
+            f.yeni_baslat()
+            ad = [c[0] if c[0] != "model_gorunurluk" else c for c in api.cagrilar]
+            self.assertIn(("model_gorunurluk", "k1", "PUBLIC"), ad)
+            self.assertLess(ad.index(("model_gorunurluk", "k1", "PUBLIC")), ad.index("set_olustur"))
+            self.assertTrue(api.yuklenen)
+
+    def test_tavan_doluysa_ek_mimari_beklesin(self):
+        api = Api({})
+        o = oge("x", "yayimlandi", 0.70)
+        o["karsilastirma"] = {"yolo26s-seg": {"yayina_hazir": True, "model_id": "k1", "metrik": {"kapi_olcusu": 0.75}}}
+        f = kur(api, [o]); f._bugun_cr = lambda: 100
+        karsilastir.yayimla(f)
+        self.assertFalse([c for c in api.cagrilar if c[0] == "model_gorunurluk"])
+        self.assertTrue(o["karsilastirma"]["yolo26s-seg"]["yayina_hazir"])
+
+
+class AyriKurulumTesti(unittest.TestCase):         # 01.01.2027: kurulum işi gündüz koşusuyla aynı anda koşabilir
+    def test_eski_kopya_ilerlemeyi_ezmez(self):
+        from cekirdek import durum as dm
+        bizim = {"sahip": "abc", "ogeler": [{"id": "y", "durum": "yayimlandi", "karsilastirma": {"m": {"yayina_hazir": True}}},
+                                            {"id": "a", "durum": "bekliyor", "kurulum": {"varlik": "a.tar", "zaman": "2"}}]}
+        uzak = {"sahip": "abc", "ogeler": [{"id": "y", "durum": "yayimlandi", "karsilastirma": {"m": {"yayinda": "z"}}},
+                                           {"id": "a", "durum": "bekliyor"}, {"id": "b", "durum": "bekliyor"}]}
+        s = dm.yalniz_birlestir(bizim, uzak, {"a"})
+        self.assertEqual([o["id"] for o in s["ogeler"]], ["y", "a", "b"])
+        self.assertEqual(s["ogeler"][0]["karsilastirma"], {"m": {"yayinda": "z"}})
+        self.assertEqual(s["ogeler"][1]["kurulum"]["varlik"], "a.tar")
+
+    def test_yeni_kurulum_kaydi_korunur(self):
+        eski, yeni = {"id": "a", "durum": "bekliyor"}, {"id": "a", "durum": "bekliyor", "kurulum": {"varlik": "a.tar", "zaman": "2"}}
+        for b, u in ((eski, yeni), (yeni, eski)):
+            self.assertIn("kurulum", kq.birlestir({"ogeler": [b]}, {"ogeler": [u]})["ogeler"][0])
+
+    def test_sakli_siniri_ve_son_saat(self):
+        from datetime import datetime, timezone
+        O = [{"id": f"t{i}", "durum": "bekliyor", "kurulum": {"varlik": "v", "zaman": "1"}} for i in range(10)] + [{"id": "z", "durum": "bekliyor"}]
+        f = kur(Api({}), O)
+        f._kur = lambda o: (_ for _ in ()).throw(AssertionError("kurulmamalı"))
+        self.assertEqual(f.sadece_kur(10), 0)
+        f = kur(Api({}), [{"id": "z", "durum": "bekliyor"}]); f._kur = lambda o: (_ for _ in ()).throw(AssertionError("kurulmamalı"))
+        f.simdi = lambda: datetime(2027, 1, 1, 15, 0, tzinfo=timezone.utc)      # 18:00 TSİ
+        self.assertEqual(f.sadece_kur(10), 0)
+        self.assertEqual(f.d.kuyruk["ogeler"][0]["durum"], "bekliyor")

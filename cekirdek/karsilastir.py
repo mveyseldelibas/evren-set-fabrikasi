@@ -22,7 +22,7 @@ VARYANT = {
     "classify": ["yolo11m-cls", "yolov8s-cls", "yolo11n-cls", "yolo26s-cls"],
     "detect": ["yolo11m", "yolov8s", "yolo11n", "yolo26s"],
 }
-EN_AZ_BAKIYE = 500.0
+EN_AZ_BAKIYE = 2600.0        # 01.01.2027: sahibin alt sınırı (eskiden 500)
 EN_AZ_OLCU = 0.10           # bunun altındaki setlerde (etiket sorunu baskın) mimari değişikliği anlamlı değil
 BOLUM = "## Mimari karşılaştırması"
 SECICI = True               # 18.12 sahip: "24 model yeterli": yalnız açık tabandan iyi olan ve hafif (n) sürüm açılır
@@ -245,7 +245,7 @@ def yayimla(f) -> None:
         return
     hazir.sort(key=lambda a: _yayim_onceligi(*a))
     cr = f._bugun_cr()
-    if cr is None or cr >= 95 or not pencere.pencere_icinde(f.simdi(), getattr(f, "_bugun_etiket", None)):
+    if cr is None or cr >= 100 or not pencere.pencere_icinde(f.simdi(), getattr(f, "_bugun_etiket", None)):
         f.d.eylem(f"karşılaştırma yayımı gece penceresini bekliyor: {[o['id'] + ':' + m for o, m, _ in hazir]}")
         return
     try:

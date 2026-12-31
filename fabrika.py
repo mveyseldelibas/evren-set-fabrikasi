@@ -29,7 +29,7 @@ from datetime import datetime, timezone  # noqa: E402
 from cekirdek import kuyruk as kq           # noqa: E402
 
 BOY = 300                    # ZIP parçası başına görüntü
-YAYIM_CR_SINIRI = 95          # bunun üstünde yayım puanı tavana takılır (29.11)
+YAYIM_CR_SINIRI = 100         # tavan dolunca yayım puan getirmez; 01.01.2027: 95 -> 100 (son yayımlar 95-99 arasında takılıyordu)
 KAZANC_CR_ESIK, KAZANC_ETIKET_ESIK = 60, 300   # platform günlük etiket sayacı 300'de durur (27.11)
 EN_AZ_DISK_GB = 3.0
 BITIS_DURUMLARI = ("COMPLETED", "SUCCEEDED")
@@ -37,6 +37,8 @@ HATA_DURUMLARI = ("FAILED", "CANCELLED", "ERROR")
 
 
 KURULUM_SURUM = "kurulum"     # 02.12: öğleden sonra kurulan setler bu GitHub sürümünde (release) gece yüklemesini bekler
+KUR_EN_COK_SAKLI = 10         # 01.01.2027: saklanan kurulum bir gecenin yüklemesini aşmasın
+KUR_SON_SAAT = 17             # TSİ: bundan sonra yeni kurulum başlamaz (18:30 gece koşusuyla aynı tarifi kurmasın)
 KUR_SURE_SN = 280 * 60       # kurulum koşusu bu süreden sonra yeni tarife başlamaz (iş zaman aşımı 340 dk)
 
 
@@ -428,10 +430,14 @@ class Fabrika:
         import json
         import subprocess
         t0, kurulan = time.time(), 0
-        for o in [x for x in self.d.kuyruk["ogeler"] if x["durum"] == "bekliyor" and not (
-                (x.get("kurulum") or {}).get("varlik") and not (x.get("kurulum") or {}).get("silindi"))]:
-            if kurulan >= n or time.time() - t0 > KUR_SURE_SN:
+        bek = [x for x in self.d.kuyruk["ogeler"] if x["durum"] == "bekliyor"]
+        sakli = [x for x in bek if (x.get("kurulum") or {}).get("varlik") and not x["kurulum"].get("silindi")]
+        n = min(n, KUR_EN_COK_SAKLI - len(sakli))
+        self.yalniz = set()                 # yalnız dokunulan öğeler gönderilir (gündüz koşusuyla aynı anda çalışabilir)
+        for o in [x for x in bek if x not in sakli]:
+            if kurulan >= n or time.time() - t0 > KUR_SURE_SN or pencere.tsi(self.simdi()).hour >= KUR_SON_SAAT:
                 break
+            self.yalniz.add(o["id"])
             if shutil.disk_usage(self.kok).free / 1e9 < EN_AZ_DISK_GB:
                 self.d.hata("disk yetersiz, kurulum durdu")
                 break
@@ -487,6 +493,8 @@ class Fabrika:
         if not self.pencere_izni():
             raise Ertelendi("CR penceresi kaçtı; yükleme yarın gece")
         self.yayimla_hazirlar(bekle=False)       # yayımlar da pencerede, yüklemeden önce (kısa sürer)
+        from cekirdek import karsilastir         # 01.01.2027: ek mimariler de ÖNCE; yükleme günün CR tavanını doldurunca puanları yanıyordu
+        karsilastir.yayimla(self)
         engel = self.kazanc_koruma_engeli()
         if engel:
             raise Ertelendi(engel)
@@ -573,7 +581,7 @@ class Fabrika:
     def gonder(self) -> None:
         self.d.kaydet()
         if os.environ.get("CI") == "true" and os.environ.get("DURUM_GONDER", "1") == "1":
-            dm.gonder(self.kok)
+            dm.gonder(self.kok, yalniz=getattr(self, "yalniz", None))
 
     def bitir(self) -> None:
         # 10.12: uyarı her koşuda değil, yalnız kalan sayısı DEĞİŞİNCE (günde 5-6 kez aynı "0 tarif" mesajı geliyordu).
@@ -693,6 +701,8 @@ def main(argv=None) -> int:
     iyilestir.izle(f)
     karsilastir.izle(f)
     f.devam_et()
+    iyilestir.baslat(f)             # 01.01.2027: pencere beklenirken eğitim hakları boş durmasın
+    karsilastir.baslat(f)
     f.gonder()
     f.yeni_baslat(a.tarif)
     iyilestir.baslat(f)

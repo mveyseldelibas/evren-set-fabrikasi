@@ -111,7 +111,16 @@ def _git(kok, *a, kontrol=True):
     return subprocess.run(["git", *a], cwd=kok, check=kontrol, capture_output=True, text=True)
 
 
-def gonder(kok: Path, dal: str | None = None, mesaj: str = "durum", deneme: int = 4) -> bool:
+def yalniz_birlestir(bizim: dict, uzak: dict, yalniz) -> dict:
+    """Yalnız `yalniz` kimlikli öğeler bizden; ötekiler, sıra ve üst alanlar uzaktan (koşu eskimiş kopyayı geri yazmasın)."""
+    if not uzak:
+        return bizim
+    b = {o["id"]: o for o in bizim.get("ogeler", []) if o["id"] in yalniz}
+    s = [kq.birlestir({"ogeler": [b.pop(o["id"])]}, {"ogeler": [o]})["ogeler"][0] if o["id"] in b else o for o in uzak.get("ogeler", [])]
+    return {**uzak, "ogeler": s + list(b.values())}
+
+
+def gonder(kok: Path, dal: str | None = None, mesaj: str = "durum", deneme: int = 4, yalniz=None) -> bool:
     """Durum dosyalarını uzak dalın son haliyle birleştirip commit eder ve gönderir (çakışmada yeniden dener).
 
     Yalnız durum dosyaları eklenir. Yerel değişikliklerin üzerine --hard sıfırlama yapar, bu yüzden
@@ -136,7 +145,10 @@ def gonder(kok: Path, dal: str | None = None, mesaj: str = "durum", deneme: int 
             hedef.parent.mkdir(parents=True, exist_ok=True)
             bizim = json.loads(y.read_text(encoding="utf-8"))
             uzak = json.loads(hedef.read_text(encoding="utf-8")) if hedef.exists() else {}
-            hedef.write_text(json.dumps(dosya_birlestir(d, bizim, uzak), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+            if yalniz is not None and d.endswith("ozet.json") and uzak:
+                continue                    # kısmi gönderim: özet dosyasına dokunma
+            yeni = yalniz_birlestir(bizim, uzak, yalniz) if yalniz is not None and d == "kuyruk.json" else dosya_birlestir(d, bizim, uzak)
+            hedef.write_text(json.dumps(yeni, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
         _git(kok, "add", *DURUM_DOSYALARI)
         if _git(kok, "diff", "--cached", "--quiet", kontrol=False).returncode == 0:
             print("durum: değişiklik yok")

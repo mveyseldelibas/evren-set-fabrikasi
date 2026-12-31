@@ -5,6 +5,8 @@ on:
   workflow_dispatch:
   schedule:
     - cron: "15 0 * * *"    # 03:15 TSİ
+    - cron: "15 3 * * *"    # 06:15 TSİ (01.01.2027: eğitim hakları gün içinde dolsun)
+    - cron: "15 9 * * *"    # 12:15 TSİ
     - cron: "15 6 * * *"    # 09:15 TSİ
     - cron: "15 12 * * *"   # 15:15 TSİ
     - cron: "35 20 * * *"   # 23:35 TSİ (yayım penceresi + günlük özet)

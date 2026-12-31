@@ -9,10 +9,11 @@ on:
         description: "En çok kaç tarif kurulsun"
         default: "10"
   schedule:
-    - cron: "30 10 * * *"   # 13:30 TSİ
+    - cron: "10 22 * * *"   # 01:10 TSİ (GitHub birkaç saat geciktirebiliyor)
+    - cron: "10 4 * * *"    # 07:10 TSİ
 
 concurrency:
-  group: fabrika
+  group: kur                # 01.01.2027: "fabrika" grubunda sıradayken 4 gün üst üste iptal edildi; yalnız dokunduğu öğeyi yazar
   cancel-in-progress: false
 
 permissions:
@@ -27,7 +28,7 @@ jobs:
       CI: "true"
       PYTHONUNBUFFERED: "1"
       PYTHONFAULTHANDLER: "1"
-      ADET: ${{ github.event.inputs.adet || '3' }}
+      ADET: ${{ github.event.inputs.adet || '10' }}
     steps:
       - uses: actions/checkout@v4
 
@@ -75,7 +76,3 @@ jobs:
           EVREN_PLATFORM_KEY: ${{ secrets.EVREN_PLATFORM_KEY }}
           GH_TOKEN: ${{ github.token }}
         run: python -P fabrika.py --kur "$ADET"
-
-      - name: Durumu gönder (yedek; hata olsa da)
-        if: always()
-        run: python -c "import sys; sys.path.insert(0, '.'); from pathlib import Path; from cekirdek import durum; durum.gonder(Path('.'))"

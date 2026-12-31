@@ -22844,14 +22844,12 @@
     "kapi_olcusu": 0.5848
    },
    "cr_gercek": "0.46",
-   "proje_acik": "2026-12-31T19:58:45Z",
+   "proje_acik": "2026-12-31T20:01:08Z",
    "karsilastirma": {
     "yolo11m-cls": {
-     "durum": "egitimde",
-     "is_id": "01a2cdae-fc9a-74b3-9e06-a8d40c232480",
-     "model_adi": "tr-av-kuslari-inat-yolo11m-cls",
-     "zaman": "2026-12-31T19:58:47Z",
-     "tekrar": 0
+     "durum": "gecersiz",
+     "neden": "['Aynı anda en fazla 5 eğitim işiniz olabilir (şu an 5). Yeni iş için mevcut işlerden birinin bitmesini bekleyin veya birini durdurun.']",
+     "zaman": "2026-12-31T20:01:10Z"
     }
    }
   },
@@ -23285,13 +23283,13 @@
     "kapi_olcusu": 0.8721
    },
    "cr_gercek": "0.96",
-   "proje_acik": "2026-12-31T19:58:36Z",
+   "proje_acik": "2026-12-31T20:00:51Z",
    "karsilastirma": {
     "yolo11m-cls": {
      "durum": "egitimde",
-     "is_id": "01a2cdae-d8e4-7e32-b39c-f9c144ad2538",
+     "is_id": "01a2cdb0-ef45-7322-a64c-9cc6d5a4f320",
      "model_adi": "tr-gece-kelebekleri-inat-yolo11m-cls",
-     "zaman": "2026-12-31T19:58:39Z",
+     "zaman": "2026-12-31T20:00:56Z",
      "tekrar": 0
     }
    }
@@ -23626,13 +23624,13 @@
     "kapi_olcusu": 0.6493
    },
    "cr_gercek": "0.62",
-   "proje_acik": "2026-12-31T19:58:42Z",
+   "proje_acik": "2026-12-31T20:00:59Z",
    "karsilastirma": {
     "yolo11m-cls": {
      "durum": "egitimde",
-     "is_id": "01a2cdae-f0a4-7183-9c9f-950d8619b870",
+     "is_id": "01a2cdb1-1988-7d90-9075-ebc8147bc148",
      "model_adi": "tr-cekirgeler-inat-yolo11m-cls",
-     "zaman": "2026-12-31T19:58:45Z",
+     "zaman": "2026-12-31T20:01:06Z",
      "tekrar": 0
     }
    }
@@ -23961,7 +23959,17 @@
    "proje_id": "01a2cda2-fc53-7a73-8652-0d2190441b89",
    "is_id": "01a2cda3-0bf0-7c00-937e-c5f84e37439e",
    "epok": 40,
-   "tahmin_cr": 0.79
+   "tahmin_cr": 0.79,
+   "model_id": "01a2cda6-fa2c-7553-94c3-183701124bf7",
+   "metrik": {
+    "top1": 0.79287,
+    "top5": 0.93786,
+    "precision": 0.7882,
+    "recall": 0.7891,
+    "kapi_olcusu": 0.7891
+   },
+   "cr_gercek": "0.70",
+   "yayina_hazir": true
   },
   {
    "id": "foto_adli_sinekler",
@@ -24188,7 +24196,17 @@
    "proje_id": "01a2cda5-8a37-7ff3-8d98-215bdcc1ff30",
    "is_id": "01a2cda5-951c-7f71-b560-3d3bc68b0510",
    "epok": 40,
-   "tahmin_cr": 0.79
+   "tahmin_cr": 0.79,
+   "model_id": "01a2cda7-d031-7a63-ac22-46ffc8007815",
+   "metrik": {
+    "top1": 0.80289,
+    "top5": 0.95479,
+    "precision": 0.7802,
+    "recall": 0.7694,
+    "kapi_olcusu": 0.7694
+   },
+   "cr_gercek": "0.39",
+   "yayina_hazir": true
   },
   {
    "id": "foto_deniz_omurgasizlari",
@@ -25021,6 +25039,22 @@
   },
   {
    "id": "foto_yabani_cicekler",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "commons_ucak_helikopter",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "commons_gemi_turleri",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "commons_tarim_makineleri",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "commons_is_makineleri",
    "durum": "bekliyor"
   },
   {

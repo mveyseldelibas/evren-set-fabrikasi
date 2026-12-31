@@ -6,6 +6,7 @@ kesiştiği yerlerde `yasak` düzenli ifadesi dosyanın kategorilerine bakıp ö
 Sınıf adları dosya düzeni için ASCII, `tr` kartta düzgün Türkçe. Sıra = kuyruk önceliği.
 """
 from tarifler import commons_foto
+from tarifler.commons_temalari2 import IKINCI
 
 ORTAK_SINIRLAR = [
     "Etiketler Wikimedia Commons kategori ağacından gelir (topluluk kategorilemesi); elle denetlenmedi.",
@@ -301,6 +302,7 @@ TEMALAR = {
     },
 }
 
+TEMALAR.update({k: v["tema"] for k, v in IKINCI.items()})      # 01.01.2027: ikinci takım
 
 # Kuyruğa (SIRA) yalnız yerel pilotta görüntüleri elle denetlenen ve yanlış oranı kabul edilebilir bulunan temalar girer.
 # Ötekiler (tarif dosyaları hazır; pilot bekliyor ya da pilotta yanlış oranı yüksek çıktı) kuyruk dışında bekler;

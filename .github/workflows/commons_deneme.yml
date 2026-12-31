@@ -14,7 +14,7 @@ jobs:
       fail-fast: false
       max-parallel: 4
       matrix:
-        tema: [commons_is_makineleri, commons_tr_tarihi_yapilar]
+        tema: [commons_rayli_tasitlar, commons_kopru_turleri, commons_enerji_yapilari, commons_ozel_gorev_tasitlari, commons_bulut_turleri, commons_kule_yapilari, commons_bisiklet_motosiklet, commons_ev_aletleri, commons_elektronik_cihazlar, commons_su_yapilari]
     env:
       PYTHONIOENCODING: utf-8
       COMMONS_DENEME: "1"

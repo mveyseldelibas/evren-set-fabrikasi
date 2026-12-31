@@ -41,6 +41,9 @@ T = {
     "commons_el_aletleri": ("a photo of {}, a hand tool", dict(cekic="a hammer", tornavida="a screwdriver", pense="a pair of pliers", anahtar="a wrench or spanner", testere="a hand saw", rende="a hand plane for wood", keski="a chisel", balta="an axe", mengene="a vise or clamp", kurek="a shovel"), ["a building", "a machine", "a workshop"], 1),
 }
 
+from tarifler.commons_temalari2 import IKINCI  # noqa: E402
+T.update({k: v["denetim"] for k, v in IKINCI.items()})
+
 
 class Denetci:
     def __init__(self, tema: str, siniflar: list[dict]):

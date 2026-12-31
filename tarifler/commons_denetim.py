@@ -1,4 +1,4 @@
-"""Commons fotoğraflarının görüntü denetimi: açık bir görüntü-metin modeli (LAION CLIP ViT-B/16, MIT) her fotoğrafı temanın sınıf
+"""Commons fotoğraflarının görüntü denetimi: açık bir görüntü-metin modeli (LAION CLIP ViT-L/14, MIT) her fotoğrafı temanın sınıf
 tarifleri ve genel 'alakasız' tariflerle karşılaştırır. Etiketi DEĞİŞTİRMEZ; yalnız konusu tutmayan fotoğrafı atar. 31.12.2026.
 
 Neden: yerel pilotta kategori ağacından gelen fotoğrafların %15-40'ı konu dışıydı (kale yerine manzara, gemi yerine Sidney Operası).
@@ -13,7 +13,7 @@ import sys
 import cv2
 import numpy as np
 
-MODEL = "laion/CLIP-ViT-B-16-laion2B-s34B-b88K"
+MODEL = "laion/CLIP-ViT-L-14-laion2B-s32B-b82K"
 TEMA_ESIK, ILK_N = 0.70, 2
 GENEL = ["a photo of people", "a landscape with hills and sky", "a city street", "the interior of a room", "a drawing or a diagram", "a page of text or a document",
          "a museum display case", "a sign with text", "a close-up of a small detail", "an animal", "plants and trees", "food on a table", "a car", "a ruined wall"]

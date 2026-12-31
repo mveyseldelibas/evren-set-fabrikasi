@@ -401,6 +401,7 @@ def hazirla(tarif: dict, calisma: Path, pilot: int | None = None) -> dict:
     calisma = Path(calisma)
     siniflar = tarif["sinif_tanimlari"][: pilot] if pilot else tarif["sinif_tanimlari"]
     ust = 15 if pilot else tarif["sinif_basina"]
+    denetci = None if pilot else _denetci(tarif["id"], siniflar)      # yerel küçük pilotta model indirilmez; başta yüklenir ki hata erken görünsün
     ist = Istemci()
     sayac, dusen = collections.Counter(), []
     aday = {}
@@ -419,7 +420,6 @@ def hazirla(tarif: dict, calisma: Path, pilot: int | None = None) -> dict:
     cakisan = {p for p, v in sahip.items() if len(v) > 1}
     sayac["sinif_cakismasi"] = len(cakisan)
     indir = _Indirici()
-    denetci = None if pilot else _denetci(tarif["id"], siniflar)      # yerel küçük pilotta model indirilmez
     elenen = calisma.parent / (calisma.name + "_elenen") if os.environ.get("COMMONS_DENEME") else None
     satirlar, bol_img, sinif_bolum = [], collections.Counter(), collections.defaultdict(collections.Counter)
     hashler, lis_say, yazarlar = [], collections.Counter(), collections.defaultdict(set)
@@ -507,7 +507,7 @@ def hazirla(tarif: dict, calisma: Path, pilot: int | None = None) -> dict:
 # ---------------------------------------------------------------- kart metinleri
 def yontem_metni(tarif: dict, ozet: dict) -> str:
     return f"""1. Sınıf listesi: {tarif['amac']} Her sınıf bir ya da birkaç Wikimedia Commons kategorisinin alt ağacına karşılık gelir (en çok 3-4 seviye).
-2. Dosyalar: resmî MediaWiki API ile (seri istek, maxlag=5) kategori ağacı genişlik öncelikli gezildi; bir kategoriden en çok {KATEGORI_BASINA} dosya alındı ki tek bir yapı ya da nesne sınıfı ele geçirmesin. Etiket, dosyanın bulunduğu kategori ağacıdır (topluluk kategorilemesi; elle denetlenmedi). Ardından açık bir görüntü-metin modeli (LAION CLIP ViT-B/16) her fotoğrafı sınıf tarifleriyle karşılaştırdı; konusu temaya ya da sınıfına uymayan {_n(ozet.get('atlanan_ve_sayaclar', {}).get('konu_disi', 0))} fotoğraf atıldı. Model etiketi değiştirmez, yalnız eler; bu eleme seti modelin kolay tanıdığı karelere doğru bir miktar kaydırabilir.
+2. Dosyalar: resmî MediaWiki API ile (seri istek, maxlag=5) kategori ağacı genişlik öncelikli gezildi; bir kategoriden en çok {KATEGORI_BASINA} dosya alındı ki tek bir yapı ya da nesne sınıfı ele geçirmesin. Etiket, dosyanın bulunduğu kategori ağacıdır (topluluk kategorilemesi; elle denetlenmedi). Ardından açık bir görüntü-metin modeli (LAION CLIP ViT-L/14) her fotoğrafı sınıf tarifleriyle karşılaştırdı; konusu temaya ya da sınıfına uymayan {_n(ozet.get('atlanan_ve_sayaclar', {}).get('konu_disi', 0))} fotoğraf atıldı. Model etiketi değiştirmez, yalnız eler; bu eleme seti modelin kolay tanıdığı karelere doğru bir miktar kaydırabilir.
 3. Süzgeçler: yalnız dosya lisansı CC0, kamu malı, CC-BY (2.0-4.0) ya da CC-BY-SA (2.0-4.0) olanlar; NC, ND, yalnız GFDL ve bilinmeyen lisanslar atıldı. JPEG/PNG olmayan, kısa kenarı 300 px'den küçük, çok geniş oranlı dosyalar; adı ya da kategorisi harita, plan, çizim, logo, tarama, iç mekân, kişi/portre vb. içerenler atıldı. Kare alanının %2,5'inden büyük yüz bulunan görüntüler ile siyah-beyaz (gri tonlu) görüntüler atıldı (kaba görüntü süzgeçleri); bazı temalarda sepya tonlu ve beyaz zeminli sayfa/çizim görüntüleri de atıldı. Bir sınıfın kategorilerinden biri sınıf adını taşımayan dosyalar (yanlış dala düşenler) bazı sınıflarda atıldı.
 4. Görüntü: Wikimedia'nın standart {THUMB_GENISLIK} px küçük resmi indirildi, en uzun kenar {EN_UZUN} px'e küçültüldü (değiştirilmiş eser). Tema genelinde algısal özet (dHash) farkı {DHASH_ESIK} bit ya da daha az olan kopyalar atıldı; iki sınıfa düşen dosya iki sınıftan da atıldı.
 5. Denge: sınıf başına en çok {_n(tarif['sinif_basina'])} fotoğraf; bir yazarın sınıf başına en çok {YAZAR_TAVANI} fotoğrafı; {tarif['en_az_sinif']}'den az uygun fotoğrafı olan sınıf setten çıkarıldı{(': ' + ', '.join(ozet.get('dusen_siniflar') or [])) if ozet.get('dusen_siniflar') else ''}.

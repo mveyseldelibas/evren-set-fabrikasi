@@ -43,6 +43,13 @@
    "mesaj": "Eğitim başladı: Deniz Omurgasızları (Dalış İzleme) - Tür Tanıma (iNaturalist) (5017 öğe, ~2 CR)."
   },
   {
+   "id": "2026-12-31T19:54:52Z-basladi-foto_deniz_bitkileri_algler",
+   "zaman": "2026-12-31T19:54:52Z",
+   "tur": "basladi",
+   "tarif": "foto_deniz_bitkileri_algler",
+   "mesaj": "Eğitim başladı: Deniz Çayırları ve Deniz Algleri - Tür Tanıma (iNaturalist) (2279 öğe, ~2 CR)."
+  },
+  {
    "id": "2026-12-30T20:25:53Z-yayimlandi-foto_su_bocekleri",
    "zaman": "2026-12-30T20:25:53Z",
    "tur": "yayimlandi",
@@ -1830,13 +1837,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-28T20:26:16Z-basladi-foto_bitki_hastaliklari",
-   "zaman": "2026-12-28T20:26:16Z",
-   "tur": "basladi",
-   "tarif": "foto_bitki_hastaliklari",
-   "mesaj": "Eğitim başladı: Bitki Hastalık Belirtileri ve Galleri - Tür Tanıma (iNaturalist) (5934 öğe, ~2 CR)."
-  },
-  {
    "id": "2026-12-28T20:32:16Z-basladi-foto_kertenkeleler",
    "zaman": "2026-12-28T20:32:16Z",
    "tur": "basladi",
@@ -2248,6 +2248,13 @@
    "tur": "basladi",
    "tarif": "foto_deniz_omurgasizlari",
    "mesaj": "Eğitim başladı: Deniz Omurgasızları (Dalış İzleme) - Tür Tanıma (iNaturalist) (5017 öğe, ~2 CR)."
+  },
+  {
+   "id": "2026-12-31T19:54:52Z-basladi-foto_deniz_bitkileri_algler",
+   "zaman": "2026-12-31T19:54:52Z",
+   "tur": "basladi",
+   "tarif": "foto_deniz_bitkileri_algler",
+   "mesaj": "Eğitim başladı: Deniz Çayırları ve Deniz Algleri - Tür Tanıma (iNaturalist) (2279 öğe, ~2 CR)."
   }
  ]
 }

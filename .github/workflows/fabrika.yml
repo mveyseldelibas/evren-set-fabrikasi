@@ -24,8 +24,10 @@ on:
     - cron: "20 12 * * *"
     - cron: "30 15 * * *"   # yedek (18:30 TSİ): önce günün setleri kurulur, 20:30/23:25 TSİ penceresinde yüklenir
 
+# 01.01.2027: iptal edilen doldur da bu iş akışını tetikliyor, o da sırada bekleyen doldur'u iptal ettiriyordu. Zincir yalnız başarılı koşudan sonra
+# ve 19-24 UTC dışında çalışır (o saatler doldur'un: eğitim + yayım); atlanan koşu ayrı gruba girer, sırayı bozmaz.
 concurrency:
-  group: fabrika
+  group: ${{ (github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && !contains(github.event.workflow_run.updated_at, 'T19:') && !contains(github.event.workflow_run.updated_at, 'T20:') && !contains(github.event.workflow_run.updated_at, 'T21:') && !contains(github.event.workflow_run.updated_at, 'T22:') && !contains(github.event.workflow_run.updated_at, 'T23:'))) && 'fabrika' || format('atla-{0}', github.run_id) }}
   cancel-in-progress: false
 
 permissions:
@@ -33,6 +35,7 @@ permissions:
 
 jobs:
   calis:
+    if: github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && !contains(github.event.workflow_run.updated_at, 'T19:') && !contains(github.event.workflow_run.updated_at, 'T20:') && !contains(github.event.workflow_run.updated_at, 'T21:') && !contains(github.event.workflow_run.updated_at, 'T22:') && !contains(github.event.workflow_run.updated_at, 'T23:'))
     runs-on: ubuntu-latest
     timeout-minutes: 340
     env:

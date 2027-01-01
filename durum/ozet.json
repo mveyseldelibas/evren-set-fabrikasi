@@ -1236,7 +1236,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2027-01-01T17:13:59Z",
+ "son_calisma": "2027-01-01T17:14:07Z",
  "bu_calismada_yapilanlar": [
   "foto_sogan_bitkileri: kapılar geçildi, yayım penceresini bekliyor",
   "foto_likenler: eğitim yeniden deneniyor (deneme 1)",
@@ -1252,7 +1252,8 @@
   "foto_sogan_bitkileri: günlük yayım sınırına ulaşıldı, yarına kaldı",
   "foto_sogan_bitkileri: günlük yayım sınırına ulaşıldı, yarına kaldı",
   "foto_agac_curukluk_mantarlari: ZIP yükleme bitti",
-  "yükleme doğrulandı: platform {'train': 4713, 'validation': 1744, 'test': 947}, yerel {'train': 4713, 'val': 1744, 'test': 947}, etiketsiz 0"
+  "yükleme doğrulandı: platform {'train': 4713, 'validation': 1744, 'test': 947}, yerel {'train': 4713, 'val': 1744, 'test': 947}, etiketsiz 0",
+  "foto_agac_curukluk_mantarlari: eğitim sırası dolu; eğitim sonraki koşuda başlar"
  ],
  "bu_calismada_hatalar": [
   "foto_yabani_meyveli_calilar set kaydı: ApiHata set oluşturma: HTTP 409 {\"success\":false,\"error\":{\"code\":\"CONFLICT\",\"message\":\"'yabani-meyveli-agac-ve-calilar-tur-tanim",

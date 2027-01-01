@@ -1984,13 +1984,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-31T19:48:32Z-basladi-foto_adli_sinekler",
-   "zaman": "2026-12-31T19:48:32Z",
-   "tur": "basladi",
-   "tarif": "foto_adli_sinekler",
-   "mesaj": "Eğitim başladı: Leş Sinekleri ve Leş Böcekleri (Adli Entomoloji) - Tür Tanıma (iNaturalist) (3155 öğe, ~2 CR)."
-  },
-  {
    "id": "2026-12-31T19:53:00Z-basladi-foto_deniz_omurgasizlari",
    "zaman": "2026-12-31T19:53:00Z",
    "tur": "basladi",
@@ -2402,6 +2395,13 @@
    "tur": "basladi",
    "tarif": "foto_kelebekler",
    "mesaj": "Eğitim başladı: Kelebekler - Tür Tanıma (iNaturalist) (8635 öğe, ~2 CR)."
+  },
+  {
+   "id": "2026-12-31T19:45:46Z-basladi-foto_yarim_kanatlilar",
+   "zaman": "2026-12-31T19:45:46Z",
+   "tur": "basladi",
+   "tarif": "foto_yarim_kanatlilar",
+   "mesaj": "Eğitim başladı: Ağustos Böcekleri ve Yarım Kanatlılar - Tür Tanıma (iNaturalist) (6077 öğe, ~2 CR)."
   }
  ]
 }

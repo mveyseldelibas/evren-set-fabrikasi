@@ -1,6 +1,76 @@
 {
  "mesajlar": [
   {
+   "id": "2027-01-01T00:17:15Z-yayimlandi-foto_yarim_kanatlilar",
+   "zaman": "2027-01-01T00:17:15Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_yarim_kanatlilar",
+   "mesaj": "Yayımlandı: Ağustos Böcekleri ve Yarım Kanatlılar - Tür Tanıma (iNaturalist) (ölçü %78.9, 6077 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-yarim-kanatlilar-inat-yolo11s-cls"
+  },
+  {
+   "id": "2027-01-01T00:17:29Z-yayimlandi-foto_adli_sinekler",
+   "zaman": "2027-01-01T00:17:29Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_adli_sinekler",
+   "mesaj": "Yayımlandı: Leş Sinekleri ve Leş Böcekleri (Adli Entomoloji) - Tür Tanıma (iNaturalist) (ölçü %76.9, 3155 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-les-sinekleri-inat-yolo11s-cls"
+  },
+  {
+   "id": "2027-01-01T00:17:42Z-yayimlandi-foto_deniz_omurgasizlari",
+   "zaman": "2027-01-01T00:17:42Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_deniz_omurgasizlari",
+   "mesaj": "Yayımlandı: Deniz Omurgasızları (Dalış İzleme) - Tür Tanıma (iNaturalist) (ölçü %76.2, 5017 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-deniz-omurgasizlari-inat-yolo11s-cls"
+  },
+  {
+   "id": "2027-01-01T00:18:19Z-yayimlandi-foto_deniz_bitkileri_algler",
+   "zaman": "2027-01-01T00:18:19Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_deniz_bitkileri_algler",
+   "mesaj": "Yayımlandı: Deniz Çayırları ve Deniz Algleri - Tür Tanıma (iNaturalist) (ölçü %72.9, 2279 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-deniz-cayir-alg-inat-yolo11s-cls"
+  },
+  {
+   "id": "2027-01-01T00:18:56Z-yayimlandi-foto_tatli_su_baliklari",
+   "zaman": "2027-01-01T00:18:56Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_tatli_su_baliklari",
+   "mesaj": "Yayımlandı: Tatlı Su Balıkları - Tür Tanıma (iNaturalist) (ölçü %50.9, 3922 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-tatli-su-baliklari-inat-yolo11s-cls"
+  },
+  {
+   "id": "2027-01-01T00:19:16Z-yayimlandi-foto_gece_kelebekleri",
+   "zaman": "2027-01-01T00:19:16Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_gece_kelebekleri",
+   "mesaj": "Ek mimari açıldı: foto_gece_kelebekleri yolo26s-cls (%89.1)."
+  },
+  {
+   "id": "2027-01-01T00:19:29Z-yayimlandi-foto_gece_kelebekleri",
+   "zaman": "2027-01-01T00:19:29Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_gece_kelebekleri",
+   "mesaj": "Ek mimari açıldı: foto_gece_kelebekleri yolo11m-cls (%88.3)."
+  },
+  {
+   "id": "2027-01-01T00:19:40Z-yayimlandi-foto_kelebekler",
+   "zaman": "2027-01-01T00:19:40Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_kelebekler",
+   "mesaj": "Ek mimari açıldı: foto_kelebekler yolo11m-cls (%87.2)."
+  },
+  {
+   "id": "2027-01-01T00:19:57Z-yayimlandi-foto_zehirli_bitkiler",
+   "zaman": "2027-01-01T00:19:57Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_zehirli_bitkiler",
+   "mesaj": "Ek mimari açıldı: foto_zehirli_bitkiler yolo11m-cls (%86.8)."
+  },
+  {
+   "id": "2027-01-01T00:20:08Z-yayimlandi-foto_zehirli_bitkiler",
+   "zaman": "2027-01-01T00:20:08Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_zehirli_bitkiler",
+   "mesaj": "Ek mimari açıldı: foto_zehirli_bitkiler yolo26s-cls (%85.5)."
+  },
+  {
    "id": "2026-12-31T19:40:12Z-yayimlandi-foto_av_kuslari",
    "zaman": "2026-12-31T19:40:12Z",
    "tur": "yayimlandi",
@@ -1844,76 +1914,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-22T20:38:19Z-hata-foto_kene_vektor",
-   "zaman": "2026-12-22T20:38:19Z",
-   "tur": "hata",
-   "tarif": "foto_kene_vektor",
-   "mesaj": "Tarif başarısız: foto_kene_vektor (RuntimeError: train-00000 yüklenemedi)."
-  },
-  {
-   "id": "2026-12-22T20:54:04Z-hata-foto_ev_depo_zararlilari",
-   "zaman": "2026-12-22T20:54:04Z",
-   "tur": "hata",
-   "tarif": "foto_ev_depo_zararlilari",
-   "mesaj": "Tarif başarısız: foto_ev_depo_zararlilari (RuntimeError: train-00300 yüklenemedi)."
-  },
-  {
-   "id": "2026-12-22T21:06:42Z-hata-foto_agac_turleri",
-   "zaman": "2026-12-22T21:06:42Z",
-   "tur": "hata",
-   "tarif": "foto_agac_turleri",
-   "mesaj": "Tarif başarısız: foto_agac_turleri (RuntimeError: train-00000 yüklenemedi)."
-  },
-  {
-   "id": "2026-12-19T20:39:02Z-yayimlandi-naip_tenis_kortu",
-   "zaman": "2026-12-19T20:39:02Z",
-   "tur": "yayimlandi",
-   "tarif": "naip_tenis_kortu",
-   "mesaj": "Ek mimari açıldı: naip_tenis_kortu yolo11n-seg (%80.3)."
-  },
-  {
-   "id": "2026-12-20T20:22:41Z-basladi-foto_sokan_deniz_canlilari",
-   "zaman": "2026-12-20T20:22:41Z",
-   "tur": "basladi",
-   "tarif": "foto_sokan_deniz_canlilari",
-   "mesaj": "Eğitim başladı: Sokan ve Zehirli Deniz Canlıları - Tür Tanıma (iNaturalist) (3143 öğe, ~2 CR)."
-  },
-  {
-   "id": "2026-12-23T20:31:47Z-basladi-foto_tibbi_aromatik",
-   "zaman": "2026-12-23T20:31:47Z",
-   "tur": "basladi",
-   "tarif": "foto_tibbi_aromatik",
-   "mesaj": "Eğitim başladı: Tıbbi ve Aromatik Bitkiler - Tür Tanıma (iNaturalist) (7013 öğe, ~2 CR)."
-  },
-  {
-   "id": "2026-12-23T20:36:46Z-basladi-foto_tozlayicilar",
-   "zaman": "2026-12-23T20:36:46Z",
-   "tur": "basladi",
-   "tarif": "foto_tozlayicilar",
-   "mesaj": "Eğitim başladı: Arılar ve Tozlayıcı Böcekler - Tür Tanıma (iNaturalist) (5206 öğe, ~2 CR)."
-  },
-  {
-   "id": "2026-12-28T22:29:08Z-zayif-foto_kertenkeleler",
-   "zaman": "2026-12-28T22:29:08Z",
-   "tur": "zayif",
-   "tarif": "foto_kertenkeleler",
-   "mesaj": "Zayıf kaldı, gizli tutuldu: Kertenkeleler ve Kertenkele Benzeri Sürüngenler - Tür Tanıma (iNaturalist) (başarı ölçüsü 0.437 < 0.50)."
-  },
-  {
-   "id": "2026-12-28T22:29:15Z-zayif-foto_deniz_kuslari",
-   "zaman": "2026-12-28T22:29:15Z",
-   "tur": "zayif",
-   "tarif": "foto_deniz_kuslari",
-   "mesaj": "Zayıf kaldı, gizli tutuldu: Deniz Kuşları - Tür Tanıma (iNaturalist) (başarı ölçüsü 0.483 < 0.50)."
-  },
-  {
-   "id": "2026-12-29T00:17:51Z-iyilesti-foto_deniz_kuslari",
-   "zaman": "2026-12-29T00:17:51Z",
-   "tur": "iyilesti",
-   "tarif": "foto_deniz_kuslari",
-   "mesaj": "İyileştirme kapıyı geçti: Deniz Kuşları - Tür Tanıma (iNaturalist) (%51.9); yayım penceresini bekliyor."
-  },
-  {
    "id": "2026-12-29T07:08:00Z-iyilesti-foto_deniz_kuslari",
    "zaman": "2026-12-29T07:08:00Z",
    "tur": "iyilesti",
@@ -2262,6 +2262,76 @@
    "tur": "basladi",
    "tarif": "foto_sert_kabuklu_yumusakca",
    "mesaj": "Eğitim başladı: Kabuklular ve Yumuşakçalar - Tür Tanıma (iNaturalist) (5894 öğe, ~2 CR)."
+  },
+  {
+   "id": "2027-01-01T00:17:15Z-yayimlandi-foto_yarim_kanatlilar",
+   "zaman": "2027-01-01T00:17:15Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_yarim_kanatlilar",
+   "mesaj": "Yayımlandı: Ağustos Böcekleri ve Yarım Kanatlılar - Tür Tanıma (iNaturalist) (ölçü %78.9, 6077 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-yarim-kanatlilar-inat-yolo11s-cls"
+  },
+  {
+   "id": "2027-01-01T00:17:29Z-yayimlandi-foto_adli_sinekler",
+   "zaman": "2027-01-01T00:17:29Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_adli_sinekler",
+   "mesaj": "Yayımlandı: Leş Sinekleri ve Leş Böcekleri (Adli Entomoloji) - Tür Tanıma (iNaturalist) (ölçü %76.9, 3155 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-les-sinekleri-inat-yolo11s-cls"
+  },
+  {
+   "id": "2027-01-01T00:17:42Z-yayimlandi-foto_deniz_omurgasizlari",
+   "zaman": "2027-01-01T00:17:42Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_deniz_omurgasizlari",
+   "mesaj": "Yayımlandı: Deniz Omurgasızları (Dalış İzleme) - Tür Tanıma (iNaturalist) (ölçü %76.2, 5017 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-deniz-omurgasizlari-inat-yolo11s-cls"
+  },
+  {
+   "id": "2027-01-01T00:18:19Z-yayimlandi-foto_deniz_bitkileri_algler",
+   "zaman": "2027-01-01T00:18:19Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_deniz_bitkileri_algler",
+   "mesaj": "Yayımlandı: Deniz Çayırları ve Deniz Algleri - Tür Tanıma (iNaturalist) (ölçü %72.9, 2279 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-deniz-cayir-alg-inat-yolo11s-cls"
+  },
+  {
+   "id": "2027-01-01T00:18:56Z-yayimlandi-foto_tatli_su_baliklari",
+   "zaman": "2027-01-01T00:18:56Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_tatli_su_baliklari",
+   "mesaj": "Yayımlandı: Tatlı Su Balıkları - Tür Tanıma (iNaturalist) (ölçü %50.9, 3922 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-tatli-su-baliklari-inat-yolo11s-cls"
+  },
+  {
+   "id": "2027-01-01T00:19:16Z-yayimlandi-foto_gece_kelebekleri",
+   "zaman": "2027-01-01T00:19:16Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_gece_kelebekleri",
+   "mesaj": "Ek mimari açıldı: foto_gece_kelebekleri yolo26s-cls (%89.1)."
+  },
+  {
+   "id": "2027-01-01T00:19:29Z-yayimlandi-foto_gece_kelebekleri",
+   "zaman": "2027-01-01T00:19:29Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_gece_kelebekleri",
+   "mesaj": "Ek mimari açıldı: foto_gece_kelebekleri yolo11m-cls (%88.3)."
+  },
+  {
+   "id": "2027-01-01T00:19:40Z-yayimlandi-foto_kelebekler",
+   "zaman": "2027-01-01T00:19:40Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_kelebekler",
+   "mesaj": "Ek mimari açıldı: foto_kelebekler yolo11m-cls (%87.2)."
+  },
+  {
+   "id": "2027-01-01T00:19:57Z-yayimlandi-foto_zehirli_bitkiler",
+   "zaman": "2027-01-01T00:19:57Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_zehirli_bitkiler",
+   "mesaj": "Ek mimari açıldı: foto_zehirli_bitkiler yolo11m-cls (%86.8)."
+  },
+  {
+   "id": "2027-01-01T00:20:08Z-yayimlandi-foto_zehirli_bitkiler",
+   "zaman": "2027-01-01T00:20:08Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_zehirli_bitkiler",
+   "mesaj": "Ek mimari açıldı: foto_zehirli_bitkiler yolo26s-cls (%85.5)."
   }
  ]
 }

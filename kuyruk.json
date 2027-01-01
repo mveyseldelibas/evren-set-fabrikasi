@@ -11787,7 +11787,7 @@
       "kapi_olcusu": 0.86762
      },
      "cr": "0.58",
-     "yayina_hazir": true
+     "yayinda": "2027-01-01T00:19:57Z"
     },
     "yolov8s-cls": {
      "durum": "gecersiz",
@@ -11826,7 +11826,7 @@
       "kapi_olcusu": 0.85464
      },
      "cr": "0.85",
-     "yayina_hazir": true
+     "yayinda": "2027-01-01T00:20:08Z"
     }
    }
   },
@@ -19255,7 +19255,7 @@
       "kapi_olcusu": 0.8724
      },
      "cr": "0.67",
-     "yayina_hazir": true
+     "yayinda": "2027-01-01T00:19:40Z"
     },
     "yolov8s-cls": {
      "durum": "gecti",
@@ -23351,7 +23351,7 @@
       "kapi_olcusu": 0.8826
      },
      "cr": "0.67",
-     "yayina_hazir": true
+     "yayinda": "2027-01-01T00:19:29Z"
     },
     "yolov8s-cls": {
      "durum": "gecti",
@@ -23402,7 +23402,7 @@
       "kapi_olcusu": 0.8912
      },
      "cr": "0.61",
-     "yayina_hazir": true
+     "yayinda": "2027-01-01T00:19:16Z"
     }
    }
   },
@@ -23810,7 +23810,7 @@
   },
   {
    "id": "foto_yarim_kanatlilar",
-   "durum": "egitimde",
+   "durum": "yayimlandi",
    "set_id": "01a2cd9e-f19c-74d1-86ed-5b5859ea1c89",
    "set_slug": "agustos-bocekleri-ve-yarim-kanatlilar-tur-tanima-inaturalist",
    "veri_ozeti": {
@@ -24119,7 +24119,8 @@
    },
    "zamanlar": {
     "yuklendi": "2026-12-31T19:45:35Z",
-    "egitimde": "2026-12-31T19:45:46Z"
+    "egitimde": "2026-12-31T19:45:46Z",
+    "yayimlandi": "2027-01-01T00:17:15Z"
    },
    "surum_id": "01a2cda2-e935-7a90-acc2-b888b1f08449",
    "item_sayisi": 6077,
@@ -24141,12 +24142,11 @@
     "recall": 0.7891,
     "kapi_olcusu": 0.7891
    },
-   "cr_gercek": "0.70",
-   "yayina_hazir": true
+   "cr_gercek": "0.70"
   },
   {
    "id": "foto_adli_sinekler",
-   "durum": "egitimde",
+   "durum": "yayimlandi",
    "set_id": "01a2cda3-2a4b-7133-b291-7289d7b3eb8d",
    "set_slug": "les-sinekleri-ve-les-bocekleri-adli-entomoloji-tur-tanima-inaturalist",
    "veri_ozeti": {
@@ -24356,7 +24356,8 @@
    },
    "zamanlar": {
     "yuklendi": "2026-12-31T19:48:22Z",
-    "egitimde": "2026-12-31T19:48:32Z"
+    "egitimde": "2026-12-31T19:48:32Z",
+    "yayimlandi": "2027-01-01T00:17:29Z"
    },
    "surum_id": "01a2cda5-7321-7352-8c70-f7da34c4e819",
    "item_sayisi": 3155,
@@ -24378,12 +24379,11 @@
     "recall": 0.7694,
     "kapi_olcusu": 0.7694
    },
-   "cr_gercek": "0.39",
-   "yayina_hazir": true
+   "cr_gercek": "0.39"
   },
   {
    "id": "foto_deniz_omurgasizlari",
-   "durum": "egitimde",
+   "durum": "yayimlandi",
    "set_id": "01a2cda5-babb-74d1-9c6d-27da05c14ab1",
    "set_slug": "deniz-omurgasizlari-dalis-izleme-tur-tanima-inaturalist",
    "veri_ozeti": {
@@ -24699,7 +24699,8 @@
    },
    "zamanlar": {
     "yuklendi": "2026-12-31T19:52:49Z",
-    "egitimde": "2026-12-31T19:53:00Z"
+    "egitimde": "2026-12-31T19:53:00Z",
+    "yayimlandi": "2027-01-01T00:17:42Z"
    },
    "surum_id": "01a2cda9-85b9-7863-bbb6-79e22a7797bf",
    "item_sayisi": 5017,
@@ -24721,12 +24722,11 @@
     "recall": 0.7623,
     "kapi_olcusu": 0.7623
    },
-   "cr_gercek": "0.58",
-   "yayina_hazir": true
+   "cr_gercek": "0.58"
   },
   {
    "id": "foto_deniz_bitkileri_algler",
-   "durum": "egitimde",
+   "durum": "yayimlandi",
    "set_id": "01a2cda9-c800-7652-a38b-98168daa01a3",
    "set_slug": "deniz-cayirlari-ve-deniz-algleri-tur-tanima-inaturalist",
    "veri_ozeti": {
@@ -24913,7 +24913,8 @@
    },
    "zamanlar": {
     "yuklendi": "2026-12-31T19:54:45Z",
-    "egitimde": "2026-12-31T19:54:52Z"
+    "egitimde": "2026-12-31T19:54:52Z",
+    "yayimlandi": "2027-01-01T00:18:19Z"
    },
    "surum_id": "01a2cdab-4ce3-7371-b8f8-4f59e8e8e521",
    "item_sayisi": 2279,
@@ -24935,12 +24936,11 @@
     "recall": 0.7294,
     "kapi_olcusu": 0.7294
    },
-   "cr_gercek": "0.33",
-   "yayina_hazir": true
+   "cr_gercek": "0.33"
   },
   {
    "id": "foto_tatli_su_baliklari",
-   "durum": "egitimde",
+   "durum": "yayimlandi",
    "set_id": "01a2cdab-74e5-7692-967c-b32f3f3216ef",
    "set_slug": "tatli-su-baliklari-tur-tanima-inaturalist",
    "veri_ozeti": {
@@ -25171,7 +25171,8 @@
    },
    "zamanlar": {
     "yuklendi": "2026-12-31T19:57:59Z",
-    "egitimde": "2026-12-31T19:58:08Z"
+    "egitimde": "2026-12-31T19:58:08Z",
+    "yayimlandi": "2027-01-01T00:18:56Z"
    },
    "surum_id": "01a2cdae-421c-7fc2-bc36-0206f1f20cd2",
    "item_sayisi": 3922,
@@ -25193,16 +25194,313 @@
     "recall": 0.5121,
     "kapi_olcusu": 0.50909
    },
-   "cr_gercek": "0.45",
-   "yayina_hazir": true
+   "cr_gercek": "0.45"
   },
   {
    "id": "foto_sogan_bitkileri",
-   "durum": "bekliyor",
+   "durum": "yuklendi",
    "kurulum": {
     "varlik": "foto_sogan_bitkileri-2026-12-31.tar",
     "zaman": "2026-12-31T23:27:03Z",
     "goruntu": 5306
+   },
+   "set_id": "01a2ce9e-4520-76e3-8fe0-ca3128012fc5",
+   "set_slug": "soganli-ve-yumrulu-yabani-bitkiler-geofitler-tur-tanima-inaturalist",
+   "veri_ozeti": {
+    "tarif": "foto_sogan_bitkileri",
+    "siniflar": [
+     "Anemone_coronaria",
+     "Anemone_nemorosa",
+     "Anemone_pavonina",
+     "Arum_italicum",
+     "Cyclamen_graecum",
+     "Cyclamen_hederifolium",
+     "Cyclamen_persicum",
+     "Cyclamen_repandum",
+     "Eranthis_hyemalis",
+     "Erythronium_dens-canis",
+     "Galanthus_nivalis",
+     "Gladiolus_italicus",
+     "Hermodactylus_tuberosus",
+     "Hyacinthus_orientalis",
+     "Iris_germanica",
+     "Leucojum_aestivum",
+     "Lilium_martagon",
+     "Muscari_comosum",
+     "Muscari_neglectum",
+     "Narcissus_tazetta",
+     "Pancratium_maritimum",
+     "Ranunculus_asiaticus",
+     "Romulea",
+     "Scilla_bifolia",
+     "Sternbergia_lutea",
+     "Tulipa",
+     "Urginea_maritima"
+    ],
+    "dusen_siniflar": [
+     "Allium",
+     "Asphodelus",
+     "Asphodeline",
+     "Biarum"
+    ],
+    "dusen_nedenleri": [
+     [
+      "Allium",
+      "GBIF'te eşleşmedi"
+     ],
+     [
+      "Asphodelus",
+      "GBIF'te eşleşmedi"
+     ],
+     [
+      "Asphodeline",
+      "GBIF'te eşleşmedi"
+     ],
+     [
+      "Biarum",
+      "GBIF'te eşleşmedi"
+     ]
+    ],
+    "goruntu_bolum": {
+     "train": 3806,
+     "val": 910,
+     "test": 590
+    },
+    "goruntu_toplam": 5306,
+    "pencere_bolum": {
+     "train": 3806,
+     "val": 910,
+     "test": 590
+    },
+    "pencere_toplam": 5306,
+    "etiket_satiri_bolum_sinif": {
+     "train": {
+      "Anemone_coronaria": 157,
+      "Cyclamen_hederifolium": 152,
+      "Cyclamen_persicum": 100,
+      "Cyclamen_repandum": 158,
+      "Cyclamen_graecum": 73,
+      "Galanthus_nivalis": 159,
+      "Tulipa": 160,
+      "Iris_germanica": 112,
+      "Muscari_neglectum": 173,
+      "Muscari_comosum": 153,
+      "Sternbergia_lutea": 158,
+      "Scilla_bifolia": 157,
+      "Narcissus_tazetta": 169,
+      "Gladiolus_italicus": 180,
+      "Hyacinthus_orientalis": 164,
+      "Ranunculus_asiaticus": 58,
+      "Romulea": 169,
+      "Eranthis_hyemalis": 166,
+      "Leucojum_aestivum": 144,
+      "Pancratium_maritimum": 147,
+      "Urginea_maritima": 147,
+      "Hermodactylus_tuberosus": 66,
+      "Arum_italicum": 148,
+      "Erythronium_dens-canis": 145,
+      "Lilium_martagon": 145,
+      "Anemone_nemorosa": 149,
+      "Anemone_pavonina": 97
+     },
+     "val": {
+      "Anemone_coronaria": 40,
+      "Cyclamen_hederifolium": 39,
+      "Cyclamen_persicum": 46,
+      "Cyclamen_repandum": 35,
+      "Cyclamen_graecum": 11,
+      "Galanthus_nivalis": 45,
+      "Tulipa": 22,
+      "Iris_germanica": 30,
+      "Muscari_neglectum": 30,
+      "Muscari_comosum": 40,
+      "Sternbergia_lutea": 29,
+      "Scilla_bifolia": 40,
+      "Narcissus_tazetta": 33,
+      "Gladiolus_italicus": 20,
+      "Hyacinthus_orientalis": 40,
+      "Ranunculus_asiaticus": 16,
+      "Romulea": 31,
+      "Eranthis_hyemalis": 29,
+      "Leucojum_aestivum": 48,
+      "Pancratium_maritimum": 43,
+      "Urginea_maritima": 47,
+      "Hermodactylus_tuberosus": 7,
+      "Arum_italicum": 36,
+      "Erythronium_dens-canis": 39,
+      "Lilium_martagon": 44,
+      "Anemone_nemorosa": 44,
+      "Anemone_pavonina": 26
+     },
+     "test": {
+      "Anemone_coronaria": 23,
+      "Cyclamen_hederifolium": 29,
+      "Cyclamen_persicum": 8,
+      "Cyclamen_repandum": 27,
+      "Cyclamen_graecum": 8,
+      "Galanthus_nivalis": 16,
+      "Tulipa": 38,
+      "Iris_germanica": 22,
+      "Muscari_neglectum": 17,
+      "Muscari_comosum": 27,
+      "Sternbergia_lutea": 24,
+      "Scilla_bifolia": 23,
+      "Narcissus_tazetta": 18,
+      "Gladiolus_italicus": 20,
+      "Hyacinthus_orientalis": 16,
+      "Ranunculus_asiaticus": 1,
+      "Romulea": 20,
+      "Eranthis_hyemalis": 25,
+      "Leucojum_aestivum": 28,
+      "Pancratium_maritimum": 30,
+      "Urginea_maritima": 26,
+      "Hermodactylus_tuberosus": 4,
+      "Arum_italicum": 36,
+      "Erythronium_dens-canis": 36,
+      "Lilium_martagon": 31,
+      "Anemone_nemorosa": 27,
+      "Anemone_pavonina": 10
+     }
+    },
+    "goruntu_sayisi_sinifi_iceren": {
+     "train": {
+      "Anemone_coronaria": 157,
+      "Cyclamen_hederifolium": 152,
+      "Cyclamen_persicum": 100,
+      "Cyclamen_repandum": 158,
+      "Cyclamen_graecum": 73,
+      "Galanthus_nivalis": 159,
+      "Tulipa": 160,
+      "Iris_germanica": 112,
+      "Muscari_neglectum": 173,
+      "Muscari_comosum": 153,
+      "Sternbergia_lutea": 158,
+      "Scilla_bifolia": 157,
+      "Narcissus_tazetta": 169,
+      "Gladiolus_italicus": 180,
+      "Hyacinthus_orientalis": 164,
+      "Ranunculus_asiaticus": 58,
+      "Romulea": 169,
+      "Eranthis_hyemalis": 166,
+      "Leucojum_aestivum": 144,
+      "Pancratium_maritimum": 147,
+      "Urginea_maritima": 147,
+      "Hermodactylus_tuberosus": 66,
+      "Arum_italicum": 148,
+      "Erythronium_dens-canis": 145,
+      "Lilium_martagon": 145,
+      "Anemone_nemorosa": 149,
+      "Anemone_pavonina": 97
+     },
+     "val": {
+      "Anemone_coronaria": 40,
+      "Cyclamen_hederifolium": 39,
+      "Cyclamen_persicum": 46,
+      "Cyclamen_repandum": 35,
+      "Cyclamen_graecum": 11,
+      "Galanthus_nivalis": 45,
+      "Tulipa": 22,
+      "Iris_germanica": 30,
+      "Muscari_neglectum": 30,
+      "Muscari_comosum": 40,
+      "Sternbergia_lutea": 29,
+      "Scilla_bifolia": 40,
+      "Narcissus_tazetta": 33,
+      "Gladiolus_italicus": 20,
+      "Hyacinthus_orientalis": 40,
+      "Ranunculus_asiaticus": 16,
+      "Romulea": 31,
+      "Eranthis_hyemalis": 29,
+      "Leucojum_aestivum": 48,
+      "Pancratium_maritimum": 43,
+      "Urginea_maritima": 47,
+      "Hermodactylus_tuberosus": 7,
+      "Arum_italicum": 36,
+      "Erythronium_dens-canis": 39,
+      "Lilium_martagon": 44,
+      "Anemone_nemorosa": 44,
+      "Anemone_pavonina": 26
+     },
+     "test": {
+      "Anemone_coronaria": 23,
+      "Cyclamen_hederifolium": 29,
+      "Cyclamen_persicum": 8,
+      "Cyclamen_repandum": 27,
+      "Cyclamen_graecum": 8,
+      "Galanthus_nivalis": 16,
+      "Tulipa": 38,
+      "Iris_germanica": 22,
+      "Muscari_neglectum": 17,
+      "Muscari_comosum": 27,
+      "Sternbergia_lutea": 24,
+      "Scilla_bifolia": 23,
+      "Narcissus_tazetta": 18,
+      "Gladiolus_italicus": 20,
+      "Hyacinthus_orientalis": 16,
+      "Ranunculus_asiaticus": 1,
+      "Romulea": 20,
+      "Eranthis_hyemalis": 25,
+      "Leucojum_aestivum": 28,
+      "Pancratium_maritimum": 30,
+      "Urginea_maritima": 26,
+      "Hermodactylus_tuberosus": 4,
+      "Arum_italicum": 36,
+      "Erythronium_dens-canis": 36,
+      "Lilium_martagon": 31,
+      "Anemone_nemorosa": 27,
+      "Anemone_pavonina": 10
+     }
+    },
+    "valde_ornegi_olmayan": [],
+    "lisans_dagilimi": {
+     "CC-BY-4.0": 4253,
+     "CC0-1.0": 1053
+    },
+    "ulke_ilk10": {
+     "GB": 612,
+     "GR": 572,
+     "FR": 571,
+     "IT": 561,
+     "ES": 433,
+     "US": 386,
+     "PT": 189,
+     "HR": 154,
+     "RU": 151,
+     "UA": 148
+    },
+    "tr_payi": 0.006,
+    "on_yil_dagilimi": {
+     "1960'lar": 4,
+     "1970'lar": 2,
+     "1980'lar": 7,
+     "1990'lar": 5,
+     "2000'lar": 177,
+     "2010'lar": 802,
+     "2020'lar": 4309
+    },
+    "kaynak_satiri": "Kaynak: iNaturalist araştırma düzeyi gözlemleri (GBIF API ile listelendi)",
+    "atlanan_ve_sayaclar": {
+     "ham": 17479,
+     "konum_gizli_alindi": 567,
+     "iucn_tehdit_alindi": 64,
+     "lisansli_foto_yok": 3268,
+     "baska_sette": 163,
+     "gozlemci_tavani": 1539,
+     "uygun": 11345,
+     "kopya": 7
+    },
+    "uretim_zamani": "2026-12-31T23:26Z"
+   },
+   "zamanlar": {
+    "yuklendi": "2027-01-01T00:24:58Z"
+   },
+   "surum_id": "01a2cea2-b11a-7190-b80a-a3d49955a043",
+   "item_sayisi": 5305,
+   "bolum_ayari": {
+    "train": 3806,
+    "val": 909,
+    "test": 590,
+    "unassigned": 0
    }
   },
   {

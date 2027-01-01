@@ -1,6 +1,13 @@
 {
  "mesajlar": [
   {
+   "id": "2027-01-01T13:05:55Z-hata-foto_bal_bitkileri",
+   "zaman": "2027-01-01T13:05:55Z",
+   "tur": "hata",
+   "tarif": "foto_bal_bitkileri",
+   "mesaj": "Tarif başarısız: foto_bal_bitkileri (RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz)."
+  },
+  {
    "id": "2027-01-01T00:17:15Z-yayimlandi-foto_yarim_kanatlilar",
    "zaman": "2027-01-01T00:17:15Z",
    "tur": "yayimlandi",
@@ -1921,13 +1928,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-22T20:38:19Z-hata-foto_kene_vektor",
-   "zaman": "2026-12-22T20:38:19Z",
-   "tur": "hata",
-   "tarif": "foto_kene_vektor",
-   "mesaj": "Tarif başarısız: foto_kene_vektor (RuntimeError: train-00000 yüklenemedi)."
-  },
-  {
    "id": "2026-12-22T20:54:04Z-hata-foto_ev_depo_zararlilari",
    "zaman": "2026-12-22T20:54:04Z",
    "tur": "hata",
@@ -2339,6 +2339,13 @@
    "tur": "basladi",
    "tarif": "foto_sert_kabuklu_yumusakca",
    "mesaj": "Eğitim başladı: Kabuklular ve Yumuşakçalar - Tür Tanıma (iNaturalist) (5894 öğe, ~2 CR)."
+  },
+  {
+   "id": "2027-01-01T13:05:55Z-hata-foto_bal_bitkileri",
+   "zaman": "2027-01-01T13:05:55Z",
+   "tur": "hata",
+   "tarif": "foto_bal_bitkileri",
+   "mesaj": "Tarif başarısız: foto_bal_bitkileri (RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz)."
   }
  ]
 }

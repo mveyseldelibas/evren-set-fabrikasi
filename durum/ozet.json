@@ -1236,46 +1236,25 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2027-01-01T16:22:44Z",
+ "son_calisma": "2027-01-01T16:24:11Z",
  "bu_calismada_yapilanlar": [
   "foto_sogan_bitkileri: kapılar geçildi, yayım penceresini bekliyor",
-  "foto_bal_bitkileri: eğitim yeniden deneniyor (deneme 1)",
-  "foto_maki_bitkileri: eğitim yeniden deneniyor (deneme 1)",
-  "foto_cayir_mera_bitkileri: eğitim yeniden deneniyor (deneme 1)",
-  "foto_sulak_alan_bitkileri: eğitim yeniden deneniyor (deneme 1)",
-  "foto_kumul_bitkileri: eğitim yeniden deneniyor (deneme 1)",
+  "foto_likenler: eğitim yeniden deneniyor (deneme 1)",
+  "foto_egrelti_otlari: eğitim yeniden deneniyor (deneme 1)",
   "yüklenmiş setlerin eğitimi: eşzamanlı sınır dolu, sonraki koşu",
   "iyileştirme: boş hak yok (bugün 11, çalışan 0)",
-  "karşılaştırma: boş hak yok (bugün 11, çalışan 0)",
-  "foto_egrelti_otlari: saklı kurulum indirilemedi (CalledProcessError); yeniden kuruluyor",
-  "foto_egrelti_otlari: veri kuruluyor",
-  "foto_yabani_meyveli_calilar: saklı kurulum indirildi (foto_yabani_meyveli_calilar-2027-01-01.tar)",
-  "foto_sogan_bitkileri: günlük yayım sınırına ulaşıldı, yarına kaldı",
-  "foto_yabani_meyveli_calilar: set oluşturuldu (özel)",
-  "foto_sogan_bitkileri: günlük yayım sınırına ulaşıldı, yarına kaldı",
-  "foto_egrelti_otlari: ZIP yükleme bitti",
-  "yükleme doğrulandı: platform {'train': 5966, 'validation': 1442, 'test': 951}, yerel {'train': 5967, 'val': 1442, 'test': 951}, etiketsiz 0",
-  "foto_sogan_bitkileri: günlük yayım sınırına ulaşıldı, yarına kaldı",
-  "foto_yabani_meyveli_calilar: ZIP yükleme bitti",
-  "yükleme doğrulandı: platform {'train': 4261, 'validation': 1164, 'test': 469}, yerel {'train': 4262, 'val': 1164, 'test': 469}, etiketsiz 0",
-  "foto_yabani_meyveli_calilar: eğitim sırası dolu; eğitim sonraki koşuda başlar",
-  "iyileştirme: boş hak yok (bugün 11, çalışan 0)",
-  "karşılaştırma: boş hak yok (bugün 11, çalışan 0)",
-  "foto_sogan_bitkileri: günlük yayım sınırına ulaşıldı, yarına kaldı",
-  "foto_kertenkeleler: günlük model yayım sınırı doldu, başlangıç modeli yarına kaldı"
+  "karşılaştırma: boş hak yok (bugün 11, çalışan 0)"
  ],
- "bu_calismada_hatalar": [
-  "foto_egrelti_otlari: ApiHata sürüm oluşturma: HTTP 409 {\"success\":false,\"error\":{\"code\":\"CONFLICT\",\"message\":\"'v1.0' versiyonu zaten mevcut\",\"details\":null,\"request_id\":\"a73258b4-47d3-4c19-8452-abf2d5c0e7ba\"}}"
- ],
+ "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 117,
- "kalan_tarif": 11,
+ "kalan_tarif": 12,
  "durum_sayilari": {
   "zayif": 35,
   "yayimlandi": 53,
-  "hata": 10,
+  "hata": 9,
   "egitimde": 1,
   "yuklendi": 7,
-  "bekliyor": 11
+  "bekliyor": 12
  },
  "telegram_gunluk": {
   "2026-11-30": {
@@ -1389,6 +1368,6 @@
    "puan_ilk": 35522
   }
  },
- "kuyruk_uyari_kalan": 11,
+ "kuyruk_uyari_kalan": 19,
  "depo_dolu": false
 }

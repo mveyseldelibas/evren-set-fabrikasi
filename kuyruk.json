@@ -25723,7 +25723,12 @@
   },
   {
    "id": "foto_kumul_bitkileri",
-   "durum": "bekliyor"
+   "durum": "bekliyor",
+   "kurulum": {
+    "varlik": "foto_kumul_bitkileri-2026-12-31.tar",
+    "zaman": "2027-01-01T02:56:53Z",
+    "goruntu": 3913
+   }
   },
   {
    "id": "foto_likenler",

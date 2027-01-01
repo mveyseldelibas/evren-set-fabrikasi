@@ -27953,7 +27953,12 @@
   },
   {
    "id": "foto_agac_curukluk_mantarlari",
-   "durum": "bekliyor"
+   "durum": "bekliyor",
+   "kurulum": {
+    "varlik": "foto_agac_curukluk_mantarlari-2027-01-01.tar",
+    "zaman": "2027-01-01T12:57:39Z",
+    "goruntu": 7404
+   }
   },
   {
    "id": "foto_susleme_kent_bitkileri",

@@ -25757,7 +25757,7 @@
   },
   {
    "id": "foto_bal_bitkileri",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "kurulum": {
     "varlik": "foto_bal_bitkileri-2026-12-31.tar",
     "zaman": "2027-01-01T00:41:56Z",
@@ -26102,7 +26102,8 @@
    },
    "zamanlar": {
     "yuklendi": "2027-01-01T14:27:47Z",
-    "hata": "2027-01-01T13:05:55Z"
+    "hata": "2027-01-01T13:05:55Z",
+    "egitimde": "2027-01-01T19:53:12Z"
    },
    "surum_id": "01a2d153-d371-74a2-9f52-f6dfc1b0155b",
    "item_sayisi": 7631,
@@ -26114,11 +26115,14 @@
    },
    "proje_id": "01a2d153-e85f-7fa2-9947-2f3813cb501e",
    "neden": "RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz",
-   "deneme": 1
+   "deneme": 1,
+   "is_id": "01a2d2d0-37bb-7b42-9a55-1183c8a2f567",
+   "epok": 40,
+   "tahmin_cr": 0.8
   },
   {
    "id": "foto_maki_bitkileri",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "kurulum": {
     "varlik": "foto_maki_bitkileri-2026-12-31.tar",
     "zaman": "2027-01-01T00:45:02Z",
@@ -26400,7 +26404,8 @@
    },
    "zamanlar": {
     "yuklendi": "2027-01-01T14:27:47Z",
-    "hata": "2027-01-01T13:20:22Z"
+    "hata": "2027-01-01T13:20:22Z",
+    "egitimde": "2027-01-01T19:53:26Z"
    },
    "surum_id": "01a2d161-0b79-7f22-a575-6f9f70b1bff0",
    "item_sayisi": 5554,
@@ -26412,11 +26417,14 @@
    },
    "proje_id": "01a2d161-1d9d-72d0-b7dd-ab998a6813df",
    "neden": "RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz",
-   "deneme": 1
+   "deneme": 1,
+   "is_id": "01a2d2d0-6eb9-77f3-a68f-3e6883c53861",
+   "epok": 40,
+   "tahmin_cr": 0.8
   },
   {
    "id": "foto_cayir_mera_bitkileri",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "kurulum": {
     "varlik": "foto_cayir_mera_bitkileri-2026-12-31.tar",
     "zaman": "2027-01-01T01:21:30Z",
@@ -26742,7 +26750,8 @@
    },
    "zamanlar": {
     "yuklendi": "2027-01-01T14:27:47Z",
-    "hata": "2027-01-01T13:34:15Z"
+    "hata": "2027-01-01T13:34:15Z",
+    "egitimde": "2027-01-01T19:53:39Z"
    },
    "surum_id": "01a2d16d-c702-72e2-b2da-38f6dbfd8653",
    "item_sayisi": 6820,
@@ -26754,7 +26763,10 @@
    },
    "proje_id": "01a2d16d-da51-7f42-a6ac-1dc6bd933695",
    "neden": "RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz",
-   "deneme": 1
+   "deneme": 1,
+   "is_id": "01a2d2d0-a0d0-7dd3-a377-80c045224a14",
+   "epok": 40,
+   "tahmin_cr": 0.8
   },
   {
    "id": "foto_sulak_alan_bitkileri",

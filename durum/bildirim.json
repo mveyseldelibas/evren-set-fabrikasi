@@ -1,6 +1,27 @@
 {
  "mesajlar": [
   {
+   "id": "2027-01-01T19:53:12Z-basladi-foto_bal_bitkileri",
+   "zaman": "2027-01-01T19:53:12Z",
+   "tur": "basladi",
+   "tarif": "foto_bal_bitkileri",
+   "mesaj": "Eğitim başladı: Arıcılık (Bal) Bitkileri - Tür Tanıma (iNaturalist) (7631 öğe, ~2 CR)."
+  },
+  {
+   "id": "2027-01-01T19:53:26Z-basladi-foto_maki_bitkileri",
+   "zaman": "2027-01-01T19:53:26Z",
+   "tur": "basladi",
+   "tarif": "foto_maki_bitkileri",
+   "mesaj": "Eğitim başladı: Akdeniz Makisi ve Frigana Bitkileri - Tür Tanıma (iNaturalist) (5554 öğe, ~2 CR)."
+  },
+  {
+   "id": "2027-01-01T19:53:39Z-basladi-foto_cayir_mera_bitkileri",
+   "zaman": "2027-01-01T19:53:39Z",
+   "tur": "basladi",
+   "tarif": "foto_cayir_mera_bitkileri",
+   "mesaj": "Eğitim başladı: Çayır ve Mera Bitkileri - Tür Tanıma (iNaturalist) (6820 öğe, ~2 CR)."
+  },
+  {
    "id": "2027-01-01T17:07:38Z-hata-foto_yabani_meyveli_calilar",
    "zaman": "2027-01-01T17:07:38Z",
    "tur": "hata",
@@ -1984,27 +2005,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-20T20:22:41Z-basladi-foto_sokan_deniz_canlilari",
-   "zaman": "2026-12-20T20:22:41Z",
-   "tur": "basladi",
-   "tarif": "foto_sokan_deniz_canlilari",
-   "mesaj": "Eğitim başladı: Sokan ve Zehirli Deniz Canlıları - Tür Tanıma (iNaturalist) (3143 öğe, ~2 CR)."
-  },
-  {
-   "id": "2026-12-23T20:31:47Z-basladi-foto_tibbi_aromatik",
-   "zaman": "2026-12-23T20:31:47Z",
-   "tur": "basladi",
-   "tarif": "foto_tibbi_aromatik",
-   "mesaj": "Eğitim başladı: Tıbbi ve Aromatik Bitkiler - Tür Tanıma (iNaturalist) (7013 öğe, ~2 CR)."
-  },
-  {
-   "id": "2026-12-23T20:36:46Z-basladi-foto_tozlayicilar",
-   "zaman": "2026-12-23T20:36:46Z",
-   "tur": "basladi",
-   "tarif": "foto_tozlayicilar",
-   "mesaj": "Eğitim başladı: Arılar ve Tozlayıcı Böcekler - Tür Tanıma (iNaturalist) (5206 öğe, ~2 CR)."
-  },
-  {
    "id": "2026-12-28T22:29:08Z-zayif-foto_kertenkeleler",
    "zaman": "2026-12-28T22:29:08Z",
    "tur": "zayif",
@@ -2402,6 +2402,27 @@
    "tur": "basladi",
    "tarif": "foto_sert_kabuklu_yumusakca",
    "mesaj": "Eğitim başladı: Kabuklular ve Yumuşakçalar - Tür Tanıma (iNaturalist) (5894 öğe, ~2 CR)."
+  },
+  {
+   "id": "2027-01-01T19:53:12Z-basladi-foto_bal_bitkileri",
+   "zaman": "2027-01-01T19:53:12Z",
+   "tur": "basladi",
+   "tarif": "foto_bal_bitkileri",
+   "mesaj": "Eğitim başladı: Arıcılık (Bal) Bitkileri - Tür Tanıma (iNaturalist) (7631 öğe, ~2 CR)."
+  },
+  {
+   "id": "2027-01-01T19:53:26Z-basladi-foto_maki_bitkileri",
+   "zaman": "2027-01-01T19:53:26Z",
+   "tur": "basladi",
+   "tarif": "foto_maki_bitkileri",
+   "mesaj": "Eğitim başladı: Akdeniz Makisi ve Frigana Bitkileri - Tür Tanıma (iNaturalist) (5554 öğe, ~2 CR)."
+  },
+  {
+   "id": "2027-01-01T19:53:39Z-basladi-foto_cayir_mera_bitkileri",
+   "zaman": "2027-01-01T19:53:39Z",
+   "tur": "basladi",
+   "tarif": "foto_cayir_mera_bitkileri",
+   "mesaj": "Eğitim başladı: Çayır ve Mera Bitkileri - Tür Tanıma (iNaturalist) (6820 öğe, ~2 CR)."
   }
  ]
 }

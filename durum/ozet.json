@@ -1236,14 +1236,15 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2027-01-01T18:22:53Z",
+ "son_calisma": "2027-01-01T19:53:57Z",
  "bu_calismada_yapilanlar": [
   "foto_sogan_bitkileri: kapılar geçildi, yayım penceresini bekliyor",
+  "foto_bal_bitkileri: kuru koşu epok=40 tahmin=0.80 CR (x2.4=1.9)",
+  "foto_maki_bitkileri: kuru koşu epok=40 tahmin=0.80 CR (x2.4=1.9)",
+  "foto_cayir_mera_bitkileri: kuru koşu epok=40 tahmin=0.80 CR (x2.4=1.9)",
   "yüklenmiş setlerin eğitimi: eşzamanlı sınır dolu, sonraki koşu",
-  "iyileştirme: boş hak yok (bugün 11, çalışan 0)",
-  "karşılaştırma: boş hak yok (bugün 11, çalışan 0)",
-  "iyileştirme: boş hak yok (bugün 11, çalışan 0)",
-  "karşılaştırma: boş hak yok (bugün 11, çalışan 0)",
+  "iyileştirme: boş hak yok (bugün 14, çalışan 0)",
+  "karşılaştırma: boş hak yok (bugün 14, çalışan 0)",
   "foto_sogan_bitkileri: günlük yayım sınırına ulaşıldı, yarına kaldı",
   "foto_kertenkeleler: günlük model yayım sınırı doldu, başlangıç modeli yarına kaldı"
  ],
@@ -1254,8 +1255,8 @@
   "zayif": 35,
   "yayimlandi": 53,
   "hata": 9,
-  "egitimde": 1,
-  "yuklendi": 9,
+  "egitimde": 4,
+  "yuklendi": 6,
   "bekliyor": 10
  },
  "telegram_gunluk": {

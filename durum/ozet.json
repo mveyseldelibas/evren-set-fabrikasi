@@ -191,7 +191,7 @@
    "model_yayin": 3
   },
   "2027-01-01": {
-   "yeni_yukleme": 8,
+   "yeni_yukleme": 10,
    "set_yayin": 5,
    "model_yayin": 10
   }
@@ -1236,7 +1236,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2027-01-01T14:28:01Z",
+ "son_calisma": "2027-01-01T16:10:34Z",
  "bu_calismada_yapilanlar": [
   "foto_sogan_bitkileri: kapılar geçildi, yayım penceresini bekliyor",
   "foto_bal_bitkileri: eğitim yeniden deneniyor (deneme 1)",
@@ -1246,7 +1246,12 @@
   "foto_kumul_bitkileri: eğitim yeniden deneniyor (deneme 1)",
   "yüklenmiş setlerin eğitimi: eşzamanlı sınır dolu, sonraki koşu",
   "iyileştirme: boş hak yok (bugün 11, çalışan 0)",
-  "karşılaştırma: boş hak yok (bugün 11, çalışan 0)"
+  "karşılaştırma: boş hak yok (bugün 11, çalışan 0)",
+  "foto_egrelti_otlari: saklı kurulum indirilemedi (CalledProcessError); yeniden kuruluyor",
+  "foto_egrelti_otlari: veri kuruluyor",
+  "foto_yabani_meyveli_calilar: saklı kurulum indirildi (foto_yabani_meyveli_calilar-2027-01-01.tar)",
+  "foto_sogan_bitkileri: günlük yayım sınırına ulaşıldı, yarına kaldı",
+  "foto_yabani_meyveli_calilar: set oluşturuldu (özel)"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 117,

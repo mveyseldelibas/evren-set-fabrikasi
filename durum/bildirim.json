@@ -36,6 +36,13 @@
    "mesaj": "Tarif başarısız: foto_kumul_bitkileri (RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz)."
   },
   {
+   "id": "2027-01-01T14:12:32Z-hata-foto_likenler",
+   "zaman": "2027-01-01T14:12:32Z",
+   "tur": "hata",
+   "tarif": "foto_likenler",
+   "mesaj": "Tarif başarısız: foto_likenler (RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz)."
+  },
+  {
    "id": "2027-01-01T00:17:15Z-yayimlandi-foto_yarim_kanatlilar",
    "zaman": "2027-01-01T00:17:15Z",
    "tur": "yayimlandi",
@@ -1956,48 +1963,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-29T20:55:02Z-basladi-foto_kir_orman_kuslari",
-   "zaman": "2026-12-29T20:55:02Z",
-   "tur": "basladi",
-   "tarif": "foto_kir_orman_kuslari",
-   "mesaj": "Eğitim başladı: Kır, Bozkır ve Orman Kuşları - Tür Tanıma (iNaturalist) (13825 öğe, ~2 CR)."
-  },
-  {
-   "id": "2026-12-24T20:26:27Z-yayimlandi-foto_faydali_bocekler",
-   "zaman": "2026-12-24T20:26:27Z",
-   "tur": "yayimlandi",
-   "tarif": "foto_faydali_bocekler",
-   "mesaj": "Yayımlandı: Faydalı Böcekler ve Doğal Düşmanlar - Tür Tanıma (iNaturalist) (ölçü %81.5, 5035 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-faydali-bocekler-inat-yolo11s-cls"
-  },
-  {
-   "id": "2026-12-26T20:54:08Z-hata-foto_sert_kabuklu_yumusakca",
-   "zaman": "2026-12-26T20:54:08Z",
-   "tur": "hata",
-   "tarif": "foto_sert_kabuklu_yumusakca",
-   "mesaj": "Tarif başarısız: foto_sert_kabuklu_yumusakca (ApiHata: set oluşturma: HTTP 409 {\"success\":false,\"error\":{\"code\":\"CONFLICT\",\"message\":\"'kabuklular-ve-yumusakcalar-tur-tanima-in)."
-  },
-  {
-   "id": "2026-12-24T20:28:48Z-basladi-foto_istilaci_kara_tatlisu",
-   "zaman": "2026-12-24T20:28:48Z",
-   "tur": "basladi",
-   "tarif": "foto_istilaci_kara_tatlisu",
-   "mesaj": "Eğitim başladı: İstilacı Kara ve Tatlı Su Hayvanları - Tür Tanıma (iNaturalist) (2990 öğe, ~2 CR)."
-  },
-  {
-   "id": "2026-12-24T20:36:33Z-basladi-foto_sulak_alan_kuslari",
-   "zaman": "2026-12-24T20:36:33Z",
-   "tur": "basladi",
-   "tarif": "foto_sulak_alan_kuslari",
-   "mesaj": "Eğitim başladı: Sulak Alan Kuşları - Tür Tanıma (iNaturalist) (10940 öğe, ~2 CR)."
-  },
-  {
-   "id": "2026-12-24T20:41:26Z-basladi-foto_yirtici_kuslar",
-   "zaman": "2026-12-24T20:41:26Z",
-   "tur": "basladi",
-   "tarif": "foto_yirtici_kuslar",
-   "mesaj": "Eğitim başladı: Yırtıcı Kuşlar - Tür Tanıma (iNaturalist) (7227 öğe, ~2 CR)."
-  },
-  {
    "id": "2026-12-21T20:20:58Z-yayimlandi-foto_istilaci_deniz",
    "zaman": "2026-12-21T20:20:58Z",
    "tur": "yayimlandi",
@@ -2374,6 +2339,48 @@
    "tur": "iyilesti",
    "tarif": "foto_deniz_kuslari",
    "mesaj": "İyileştirme kapıyı geçti: Deniz Kuşları - Tür Tanıma (iNaturalist) (%51.9); yayım penceresini bekliyor."
+  },
+  {
+   "id": "2026-12-29T07:08:00Z-iyilesti-foto_deniz_kuslari",
+   "zaman": "2026-12-29T07:08:00Z",
+   "tur": "iyilesti",
+   "tarif": "foto_deniz_kuslari",
+   "mesaj": "Karşılaştırmada kapı geçildi: Deniz Kuşları - Tür Tanıma (iNaturalist) (yolo26s-cls, %52.2); yayım penceresini bekliyor."
+  },
+  {
+   "id": "2026-12-29T20:25:26Z-yayimlandi-foto_bitki_hastaliklari",
+   "zaman": "2026-12-29T20:25:26Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_bitki_hastaliklari",
+   "mesaj": "Yayımlandı: Bitki Hastalık Belirtileri ve Galleri - Tür Tanıma (iNaturalist) (ölçü %74.7, 5934 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-bitki-hastalik-gal-inat-yolo11s-cls"
+  },
+  {
+   "id": "2026-12-29T20:25:48Z-yayimlandi-foto_deniz_kuslari",
+   "zaman": "2026-12-29T20:25:48Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_deniz_kuslari",
+   "mesaj": "Yayımlandı: Deniz Kuşları - Tür Tanıma (iNaturalist) (ölçü %52.2, 4700 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-deniz-kuslari-inat-yolo26s-cls"
+  },
+  {
+   "id": "2026-12-29T20:31:16Z-basladi-foto_su_bocekleri",
+   "zaman": "2026-12-29T20:31:16Z",
+   "tur": "basladi",
+   "tarif": "foto_su_bocekleri",
+   "mesaj": "Eğitim başladı: Su Böcekleri ve Tatlı Su Omurgasızları - Tür Tanıma (iNaturalist) (4581 öğe, ~2 CR)."
+  },
+  {
+   "id": "2026-12-29T20:38:12Z-basladi-foto_kiyi_kuslari",
+   "zaman": "2026-12-29T20:38:12Z",
+   "tur": "basladi",
+   "tarif": "foto_kiyi_kuslari",
+   "mesaj": "Eğitim başladı: Kıyı ve Çamur Kuşları (Yağmurcunlar) - Tür Tanıma (iNaturalist) (6068 öğe, ~2 CR)."
+  },
+  {
+   "id": "2027-01-01T14:12:32Z-hata-foto_likenler",
+   "zaman": "2027-01-01T14:12:32Z",
+   "tur": "hata",
+   "tarif": "foto_likenler",
+   "mesaj": "Tarif başarısız: foto_likenler (RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz)."
   }
  ]
 }

@@ -27361,11 +27361,12 @@
   },
   {
    "id": "foto_likenler",
-   "durum": "yuklendi",
+   "durum": "hata",
    "kurulum": {
     "varlik": "foto_likenler-2026-12-31.tar",
     "zaman": "2027-01-01T03:01:45Z",
-    "goruntu": 6517
+    "goruntu": 6517,
+    "silindi": "2027-01-01T14:12:32Z"
    },
    "set_id": "01a2d14e-e43b-7661-ab3f-f613385e2fda",
    "set_slug": "likenler-hava-kalitesi-gostergesi-tur-tanima-inaturalist",
@@ -27665,7 +27666,8 @@
     "uretim_zamani": "2027-01-01T03:01Z"
    },
    "zamanlar": {
-    "yuklendi": "2027-01-01T14:04:21Z"
+    "yuklendi": "2027-01-01T14:04:21Z",
+    "hata": "2027-01-01T14:12:32Z"
    },
    "surum_id": "01a2d190-db37-7740-bb39-defc770e8436",
    "item_sayisi": 6516,
@@ -27674,7 +27676,9 @@
     "val": 1523,
     "test": 507,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a2d190-ecdb-7993-9b5b-f5121074761c",
+   "neden": "RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz"
   },
   {
    "id": "foto_egrelti_otlari",

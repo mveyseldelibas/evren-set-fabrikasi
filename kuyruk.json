@@ -26413,11 +26413,12 @@
   },
   {
    "id": "foto_cayir_mera_bitkileri",
-   "durum": "yuklendi",
+   "durum": "hata",
    "kurulum": {
     "varlik": "foto_cayir_mera_bitkileri-2026-12-31.tar",
     "zaman": "2027-01-01T01:21:30Z",
-    "goruntu": 6820
+    "goruntu": 6820,
+    "silindi": "2027-01-01T13:34:16Z"
    },
    "set_id": "01a2d14e-de83-7a72-a8d7-b11e088aff2e",
    "set_slug": "cayir-ve-mera-bitkileri-tur-tanima-inaturalist",
@@ -26737,7 +26738,8 @@
     "uretim_zamani": "2027-01-01T01:21Z"
    },
    "zamanlar": {
-    "yuklendi": "2027-01-01T13:26:02Z"
+    "yuklendi": "2027-01-01T13:26:02Z",
+    "hata": "2027-01-01T13:34:15Z"
    },
    "surum_id": "01a2d16d-c702-72e2-b2da-38f6dbfd8653",
    "item_sayisi": 6820,
@@ -26746,7 +26748,9 @@
     "val": 1372,
     "test": 835,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a2d16d-da51-7f42-a6ac-1dc6bd933695",
+   "neden": "RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz"
   },
   {
    "id": "foto_sulak_alan_bitkileri",

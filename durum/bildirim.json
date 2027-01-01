@@ -15,6 +15,13 @@
    "mesaj": "Tarif başarısız: foto_maki_bitkileri (RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz)."
   },
   {
+   "id": "2027-01-01T13:34:15Z-hata-foto_cayir_mera_bitkileri",
+   "zaman": "2027-01-01T13:34:15Z",
+   "tur": "hata",
+   "tarif": "foto_cayir_mera_bitkileri",
+   "mesaj": "Tarif başarısız: foto_cayir_mera_bitkileri (RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz)."
+  },
+  {
    "id": "2027-01-01T00:17:15Z-yayimlandi-foto_yarim_kanatlilar",
    "zaman": "2027-01-01T00:17:15Z",
    "tur": "yayimlandi",
@@ -1935,13 +1942,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-22T21:06:42Z-hata-foto_agac_turleri",
-   "zaman": "2026-12-22T21:06:42Z",
-   "tur": "hata",
-   "tarif": "foto_agac_turleri",
-   "mesaj": "Tarif başarısız: foto_agac_turleri (RuntimeError: train-00000 yüklenemedi)."
-  },
-  {
    "id": "2026-12-19T20:39:02Z-yayimlandi-naip_tenis_kortu",
    "zaman": "2026-12-19T20:39:02Z",
    "tur": "yayimlandi",
@@ -2353,6 +2353,13 @@
    "tur": "hata",
    "tarif": "foto_maki_bitkileri",
    "mesaj": "Tarif başarısız: foto_maki_bitkileri (RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz)."
+  },
+  {
+   "id": "2027-01-01T13:34:15Z-hata-foto_cayir_mera_bitkileri",
+   "zaman": "2027-01-01T13:34:15Z",
+   "tur": "hata",
+   "tarif": "foto_cayir_mera_bitkileri",
+   "mesaj": "Tarif başarısız: foto_cayir_mera_bitkileri (RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz)."
   }
  ]
 }

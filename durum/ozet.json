@@ -1236,7 +1236,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2027-01-01T13:26:02Z",
+ "son_calisma": "2027-01-01T13:34:16Z",
  "bu_calismada_yapilanlar": [
   "foto_sogan_bitkileri: kapılar geçildi, yayım penceresini bekliyor",
   "foto_bal_bitkileri: saklı kurulum indirildi (foto_bal_bitkileri-2026-12-31.tar)",
@@ -1267,20 +1267,22 @@
   "foto_maki_bitkileri: kuru koşu epok=30 tahmin=0.00 CR (x2.4=0.0)",
   "foto_sogan_bitkileri: günlük yayım sınırına ulaşıldı, yarına kaldı",
   "foto_cayir_mera_bitkileri: ZIP yükleme bitti",
-  "yükleme doğrulandı: platform {'train': 4613, 'validation': 1372, 'test': 835}, yerel {'train': 4613, 'val': 1372, 'test': 835}, etiketsiz 0"
+  "yükleme doğrulandı: platform {'train': 4613, 'validation': 1372, 'test': 835}, yerel {'train': 4613, 'val': 1372, 'test': 835}, etiketsiz 0",
+  "foto_cayir_mera_bitkileri: kuru koşu epok=40 tahmin=0.00 CR (x2.4=0.0)",
+  "foto_cayir_mera_bitkileri: kuru koşu epok=30 tahmin=0.00 CR (x2.4=0.0)"
  ],
  "bu_calismada_hatalar": [
   "foto_bal_bitkileri: RuntimeError eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz",
-  "foto_maki_bitkileri: RuntimeError eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz"
+  "foto_maki_bitkileri: RuntimeError eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz",
+  "foto_cayir_mera_bitkileri: RuntimeError eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz"
  ],
  "kuyruk_uzunlugu": 117,
  "kalan_tarif": 16,
  "durum_sayilari": {
   "zayif": 35,
   "yayimlandi": 53,
-  "hata": 11,
+  "hata": 12,
   "egitimde": 1,
-  "yuklendi": 1,
   "bekliyor": 16
  },
  "telegram_gunluk": {

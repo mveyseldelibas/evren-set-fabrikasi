@@ -25198,11 +25198,12 @@
   },
   {
    "id": "foto_sogan_bitkileri",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "kurulum": {
     "varlik": "foto_sogan_bitkileri-2026-12-31.tar",
     "zaman": "2026-12-31T23:27:03Z",
-    "goruntu": 5306
+    "goruntu": 5306,
+    "silindi": "2027-01-01T00:25:08Z"
    },
    "set_id": "01a2ce9e-4520-76e3-8fe0-ca3128012fc5",
    "set_slug": "soganli-ve-yumrulu-yabani-bitkiler-geofitler-tur-tanima-inaturalist",
@@ -25492,7 +25493,8 @@
     "uretim_zamani": "2026-12-31T23:26Z"
    },
    "zamanlar": {
-    "yuklendi": "2027-01-01T00:24:58Z"
+    "yuklendi": "2027-01-01T00:24:58Z",
+    "egitimde": "2027-01-01T00:25:08Z"
    },
    "surum_id": "01a2cea2-b11a-7190-b80a-a3d49955a043",
    "item_sayisi": 5305,
@@ -25501,7 +25503,11 @@
     "val": 909,
     "test": 590,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a2cea2-bfed-7181-bcf4-aff2800bc7ce",
+   "is_id": "01a2cea2-ce95-7412-9278-ef7cd4d6a155",
+   "epok": 40,
+   "tahmin_cr": 0.79
   },
   {
    "id": "foto_bal_bitkileri",

@@ -71,6 +71,13 @@
    "mesaj": "Ek mimari açıldı: foto_zehirli_bitkiler yolo26s-cls (%85.5)."
   },
   {
+   "id": "2027-01-01T00:25:08Z-basladi-foto_sogan_bitkileri",
+   "zaman": "2027-01-01T00:25:08Z",
+   "tur": "basladi",
+   "tarif": "foto_sogan_bitkileri",
+   "mesaj": "Eğitim başladı: Soğanlı ve Yumrulu Yabani Bitkiler (Geofitler) - Tür Tanıma (iNaturalist) (5305 öğe, ~2 CR)."
+  },
+  {
    "id": "2026-12-31T19:40:12Z-yayimlandi-foto_av_kuslari",
    "zaman": "2026-12-31T19:40:12Z",
    "tur": "yayimlandi",
@@ -1914,13 +1921,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-29T07:08:00Z-iyilesti-foto_deniz_kuslari",
-   "zaman": "2026-12-29T07:08:00Z",
-   "tur": "iyilesti",
-   "tarif": "foto_deniz_kuslari",
-   "mesaj": "Karşılaştırmada kapı geçildi: Deniz Kuşları - Tür Tanıma (iNaturalist) (yolo26s-cls, %52.2); yayım penceresini bekliyor."
-  },
-  {
    "id": "2026-12-29T20:25:26Z-yayimlandi-foto_bitki_hastaliklari",
    "zaman": "2026-12-29T20:25:26Z",
    "tur": "yayimlandi",
@@ -2332,6 +2332,13 @@
    "tur": "yayimlandi",
    "tarif": "foto_zehirli_bitkiler",
    "mesaj": "Ek mimari açıldı: foto_zehirli_bitkiler yolo26s-cls (%85.5)."
+  },
+  {
+   "id": "2027-01-01T00:25:08Z-basladi-foto_sogan_bitkileri",
+   "zaman": "2027-01-01T00:25:08Z",
+   "tur": "basladi",
+   "tarif": "foto_sogan_bitkileri",
+   "mesaj": "Eğitim başladı: Soğanlı ve Yumrulu Yabani Bitkiler (Geofitler) - Tür Tanıma (iNaturalist) (5305 öğe, ~2 CR)."
   }
  ]
 }

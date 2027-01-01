@@ -27361,7 +27361,7 @@
   },
   {
    "id": "foto_likenler",
-   "durum": "bekliyor",
+   "durum": "yuklendi",
    "kurulum": {
     "varlik": "foto_likenler-2026-12-31.tar",
     "zaman": "2027-01-01T03:01:45Z",
@@ -27663,6 +27663,17 @@
      "kopya": 4
     },
     "uretim_zamani": "2027-01-01T03:01Z"
+   },
+   "zamanlar": {
+    "yuklendi": "2027-01-01T14:04:21Z"
+   },
+   "surum_id": "01a2d190-db37-7740-bb39-defc770e8436",
+   "item_sayisi": 6516,
+   "bolum_ayari": {
+    "train": 4486,
+    "val": 1523,
+    "test": 507,
+    "unassigned": 0
    }
   },
   {

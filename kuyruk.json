@@ -25714,7 +25714,12 @@
   },
   {
    "id": "foto_sulak_alan_bitkileri",
-   "durum": "bekliyor"
+   "durum": "bekliyor",
+   "kurulum": {
+    "varlik": "foto_sulak_alan_bitkileri-2026-12-31.tar",
+    "zaman": "2027-01-01T02:55:03Z",
+    "goruntu": 7796
+   }
   },
   {
    "id": "foto_kumul_bitkileri",

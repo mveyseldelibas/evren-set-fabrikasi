@@ -25756,7 +25756,7 @@
   },
   {
    "id": "foto_bal_bitkileri",
-   "durum": "hata",
+   "durum": "yuklendi",
    "kurulum": {
     "varlik": "foto_bal_bitkileri-2026-12-31.tar",
     "zaman": "2027-01-01T00:41:56Z",
@@ -26100,7 +26100,7 @@
     "uretim_zamani": "2027-01-01T00:41Z"
    },
    "zamanlar": {
-    "yuklendi": "2027-01-01T12:57:41Z",
+    "yuklendi": "2027-01-01T14:27:47Z",
     "hata": "2027-01-01T13:05:55Z"
    },
    "surum_id": "01a2d153-d371-74a2-9f52-f6dfc1b0155b",
@@ -26112,11 +26112,12 @@
     "unassigned": 0
    },
    "proje_id": "01a2d153-e85f-7fa2-9947-2f3813cb501e",
-   "neden": "RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz"
+   "neden": "RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz",
+   "deneme": 1
   },
   {
    "id": "foto_maki_bitkileri",
-   "durum": "hata",
+   "durum": "yuklendi",
    "kurulum": {
     "varlik": "foto_maki_bitkileri-2026-12-31.tar",
     "zaman": "2027-01-01T00:45:02Z",
@@ -26397,7 +26398,7 @@
     "uretim_zamani": "2027-01-01T00:44Z"
    },
    "zamanlar": {
-    "yuklendi": "2027-01-01T13:12:08Z",
+    "yuklendi": "2027-01-01T14:27:47Z",
     "hata": "2027-01-01T13:20:22Z"
    },
    "surum_id": "01a2d161-0b79-7f22-a575-6f9f70b1bff0",
@@ -26409,11 +26410,12 @@
     "unassigned": 0
    },
    "proje_id": "01a2d161-1d9d-72d0-b7dd-ab998a6813df",
-   "neden": "RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz"
+   "neden": "RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz",
+   "deneme": 1
   },
   {
    "id": "foto_cayir_mera_bitkileri",
-   "durum": "hata",
+   "durum": "yuklendi",
    "kurulum": {
     "varlik": "foto_cayir_mera_bitkileri-2026-12-31.tar",
     "zaman": "2027-01-01T01:21:30Z",
@@ -26738,7 +26740,7 @@
     "uretim_zamani": "2027-01-01T01:21Z"
    },
    "zamanlar": {
-    "yuklendi": "2027-01-01T13:26:02Z",
+    "yuklendi": "2027-01-01T14:27:47Z",
     "hata": "2027-01-01T13:34:15Z"
    },
    "surum_id": "01a2d16d-c702-72e2-b2da-38f6dbfd8653",
@@ -26750,11 +26752,12 @@
     "unassigned": 0
    },
    "proje_id": "01a2d16d-da51-7f42-a6ac-1dc6bd933695",
-   "neden": "RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz"
+   "neden": "RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz",
+   "deneme": 1
   },
   {
    "id": "foto_sulak_alan_bitkileri",
-   "durum": "hata",
+   "durum": "yuklendi",
    "kurulum": {
     "varlik": "foto_sulak_alan_bitkileri-2026-12-31.tar",
     "zaman": "2027-01-01T02:55:03Z",
@@ -27090,7 +27093,7 @@
     "uretim_zamani": "2027-01-01T02:54Z"
    },
    "zamanlar": {
-    "yuklendi": "2027-01-01T13:41:00Z",
+    "yuklendi": "2027-01-01T14:27:47Z",
     "hata": "2027-01-01T13:49:12Z"
    },
    "surum_id": "01a2d17b-7b19-70b0-bd65-822c5409fedc",
@@ -27102,11 +27105,12 @@
     "unassigned": 0
    },
    "proje_id": "01a2d17b-8c09-70a1-97b8-070a0563a653",
-   "neden": "RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz"
+   "neden": "RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz",
+   "deneme": 1
   },
   {
    "id": "foto_kumul_bitkileri",
-   "durum": "hata",
+   "durum": "yuklendi",
    "kurulum": {
     "varlik": "foto_kumul_bitkileri-2026-12-31.tar",
     "zaman": "2027-01-01T02:56:53Z",
@@ -27345,7 +27349,7 @@
     "uretim_zamani": "2027-01-01T02:56Z"
    },
    "zamanlar": {
-    "yuklendi": "2027-01-01T13:51:50Z",
+    "yuklendi": "2027-01-01T14:27:47Z",
     "hata": "2027-01-01T14:00:00Z"
    },
    "surum_id": "01a2d185-65a9-7792-a7ba-8a1cc1ea1696",
@@ -27357,7 +27361,8 @@
     "unassigned": 0
    },
    "proje_id": "01a2d185-7492-78b0-81c6-2df6ff42cc9a",
-   "neden": "RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz"
+   "neden": "RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz",
+   "deneme": 1
   },
   {
    "id": "foto_likenler",

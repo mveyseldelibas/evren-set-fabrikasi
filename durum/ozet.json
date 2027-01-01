@@ -192,7 +192,7 @@
   },
   "2027-01-01": {
    "yeni_yukleme": 10,
-   "set_yayin": 9,
+   "set_yayin": 10,
    "model_yayin": 10
   }
  },
@@ -1236,7 +1236,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2027-01-01T21:51:15Z",
+ "son_calisma": "2027-01-01T21:51:40Z",
  "bu_calismada_yapilanlar": [
   "foto_sogan_bitkileri: kapılar geçildi, yayım penceresini bekliyor",
   "foto_bal_bitkileri: kapılar geçildi, yayım penceresini bekliyor",
@@ -1248,7 +1248,20 @@
   "foto_egrelti_otlari: kapılar geçildi, yayım penceresini bekliyor",
   "foto_agac_curukluk_mantarlari: kapılar geçildi, yayım penceresini bekliyor",
   "iyileştirme: boş hak yok (bugün 20, çalışan 0)",
-  "karşılaştırma: boş hak yok (bugün 20, çalışan 0)"
+  "karşılaştırma: boş hak yok (bugün 20, çalışan 0)",
+  "iyileştirme: boş hak yok (bugün 20, çalışan 0)",
+  "karşılaştırma: boş hak yok (bugün 20, çalışan 0)",
+  "foto_sogan_bitkileri: günlük yayım sınırına ulaşıldı, yarına kaldı",
+  "foto_bal_bitkileri: günlük yayım sınırına ulaşıldı, yarına kaldı",
+  "foto_maki_bitkileri: günlük yayım sınırına ulaşıldı, yarına kaldı",
+  "foto_cayir_mera_bitkileri: günlük yayım sınırına ulaşıldı, yarına kaldı",
+  "kendiliğinden açılan model gizlendi: 01a2d2e0-9047-7471-ac0d-6664cc583b70",
+  "foto_sulak_alan_bitkileri: set açıldı, model yayım hakkı dolu olduğu için modeli ertesi güne kaldı",
+  "foto_kumul_bitkileri: günlük yayım sınırına ulaşıldı, yarına kaldı",
+  "foto_likenler: günlük yayım sınırına ulaşıldı, yarına kaldı",
+  "foto_egrelti_otlari: günlük yayım sınırına ulaşıldı, yarına kaldı",
+  "foto_agac_curukluk_mantarlari: günlük yayım sınırına ulaşıldı, yarına kaldı",
+  "foto_kertenkeleler: günlük model yayım sınırı doldu, başlangıç modeli yarına kaldı"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 117,

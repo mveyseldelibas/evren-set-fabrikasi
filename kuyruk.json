@@ -25646,7 +25646,12 @@
   },
   {
    "id": "foto_cayir_mera_bitkileri",
-   "durum": "bekliyor"
+   "durum": "bekliyor",
+   "kurulum": {
+    "varlik": "foto_cayir_mera_bitkileri-2026-12-31.tar",
+    "zaman": "2027-01-01T01:21:30Z",
+    "goruntu": 6820
+   }
   },
   {
    "id": "foto_sulak_alan_bitkileri",

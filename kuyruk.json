@@ -28043,7 +28043,7 @@
   },
   {
    "id": "foto_yabani_meyveli_calilar",
-   "durum": "bekliyor",
+   "durum": "yuklendi",
    "kurulum": {
     "varlik": "foto_yabani_meyveli_calilar-2027-01-01.tar",
     "zaman": "2027-01-01T12:51:54Z",
@@ -28326,6 +28326,17 @@
      "kopya": 4
     },
     "uretim_zamani": "2027-01-01T12:51Z"
+   },
+   "zamanlar": {
+    "yuklendi": "2027-01-01T16:22:25Z"
+   },
+   "surum_id": "01a2d20f-4210-79c1-a42e-6266d328d6dd",
+   "item_sayisi": 5894,
+   "bolum_ayari": {
+    "train": 4261,
+    "val": 1164,
+    "test": 469,
+    "unassigned": 0
    }
   },
   {

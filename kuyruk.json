@@ -24142,7 +24142,17 @@
     "recall": 0.7891,
     "kapi_olcusu": 0.7891
    },
-   "cr_gercek": "0.70"
+   "cr_gercek": "0.70",
+   "proje_acik": "2027-01-01T00:25:31Z",
+   "karsilastirma": {
+    "yolo11m-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2cea3-4908-7a92-b4e6-7695a4a4ebcc",
+     "model_adi": "tr-yarim-kanatlilar-inat-yolo11m-cls",
+     "zaman": "2027-01-01T00:25:39Z",
+     "tekrar": 0
+    }
+   }
   },
   {
    "id": "foto_adli_sinekler",
@@ -24379,7 +24389,17 @@
     "recall": 0.7694,
     "kapi_olcusu": 0.7694
    },
-   "cr_gercek": "0.39"
+   "cr_gercek": "0.39",
+   "proje_acik": "2027-01-01T00:25:39Z",
+   "karsilastirma": {
+    "yolo11m-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2cea3-56ea-7372-b516-c681179d3096",
+     "model_adi": "tr-les-sinekleri-inat-yolo11m-cls",
+     "zaman": "2027-01-01T00:25:42Z",
+     "tekrar": 0
+    }
+   }
   },
   {
    "id": "foto_deniz_omurgasizlari",
@@ -24722,7 +24742,17 @@
     "recall": 0.7623,
     "kapi_olcusu": 0.7623
    },
-   "cr_gercek": "0.58"
+   "cr_gercek": "0.58",
+   "proje_acik": "2027-01-01T00:25:42Z",
+   "karsilastirma": {
+    "yolo11m-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2cea3-6fbc-77c2-9f82-b181a3aabb42",
+     "model_adi": "tr-deniz-omurgasizlari-inat-yolo11m-cls",
+     "zaman": "2027-01-01T00:25:47Z",
+     "tekrar": 0
+    }
+   }
   },
   {
    "id": "foto_deniz_bitkileri_algler",
@@ -24936,7 +24966,15 @@
     "recall": 0.7294,
     "kapi_olcusu": 0.7294
    },
-   "cr_gercek": "0.33"
+   "cr_gercek": "0.33",
+   "proje_acik": "2027-01-01T00:25:48Z",
+   "karsilastirma": {
+    "yolo11m-cls": {
+     "durum": "gecersiz",
+     "neden": "['Son 1 saat içinde en fazla 10 eğitim işi başlatılabilir (şu an 10). Lütfen daha sonra tekrar deneyin.']",
+     "zaman": "2027-01-01T00:25:48Z"
+    }
+   }
   },
   {
    "id": "foto_tatli_su_baliklari",
@@ -25194,7 +25232,15 @@
     "recall": 0.5121,
     "kapi_olcusu": 0.50909
    },
-   "cr_gercek": "0.45"
+   "cr_gercek": "0.45",
+   "proje_acik": "2027-01-01T00:25:49Z",
+   "karsilastirma": {
+    "yolo11m-cls": {
+     "durum": "gecersiz",
+     "neden": "['Son 1 saat içinde en fazla 10 eğitim işi başlatılabilir (şu an 10). Lütfen daha sonra tekrar deneyin.']",
+     "zaman": "2027-01-01T00:25:49Z"
+    }
+   }
   },
   {
    "id": "foto_sogan_bitkileri",

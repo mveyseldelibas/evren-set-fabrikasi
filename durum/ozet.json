@@ -1236,7 +1236,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2027-01-01T00:25:08Z",
+ "son_calisma": "2027-01-01T00:25:54Z",
  "bu_calismada_yapilanlar": [
   "foto_yarim_kanatlilar: kapılar geçildi, yayım penceresini bekliyor",
   "foto_adli_sinekler: kapılar geçildi, yayım penceresini bekliyor",
@@ -1256,7 +1256,11 @@
   "foto_sogan_bitkileri: set oluşturuldu (özel)",
   "foto_sogan_bitkileri: ZIP yükleme bitti",
   "yükleme doğrulandı: platform {'train': 3806, 'validation': 909, 'test': 590}, yerel {'train': 3806, 'val': 910, 'test': 590}, etiketsiz 0",
-  "foto_sogan_bitkileri: kuru koşu epok=40 tahmin=0.79 CR (x2.4=1.9)"
+  "foto_sogan_bitkileri: kuru koşu epok=40 tahmin=0.79 CR (x2.4=1.9)",
+  "foto_yarim_kanatlilar: karşılaştırma eğitimi başladı (yolo11m-cls)",
+  "foto_adli_sinekler: karşılaştırma eğitimi başladı (yolo11m-cls)",
+  "foto_deniz_omurgasizlari: karşılaştırma eğitimi başladı (yolo11m-cls)",
+  "foto_kertenkeleler: günlük model yayım sınırı doldu, başlangıç modeli yarına kaldı"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 113,
@@ -1380,6 +1384,6 @@
    "puan_ilk": 35522
   }
  },
- "kuyruk_uyari_kalan": 16,
+ "kuyruk_uyari_kalan": 15,
  "depo_dolu": false
 }

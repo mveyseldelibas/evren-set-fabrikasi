@@ -28048,7 +28048,12 @@
   },
   {
    "id": "foto_susleme_kent_bitkileri",
-   "durum": "bekliyor"
+   "durum": "bekliyor",
+   "kurulum": {
+    "varlik": "foto_susleme_kent_bitkileri-2027-01-01.tar",
+    "zaman": "2027-01-01T14:05:57Z",
+    "goruntu": 8314
+   }
   },
   {
    "id": "foto_yabani_cicekler",

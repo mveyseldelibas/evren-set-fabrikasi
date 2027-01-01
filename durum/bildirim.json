@@ -1956,41 +1956,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-23T20:31:47Z-basladi-foto_tibbi_aromatik",
-   "zaman": "2026-12-23T20:31:47Z",
-   "tur": "basladi",
-   "tarif": "foto_tibbi_aromatik",
-   "mesaj": "Eğitim başladı: Tıbbi ve Aromatik Bitkiler - Tür Tanıma (iNaturalist) (7013 öğe, ~2 CR)."
-  },
-  {
-   "id": "2026-12-23T20:36:46Z-basladi-foto_tozlayicilar",
-   "zaman": "2026-12-23T20:36:46Z",
-   "tur": "basladi",
-   "tarif": "foto_tozlayicilar",
-   "mesaj": "Eğitim başladı: Arılar ve Tozlayıcı Böcekler - Tür Tanıma (iNaturalist) (5206 öğe, ~2 CR)."
-  },
-  {
-   "id": "2026-12-28T22:29:08Z-zayif-foto_kertenkeleler",
-   "zaman": "2026-12-28T22:29:08Z",
-   "tur": "zayif",
-   "tarif": "foto_kertenkeleler",
-   "mesaj": "Zayıf kaldı, gizli tutuldu: Kertenkeleler ve Kertenkele Benzeri Sürüngenler - Tür Tanıma (iNaturalist) (başarı ölçüsü 0.437 < 0.50)."
-  },
-  {
-   "id": "2026-12-28T22:29:15Z-zayif-foto_deniz_kuslari",
-   "zaman": "2026-12-28T22:29:15Z",
-   "tur": "zayif",
-   "tarif": "foto_deniz_kuslari",
-   "mesaj": "Zayıf kaldı, gizli tutuldu: Deniz Kuşları - Tür Tanıma (iNaturalist) (başarı ölçüsü 0.483 < 0.50)."
-  },
-  {
-   "id": "2026-12-29T00:17:51Z-iyilesti-foto_deniz_kuslari",
-   "zaman": "2026-12-29T00:17:51Z",
-   "tur": "iyilesti",
-   "tarif": "foto_deniz_kuslari",
-   "mesaj": "İyileştirme kapıyı geçti: Deniz Kuşları - Tür Tanıma (iNaturalist) (%51.9); yayım penceresini bekliyor."
-  },
-  {
    "id": "2026-12-29T07:08:00Z-iyilesti-foto_deniz_kuslari",
    "zaman": "2026-12-29T07:08:00Z",
    "tur": "iyilesti",
@@ -2374,6 +2339,41 @@
    "tur": "hata",
    "tarif": "foto_kumul_bitkileri",
    "mesaj": "Tarif başarısız: foto_kumul_bitkileri (RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz)."
+  },
+  {
+   "id": "2026-12-22T20:38:19Z-hata-foto_kene_vektor",
+   "zaman": "2026-12-22T20:38:19Z",
+   "tur": "hata",
+   "tarif": "foto_kene_vektor",
+   "mesaj": "Tarif başarısız: foto_kene_vektor (RuntimeError: train-00000 yüklenemedi)."
+  },
+  {
+   "id": "2026-12-22T20:54:04Z-hata-foto_ev_depo_zararlilari",
+   "zaman": "2026-12-22T20:54:04Z",
+   "tur": "hata",
+   "tarif": "foto_ev_depo_zararlilari",
+   "mesaj": "Tarif başarısız: foto_ev_depo_zararlilari (RuntimeError: train-00300 yüklenemedi)."
+  },
+  {
+   "id": "2026-12-22T21:06:42Z-hata-foto_agac_turleri",
+   "zaman": "2026-12-22T21:06:42Z",
+   "tur": "hata",
+   "tarif": "foto_agac_turleri",
+   "mesaj": "Tarif başarısız: foto_agac_turleri (RuntimeError: train-00000 yüklenemedi)."
+  },
+  {
+   "id": "2026-12-19T20:39:02Z-yayimlandi-naip_tenis_kortu",
+   "zaman": "2026-12-19T20:39:02Z",
+   "tur": "yayimlandi",
+   "tarif": "naip_tenis_kortu",
+   "mesaj": "Ek mimari açıldı: naip_tenis_kortu yolo11n-seg (%80.3)."
+  },
+  {
+   "id": "2026-12-20T20:22:41Z-basladi-foto_sokan_deniz_canlilari",
+   "zaman": "2026-12-20T20:22:41Z",
+   "tur": "basladi",
+   "tarif": "foto_sokan_deniz_canlilari",
+   "mesaj": "Eğitim başladı: Sokan ve Zehirli Deniz Canlıları - Tür Tanıma (iNaturalist) (3143 öğe, ~2 CR)."
   }
  ]
 }

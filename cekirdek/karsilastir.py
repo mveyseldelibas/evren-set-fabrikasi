@@ -39,7 +39,8 @@ def varyant_tarif(tarif: dict, mimari: str) -> dict:
 
 def _denenmis(o: dict) -> set:
     # Platform tarafında düşen eğitim (ör. 11.12 sunucu diski doldu) bir kez yeniden denenebilir.
-    s = {o.get("mimari_taban")} | {m for m, k in (o.get("karsilastirma") or {}).items() if k.get("durum") != "platform_hata"}
+    s = {o.get("mimari_taban")} | {m for m, k in (o.get("karsilastirma") or {}).items()
+                                      if k.get("durum") != "platform_hata" and "son 24 saat" not in str(k.get("neden")).lower()}   # 01.01.2027: sınır dolunca yanlışlıkla geçersiz sayılanlar
     iy = o.get("iyi") or {}
     if iy.get("mimari"):
         s.add(iy["mimari"])
@@ -72,7 +73,7 @@ def adaylar(f) -> list:
 def baslat(f, en_cok: int | None = None) -> int:
     from cekirdek import iyilestir
     bugun, calisan = iyilestir.is_durumu(f.api)
-    bos = min(iyilestir.GUNLUK_EGITIM - bugun, iyilestir.ESZAMANLI - calisan)
+    bos = iyilestir.ek_hak(f, bugun, calisan)
     if en_cok is not None:
         bos = min(bos, en_cok)
     if bos <= 0:
@@ -103,6 +104,9 @@ def baslat(f, en_cok: int | None = None) -> int:
                 break
             f.bekle(60)
             j = f.api.egitim_kuru(o["proje_id"], govde)
+        if iyilestir.sinir_dolu(j):
+            f.d.eylem("karşılaştırma: 24 saatlik eğitim sınırı dolu, sonraki koşu")
+            break
         tahmin = float(j.get("estimated_cr") or 0)
         k = o.setdefault("karsilastirma", {})
         if not j.get("valid"):

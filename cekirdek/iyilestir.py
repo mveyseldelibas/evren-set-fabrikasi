@@ -18,6 +18,9 @@ from cekirdek import kuyruk as kq
 GUNLUK_EGITIM = 20
 EN_AZ_OLCU = 0.20       # bunun altındaki setlerde büyük mimari kapıyı geçirmez; denenmez
 ESZAMANLI = 5
+SINIR_24 = 30           # 01.01.2027 ölçüldü: platform "son 24 saat içinde en fazla 30 eğitim" kuralı uygular (kayan pencere)
+YENI_AYRILAN = 10       # günde bu kadar hak yeni setlere ayrılır: yeni set eğitilmeden yayımlanamaz
+AYIRMA_SAATI = 20       # UTC; bu saatten sonra yalnız eğitimi bekleyen yüklü setler için yer tutulur
 BITIS = {"COMPLETED", "SUCCEEDED", "FINISHED", "DONE"}
 HATA = {"FAILED", "ERROR", "CANCELLED", "CANCELED"}
 CALISAN = {"QUEUED", "PENDING", "RUNNING", "STARTING", "PROVISIONING", "IN_PROGRESS"}
@@ -40,6 +43,35 @@ def is_durumu(api) -> tuple[int, int]:
             sum(1 for x in J if str(x.get("status", "")).upper() in CALISAN))
 
 
+def son24(api) -> int:
+    """Son 24 saatte başlatılan eğitim sayısı (kayan pencere)."""
+    j = api._tamam(api._iste("GET", "/training/jobs", headers=api.h, params={"limit": 80}), "eğitim listesi").json()
+    J = j.get("items", j) if isinstance(j, dict) else j
+    sinir = (datetime.now(timezone.utc) - timedelta(hours=24)).isoformat()[:19]
+    return sum(1 for x in J if str(x.get("created_at", ""))[:19] >= sinir)
+
+
+def sinir_dolu(j: dict) -> bool:
+    """Kuru koşu yalnız 24 saatlik sınır yüzünden mi geçersiz? Setin ya da mimarinin kusuru değildir; sonra denenir."""
+    return not j.get("valid") and any("son 24 saat" in str(h).lower() for h in (j.get("errors") or []))
+
+
+def ek_hak(f, bugun: int, calisan: int, saat: int | None = None) -> int:
+    """İyileştirme ve karşılaştırmanın kullanabileceği hak: yeni setlerin payı önce ayrılır."""
+    try:
+        s24 = son24(f.api)
+    except Exception:
+        s24 = 0
+    saat = datetime.now(timezone.utc).hour if saat is None else saat
+    O = f.d.kuyruk.get("ogeler", [])
+    ayrilan = sum(1 for o in O if o.get("durum") == "yuklendi")
+    if saat < AYIRMA_SAATI:
+        gun = (getattr(f.d, "ozet", None) or {}).get("gunluk", {}).get(datetime.now(timezone.utc).date().isoformat(), {})
+        bekleyen = sum(1 for o in O if o.get("durum") == "bekliyor")
+        ayrilan += min(bekleyen, max(0, YENI_AYRILAN - int(gun.get("yeni_yukleme", 0) or 0)))
+    return min(GUNLUK_EGITIM - bugun - ayrilan, SINIR_24 - s24 - ayrilan, ESZAMANLI - calisan)
+
+
 def buyut(tarif: dict) -> dict:
     t = copy.deepcopy(tarif)
     t["mimari"] = t["mimari"].replace("yolo11s", "yolo11m")
@@ -50,7 +82,7 @@ def buyut(tarif: dict) -> dict:
 def baslat(f, en_cok: int | None = None) -> int:
     """Boş hak kadar iyileştirme eğitimi başlatır; başlatılan sayıyı döndürür."""
     bugun, calisan = is_durumu(f.api)
-    bos = min(GUNLUK_EGITIM - bugun, ESZAMANLI - calisan)
+    bos = ek_hak(f, bugun, calisan)
     if en_cok is not None:
         bos = min(bos, en_cok)
     if bos <= 0:
@@ -59,6 +91,9 @@ def baslat(f, en_cok: int | None = None) -> int:
     adlar = {m.get("name") for m in f.api.modeller()}
     aday = []
     for o in f.d.kuyruk["ogeler"]:
+        iy = o.get("iyi") or {}
+        if iy.get("durum") == "atlandi" and "(0.0 CR)" in str(iy.get("neden")) and not o.get("iyi_tekrar"):
+            o["iyi_tekrar"] = kq.simdi(); o.pop("iyi")       # 01.01.2027 öncesi: 24 saat sınırı yanlışlıkla 'pahalı' sayılmıştı; bir kez daha
         if o["durum"] != "zayif" or o.get("iyi") or not o.get("surum_id") or not o.get("proje_id"):
             continue
         t = f.tarif_yukle(o["id"]).TARIF
@@ -80,6 +115,9 @@ def baslat(f, en_cok: int | None = None) -> int:
                 break
             f.bekle(60)
             j = f.api.egitim_kuru(o["proje_id"], govde)
+        if sinir_dolu(j):
+            f.d.eylem("iyileştirme: 24 saatlik eğitim sınırı dolu, sonraki koşu")
+            break
         tahmin = float(j.get("estimated_cr") or 0)
         if not (j.get("valid") and egitim.maliyet_uygun(tahmin)):
             o["iyi"] = {"durum": "atlandi", "neden": f"kuru koşu geçersiz ya da pahalı ({tahmin:.1f} CR)", "zaman": kq.simdi()}

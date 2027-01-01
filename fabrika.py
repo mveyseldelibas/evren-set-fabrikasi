@@ -47,6 +47,10 @@ def _gh(*a) -> None:
     subprocess.run(["gh", *a], check=True, capture_output=True, text=True)
 
 
+class EgitimBekle(Exception):
+    """Platformun 24 saatlik eğitim sınırı dolu: öğe hatalı değildir, sırada kalır."""
+
+
 class Ertelendi(Exception):
     """CR penceresi kaçtı: öğe bekliyor kalır, yarın yeniden denenir."""
 
@@ -323,6 +327,9 @@ class Fabrika:
                 break
             try:
                 self._egitim_baslat(o, self.tarif_yukle(o["id"]).TARIF)
+            except EgitimBekle as e:
+                self.d.eylem(f"{o['id']}: {e}")
+                break
             except Exception as e:
                 kq.gecis(o, "hata", neden=f"{type(e).__name__}: {str(e)[:250]}")
                 self.d.bildir("hata", f"Eğitim başlatılamadı: {o['id']} ({str(e)[:120]}).", o["id"])
@@ -483,7 +490,11 @@ class Fabrika:
             bugun, calisan = iyilestir.is_durumu(self.api)
         except Exception:
             return True
-        return calisan < iyilestir.ESZAMANLI and bugun < iyilestir.GUNLUK_EGITIM
+        try:
+            s24 = iyilestir.son24(self.api)
+        except Exception:
+            s24 = 0
+        return calisan < iyilestir.ESZAMANLI and bugun < iyilestir.GUNLUK_EGITIM and s24 < iyilestir.SINIR_24
 
     def _tarif_hatasi(self, o: dict, e: Exception) -> None:
         kq.gecis(o, "hata", neden=f"{type(e).__name__}: {str(e)[:250]}")
@@ -540,7 +551,10 @@ class Fabrika:
         if not self._egitim_yeri_var():       # 02.12: günde 10 sete çıkınca eşzamanlı 5 eğitim sınırı dolabilir
             self.d.eylem(f"{o['id']}: eğitim sırası dolu; eğitim sonraki koşuda başlar")
             return
-        self._egitim_baslat(o, tarif)
+        try:
+            self._egitim_baslat(o, tarif)
+        except EgitimBekle as e:                # öğe 'yuklendi' kalır; devam_et sonraki koşuda başlatır
+            self.d.eylem(f"{o['id']}: {e}")
 
     def _zip_yukle(self, tarif_id, set_id, dizin: Path) -> None:
         from cekirdek.evren_api import zip_parca, zip_parca_sinif
@@ -578,6 +592,7 @@ class Fabrika:
         self.d.eylem(f"yükleme doğrulandı: platform {sayim}, yerel {yerel}, etiketsiz {etiketsiz}")
 
     def _egitim_baslat(self, o: dict, tarif: dict) -> None:
+        from cekirdek import iyilestir
         proje = o.get("proje_id") or self.api.proje_olustur(tarif["ad"], tarif["aciklama"])   # yeniden denemede aynı proje
         o["proje_id"] = proje
         epok = tarif["epok"]
@@ -585,6 +600,8 @@ class Fabrika:
             govde = egitim.govde(tarif, o["surum_id"], epok)
             j = self.api.egitim_kuru(proje, govde)
             for _ in range(4):        # 28.11/30.11: sürüm yeni oluşturulunca kuru koşu bir süre "geçersiz" (bazen hatalı) dönüyor
+                if iyilestir.sinir_dolu(j):
+                    raise EgitimBekle("24 saatlik eğitim sınırı dolu; eğitim sonraki koşuda başlar")
                 if j.get("valid"):
                     break
                 self.bekle(60)

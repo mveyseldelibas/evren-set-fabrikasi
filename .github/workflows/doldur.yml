@@ -9,6 +9,9 @@ on:
     - cron: "15 9 * * *"    # 12:15 TSİ
     - cron: "15 6 * * *"    # 09:15 TSİ
     - cron: "15 12 * * *"   # 15:15 TSİ
+    - cron: "50 19 * * *"   # 22:50 TSİ (24 saatlik eğitim sınırında yer açılınca yeni setler)
+    - cron: "10 22 * * *"   # 01:10 TSİ (bitenleri gün kapanmadan yayımla)
+    - cron: "30 23 * * *"   # 02:30 TSİ (gün sonu)
     - cron: "35 20 * * *"   # 23:35 TSİ (yayım penceresi + günlük özet)
 
 concurrency:

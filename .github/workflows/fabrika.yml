@@ -15,6 +15,9 @@ on:
   push:
     branches: [main]
     paths: ["tetik/**"]     # dış rutin her gece buraya bir tetik dosyası iter (cron tek başına güvenilmedi)
+  workflow_run:            # 01.01.2027: GitHub zamanlı koşuların bir kısmını atlıyor; doldur ya da kur bitince fabrika da çalışır
+    workflows: [doldur, kur]
+    types: [completed]
   schedule:                # 01.01.2027: gece sınırı kalktı; gündüz koşuları hazır kurulumları yükler, yayımlar
     - cron: "20 4 * * *"
     - cron: "20 8 * * *"

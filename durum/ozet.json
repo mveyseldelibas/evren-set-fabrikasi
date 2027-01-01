@@ -191,7 +191,7 @@
    "model_yayin": 3
   },
   "2027-01-01": {
-   "yeni_yukleme": 1,
+   "yeni_yukleme": 8,
    "set_yayin": 5,
    "model_yayin": 10
   }
@@ -1236,9 +1236,25 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2027-01-01T12:51:43Z",
+ "son_calisma": "2027-01-01T12:52:18Z",
  "bu_calismada_yapilanlar": [
-  "foto_sogan_bitkileri: kapılar geçildi, yayım penceresini bekliyor"
+  "foto_sogan_bitkileri: kapılar geçildi, yayım penceresini bekliyor",
+  "foto_bal_bitkileri: saklı kurulum indirildi (foto_bal_bitkileri-2026-12-31.tar)",
+  "foto_maki_bitkileri: saklı kurulum indirildi (foto_maki_bitkileri-2026-12-31.tar)",
+  "foto_cayir_mera_bitkileri: saklı kurulum indirildi (foto_cayir_mera_bitkileri-2026-12-31.tar)",
+  "foto_sulak_alan_bitkileri: saklı kurulum indirildi (foto_sulak_alan_bitkileri-2026-12-31.tar)",
+  "foto_kumul_bitkileri: saklı kurulum indirildi (foto_kumul_bitkileri-2026-12-31.tar)",
+  "foto_likenler: saklı kurulum indirildi (foto_likenler-2026-12-31.tar)",
+  "foto_egrelti_otlari: saklı kurulum indirildi (foto_egrelti_otlari-2026-12-31.tar)",
+  "gündüz koşusu yalnız hazır kurulumları yükler; kurulum ayrı işte sürüyor",
+  "foto_sogan_bitkileri: günlük yayım sınırına ulaşıldı, yarına kaldı",
+  "foto_bal_bitkileri: set oluşturuldu (özel)",
+  "foto_maki_bitkileri: set oluşturuldu (özel)",
+  "foto_cayir_mera_bitkileri: set oluşturuldu (özel)",
+  "foto_sulak_alan_bitkileri: set oluşturuldu (özel)",
+  "foto_kumul_bitkileri: set oluşturuldu (özel)",
+  "foto_likenler: set oluşturuldu (özel)",
+  "foto_egrelti_otlari: set oluşturuldu (özel)"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 117,

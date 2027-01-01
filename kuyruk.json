@@ -25741,7 +25741,12 @@
   },
   {
    "id": "foto_egrelti_otlari",
-   "durum": "bekliyor"
+   "durum": "bekliyor",
+   "kurulum": {
+    "varlik": "foto_egrelti_otlari-2026-12-31.tar",
+    "zaman": "2027-01-01T04:44:15Z",
+    "goruntu": 8360
+   }
   },
   {
    "id": "foto_yabani_meyveli_calilar",

@@ -26754,11 +26754,12 @@
   },
   {
    "id": "foto_sulak_alan_bitkileri",
-   "durum": "yuklendi",
+   "durum": "hata",
    "kurulum": {
     "varlik": "foto_sulak_alan_bitkileri-2026-12-31.tar",
     "zaman": "2027-01-01T02:55:03Z",
-    "goruntu": 7796
+    "goruntu": 7796,
+    "silindi": "2027-01-01T13:49:13Z"
    },
    "set_id": "01a2d14e-e06e-72d1-a739-ff147e8c6913",
    "set_slug": "sulak-alan-ve-su-bitkileri-tur-tanima-inaturalist",
@@ -27089,7 +27090,8 @@
     "uretim_zamani": "2027-01-01T02:54Z"
    },
    "zamanlar": {
-    "yuklendi": "2027-01-01T13:41:00Z"
+    "yuklendi": "2027-01-01T13:41:00Z",
+    "hata": "2027-01-01T13:49:12Z"
    },
    "surum_id": "01a2d17b-7b19-70b0-bd65-822c5409fedc",
    "item_sayisi": 7794,
@@ -27098,7 +27100,9 @@
     "val": 1509,
     "test": 658,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a2d17b-8c09-70a1-97b8-070a0563a653",
+   "neden": "RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz"
   },
   {
    "id": "foto_kumul_bitkileri",

@@ -22,6 +22,13 @@
    "mesaj": "Tarif başarısız: foto_cayir_mera_bitkileri (RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz)."
   },
   {
+   "id": "2027-01-01T13:49:12Z-hata-foto_sulak_alan_bitkileri",
+   "zaman": "2027-01-01T13:49:12Z",
+   "tur": "hata",
+   "tarif": "foto_sulak_alan_bitkileri",
+   "mesaj": "Tarif başarısız: foto_sulak_alan_bitkileri (RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz)."
+  },
+  {
    "id": "2027-01-01T00:17:15Z-yayimlandi-foto_yarim_kanatlilar",
    "zaman": "2027-01-01T00:17:15Z",
    "tur": "yayimlandi",
@@ -1942,13 +1949,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-19T20:39:02Z-yayimlandi-naip_tenis_kortu",
-   "zaman": "2026-12-19T20:39:02Z",
-   "tur": "yayimlandi",
-   "tarif": "naip_tenis_kortu",
-   "mesaj": "Ek mimari açıldı: naip_tenis_kortu yolo11n-seg (%80.3)."
-  },
-  {
    "id": "2026-12-20T20:22:41Z-basladi-foto_sokan_deniz_canlilari",
    "zaman": "2026-12-20T20:22:41Z",
    "tur": "basladi",
@@ -2360,6 +2360,13 @@
    "tur": "hata",
    "tarif": "foto_cayir_mera_bitkileri",
    "mesaj": "Tarif başarısız: foto_cayir_mera_bitkileri (RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz)."
+  },
+  {
+   "id": "2027-01-01T13:49:12Z-hata-foto_sulak_alan_bitkileri",
+   "zaman": "2027-01-01T13:49:12Z",
+   "tur": "hata",
+   "tarif": "foto_sulak_alan_bitkileri",
+   "mesaj": "Tarif başarısız: foto_sulak_alan_bitkileri (RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz)."
   }
  ]
 }

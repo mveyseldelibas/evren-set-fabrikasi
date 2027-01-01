@@ -1236,16 +1236,23 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2027-01-01T16:24:11Z",
+ "son_calisma": "2027-01-01T17:07:24Z",
  "bu_calismada_yapilanlar": [
   "foto_sogan_bitkileri: kapılar geçildi, yayım penceresini bekliyor",
   "foto_likenler: eğitim yeniden deneniyor (deneme 1)",
   "foto_egrelti_otlari: eğitim yeniden deneniyor (deneme 1)",
   "yüklenmiş setlerin eğitimi: eşzamanlı sınır dolu, sonraki koşu",
   "iyileştirme: boş hak yok (bugün 11, çalışan 0)",
-  "karşılaştırma: boş hak yok (bugün 11, çalışan 0)"
+  "karşılaştırma: boş hak yok (bugün 11, çalışan 0)",
+  "foto_yabani_meyveli_calilar: saklı kurulum indirilemedi (CalledProcessError); yeniden kuruluyor",
+  "foto_yabani_meyveli_calilar: veri kuruluyor",
+  "foto_agac_curukluk_mantarlari: saklı kurulum indirildi (foto_agac_curukluk_mantarlari-2027-01-01.tar)",
+  "foto_sogan_bitkileri: günlük yayım sınırına ulaşıldı, yarına kaldı",
+  "foto_agac_curukluk_mantarlari: set oluşturuldu (özel)"
  ],
- "bu_calismada_hatalar": [],
+ "bu_calismada_hatalar": [
+  "foto_yabani_meyveli_calilar set kaydı: ApiHata set oluşturma: HTTP 409 {\"success\":false,\"error\":{\"code\":\"CONFLICT\",\"message\":\"'yabani-meyveli-agac-ve-calilar-tur-tanim"
+ ],
  "kuyruk_uzunlugu": 117,
  "kalan_tarif": 12,
  "durum_sayilari": {

@@ -26754,7 +26754,7 @@
   },
   {
    "id": "foto_sulak_alan_bitkileri",
-   "durum": "bekliyor",
+   "durum": "yuklendi",
    "kurulum": {
     "varlik": "foto_sulak_alan_bitkileri-2026-12-31.tar",
     "zaman": "2027-01-01T02:55:03Z",
@@ -27087,6 +27087,17 @@
      "kopya": 8
     },
     "uretim_zamani": "2027-01-01T02:54Z"
+   },
+   "zamanlar": {
+    "yuklendi": "2027-01-01T13:41:00Z"
+   },
+   "surum_id": "01a2d17b-7b19-70b0-bd65-822c5409fedc",
+   "item_sayisi": 7794,
+   "bolum_ayari": {
+    "train": 5627,
+    "val": 1509,
+    "test": 658,
+    "unassigned": 0
    }
   },
   {

@@ -1,6 +1,13 @@
 {
  "mesajlar": [
   {
+   "id": "2027-01-01T21:50:54Z-zayif-foto_yabani_meyveli_calilar",
+   "zaman": "2027-01-01T21:50:54Z",
+   "tur": "zayif",
+   "tarif": "foto_yabani_meyveli_calilar",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Yabani Meyveli Ağaç ve Çalılar - Tür Tanıma (iNaturalist) (başarı ölçüsü 0.694 < 0.70)."
+  },
+  {
    "id": "2027-01-01T20:05:48Z-basladi-foto_sulak_alan_bitkileri",
    "zaman": "2027-01-01T20:05:48Z",
    "tur": "basladi",
@@ -2047,13 +2054,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-29T20:31:16Z-basladi-foto_su_bocekleri",
-   "zaman": "2026-12-29T20:31:16Z",
-   "tur": "basladi",
-   "tarif": "foto_su_bocekleri",
-   "mesaj": "Eğitim başladı: Su Böcekleri ve Tatlı Su Omurgasızları - Tür Tanıma (iNaturalist) (4581 öğe, ~2 CR)."
-  },
-  {
    "id": "2026-12-29T20:38:12Z-basladi-foto_kiyi_kuslari",
    "zaman": "2026-12-29T20:38:12Z",
    "tur": "basladi",
@@ -2465,6 +2465,13 @@
    "tur": "basladi",
    "tarif": "foto_agac_curukluk_mantarlari",
    "mesaj": "Eğitim başladı: Ağaç Çürüklük Mantarları (Kent Ağacı Güvenliği) - Tür Tanıma (iNaturalist) (7404 öğe, ~2 CR)."
+  },
+  {
+   "id": "2027-01-01T21:50:54Z-zayif-foto_yabani_meyveli_calilar",
+   "zaman": "2027-01-01T21:50:54Z",
+   "tur": "zayif",
+   "tarif": "foto_yabani_meyveli_calilar",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Yabani Meyveli Ağaç ve Çalılar - Tür Tanıma (iNaturalist) (başarı ölçüsü 0.694 < 0.70)."
   }
  ]
 }

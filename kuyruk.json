@@ -27156,7 +27156,17 @@
    "deneme": 1,
    "is_id": "01a2d2db-bf88-75a0-9bf0-67ad3acdc151",
    "epok": 40,
-   "tahmin_cr": 0.8
+   "tahmin_cr": 0.8,
+   "model_id": "01a2d2e0-9047-7471-ac0d-6664cc583b70",
+   "metrik": {
+    "top1": 0.73956,
+    "top5": 0.93307,
+    "precision": 0.735,
+    "recall": 0.7402,
+    "kapi_olcusu": 0.73956
+   },
+   "cr_gercek": "0.86",
+   "yayina_hazir": true
   },
   {
    "id": "foto_kumul_bitkileri",
@@ -27416,7 +27426,17 @@
    "deneme": 1,
    "is_id": "01a2d2db-e1b0-70c3-aeb9-a795e63da313",
    "epok": 40,
-   "tahmin_cr": 0.8
+   "tahmin_cr": 0.8,
+   "model_id": "01a2d2de-9852-7682-9957-8d258febebb5",
+   "metrik": {
+    "top1": 0.89523,
+    "top5": 0.98276,
+    "precision": 0.8804,
+    "recall": 0.8663,
+    "kapi_olcusu": 0.8663
+   },
+   "cr_gercek": "0.48",
+   "yayina_hazir": true
   },
   {
    "id": "foto_likenler",
@@ -27742,7 +27762,17 @@
    "deneme": 1,
    "is_id": "01a2d2dc-0103-73f1-95e9-5131e0500b41",
    "epok": 40,
-   "tahmin_cr": 0.8
+   "tahmin_cr": 0.8,
+   "model_id": "01a2d2e0-46e7-7030-81ca-f27e2f2e4cca",
+   "metrik": {
+    "top1": 0.74787,
+    "top5": 0.95076,
+    "precision": 0.7368,
+    "recall": 0.7547,
+    "kapi_olcusu": 0.74787
+   },
+   "cr_gercek": "0.76",
+   "yayina_hazir": true
   },
   {
    "id": "foto_egrelti_otlari",
@@ -28114,11 +28144,21 @@
    "deneme": 1,
    "is_id": "01a2d2dc-1d79-7433-b407-1318d5350116",
    "epok": 40,
-   "tahmin_cr": 0.8
+   "tahmin_cr": 0.8,
+   "model_id": "01a2d2e1-7d53-72c0-affc-941f01bf0c9d",
+   "metrik": {
+    "top1": 0.78017,
+    "top5": 0.94938,
+    "precision": 0.769,
+    "recall": 0.7747,
+    "kapi_olcusu": 0.7747
+   },
+   "cr_gercek": "0.96",
+   "yayina_hazir": true
   },
   {
    "id": "foto_yabani_meyveli_calilar",
-   "durum": "egitimde",
+   "durum": "zayif",
    "kurulum": {
     "varlik": "foto_yabani_meyveli_calilar-2027-01-01.tar",
     "zaman": "2027-01-01T12:51:54Z",
@@ -28405,7 +28445,8 @@
    },
    "zamanlar": {
     "yuklendi": "2027-01-01T16:22:25Z",
-    "egitimde": "2027-01-01T20:06:19Z"
+    "egitimde": "2027-01-01T20:06:19Z",
+    "zayif": "2027-01-01T21:50:54Z"
    },
    "surum_id": "01a2d20f-4210-79c1-a42e-6266d328d6dd",
    "item_sayisi": 5894,
@@ -28418,7 +28459,17 @@
    "proje_id": "01a2d2dc-3a1d-7301-ab45-d2d1185a163e",
    "is_id": "01a2d2dc-3f7b-73f3-b18c-ae5c3b081ec4",
    "epok": 40,
-   "tahmin_cr": 0.8
+   "tahmin_cr": 0.8,
+   "model_id": "01a2d2e0-202c-7753-b5a9-fc3ab42e27bd",
+   "metrik": {
+    "top1": 0.70103,
+    "top5": 0.91495,
+    "precision": 0.6887,
+    "recall": 0.6937,
+    "kapi_olcusu": 0.6937
+   },
+   "cr_gercek": "0.69",
+   "neden": "başarı ölçüsü 0.694 < 0.70"
   },
   {
    "id": "foto_agac_curukluk_mantarlari",
@@ -28763,7 +28814,17 @@
    "proje_id": "01a2d2dc-55b5-7640-a648-5ae10def28d3",
    "is_id": "01a2d2df-3de0-7693-a1c3-ac82270b14de",
    "epok": 40,
-   "tahmin_cr": 0.8
+   "tahmin_cr": 0.8,
+   "model_id": "01a2d2e3-7aa6-7b52-8144-dac7d320f2b9",
+   "metrik": {
+    "top1": 0.76491,
+    "top5": 0.95528,
+    "precision": 0.7626,
+    "recall": 0.7606,
+    "kapi_olcusu": 0.7606
+   },
+   "cr_gercek": "0.76",
+   "yayina_hazir": true
   },
   {
    "id": "foto_susleme_kent_bitkileri",

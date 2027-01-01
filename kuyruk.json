@@ -26116,11 +26116,12 @@
   },
   {
    "id": "foto_maki_bitkileri",
-   "durum": "yuklendi",
+   "durum": "hata",
    "kurulum": {
     "varlik": "foto_maki_bitkileri-2026-12-31.tar",
     "zaman": "2027-01-01T00:45:02Z",
-    "goruntu": 5554
+    "goruntu": 5554,
+    "silindi": "2027-01-01T13:20:23Z"
    },
    "set_id": "01a2d14e-dca1-7120-a55e-af97de062580",
    "set_slug": "akdeniz-makisi-ve-frigana-bitkileri-tur-tanima-inaturalist",
@@ -26396,7 +26397,8 @@
     "uretim_zamani": "2027-01-01T00:44Z"
    },
    "zamanlar": {
-    "yuklendi": "2027-01-01T13:12:08Z"
+    "yuklendi": "2027-01-01T13:12:08Z",
+    "hata": "2027-01-01T13:20:22Z"
    },
    "surum_id": "01a2d161-0b79-7f22-a575-6f9f70b1bff0",
    "item_sayisi": 5554,
@@ -26405,7 +26407,9 @@
     "val": 891,
     "test": 639,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a2d161-1d9d-72d0-b7dd-ab998a6813df",
+   "neden": "RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz"
   },
   {
    "id": "foto_cayir_mera_bitkileri",

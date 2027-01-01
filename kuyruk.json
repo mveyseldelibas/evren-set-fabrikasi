@@ -25637,7 +25637,12 @@
   },
   {
    "id": "foto_maki_bitkileri",
-   "durum": "bekliyor"
+   "durum": "bekliyor",
+   "kurulum": {
+    "varlik": "foto_maki_bitkileri-2026-12-31.tar",
+    "zaman": "2027-01-01T00:45:02Z",
+    "goruntu": 5554
+   }
   },
   {
    "id": "foto_cayir_mera_bitkileri",

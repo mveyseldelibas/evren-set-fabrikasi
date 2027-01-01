@@ -24180,10 +24180,27 @@
      "yayina_hazir": true
     },
     "yolo11n-cls": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a2cee7-c256-75e1-b7a9-3583662a3edc",
      "model_adi": "tr-yarim-kanatlilar-inat-yolo11n-cls",
      "zaman": "2027-01-01T01:40:26Z",
+     "tekrar": 0,
+     "model_id": "01a2cf0c-f55a-7291-8134-02ddf771d863",
+     "metrik": {
+      "top1": 0.74108,
+      "top5": 0.9183,
+      "precision": 0.7379,
+      "recall": 0.74,
+      "kapi_olcusu": 0.74
+     },
+     "cr": "0.50",
+     "yayina_hazir": true
+    },
+    "yolo26s-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2d008-1883-7de0-b48e-2a1a4896b42a",
+     "model_adi": "tr-yarim-kanatlilar-inat-yolo26s-cls",
+     "zaman": "2027-01-01T06:55:21Z",
      "tekrar": 0
     }
    }
@@ -24461,10 +24478,27 @@
      "yayina_hazir": true
     },
     "yolo11n-cls": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a2cee7-cdba-7310-a591-52eda195502a",
      "model_adi": "tr-les-sinekleri-inat-yolo11n-cls",
      "zaman": "2027-01-01T01:40:28Z",
+     "tekrar": 0,
+     "model_id": "01a2cf0b-a987-7cd0-bcd0-7ec8bad2502d",
+     "metrik": {
+      "top1": 0.76492,
+      "top5": 0.95298,
+      "precision": 0.7092,
+      "recall": 0.6978,
+      "kapi_olcusu": 0.6978
+     },
+     "cr": "0.29",
+     "yayina_hazir": true
+    },
+    "yolo26s-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2d008-3413-77c2-a83b-6dbb75585f96",
+     "model_adi": "tr-les-sinekleri-inat-yolo26s-cls",
+     "zaman": "2027-01-01T06:55:28Z",
      "tekrar": 0
     }
    }
@@ -24851,6 +24885,11 @@
      "durum": "gecersiz",
      "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
      "zaman": "2027-01-01T01:40:28Z"
+    },
+    "yolo26s-cls": {
+     "durum": "gecersiz",
+     "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
+     "zaman": "2027-01-01T06:55:31Z"
     }
    }
   },
@@ -25083,6 +25122,11 @@
      "durum": "gecersiz",
      "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
      "zaman": "2027-01-01T01:40:29Z"
+    },
+    "yolo26s-cls": {
+     "durum": "gecersiz",
+     "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
+     "zaman": "2027-01-01T06:55:32Z"
     }
    }
   },
@@ -25359,6 +25403,11 @@
      "durum": "gecersiz",
      "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
      "zaman": "2027-01-01T01:40:29Z"
+    },
+    "yolo26s-cls": {
+     "durum": "gecersiz",
+     "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
+     "zaman": "2027-01-01T06:55:34Z"
     }
    }
   },
@@ -25778,6 +25827,22 @@
   },
   {
    "id": "commons_is_makineleri",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "commons_elektronik_cihazlar",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "commons_ozel_gorev_tasitlari",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "commons_bisiklet_motosiklet",
+   "durum": "bekliyor"
+  },
+  {
+   "id": "commons_ev_aletleri",
    "durum": "bekliyor"
   },
   {

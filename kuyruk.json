@@ -26128,7 +26128,8 @@
     "kapi_olcusu": 0.7739
    },
    "cr_gercek": "0.82",
-   "yayina_hazir": true
+   "yayina_hazir": true,
+   "set_acildi": "2027-01-01T20:10:28Z"
   },
   {
    "id": "foto_maki_bitkileri",
@@ -26440,7 +26441,8 @@
     "kapi_olcusu": 0.79237
    },
    "cr_gercek": "0.70",
-   "yayina_hazir": true
+   "yayina_hazir": true,
+   "set_acildi": "2027-01-01T20:10:52Z"
   },
   {
    "id": "foto_cayir_mera_bitkileri",
@@ -26796,7 +26798,8 @@
     "kapi_olcusu": 0.72522
    },
    "cr_gercek": "0.77",
-   "yayina_hazir": true
+   "yayina_hazir": true,
+   "set_acildi": "2027-01-01T20:11:10Z"
   },
   {
    "id": "foto_sulak_alan_bitkileri",

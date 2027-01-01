@@ -26413,7 +26413,7 @@
   },
   {
    "id": "foto_cayir_mera_bitkileri",
-   "durum": "bekliyor",
+   "durum": "yuklendi",
    "kurulum": {
     "varlik": "foto_cayir_mera_bitkileri-2026-12-31.tar",
     "zaman": "2027-01-01T01:21:30Z",
@@ -26735,6 +26735,17 @@
      "indirilemedi": 3
     },
     "uretim_zamani": "2027-01-01T01:21Z"
+   },
+   "zamanlar": {
+    "yuklendi": "2027-01-01T13:26:02Z"
+   },
+   "surum_id": "01a2d16d-c702-72e2-b2da-38f6dbfd8653",
+   "item_sayisi": 6820,
+   "bolum_ayari": {
+    "train": 4613,
+    "val": 1372,
+    "test": 835,
+    "unassigned": 0
    }
   },
   {

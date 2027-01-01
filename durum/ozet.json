@@ -1236,12 +1236,16 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2027-01-01T17:17:03Z",
+ "son_calisma": "2027-01-01T17:17:42Z",
  "bu_calismada_yapilanlar": [
   "foto_sogan_bitkileri: kapılar geçildi, yayım penceresini bekliyor",
   "yüklenmiş setlerin eğitimi: eşzamanlı sınır dolu, sonraki koşu",
   "iyileştirme: boş hak yok (bugün 11, çalışan 0)",
-  "karşılaştırma: boş hak yok (bugün 11, çalışan 0)"
+  "karşılaştırma: boş hak yok (bugün 11, çalışan 0)",
+  "iyileştirme: boş hak yok (bugün 11, çalışan 0)",
+  "karşılaştırma: boş hak yok (bugün 11, çalışan 0)",
+  "foto_sogan_bitkileri: günlük yayım sınırına ulaşıldı, yarına kaldı",
+  "foto_kertenkeleler: günlük model yayım sınırı doldu, başlangıç modeli yarına kaldı"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 117,
@@ -1366,6 +1370,6 @@
    "puan_ilk": 35522
   }
  },
- "kuyruk_uyari_kalan": 19,
+ "kuyruk_uyari_kalan": 11,
  "depo_dolu": false
 }

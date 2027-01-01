@@ -1,6 +1,48 @@
 {
  "mesajlar": [
   {
+   "id": "2027-01-01T20:05:48Z-basladi-foto_sulak_alan_bitkileri",
+   "zaman": "2027-01-01T20:05:48Z",
+   "tur": "basladi",
+   "tarif": "foto_sulak_alan_bitkileri",
+   "mesaj": "Eğitim başladı: Sulak Alan ve Su Bitkileri - Tür Tanıma (iNaturalist) (7794 öğe, ~2 CR)."
+  },
+  {
+   "id": "2027-01-01T20:05:56Z-basladi-foto_kumul_bitkileri",
+   "zaman": "2027-01-01T20:05:56Z",
+   "tur": "basladi",
+   "tarif": "foto_kumul_bitkileri",
+   "mesaj": "Eğitim başladı: Kıyı Kumulu Bitkileri - Tür Tanıma (iNaturalist) (3913 öğe, ~2 CR)."
+  },
+  {
+   "id": "2027-01-01T20:06:05Z-basladi-foto_likenler",
+   "zaman": "2027-01-01T20:06:05Z",
+   "tur": "basladi",
+   "tarif": "foto_likenler",
+   "mesaj": "Eğitim başladı: Likenler (Hava Kalitesi Göstergesi) - Tür Tanıma (iNaturalist) (6516 öğe, ~2 CR)."
+  },
+  {
+   "id": "2027-01-01T20:06:12Z-basladi-foto_egrelti_otlari",
+   "zaman": "2027-01-01T20:06:12Z",
+   "tur": "basladi",
+   "tarif": "foto_egrelti_otlari",
+   "mesaj": "Eğitim başladı: Eğrelti Otları ve Karayosunları - Tür Tanıma (iNaturalist) (8359 öğe, ~2 CR)."
+  },
+  {
+   "id": "2027-01-01T20:06:19Z-basladi-foto_yabani_meyveli_calilar",
+   "zaman": "2027-01-01T20:06:19Z",
+   "tur": "basladi",
+   "tarif": "foto_yabani_meyveli_calilar",
+   "mesaj": "Eğitim başladı: Yabani Meyveli Ağaç ve Çalılar - Tür Tanıma (iNaturalist) (5894 öğe, ~2 CR)."
+  },
+  {
+   "id": "2027-01-01T20:09:37Z-basladi-foto_agac_curukluk_mantarlari",
+   "zaman": "2027-01-01T20:09:37Z",
+   "tur": "basladi",
+   "tarif": "foto_agac_curukluk_mantarlari",
+   "mesaj": "Eğitim başladı: Ağaç Çürüklük Mantarları (Kent Ağacı Güvenliği) - Tür Tanıma (iNaturalist) (7404 öğe, ~2 CR)."
+  },
+  {
    "id": "2027-01-01T19:53:12Z-basladi-foto_bal_bitkileri",
    "zaman": "2027-01-01T19:53:12Z",
    "tur": "basladi",
@@ -2005,48 +2047,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-28T22:29:08Z-zayif-foto_kertenkeleler",
-   "zaman": "2026-12-28T22:29:08Z",
-   "tur": "zayif",
-   "tarif": "foto_kertenkeleler",
-   "mesaj": "Zayıf kaldı, gizli tutuldu: Kertenkeleler ve Kertenkele Benzeri Sürüngenler - Tür Tanıma (iNaturalist) (başarı ölçüsü 0.437 < 0.50)."
-  },
-  {
-   "id": "2026-12-28T22:29:15Z-zayif-foto_deniz_kuslari",
-   "zaman": "2026-12-28T22:29:15Z",
-   "tur": "zayif",
-   "tarif": "foto_deniz_kuslari",
-   "mesaj": "Zayıf kaldı, gizli tutuldu: Deniz Kuşları - Tür Tanıma (iNaturalist) (başarı ölçüsü 0.483 < 0.50)."
-  },
-  {
-   "id": "2026-12-29T00:17:51Z-iyilesti-foto_deniz_kuslari",
-   "zaman": "2026-12-29T00:17:51Z",
-   "tur": "iyilesti",
-   "tarif": "foto_deniz_kuslari",
-   "mesaj": "İyileştirme kapıyı geçti: Deniz Kuşları - Tür Tanıma (iNaturalist) (%51.9); yayım penceresini bekliyor."
-  },
-  {
-   "id": "2026-12-29T07:08:00Z-iyilesti-foto_deniz_kuslari",
-   "zaman": "2026-12-29T07:08:00Z",
-   "tur": "iyilesti",
-   "tarif": "foto_deniz_kuslari",
-   "mesaj": "Karşılaştırmada kapı geçildi: Deniz Kuşları - Tür Tanıma (iNaturalist) (yolo26s-cls, %52.2); yayım penceresini bekliyor."
-  },
-  {
-   "id": "2026-12-29T20:25:26Z-yayimlandi-foto_bitki_hastaliklari",
-   "zaman": "2026-12-29T20:25:26Z",
-   "tur": "yayimlandi",
-   "tarif": "foto_bitki_hastaliklari",
-   "mesaj": "Yayımlandı: Bitki Hastalık Belirtileri ve Galleri - Tür Tanıma (iNaturalist) (ölçü %74.7, 5934 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-bitki-hastalik-gal-inat-yolo11s-cls"
-  },
-  {
-   "id": "2026-12-29T20:25:48Z-yayimlandi-foto_deniz_kuslari",
-   "zaman": "2026-12-29T20:25:48Z",
-   "tur": "yayimlandi",
-   "tarif": "foto_deniz_kuslari",
-   "mesaj": "Yayımlandı: Deniz Kuşları - Tür Tanıma (iNaturalist) (ölçü %52.2, 4700 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-deniz-kuslari-inat-yolo26s-cls"
-  },
-  {
    "id": "2026-12-29T20:31:16Z-basladi-foto_su_bocekleri",
    "zaman": "2026-12-29T20:31:16Z",
    "tur": "basladi",
@@ -2423,6 +2423,48 @@
    "tur": "basladi",
    "tarif": "foto_cayir_mera_bitkileri",
    "mesaj": "Eğitim başladı: Çayır ve Mera Bitkileri - Tür Tanıma (iNaturalist) (6820 öğe, ~2 CR)."
+  },
+  {
+   "id": "2027-01-01T20:05:48Z-basladi-foto_sulak_alan_bitkileri",
+   "zaman": "2027-01-01T20:05:48Z",
+   "tur": "basladi",
+   "tarif": "foto_sulak_alan_bitkileri",
+   "mesaj": "Eğitim başladı: Sulak Alan ve Su Bitkileri - Tür Tanıma (iNaturalist) (7794 öğe, ~2 CR)."
+  },
+  {
+   "id": "2027-01-01T20:05:56Z-basladi-foto_kumul_bitkileri",
+   "zaman": "2027-01-01T20:05:56Z",
+   "tur": "basladi",
+   "tarif": "foto_kumul_bitkileri",
+   "mesaj": "Eğitim başladı: Kıyı Kumulu Bitkileri - Tür Tanıma (iNaturalist) (3913 öğe, ~2 CR)."
+  },
+  {
+   "id": "2027-01-01T20:06:05Z-basladi-foto_likenler",
+   "zaman": "2027-01-01T20:06:05Z",
+   "tur": "basladi",
+   "tarif": "foto_likenler",
+   "mesaj": "Eğitim başladı: Likenler (Hava Kalitesi Göstergesi) - Tür Tanıma (iNaturalist) (6516 öğe, ~2 CR)."
+  },
+  {
+   "id": "2027-01-01T20:06:12Z-basladi-foto_egrelti_otlari",
+   "zaman": "2027-01-01T20:06:12Z",
+   "tur": "basladi",
+   "tarif": "foto_egrelti_otlari",
+   "mesaj": "Eğitim başladı: Eğrelti Otları ve Karayosunları - Tür Tanıma (iNaturalist) (8359 öğe, ~2 CR)."
+  },
+  {
+   "id": "2027-01-01T20:06:19Z-basladi-foto_yabani_meyveli_calilar",
+   "zaman": "2027-01-01T20:06:19Z",
+   "tur": "basladi",
+   "tarif": "foto_yabani_meyveli_calilar",
+   "mesaj": "Eğitim başladı: Yabani Meyveli Ağaç ve Çalılar - Tür Tanıma (iNaturalist) (5894 öğe, ~2 CR)."
+  },
+  {
+   "id": "2027-01-01T20:09:37Z-basladi-foto_agac_curukluk_mantarlari",
+   "zaman": "2027-01-01T20:09:37Z",
+   "tur": "basladi",
+   "tarif": "foto_agac_curukluk_mantarlari",
+   "mesaj": "Eğitim başladı: Ağaç Çürüklük Mantarları (Kent Ağacı Güvenliği) - Tür Tanıma (iNaturalist) (7404 öğe, ~2 CR)."
   }
  ]
 }

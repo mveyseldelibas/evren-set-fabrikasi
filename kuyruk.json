@@ -26118,7 +26118,17 @@
    "deneme": 1,
    "is_id": "01a2d2d0-37bb-7b42-9a55-1183c8a2f567",
    "epok": 40,
-   "tahmin_cr": 0.8
+   "tahmin_cr": 0.8,
+   "model_id": "01a2d2d4-d4fa-7613-8ec3-b2d9273872fb",
+   "metrik": {
+    "top1": 0.77785,
+    "top5": 0.93953,
+    "precision": 0.7679,
+    "recall": 0.7739,
+    "kapi_olcusu": 0.7739
+   },
+   "cr_gercek": "0.82",
+   "yayina_hazir": true
   },
   {
    "id": "foto_maki_bitkileri",
@@ -26420,7 +26430,17 @@
    "deneme": 1,
    "is_id": "01a2d2d0-6eb9-77f3-a68f-3e6883c53861",
    "epok": 40,
-   "tahmin_cr": 0.8
+   "tahmin_cr": 0.8,
+   "model_id": "01a2d2d4-5cc4-7712-9e5f-f4488d16cbbe",
+   "metrik": {
+    "top1": 0.79237,
+    "top5": 0.95174,
+    "precision": 0.798,
+    "recall": 0.7963,
+    "kapi_olcusu": 0.79237
+   },
+   "cr_gercek": "0.70",
+   "yayina_hazir": true
   },
   {
    "id": "foto_cayir_mera_bitkileri",
@@ -26766,11 +26786,21 @@
    "deneme": 1,
    "is_id": "01a2d2d0-a0d0-7dd3-a377-80c045224a14",
    "epok": 40,
-   "tahmin_cr": 0.8
+   "tahmin_cr": 0.8,
+   "model_id": "01a2d2d4-f981-75d3-81b6-ff3bd223242e",
+   "metrik": {
+    "top1": 0.72522,
+    "top5": 0.93003,
+    "precision": 0.7296,
+    "recall": 0.7294,
+    "kapi_olcusu": 0.72522
+   },
+   "cr_gercek": "0.77",
+   "yayina_hazir": true
   },
   {
    "id": "foto_sulak_alan_bitkileri",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "kurulum": {
     "varlik": "foto_sulak_alan_bitkileri-2026-12-31.tar",
     "zaman": "2027-01-01T02:55:03Z",
@@ -27107,7 +27137,8 @@
    },
    "zamanlar": {
     "yuklendi": "2027-01-01T14:27:47Z",
-    "hata": "2027-01-01T13:49:12Z"
+    "hata": "2027-01-01T13:49:12Z",
+    "egitimde": "2027-01-01T20:05:48Z"
    },
    "surum_id": "01a2d17b-7b19-70b0-bd65-822c5409fedc",
    "item_sayisi": 7794,
@@ -27119,11 +27150,14 @@
    },
    "proje_id": "01a2d17b-8c09-70a1-97b8-070a0563a653",
    "neden": "RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz",
-   "deneme": 1
+   "deneme": 1,
+   "is_id": "01a2d2db-bf88-75a0-9bf0-67ad3acdc151",
+   "epok": 40,
+   "tahmin_cr": 0.8
   },
   {
    "id": "foto_kumul_bitkileri",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "kurulum": {
     "varlik": "foto_kumul_bitkileri-2026-12-31.tar",
     "zaman": "2027-01-01T02:56:53Z",
@@ -27363,7 +27397,8 @@
    },
    "zamanlar": {
     "yuklendi": "2027-01-01T14:27:47Z",
-    "hata": "2027-01-01T14:00:00Z"
+    "hata": "2027-01-01T14:00:00Z",
+    "egitimde": "2027-01-01T20:05:56Z"
    },
    "surum_id": "01a2d185-65a9-7792-a7ba-8a1cc1ea1696",
    "item_sayisi": 3913,
@@ -27375,11 +27410,14 @@
    },
    "proje_id": "01a2d185-7492-78b0-81c6-2df6ff42cc9a",
    "neden": "RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz",
-   "deneme": 1
+   "deneme": 1,
+   "is_id": "01a2d2db-e1b0-70c3-aeb9-a795e63da313",
+   "epok": 40,
+   "tahmin_cr": 0.8
   },
   {
    "id": "foto_likenler",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "kurulum": {
     "varlik": "foto_likenler-2026-12-31.tar",
     "zaman": "2027-01-01T03:01:45Z",
@@ -27685,7 +27723,8 @@
    },
    "zamanlar": {
     "yuklendi": "2027-01-01T16:23:59Z",
-    "hata": "2027-01-01T14:12:32Z"
+    "hata": "2027-01-01T14:12:32Z",
+    "egitimde": "2027-01-01T20:06:05Z"
    },
    "surum_id": "01a2d190-db37-7740-bb39-defc770e8436",
    "item_sayisi": 6516,
@@ -27697,11 +27736,14 @@
    },
    "proje_id": "01a2d190-ecdb-7993-9b5b-f5121074761c",
    "neden": "RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz",
-   "deneme": 1
+   "deneme": 1,
+   "is_id": "01a2d2dc-0103-73f1-95e9-5131e0500b41",
+   "epok": 40,
+   "tahmin_cr": 0.8
   },
   {
    "id": "foto_egrelti_otlari",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "kurulum": {
     "varlik": "foto_egrelti_otlari-2026-12-31.tar",
     "zaman": "2027-01-01T04:44:15Z",
@@ -28053,7 +28095,8 @@
    },
    "zamanlar": {
     "yuklendi": "2027-01-01T16:23:59Z",
-    "hata": "2027-01-01T14:26:10Z"
+    "hata": "2027-01-01T14:26:10Z",
+    "egitimde": "2027-01-01T20:06:12Z"
    },
    "surum_id": "01a2d19d-5344-7091-b0e2-9de85d510f44",
    "item_sayisi": 8359,
@@ -28065,11 +28108,14 @@
    },
    "proje_id": "01a2d19d-66b8-7f63-90ee-968cfe501f1f",
    "neden": "RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz",
-   "deneme": 1
+   "deneme": 1,
+   "is_id": "01a2d2dc-1d79-7433-b407-1318d5350116",
+   "epok": 40,
+   "tahmin_cr": 0.8
   },
   {
    "id": "foto_yabani_meyveli_calilar",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "kurulum": {
     "varlik": "foto_yabani_meyveli_calilar-2027-01-01.tar",
     "zaman": "2027-01-01T12:51:54Z",
@@ -28355,7 +28401,8 @@
     "uretim_zamani": "2027-01-01T12:51Z"
    },
    "zamanlar": {
-    "yuklendi": "2027-01-01T16:22:25Z"
+    "yuklendi": "2027-01-01T16:22:25Z",
+    "egitimde": "2027-01-01T20:06:19Z"
    },
    "surum_id": "01a2d20f-4210-79c1-a42e-6266d328d6dd",
    "item_sayisi": 5894,
@@ -28364,11 +28411,15 @@
     "val": 1164,
     "test": 469,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a2d2dc-3a1d-7301-ab45-d2d1185a163e",
+   "is_id": "01a2d2dc-3f7b-73f3-b18c-ae5c3b081ec4",
+   "epok": 40,
+   "tahmin_cr": 0.8
   },
   {
    "id": "foto_agac_curukluk_mantarlari",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "kurulum": {
     "varlik": "foto_agac_curukluk_mantarlari-2027-01-01.tar",
     "zaman": "2027-01-01T12:57:39Z",
@@ -28695,7 +28746,8 @@
     "uretim_zamani": "2027-01-01T12:57Z"
    },
    "zamanlar": {
-    "yuklendi": "2027-01-01T17:13:59Z"
+    "yuklendi": "2027-01-01T17:13:59Z",
+    "egitimde": "2027-01-01T20:09:37Z"
    },
    "surum_id": "01a2d23e-784d-7421-b817-cddc8426c8d9",
    "item_sayisi": 7404,
@@ -28704,7 +28756,11 @@
     "val": 1744,
     "test": 947,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a2d2dc-55b5-7640-a648-5ae10def28d3",
+   "is_id": "01a2d2df-3de0-7693-a1c3-ac82270b14de",
+   "epok": 40,
+   "tahmin_cr": 0.8
   },
   {
    "id": "foto_susleme_kent_bitkileri",

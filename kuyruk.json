@@ -25756,7 +25756,7 @@
   },
   {
    "id": "foto_bal_bitkileri",
-   "durum": "bekliyor",
+   "durum": "yuklendi",
    "kurulum": {
     "varlik": "foto_bal_bitkileri-2026-12-31.tar",
     "zaman": "2027-01-01T00:41:56Z",
@@ -26097,6 +26097,17 @@
      "indirilemedi": 2
     },
     "uretim_zamani": "2027-01-01T00:41Z"
+   },
+   "zamanlar": {
+    "yuklendi": "2027-01-01T12:57:41Z"
+   },
+   "surum_id": "01a2d153-d371-74a2-9f52-f6dfc1b0155b",
+   "item_sayisi": 7631,
+   "bolum_ayari": {
+    "train": 5367,
+    "val": 1571,
+    "test": 693,
+    "unassigned": 0
    }
   },
   {

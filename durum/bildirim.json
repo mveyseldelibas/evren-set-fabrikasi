@@ -1977,34 +1977,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-29T20:38:12Z-basladi-foto_kiyi_kuslari",
-   "zaman": "2026-12-29T20:38:12Z",
-   "tur": "basladi",
-   "tarif": "foto_kiyi_kuslari",
-   "mesaj": "Eğitim başladı: Kıyı ve Çamur Kuşları (Yağmurcunlar) - Tür Tanıma (iNaturalist) (6068 öğe, ~2 CR)."
-  },
-  {
-   "id": "2027-01-01T14:12:32Z-hata-foto_likenler",
-   "zaman": "2027-01-01T14:12:32Z",
-   "tur": "hata",
-   "tarif": "foto_likenler",
-   "mesaj": "Tarif başarısız: foto_likenler (RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz)."
-  },
-  {
-   "id": "2026-12-29T20:55:02Z-basladi-foto_kir_orman_kuslari",
-   "zaman": "2026-12-29T20:55:02Z",
-   "tur": "basladi",
-   "tarif": "foto_kir_orman_kuslari",
-   "mesaj": "Eğitim başladı: Kır, Bozkır ve Orman Kuşları - Tür Tanıma (iNaturalist) (13825 öğe, ~2 CR)."
-  },
-  {
-   "id": "2026-12-24T20:26:27Z-yayimlandi-foto_faydali_bocekler",
-   "zaman": "2026-12-24T20:26:27Z",
-   "tur": "yayimlandi",
-   "tarif": "foto_faydali_bocekler",
-   "mesaj": "Yayımlandı: Faydalı Böcekler ve Doğal Düşmanlar - Tür Tanıma (iNaturalist) (ölçü %81.5, 5035 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-faydali-bocekler-inat-yolo11s-cls"
-  },
-  {
    "id": "2026-12-26T20:54:08Z-hata-foto_sert_kabuklu_yumusakca",
    "zaman": "2026-12-26T20:54:08Z",
    "tur": "hata",
@@ -2395,6 +2367,34 @@
    "tur": "basladi",
    "tarif": "foto_tibbi_aromatik",
    "mesaj": "Eğitim başladı: Tıbbi ve Aromatik Bitkiler - Tür Tanıma (iNaturalist) (7013 öğe, ~2 CR)."
+  },
+  {
+   "id": "2026-12-23T20:36:46Z-basladi-foto_tozlayicilar",
+   "zaman": "2026-12-23T20:36:46Z",
+   "tur": "basladi",
+   "tarif": "foto_tozlayicilar",
+   "mesaj": "Eğitim başladı: Arılar ve Tozlayıcı Böcekler - Tür Tanıma (iNaturalist) (5206 öğe, ~2 CR)."
+  },
+  {
+   "id": "2026-12-28T22:29:08Z-zayif-foto_kertenkeleler",
+   "zaman": "2026-12-28T22:29:08Z",
+   "tur": "zayif",
+   "tarif": "foto_kertenkeleler",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Kertenkeleler ve Kertenkele Benzeri Sürüngenler - Tür Tanıma (iNaturalist) (başarı ölçüsü 0.437 < 0.50)."
+  },
+  {
+   "id": "2026-12-28T22:29:15Z-zayif-foto_deniz_kuslari",
+   "zaman": "2026-12-28T22:29:15Z",
+   "tur": "zayif",
+   "tarif": "foto_deniz_kuslari",
+   "mesaj": "Zayıf kaldı, gizli tutuldu: Deniz Kuşları - Tür Tanıma (iNaturalist) (başarı ölçüsü 0.483 < 0.50)."
+  },
+  {
+   "id": "2026-12-29T00:17:51Z-iyilesti-foto_deniz_kuslari",
+   "zaman": "2026-12-29T00:17:51Z",
+   "tur": "iyilesti",
+   "tarif": "foto_deniz_kuslari",
+   "mesaj": "İyileştirme kapıyı geçti: Deniz Kuşları - Tür Tanıma (iNaturalist) (%51.9); yayım penceresini bekliyor."
   }
  ]
 }

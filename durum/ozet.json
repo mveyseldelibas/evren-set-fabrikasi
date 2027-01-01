@@ -1236,7 +1236,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2027-01-01T16:22:30Z",
+ "son_calisma": "2027-01-01T16:22:44Z",
  "bu_calismada_yapilanlar": [
   "foto_sogan_bitkileri: kapılar geçildi, yayım penceresini bekliyor",
   "foto_bal_bitkileri: eğitim yeniden deneniyor (deneme 1)",
@@ -1258,7 +1258,11 @@
   "foto_sogan_bitkileri: günlük yayım sınırına ulaşıldı, yarına kaldı",
   "foto_yabani_meyveli_calilar: ZIP yükleme bitti",
   "yükleme doğrulandı: platform {'train': 4261, 'validation': 1164, 'test': 469}, yerel {'train': 4262, 'val': 1164, 'test': 469}, etiketsiz 0",
-  "foto_yabani_meyveli_calilar: eğitim sırası dolu; eğitim sonraki koşuda başlar"
+  "foto_yabani_meyveli_calilar: eğitim sırası dolu; eğitim sonraki koşuda başlar",
+  "iyileştirme: boş hak yok (bugün 11, çalışan 0)",
+  "karşılaştırma: boş hak yok (bugün 11, çalışan 0)",
+  "foto_sogan_bitkileri: günlük yayım sınırına ulaşıldı, yarına kaldı",
+  "foto_kertenkeleler: günlük model yayım sınırı doldu, başlangıç modeli yarına kaldı"
  ],
  "bu_calismada_hatalar": [
   "foto_egrelti_otlari: ApiHata sürüm oluşturma: HTTP 409 {\"success\":false,\"error\":{\"code\":\"CONFLICT\",\"message\":\"'v1.0' versiyonu zaten mevcut\",\"details\":null,\"request_id\":\"a73258b4-47d3-4c19-8452-abf2d5c0e7ba\"}}"
@@ -1385,6 +1389,6 @@
    "puan_ilk": 35522
   }
  },
- "kuyruk_uyari_kalan": 19,
+ "kuyruk_uyari_kalan": 11,
  "depo_dolu": false
 }

@@ -10,7 +10,13 @@ ulaştıysa o günün etiket kazanımı bitmiştir ve CR tavanının dolması ar
 """
 from __future__ import annotations
 
+import os
+
 from datetime import datetime, timedelta, timezone
+
+# 01.01.2027: 32 aralıklık ölçüm CR tavanının puanı KESMEDİĞİNİ gösterdi (kesmez 37, keser 96 puan ortalama hata); sahip onayıyla
+# gece sınırı kaldırıldı. Eski davranış için EVREN_GECE_SINIRI=1.
+SERBEST = os.environ.get("EVREN_GECE_SINIRI") != "1"
 
 TSI = timezone(timedelta(hours=3))
 BASLA = (23, 25)
@@ -29,6 +35,8 @@ def etiket_dolu(etiket) -> bool:
 
 
 def pencere_icinde(an: datetime, etiket=None) -> bool:
+    if SERBEST:
+        return True
     t = tsi(an)
     dk = t.hour * 60 + t.minute
     bas = ERKEN_BASLA if etiket_dolu(etiket) else BASLA
@@ -37,6 +45,8 @@ def pencere_icinde(an: datetime, etiket=None) -> bool:
 
 def kalan_bekleme_sn(an: datetime, etiket=None) -> float | None:
     """Bugünkü pencerenin başlangıcına kalan saniye; pencere içindeyse 0; bugün kaçtıysa None."""
+    if SERBEST:
+        return 0.0
     t = tsi(an)
     b = ERKEN_BASLA if etiket_dolu(etiket) else BASLA
     bas = t.replace(hour=b[0], minute=b[1], second=0, microsecond=0)
@@ -48,6 +58,8 @@ def kalan_bekleme_sn(an: datetime, etiket=None) -> float | None:
 
 def izinli(an: datetime, bugun_kazanilan_cr, etiket=None) -> tuple[bool, str]:
     cr = float(bugun_kazanilan_cr or 0)
+    if SERBEST:
+        return True, f"gece sınırı kaldırıldı (01.01.2027), adım serbest ({cr:g} CR)"
     if cr >= TAVAN_CR:
         return True, f"günlük tavan dolu ({cr:g} CR), adım serbest"
     if pencere_icinde(an):

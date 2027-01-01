@@ -23,20 +23,20 @@ HATA = {"FAILED", "ERROR", "CANCELLED", "CANCELED"}
 CALISAN = {"QUEUED", "PENDING", "RUNNING", "STARTING", "PROVISIONING", "IN_PROGRESS"}
 
 
-def _tsi_gun(s: str) -> str:
+def _gun(s: str) -> str:
     try:
         t = datetime.fromisoformat(str(s).replace("Z", "+00:00"))
     except ValueError:
         return ""
-    return (t.astimezone(timezone.utc) + timedelta(hours=3)).date().isoformat()
+    return t.astimezone(timezone.utc).date().isoformat()
 
 
 def is_durumu(api) -> tuple[int, int]:
-    """(bugün TSİ'de başlayan eğitim, şu an çalışan eğitim)"""
+    """(bugün UTC'de (haklar 03:00 TSİ'de sıfırlanır) başlayan eğitim, şu an çalışan eğitim)"""
     j = api._tamam(api._iste("GET", "/training/jobs", headers=api.h, params={"limit": 80}), "eğitim listesi").json()
     J = j.get("items", j) if isinstance(j, dict) else j
-    bugun = (datetime.now(timezone.utc) + timedelta(hours=3)).date().isoformat()
-    return (sum(1 for x in J if _tsi_gun(x.get("created_at", "")) == bugun),
+    bugun = datetime.now(timezone.utc).date().isoformat()
+    return (sum(1 for x in J if _gun(x.get("created_at", "")) == bugun),
             sum(1 for x in J if str(x.get("status", "")).upper() in CALISAN))
 
 

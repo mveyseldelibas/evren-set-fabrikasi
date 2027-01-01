@@ -95,9 +95,9 @@ class EvrenApi:
 
     # -- ödül/kota -----------------------------------------------------------------------
     def bugun_model_yayin(self) -> int:
-        """Bugün (TSİ) platformda kaç model.publish olayı oldu: puan tavanı (günde 10) fabrika dışı yayımları da sayar."""
+        """Bugün (UTC günü; haklar 03:00 TSİ'de sıfırlanır) platformda kaç model.publish olayı oldu: puan tavanı (günde 10) fabrika dışı yayımları da sayar."""
         from datetime import datetime, timedelta, timezone
-        tsi = timezone(timedelta(hours=3)); bas = datetime.now(tsi).replace(hour=0, minute=0, second=0, microsecond=0)
+        bas = datetime.now(timezone.utc).replace(hour=0, minute=0, second=0, microsecond=0)
         n, gor = 0, set()
         for sayfa in range(1, 40):
             r = self._tamam(self._iste("GET", "/activity-feed", headers=self.h, params={"page": sayfa, "page_size": 100}), "etkinlik akışı")

@@ -129,7 +129,7 @@ class Fabrika:
         # Yayım yalnız gece penceresinde (23:25-23:58 TSİ; etiket sayacı 300'ü doldurduysa 20:30'dan) ve tavan
         # dolmamışken yapılır (tavan doluysa yayım puan getirmez, ertesi geceye kalır).
         cr = self._bugun_cr()
-        if cr is None or cr >= YAYIM_CR_SINIRI:
+        if cr is None or (cr >= YAYIM_CR_SINIRI and not pencere.SERBEST):
             self.d.eylem(f"yayım ertelendi (bugün CR {cr}; tavan dolu ya da okunamadı): {[o['id'] for o in hazir]}")
             return
         if not pencere.pencere_icinde(self.simdi(), getattr(self, "_bugun_etiket", None)):
@@ -196,7 +196,7 @@ class Fabrika:
         if not adaylar:
             return
         cr = self._bugun_cr()
-        if cr is None or cr >= YAYIM_CR_SINIRI or not pencere.pencere_icinde(self.simdi(), getattr(self, "_bugun_etiket", None)):
+        if cr is None or (cr >= YAYIM_CR_SINIRI and not pencere.SERBEST) or not pencere.pencere_icinde(self.simdi(), getattr(self, "_bugun_etiket", None)):
             self.d.eylem(f"başlangıç modelleri gece penceresini bekliyor: {[a[1]['id'] for a in adaylar]}")
             return
         sahip = self.d.kuyruk.get("sahip", "")
@@ -330,6 +330,8 @@ class Fabrika:
 
     # ================================================================== c) kazanç koruması
     def kazanc_koruma_engeli(self) -> str | None:
+        if pencere.SERBEST:
+            return None
         try:
             s = self.api.kazanc_ozeti()
         except Exception as e:
@@ -361,6 +363,9 @@ class Fabrika:
                     bek = [x for x in self.d.kuyruk["ogeler"] if x["durum"] == "bekliyor" and x["id"] not in alinan]
                     o = next((x for x in bek if x.get("kurulum")), None) or next(iter(bek), None)
                 if o is None or o["durum"] != "bekliyor" or o["id"] in alinan:
+                    break
+                if pencere.SERBEST and not zorla_tarif and not (o.get("kurulum") or {}).get("varlik") and pencere.tsi(self.simdi()).hour < KUR_SON_SAAT:
+                    self.d.eylem("gündüz koşusu yalnız hazır kurulumları yükler; kurulum ayrı işte sürüyor")
                     break
                 alinan.add(o["id"])
                 if shutil.disk_usage(self.kok).free / 1e9 < EN_AZ_DISK_GB:

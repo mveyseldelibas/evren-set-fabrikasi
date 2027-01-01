@@ -15,7 +15,10 @@ on:
   push:
     branches: [main]
     paths: ["tetik/**"]     # dış rutin her gece buraya bir tetik dosyası iter (cron tek başına güvenilmedi)
-  schedule:
+  schedule:                # 01.01.2027: gece sınırı kalktı; gündüz koşuları hazır kurulumları yükler, yayımlar
+    - cron: "20 4 * * *"
+    - cron: "20 8 * * *"
+    - cron: "20 12 * * *"
     - cron: "30 15 * * *"   # yedek (18:30 TSİ): önce günün setleri kurulur, 20:30/23:25 TSİ penceresinde yüklenir
 
 concurrency:

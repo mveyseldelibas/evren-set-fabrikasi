@@ -245,7 +245,7 @@ def yayimla(f) -> None:
         return
     hazir.sort(key=lambda a: _yayim_onceligi(*a))
     cr = f._bugun_cr()
-    if cr is None or cr >= 100 or not pencere.pencere_icinde(f.simdi(), getattr(f, "_bugun_etiket", None)):
+    if cr is None or (cr >= 100 and not pencere.SERBEST) or not pencere.pencere_icinde(f.simdi(), getattr(f, "_bugun_etiket", None)):
         f.d.eylem(f"karşılaştırma yayımı gece penceresini bekliyor: {[o['id'] + ':' + m for o, m, _ in hazir]}")
         return
     try:

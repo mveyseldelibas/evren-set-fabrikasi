@@ -24163,10 +24163,27 @@
      "yayina_hazir": true
     },
     "yolov8s-cls": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a2ceb0-f2d5-7b81-9e32-8f802d91a172",
      "model_adi": "tr-yarim-kanatlilar-inat-yolov8s-cls",
      "zaman": "2027-01-01T00:40:34Z",
+     "tekrar": 0,
+     "model_id": "01a2ceb4-fd8f-7860-b73a-20e726edf940",
+     "metrik": {
+      "top1": 0.78711,
+      "top5": 0.93786,
+      "precision": 0.7889,
+      "recall": 0.7842,
+      "kapi_olcusu": 0.7842
+     },
+     "cr": "0.72",
+     "yayina_hazir": true
+    },
+    "yolo11n-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2cee7-c256-75e1-b7a9-3583662a3edc",
+     "model_adi": "tr-yarim-kanatlilar-inat-yolo11n-cls",
+     "zaman": "2027-01-01T01:40:26Z",
      "tekrar": 0
     }
    }
@@ -24427,10 +24444,27 @@
      "yayina_hazir": true
     },
     "yolov8s-cls": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a2ceb1-079a-7d20-a083-1363369ec139",
      "model_adi": "tr-les-sinekleri-inat-yolov8s-cls",
      "zaman": "2027-01-01T00:40:39Z",
+     "tekrar": 0,
+     "model_id": "01a2ceb2-dc3e-7ec2-a2a0-21af180627e5",
+     "metrik": {
+      "top1": 0.8047,
+      "top5": 0.9566,
+      "precision": 0.7734,
+      "recall": 0.7629,
+      "kapi_olcusu": 0.7629
+     },
+     "cr": "0.28",
+     "yayina_hazir": true
+    },
+    "yolo11n-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2cee7-cdba-7310-a591-52eda195502a",
+     "model_adi": "tr-les-sinekleri-inat-yolo11n-cls",
+     "zaman": "2027-01-01T01:40:28Z",
      "tekrar": 0
     }
    }
@@ -24797,11 +24831,26 @@
      "yayina_hazir": true
     },
     "yolov8s-cls": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a2ceb1-1912-7493-9eed-d575f3a10952",
      "model_adi": "tr-deniz-omurgasizlari-inat-yolov8s-cls",
      "zaman": "2027-01-01T00:40:43Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "model_id": "01a2ceb3-3971-75d1-a34b-742db666b7f7",
+     "metrik": {
+      "top1": 0.82477,
+      "top5": 0.96073,
+      "precision": 0.8096,
+      "recall": 0.7843,
+      "kapi_olcusu": 0.7843
+     },
+     "cr": "0.33",
+     "yayina_hazir": true
+    },
+    "yolo11n-cls": {
+     "durum": "gecersiz",
+     "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
+     "zaman": "2027-01-01T01:40:28Z"
     }
    }
   },
@@ -25029,6 +25078,11 @@
      "durum": "gecersiz",
      "neden": "['Son 1 saat içinde en fazla 10 eğitim işi başlatılabilir (şu an 10). Lütfen daha sonra tekrar deneyin.']",
      "zaman": "2027-01-01T00:40:46Z"
+    },
+    "yolo11n-cls": {
+     "durum": "gecersiz",
+     "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
+     "zaman": "2027-01-01T01:40:29Z"
     }
    }
   },
@@ -25300,6 +25354,11 @@
      "durum": "gecersiz",
      "neden": "['Son 1 saat içinde en fazla 10 eğitim işi başlatılabilir (şu an 10). Lütfen daha sonra tekrar deneyin.']",
      "zaman": "2027-01-01T00:40:49Z"
+    },
+    "yolo11n-cls": {
+     "durum": "gecersiz",
+     "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
+     "zaman": "2027-01-01T01:40:29Z"
     }
    }
   },

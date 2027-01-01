@@ -1236,15 +1236,15 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2027-01-01T00:41:04Z",
+ "son_calisma": "2027-01-01T01:40:32Z",
  "bu_calismada_yapilanlar": [
+  "depo kapısı: depo durumu ölçülemedi, normal devam",
   "foto_sogan_bitkileri: kapılar geçildi, yayım penceresini bekliyor",
-  "foto_yarim_kanatlilar: karşılaştırma bitti (yolo11m-cls %80.9)",
-  "foto_adli_sinekler: karşılaştırma bitti (yolo11m-cls %77.3)",
-  "foto_deniz_omurgasizlari: karşılaştırma bitti (yolo11m-cls %77.8)",
-  "foto_yarim_kanatlilar: karşılaştırma eğitimi başladı (yolov8s-cls)",
-  "foto_adli_sinekler: karşılaştırma eğitimi başladı (yolov8s-cls)",
-  "foto_deniz_omurgasizlari: karşılaştırma eğitimi başladı (yolov8s-cls)",
+  "foto_yarim_kanatlilar: karşılaştırma bitti (yolov8s-cls %78.4)",
+  "foto_adli_sinekler: karşılaştırma bitti (yolov8s-cls %76.3)",
+  "foto_deniz_omurgasizlari: karşılaştırma bitti (yolov8s-cls %78.4)",
+  "foto_yarim_kanatlilar: karşılaştırma eğitimi başladı (yolo11n-cls)",
+  "foto_adli_sinekler: karşılaştırma eğitimi başladı (yolo11n-cls)",
   "foto_sogan_bitkileri: günlük yayım sınırına ulaşıldı, yarına kaldı",
   "foto_kertenkeleler: günlük model yayım sınırı doldu, başlangıç modeli yarına kaldı"
  ],

@@ -27682,7 +27682,7 @@
   },
   {
    "id": "foto_egrelti_otlari",
-   "durum": "bekliyor",
+   "durum": "yuklendi",
    "kurulum": {
     "varlik": "foto_egrelti_otlari-2026-12-31.tar",
     "zaman": "2027-01-01T04:44:15Z",
@@ -28030,6 +28030,17 @@
      "kopya": 6
     },
     "uretim_zamani": "2027-01-01T04:43Z"
+   },
+   "zamanlar": {
+    "yuklendi": "2027-01-01T14:17:58Z"
+   },
+   "surum_id": "01a2d19d-5344-7091-b0e2-9de85d510f44",
+   "item_sayisi": 8359,
+   "bolum_ayari": {
+    "train": 5966,
+    "val": 1442,
+    "test": 951,
+    "unassigned": 0
    }
   },
   {

@@ -25819,7 +25819,12 @@
   },
   {
    "id": "foto_yabani_meyveli_calilar",
-   "durum": "bekliyor"
+   "durum": "bekliyor",
+   "kurulum": {
+    "varlik": "foto_yabani_meyveli_calilar-2027-01-01.tar",
+    "zaman": "2027-01-01T12:51:54Z",
+    "goruntu": 5895
+   }
   },
   {
    "id": "foto_agac_curukluk_mantarlari",

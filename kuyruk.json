@@ -27106,7 +27106,7 @@
   },
   {
    "id": "foto_kumul_bitkileri",
-   "durum": "bekliyor",
+   "durum": "yuklendi",
    "kurulum": {
     "varlik": "foto_kumul_bitkileri-2026-12-31.tar",
     "zaman": "2027-01-01T02:56:53Z",
@@ -27342,6 +27342,17 @@
      "kopya": 1
     },
     "uretim_zamani": "2027-01-01T02:56Z"
+   },
+   "zamanlar": {
+    "yuklendi": "2027-01-01T13:51:50Z"
+   },
+   "surum_id": "01a2d185-65a9-7792-a7ba-8a1cc1ea1696",
+   "item_sayisi": 3913,
+   "bolum_ayari": {
+    "train": 2789,
+    "val": 754,
+    "test": 370,
+    "unassigned": 0
    }
   },
   {

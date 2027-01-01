@@ -62,7 +62,7 @@ class KarsilastirTesti(unittest.TestCase):
         self.assertEqual(karsilastir.varyant_tarif(TARIF, "yolo11n-seg")["model_adi"], "deneme-seg-yolo11n-seg")
 
     def test_bos_hak_kadar_ve_set_basina_bir(self):
-        self._durum(17, 0)                                  # bugün 17 başladı: 3 hak
+        self._durum(iyilestir.GUNLUK_EGITIM - 3, 0)          # günlük sınıra 3 kaldı: 3 hak
         api = Api({"mask_mAP50": 0.3})
         f = kur(api, [oge(f"t{i}") for i in range(5)])
         self.assertEqual(karsilastir.baslat(f), 3)

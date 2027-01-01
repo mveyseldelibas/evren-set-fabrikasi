@@ -34,11 +34,12 @@ def test_ek_hak_yeni_setlere_yer_birakir(monkeypatch):
     f = kur(Api({}), [oge("z")] + [oge(f"y{i}", "yuklendi") for i in range(7)])
     monkeypatch.setattr(iyilestir, "son24", lambda api: 20)
     assert iyilestir.ek_hak(f, 8, 0, saat=21) == 3          # 30-20-7
-    assert iyilestir.ek_hak(f, 12, 0, saat=21) == 1         # 20-12-7
+    bugun = iyilestir.GUNLUK_EGITIM - 8
+    assert iyilestir.ek_hak(f, bugun, 0, saat=21) == 1      # 8-7
     f2 = kur(Api({}), [oge(f"b{i}", "bekliyor") for i in range(30)])
     monkeypatch.setattr(iyilestir, "son24", lambda api: 0)
-    assert iyilestir.ek_hak(f2, 12, 0, saat=5) <= 0         # gündüz: 10 hak yeni setlere
-    assert iyilestir.ek_hak(f2, 12, 0, saat=21) == 5        # gece: kalan boşa gitmez
+    assert iyilestir.ek_hak(f2, bugun, 0, saat=5) <= 0      # gündüz: 10 hak yeni setlere
+    assert iyilestir.ek_hak(f2, bugun, 0, saat=21) == 5     # gece: kalan boşa gitmez
 
 
 def test_sinir_dolunca_karsilastirma_isaretlenmez():

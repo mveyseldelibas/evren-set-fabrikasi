@@ -15,7 +15,7 @@ from datetime import datetime, timedelta, timezone
 from cekirdek import egitim, kapilar, kartlar
 from cekirdek import kuyruk as kq
 
-GUNLUK_EGITIM = 20
+GUNLUK_EGITIM = 23     # puan sınırı 20; 01.01.2027'de biten 20 eğitimin 3'ünün puanı gelmedi: 3 yedek, gerçek karşılaştırma eğitimi (her biri ~1 CR)
 EN_AZ_OLCU = 0.20       # bunun altındaki setlerde büyük mimari kapıyı geçirmez; denenmez
 ESZAMANLI = 5
 SINIR_24 = 30           # 01.01.2027 ölçüldü: platform "son 24 saat içinde en fazla 30 eğitim" kuralı uygular (kayan pencere)

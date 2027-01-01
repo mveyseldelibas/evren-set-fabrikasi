@@ -307,7 +307,8 @@ TEMALAR.update({k: v["tema"] for k, v in IKINCI.items()})      # 01.01.2027: iki
 # Kuyruğa (SIRA) yalnız yerel pilotta görüntüleri elle denetlenen ve yanlış oranı kabul edilebilir bulunan temalar girer.
 # Ötekiler (tarif dosyaları hazır; pilot bekliyor ya da pilotta yanlış oranı yüksek çıktı) kuyruk dışında bekler;
 # kuyruğa almak için kimliği buraya eklemek yeter.
-SIRADA = ["commons_ucak_helikopter", "commons_gemi_turleri", "commons_tarim_makineleri", "commons_is_makineleri"]   # 31.12 tam ölçekli bulut denemesinde örnek sayfaları temiz çıktı
+SIRADA = ["commons_ucak_helikopter", "commons_gemi_turleri", "commons_tarim_makineleri", "commons_is_makineleri",
+          "commons_elektronik_cihazlar", "commons_ozel_gorev_tasitlari", "commons_bisiklet_motosiklet", "commons_ev_aletleri"]   # 31.12 ve 01.01 tam ölçekli bulut denemelerinde örnek sayfaları temiz çıktı
 
 
 def tarif(tid: str) -> dict:

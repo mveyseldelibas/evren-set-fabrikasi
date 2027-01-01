@@ -209,10 +209,21 @@ def lisans_coz(kisa: str | None) -> str | None:
 def bilgi_al(ist: Istemci, basliklar: list[str]) -> list[dict]:
     """50'lik gruplarla imageinfo + extmetadata; yalnız ham bilgi (süzgeç `uygun` içinde)."""
     cikti = []
-    for i in range(0, len(basliklar), 50):
-        j = ist.api(action="query", prop="imageinfo", titles="|".join(basliklar[i:i + 50]),
-                    iiprop="url|mime|size|user|extmetadata", iiurlwidth=THUMB_GENISLIK,
-                    iiextmetadatafilter="LicenseShortName|LicenseUrl|Artist|Credit|Categories|Restrictions|ObjectName")
+    yigin = [basliklar[i:i + 50] for i in range(0, len(basliklar), 50)][::-1]
+    while yigin:
+        grup = yigin.pop()
+        try:
+            j = ist.api(action="query", prop="imageinfo", titles="|".join(grup),
+                        iiprop="url|mime|size|user|extmetadata", iiurlwidth=THUMB_GENISLIK,
+                        iiextmetadatafilter="LicenseShortName|LicenseUrl|Artist|Credit|Categories|Restrictions|ObjectName")
+        except RuntimeError as h:
+            if "urlparamnormal" not in str(h):
+                raise
+            if len(grup) == 1:   # Commons'ın reddettiği tek bozuk başlık: yalnız o atlanır
+                log(f"geçersiz başlık atlandı: {grup[0]!r}"); continue
+            o = len(grup) // 2
+            yigin += [grup[o:], grup[:o]]
+            continue
         for p in (j.get("query") or {}).get("pages", []):
             ii = (p.get("imageinfo") or [None])[0]
             if not ii or p.get("missing"):

@@ -86,11 +86,11 @@ IKINCI = {
         ["a car", "a crowd in a street", "a bicycle wheel close-up", "a road"], 3, ["Yük bisikletlerinin bir bölümü üç tekerleklidir; iki sınıf yakın görünür."], yasak=r"military|army|wars?\b|races?\b|championships?"),
     "commons_ev_aletleri": _t(
         "Ev Aletleri Fotoğrafları",
-        "Çamaşır makinesi, buzdolabı, mikrodalga fırın, elektrikli süpürge, ekmek kızartma makinesi, dikiş makinesi, daktilo, su ısıtıcısı ve çaydanlık, mutfak robotu, vantilatör, avize, radyatör ve kahve değirmeni fotoğrafları.",
+        "Çamaşır makinesi, buzdolabı, mikrodalga fırın, elektrikli süpürge, dikiş makinesi, daktilo, su ısıtıcısı ve çaydanlık, blender, vantilatör, avize, radyatör ve kahve değirmeni fotoğrafları.",
         "Geri dönüşüm, ikinci el ve eşya envanteri fotoğraflarını türe göre ayırmak için.", "Evlerde sık bulunan, görünümüyle ayrılan aletler seçildi; eski ve yeni örnekler birlikte bulunur.",
         "tr-ev-aleti-commons-yolo11s-cls", "a photo of {}",
         [("camasir_makinesi", "Çamaşır makinesi", "Washing machines", "a washing machine"), ("buzdolabi", "Buzdolabı", "Refrigerators", "a refrigerator"), ("mikrodalga", "Mikrodalga fırın", "Microwave ovens", "a microwave oven"), ("supurge", "Elektrikli süpürge", "Vacuum cleaners", "a vacuum cleaner"),
-         ("ekmek_kizartma", "Ekmek kızartma makinesi", "Toasters", "a toaster"), ("dikis_makinesi", "Dikiş makinesi", "Sewing machines", "a sewing machine"), ("daktilo", "Daktilo", "Typewriters", "a typewriter"), ("caydanlik", "Su ısıtıcısı ve çaydanlık", "Kettles", "a kettle"),
+         ("dikis_makinesi", "Dikiş makinesi", "Sewing machines", "a sewing machine"), ("daktilo", "Daktilo", "Typewriters", "a typewriter"), ("caydanlik", "Su ısıtıcısı ve çaydanlık", "Kettles", "a kettle"),
          ("blender", "Blender", "Blenders", "a kitchen blender"), ("vantilator", "Vantilatör", "Electric fans", "an electric fan"), ("avize", "Avize", "Chandeliers", "a chandelier"), ("radyator", "Radyatör", "Radiators", "a heating radiator"), ("kahve_degirmeni", "Kahve değirmeni", "Coffee grinders", "a coffee grinder")],
         ["a building", "a shop front", "an electronic circuit board", "an empty room"], 1, ["Müzelerdeki eski örnekler günümüz ürünlerinden farklı görünür."], eski=True),
     "commons_elektronik_cihazlar": _t(

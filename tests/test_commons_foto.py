@@ -171,3 +171,14 @@ def test_goruntu_denetimi_karari():
     p = np.array([.5, .3, .1, .1])           # 3 sınıf + 1 alakasız
     assert karar(p, 3, 0, 1) and karar(p, 3, 1, 2) and not karar(p, 3, 1, 1)
     assert not karar(np.array([.3, .1, .1, .5]), 3, 0, 1)
+
+
+def test_bozuk_baslik_yalniz_kendisi_atlanir():
+    class Sahte:
+        def api(self, **p):
+            b = p["titles"].split("|")
+            if "BOZUK" in b:
+                raise RuntimeError("Commons API hatası: urlparamnormal")
+            return {"query": {"pages": [{"pageid": int(x), "title": x, "imageinfo": [{"mime": "image/jpeg"}]} for x in b]}}
+    b = [str(i) for i in range(120)]; b[67] = "BOZUK"
+    assert [x["baslik"] for x in commons_foto.bilgi_al(Sahte(), b)] == [x for x in b if x != "BOZUK"]

@@ -1,6 +1,13 @@
 {
  "mesajlar": [
   {
+   "id": "2027-01-01T16:16:59Z-hata-foto_egrelti_otlari",
+   "zaman": "2027-01-01T16:16:59Z",
+   "tur": "hata",
+   "tarif": "foto_egrelti_otlari",
+   "mesaj": "Tarif başarısız: foto_egrelti_otlari (ApiHata: sürüm oluşturma: HTTP 409 {\"success\":false,\"error\":{\"code\":\"CONFLICT\",\"message\":\"'v1.0' versiyonu zaten mevcut\",\"details)."
+  },
+  {
    "id": "2027-01-01T13:05:55Z-hata-foto_bal_bitkileri",
    "zaman": "2027-01-01T13:05:55Z",
    "tur": "hata",
@@ -1970,62 +1977,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-28T20:26:16Z-basladi-foto_bitki_hastaliklari",
-   "zaman": "2026-12-28T20:26:16Z",
-   "tur": "basladi",
-   "tarif": "foto_bitki_hastaliklari",
-   "mesaj": "Eğitim başladı: Bitki Hastalık Belirtileri ve Galleri - Tür Tanıma (iNaturalist) (5934 öğe, ~2 CR)."
-  },
-  {
-   "id": "2026-12-28T20:32:16Z-basladi-foto_kertenkeleler",
-   "zaman": "2026-12-28T20:32:16Z",
-   "tur": "basladi",
-   "tarif": "foto_kertenkeleler",
-   "mesaj": "Eğitim başladı: Kertenkeleler ve Kertenkele Benzeri Sürüngenler - Tür Tanıma (iNaturalist) (5060 öğe, ~2 CR)."
-  },
-  {
-   "id": "2026-12-28T20:36:29Z-basladi-foto_deniz_kuslari",
-   "zaman": "2026-12-28T20:36:29Z",
-   "tur": "basladi",
-   "tarif": "foto_deniz_kuslari",
-   "mesaj": "Eğitim başladı: Deniz Kuşları - Tür Tanıma (iNaturalist) (4700 öğe, ~2 CR)."
-  },
-  {
-   "id": "2026-12-26T20:30:46Z-basladi-foto_turkiye_deniz_baliklari",
-   "zaman": "2026-12-26T20:30:46Z",
-   "tur": "basladi",
-   "tarif": "foto_turkiye_deniz_baliklari",
-   "mesaj": "Eğitim başladı: Türkiye Denizlerinin Balıkları - Tür Tanıma (iNaturalist) (5119 öğe, ~2 CR)."
-  },
-  {
-   "id": "2026-12-26T20:36:12Z-basladi-foto_sert_kabuklu_yumusakca",
-   "zaman": "2026-12-26T20:36:12Z",
-   "tur": "basladi",
-   "tarif": "foto_sert_kabuklu_yumusakca",
-   "mesaj": "Eğitim başladı: Kabuklular ve Yumuşakçalar - Tür Tanıma (iNaturalist) (5894 öğe, ~2 CR)."
-  },
-  {
-   "id": "2027-01-01T13:05:55Z-hata-foto_bal_bitkileri",
-   "zaman": "2027-01-01T13:05:55Z",
-   "tur": "hata",
-   "tarif": "foto_bal_bitkileri",
-   "mesaj": "Tarif başarısız: foto_bal_bitkileri (RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz)."
-  },
-  {
-   "id": "2027-01-01T13:20:22Z-hata-foto_maki_bitkileri",
-   "zaman": "2027-01-01T13:20:22Z",
-   "tur": "hata",
-   "tarif": "foto_maki_bitkileri",
-   "mesaj": "Tarif başarısız: foto_maki_bitkileri (RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz)."
-  },
-  {
-   "id": "2027-01-01T13:34:15Z-hata-foto_cayir_mera_bitkileri",
-   "zaman": "2027-01-01T13:34:15Z",
-   "tur": "hata",
-   "tarif": "foto_cayir_mera_bitkileri",
-   "mesaj": "Tarif başarısız: foto_cayir_mera_bitkileri (RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz)."
-  },
-  {
    "id": "2027-01-01T13:49:12Z-hata-foto_sulak_alan_bitkileri",
    "zaman": "2027-01-01T13:49:12Z",
    "tur": "hata",
@@ -2388,6 +2339,62 @@
    "tur": "yayimlandi",
    "tarif": "foto_gece_kelebekleri",
    "mesaj": "Yayımlandı: Gece Kelebekleri (Güveler) - Tür Tanıma (iNaturalist) (ölçü %87.2, 9882 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-gece-kelebekleri-inat-yolo11s-cls"
+  },
+  {
+   "id": "2026-12-31T19:41:14Z-yayimlandi-foto_cekirgeler",
+   "zaman": "2026-12-31T19:41:14Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_cekirgeler",
+   "mesaj": "Yayımlandı: Çekirgeler, Çalı Çekirgeleri ve Peygamber Develeri - Tür Tanıma (iNaturalist) (ölçü %64.9, 5481 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-cekirgeler-inat-yolo11s-cls"
+  },
+  {
+   "id": "2026-12-31T19:45:46Z-basladi-foto_yarim_kanatlilar",
+   "zaman": "2026-12-31T19:45:46Z",
+   "tur": "basladi",
+   "tarif": "foto_yarim_kanatlilar",
+   "mesaj": "Eğitim başladı: Ağustos Böcekleri ve Yarım Kanatlılar - Tür Tanıma (iNaturalist) (6077 öğe, ~2 CR)."
+  },
+  {
+   "id": "2026-12-31T19:48:32Z-basladi-foto_adli_sinekler",
+   "zaman": "2026-12-31T19:48:32Z",
+   "tur": "basladi",
+   "tarif": "foto_adli_sinekler",
+   "mesaj": "Eğitim başladı: Leş Sinekleri ve Leş Böcekleri (Adli Entomoloji) - Tür Tanıma (iNaturalist) (3155 öğe, ~2 CR)."
+  },
+  {
+   "id": "2026-12-31T19:53:00Z-basladi-foto_deniz_omurgasizlari",
+   "zaman": "2026-12-31T19:53:00Z",
+   "tur": "basladi",
+   "tarif": "foto_deniz_omurgasizlari",
+   "mesaj": "Eğitim başladı: Deniz Omurgasızları (Dalış İzleme) - Tür Tanıma (iNaturalist) (5017 öğe, ~2 CR)."
+  },
+  {
+   "id": "2026-12-31T19:54:52Z-basladi-foto_deniz_bitkileri_algler",
+   "zaman": "2026-12-31T19:54:52Z",
+   "tur": "basladi",
+   "tarif": "foto_deniz_bitkileri_algler",
+   "mesaj": "Eğitim başladı: Deniz Çayırları ve Deniz Algleri - Tür Tanıma (iNaturalist) (2279 öğe, ~2 CR)."
+  },
+  {
+   "id": "2026-12-31T19:58:08Z-basladi-foto_tatli_su_baliklari",
+   "zaman": "2026-12-31T19:58:08Z",
+   "tur": "basladi",
+   "tarif": "foto_tatli_su_baliklari",
+   "mesaj": "Eğitim başladı: Tatlı Su Balıkları - Tür Tanıma (iNaturalist) (3922 öğe, ~2 CR)."
+  },
+  {
+   "id": "2026-12-28T20:21:08Z-yayimlandi-foto_kin_kanatlilar",
+   "zaman": "2026-12-28T20:21:08Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_kin_kanatlilar",
+   "mesaj": "Yayımlandı: Kın Kanatlı Böcekler - Tür Tanıma (iNaturalist) (ölçü %85.7, 5686 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-kin-kanatlilar-inat-yolo11s-cls"
+  },
+  {
+   "id": "2027-01-01T16:16:59Z-hata-foto_egrelti_otlari",
+   "zaman": "2027-01-01T16:16:59Z",
+   "tur": "hata",
+   "tarif": "foto_egrelti_otlari",
+   "mesaj": "Tarif başarısız: foto_egrelti_otlari (ApiHata: sürüm oluşturma: HTTP 409 {\"success\":false,\"error\":{\"code\":\"CONFLICT\",\"message\":\"'v1.0' versiyonu zaten mevcut\",\"details)."
   }
  ]
 }

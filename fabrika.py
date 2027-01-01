@@ -149,7 +149,14 @@ class Fabrika:
                 kq.gecis(o, "zayif", neden=f"yayımdan önce yeniden ölçüldü: kapı ölçüsü {v} < {kapilar.esik(tarif)}")
                 self.d.bildir("zayif", f"Yayım iptal, zayıf kaldı: {tarif['ad']} (kapı ölçüsü {v}).", o["id"])
                 continue
-            if not (self.d.hakki_var("set_yayin") and self.d.hakki_var("model_yayin")):
+            # 01.01.2027: model yayım hakkı dolmuşsa set bekletilmez; kapıları geçen set bugün, modeli ertesi gün açılır
+            if not self.d.hakki_var("model_yayin") and self.d.hakki_var("set_yayin") and not o.get("set_acildi"):
+                try:
+                    self._yalniz_seti_ac(o)
+                except Exception as e:
+                    self.d.hata(f"{o['id']} set yayım hatası: {type(e).__name__} {str(e)[:150]}")
+                continue
+            if not (self.d.hakki_var("model_yayin") and (o.get("set_acildi") or self.d.hakki_var("set_yayin"))):
                 self.d.eylem(f"{o['id']}: günlük yayım sınırına ulaşıldı, yarına kaldı")
                 continue
             try:
@@ -291,10 +298,22 @@ class Fabrika:
                       if str(m.get("visibility", "")).upper() == "PUBLIC" and m["id"] not in once and m["id"] not in korunan
                       and m.get("source_dataset_id") in (None, set_id))
 
-    def _yayimla(self, o, tarif, m) -> None:
+    def _yalniz_seti_ac(self, o) -> None:
+        """Seti açar, modeli gizli tutar; öğe yayına hazır kalır, model hakkı gelince _yayimla() yalnız modeli açar."""
         once = self._acik_modeller()
         self.api.set_gorunurluk(o["set_id"], "public")
+        o["set_acildi"] = kq.simdi()
         self.d.artir("set_yayin")
+        for mid in self._kendiliginden_acilanlar(once, "", o.get("set_id")):
+            self.api.model_gorunurluk(mid, "PRIVATE")
+            self.d.eylem(f"kendiliğinden açılan model gizlendi: {mid}")
+        self.d.eylem(f"{o['id']}: set açıldı, model yayım hakkı dolu olduğu için modeli ertesi güne kaldı")
+
+    def _yayimla(self, o, tarif, m) -> None:
+        once = self._acik_modeller()
+        if not o.get("set_acildi"):
+            self.api.set_gorunurluk(o["set_id"], "public")
+            self.d.artir("set_yayin")
         self.api.model_gorunurluk(m["id"], "PUBLIC")
         self.d.artir("model_yayin")
         # veri seti açılınca ona bağlı ESKİ bir model de kendiliğinden açılabilir: yeni açılanlardan hedef dışını gizle

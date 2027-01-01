@@ -204,6 +204,29 @@ class YayimYoluTesti(unittest.TestCase):
             f.yayimla_hazirlar()
             self.assertEqual(f.d.kuyruk["ogeler"][0]["durum"], "egitimde")
 
+    def test_model_hakki_doluysa_once_set_acilir(self):
+        with tempfile.TemporaryDirectory() as d:
+            api = SahteApi({"mask_mAP50": 0.9}, herkese_acilan=("m1", "eski"))
+            f = fabrika_kur(api, d)
+            f.d.ozet["gunluk"][BUGUN]["model_yayin"] = 10
+            f.izle()
+            f.yayimla_hazirlar()
+            f.yayimla_hazirlar()                       # ikinci koşu seti yeniden açmaz
+            o = f.d.kuyruk["ogeler"][0]
+            self.assertEqual(o["durum"], "egitimde")
+            self.assertTrue(o["yayina_hazir"] and o["set_acildi"])
+            self.assertEqual(f.d.sayac("set_yayin"), 1)
+            self.assertEqual(f.d.sayac("model_yayin"), 10)
+            g = {m["id"]: m["visibility"] for m in api.modeller_}
+            self.assertEqual((g["m1"], g["eski"], g["kullanici-acik"]), ("PRIVATE", "PRIVATE", "PUBLIC"))
+            f.d.ozet["gunluk"][BUGUN].update(model_yayin=0, set_yayin=10)   # ertesi gün: model hakkı var, set hakkı gerekmez
+            f.yayimla_hazirlar()
+            self.assertEqual(o["durum"], "yayimlandi")
+            self.assertNotIn("yayina_hazir", o)
+            self.assertEqual(sum(c[0] == "set_gorunurluk" for c in api.cagrilar), 1)
+            self.assertEqual({m["id"]: m["visibility"] for m in api.modeller_}["m1"], "PUBLIC")
+            self.assertEqual((f.d.sayac("set_yayin"), f.d.sayac("model_yayin")), (10, 1))
+
     def test_sureyor_ve_hata(self):
         with tempfile.TemporaryDirectory() as d:
             f = fabrika_kur(SahteApi({}, bitti=False), d)

@@ -25732,7 +25732,12 @@
   },
   {
    "id": "foto_likenler",
-   "durum": "bekliyor"
+   "durum": "bekliyor",
+   "kurulum": {
+    "varlik": "foto_likenler-2026-12-31.tar",
+    "zaman": "2027-01-01T03:01:45Z",
+    "goruntu": 6517
+   }
   },
   {
    "id": "foto_egrelti_otlari",

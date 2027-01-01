@@ -27682,11 +27682,12 @@
   },
   {
    "id": "foto_egrelti_otlari",
-   "durum": "yuklendi",
+   "durum": "hata",
    "kurulum": {
     "varlik": "foto_egrelti_otlari-2026-12-31.tar",
     "zaman": "2027-01-01T04:44:15Z",
-    "goruntu": 8360
+    "goruntu": 8360,
+    "silindi": "2027-01-01T14:26:10Z"
    },
    "set_id": "01a2d14e-e5f9-75a1-b600-221933134616",
    "set_slug": "egrelti-otlari-ve-karayosunlari-tur-tanima-inaturalist",
@@ -28032,7 +28033,8 @@
     "uretim_zamani": "2027-01-01T04:43Z"
    },
    "zamanlar": {
-    "yuklendi": "2027-01-01T14:17:58Z"
+    "yuklendi": "2027-01-01T14:17:58Z",
+    "hata": "2027-01-01T14:26:10Z"
    },
    "surum_id": "01a2d19d-5344-7091-b0e2-9de85d510f44",
    "item_sayisi": 8359,
@@ -28041,7 +28043,9 @@
     "val": 1442,
     "test": 951,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a2d19d-66b8-7f63-90ee-968cfe501f1f",
+   "neden": "RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz"
   },
   {
    "id": "foto_yabani_meyveli_calilar",

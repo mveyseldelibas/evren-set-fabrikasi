@@ -29,6 +29,13 @@
    "mesaj": "Tarif başarısız: foto_sulak_alan_bitkileri (RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz)."
   },
   {
+   "id": "2027-01-01T14:00:00Z-hata-foto_kumul_bitkileri",
+   "zaman": "2027-01-01T14:00:00Z",
+   "tur": "hata",
+   "tarif": "foto_kumul_bitkileri",
+   "mesaj": "Tarif başarısız: foto_kumul_bitkileri (RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz)."
+  },
+  {
    "id": "2027-01-01T00:17:15Z-yayimlandi-foto_yarim_kanatlilar",
    "zaman": "2027-01-01T00:17:15Z",
    "tur": "yayimlandi",
@@ -1949,13 +1956,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-20T20:22:41Z-basladi-foto_sokan_deniz_canlilari",
-   "zaman": "2026-12-20T20:22:41Z",
-   "tur": "basladi",
-   "tarif": "foto_sokan_deniz_canlilari",
-   "mesaj": "Eğitim başladı: Sokan ve Zehirli Deniz Canlıları - Tür Tanıma (iNaturalist) (3143 öğe, ~2 CR)."
-  },
-  {
    "id": "2026-12-23T20:31:47Z-basladi-foto_tibbi_aromatik",
    "zaman": "2026-12-23T20:31:47Z",
    "tur": "basladi",
@@ -2367,6 +2367,13 @@
    "tur": "hata",
    "tarif": "foto_sulak_alan_bitkileri",
    "mesaj": "Tarif başarısız: foto_sulak_alan_bitkileri (RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz)."
+  },
+  {
+   "id": "2027-01-01T14:00:00Z-hata-foto_kumul_bitkileri",
+   "zaman": "2027-01-01T14:00:00Z",
+   "tur": "hata",
+   "tarif": "foto_kumul_bitkileri",
+   "mesaj": "Tarif başarısız: foto_kumul_bitkileri (RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz)."
   }
  ]
 }

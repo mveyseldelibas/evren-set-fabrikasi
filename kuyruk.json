@@ -27106,11 +27106,12 @@
   },
   {
    "id": "foto_kumul_bitkileri",
-   "durum": "yuklendi",
+   "durum": "hata",
    "kurulum": {
     "varlik": "foto_kumul_bitkileri-2026-12-31.tar",
     "zaman": "2027-01-01T02:56:53Z",
-    "goruntu": 3913
+    "goruntu": 3913,
+    "silindi": "2027-01-01T14:00:01Z"
    },
    "set_id": "01a2d14e-e24b-7663-bc6f-6007d230aef5",
    "set_slug": "kiyi-kumulu-bitkileri-tur-tanima-inaturalist",
@@ -27344,7 +27345,8 @@
     "uretim_zamani": "2027-01-01T02:56Z"
    },
    "zamanlar": {
-    "yuklendi": "2027-01-01T13:51:50Z"
+    "yuklendi": "2027-01-01T13:51:50Z",
+    "hata": "2027-01-01T14:00:00Z"
    },
    "surum_id": "01a2d185-65a9-7792-a7ba-8a1cc1ea1696",
    "item_sayisi": 3913,
@@ -27353,7 +27355,9 @@
     "val": 754,
     "test": 370,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a2d185-7492-78b0-81c6-2df6ff42cc9a",
+   "neden": "RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz"
   },
   {
    "id": "foto_likenler",

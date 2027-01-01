@@ -25628,7 +25628,12 @@
   },
   {
    "id": "foto_bal_bitkileri",
-   "durum": "bekliyor"
+   "durum": "bekliyor",
+   "kurulum": {
+    "varlik": "foto_bal_bitkileri-2026-12-31.tar",
+    "zaman": "2027-01-01T00:41:56Z",
+    "goruntu": 7631
+   }
   },
   {
    "id": "foto_maki_bitkileri",

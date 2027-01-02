@@ -196,8 +196,8 @@
    "model_yayin": 10
   },
   "2027-01-02": {
-   "yeni_yukleme": 3,
-   "set_yayin": 7,
+   "yeni_yukleme": 6,
+   "set_yayin": 9,
    "model_yayin": 10
   }
  },
@@ -1412,13 +1412,26 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2027-01-02T08:23:07Z",
+ "son_calisma": "2027-01-02T08:23:55Z",
  "bu_calismada_yapilanlar": [
   "foto_susleme_kent_bitkileri: kapılar geçildi, yayım penceresini bekliyor",
   "foto_yabani_cicekler: kapılar geçildi, yayım penceresini bekliyor",
   "commons_ucak_helikopter: kapılar geçildi, yayım penceresini bekliyor",
   "foto_bal_bitkileri: karşılaştırma eğitimi başladı (yolo11m-cls)",
-  "foto_agac_curukluk_mantarlari: karşılaştırma eğitimi başladı (yolo11m-cls)"
+  "foto_agac_curukluk_mantarlari: karşılaştırma eğitimi başladı (yolo11m-cls)",
+  "commons_gemi_turleri: saklı kurulum indirildi (commons_gemi_turleri-2027-01-02.tar)",
+  "commons_tarim_makineleri: saklı kurulum indirildi (commons_tarim_makineleri-2027-01-02.tar)",
+  "commons_is_makineleri: saklı kurulum indirildi (commons_is_makineleri-2027-01-02.tar)",
+  "gündüz koşusu yalnız hazır kurulumları yükler; kurulum ayrı işte sürüyor",
+  "foto_yabani_meyveli_calilar: günlük yayım sınırına ulaşıldı, yarına kaldı",
+  "foto_susleme_kent_bitkileri: günlük yayım sınırına ulaşıldı, yarına kaldı",
+  "kendiliğinden açılan model gizlendi: 01a2d513-76a7-7d92-86ff-479429cfa913",
+  "foto_yabani_cicekler: set açıldı, model yayım hakkı dolu olduğu için modeli ertesi güne kaldı",
+  "kendiliğinden açılan model gizlendi: 01a2d513-2e9f-7fd3-bd99-ff1ecb6ac22e",
+  "commons_ucak_helikopter: set açıldı, model yayım hakkı dolu olduğu için modeli ertesi güne kaldı",
+  "commons_gemi_turleri: set oluşturuldu (özel)",
+  "commons_tarim_makineleri: set oluşturuldu (özel)",
+  "commons_is_makineleri: set oluşturuldu (özel)"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 117,

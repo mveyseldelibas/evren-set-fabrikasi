@@ -29695,7 +29695,8 @@
     "kapi_olcusu": 0.8125
    },
    "cr_gercek": "0.64",
-   "yayina_hazir": true
+   "yayina_hazir": true,
+   "set_acildi": "2027-01-02T08:23:27Z"
   },
   {
    "id": "commons_ucak_helikopter",
@@ -29917,7 +29918,8 @@
     "kapi_olcusu": 0.6719
    },
    "cr_gercek": "0.21",
-   "yayina_hazir": true
+   "yayina_hazir": true,
+   "set_acildi": "2027-01-02T08:23:42Z"
   },
   {
    "id": "commons_gemi_turleri",
@@ -29926,6 +29928,193 @@
     "varlik": "commons_gemi_turleri-2027-01-02.tar",
     "zaman": "2027-01-02T06:18:48Z",
     "goruntu": 1504
+   },
+   "set_id": "01a2d57f-7c58-71c2-bf97-a566f90ff136",
+   "set_slug": "sivil-gemi-ve-tekne-turleri-wikimedia-commons",
+   "veri_ozeti": {
+    "tarif": "commons_gemi_turleri",
+    "siniflar": [
+     "balikci_teknesi",
+     "buzkiran",
+     "feribot",
+     "kanatli_vapur",
+     "katamaran",
+     "konteyner_gemisi",
+     "kruvazor",
+     "lng_gemisi",
+     "motor_yat",
+     "petrol_tankeri",
+     "romorkor",
+     "yelkenli_yat"
+    ],
+    "dusen_siniflar": [],
+    "dusen_nedenleri": [],
+    "goruntu_bolum": {
+     "train": 1064,
+     "val": 316,
+     "test": 124
+    },
+    "goruntu_toplam": 1504,
+    "pencere_bolum": {
+     "train": 1064,
+     "val": 316,
+     "test": 124
+    },
+    "pencere_toplam": 1504,
+    "etiket_satiri_bolum_sinif": {
+     "train": {
+      "konteyner_gemisi": 96,
+      "petrol_tankeri": 48,
+      "feribot": 97,
+      "kruvazor": 142,
+      "romorkor": 122,
+      "yelkenli_yat": 102,
+      "motor_yat": 62,
+      "balikci_teknesi": 59,
+      "katamaran": 120,
+      "lng_gemisi": 47,
+      "buzkiran": 102,
+      "kanatli_vapur": 67
+     },
+     "val": {
+      "konteyner_gemisi": 38,
+      "petrol_tankeri": 20,
+      "feribot": 27,
+      "kruvazor": 38,
+      "romorkor": 34,
+      "yelkenli_yat": 18,
+      "motor_yat": 11,
+      "balikci_teknesi": 18,
+      "katamaran": 27,
+      "lng_gemisi": 22,
+      "buzkiran": 42,
+      "kanatli_vapur": 21
+     },
+     "test": {
+      "konteyner_gemisi": 6,
+      "petrol_tankeri": 5,
+      "feribot": 15,
+      "kruvazor": 20,
+      "romorkor": 12,
+      "yelkenli_yat": 16,
+      "motor_yat": 5,
+      "balikci_teknesi": 7,
+      "katamaran": 8,
+      "lng_gemisi": 3,
+      "buzkiran": 12,
+      "kanatli_vapur": 15
+     }
+    },
+    "goruntu_sayisi_sinifi_iceren": {
+     "train": {
+      "konteyner_gemisi": 96,
+      "petrol_tankeri": 48,
+      "feribot": 97,
+      "kruvazor": 142,
+      "romorkor": 122,
+      "yelkenli_yat": 102,
+      "motor_yat": 62,
+      "balikci_teknesi": 59,
+      "katamaran": 120,
+      "lng_gemisi": 47,
+      "buzkiran": 102,
+      "kanatli_vapur": 67
+     },
+     "val": {
+      "konteyner_gemisi": 38,
+      "petrol_tankeri": 20,
+      "feribot": 27,
+      "kruvazor": 38,
+      "romorkor": 34,
+      "yelkenli_yat": 18,
+      "motor_yat": 11,
+      "balikci_teknesi": 18,
+      "katamaran": 27,
+      "lng_gemisi": 22,
+      "buzkiran": 42,
+      "kanatli_vapur": 21
+     },
+     "test": {
+      "konteyner_gemisi": 6,
+      "petrol_tankeri": 5,
+      "feribot": 15,
+      "kruvazor": 20,
+      "romorkor": 12,
+      "yelkenli_yat": 16,
+      "motor_yat": 5,
+      "balikci_teknesi": 7,
+      "katamaran": 8,
+      "lng_gemisi": 3,
+      "buzkiran": 12,
+      "kanatli_vapur": 15
+     }
+    },
+    "valde_ornegi_olmayan": [],
+    "lisans_dagilimi": {
+     "CC-BY-SA-2.0": 201,
+     "CC0-1.0": 78,
+     "CC-BY-SA-4.0": 513,
+     "CC-BY-2.0": 176,
+     "CC-BY-3.0": 112,
+     "Kamu malı": 79,
+     "CC-BY-SA-3.0": 289,
+     "CC-BY-4.0": 40,
+     "CC-BY-SA-2.5": 7,
+     "CC-BY-2.5": 9
+    },
+    "yazar_sayisi": {
+     "konteyner_gemisi": 52,
+     "petrol_tankeri": 39,
+     "feribot": 89,
+     "kruvazor": 126,
+     "romorkor": 77,
+     "yelkenli_yat": 63,
+     "motor_yat": 46,
+     "balikci_teknesi": 34,
+     "katamaran": 85,
+     "lng_gemisi": 48,
+     "buzkiran": 96,
+     "kanatli_vapur": 66
+    },
+    "kaynak_satiri": "Kaynak: Wikimedia Commons fotoğrafları (kategori ağacı, resmî MediaWiki API)",
+    "atlanan_ve_sayaclar": {
+     "kategori": 1191,
+     "butce_ya_da_hedef": 12,
+     "aday_dosya": 7117,
+     "bilgi_alinan": 7117,
+     "kategori_yasak": 998,
+     "anahtar_yok": 1433,
+     "ad_yasak": 434,
+     "yazar_tavani": 712,
+     "panorama_orani": 69,
+     "lisans_disi": 140,
+     "jpeg_png_degil": 368,
+     "kucuk": 101,
+     "alt_kategori_atlandi": 44,
+     "kisitli": 19,
+     "sinif_cakismasi": 12,
+     "konu_disi": 807,
+     "konu_disi:konteyner_gemisi": 19,
+     "sepya_tonlu": 277,
+     "siyah_beyaz": 155,
+     "kopya": 6,
+     "konu_disi:petrol_tankeri": 29,
+     "indirilemedi": 5,
+     "konu_disi:feribot": 56,
+     "konu_disi:kruvazor": 119,
+     "konu_disi:romorkor": 62,
+     "konu_disi:yelkenli_yat": 46,
+     "konu_disi:motor_yat": 45,
+     "konu_disi:balikci_teknesi": 61,
+     "yuz_on_planda": 1,
+     "konu_disi:katamaran": 112,
+     "beyaz_sayfa": 1,
+     "konu_disi:lng_gemisi": 50,
+     "konu_disi:buzkiran": 138,
+     "konu_disi:kanatli_vapur": 70
+    },
+    "api_cagrisi": 2531,
+    "uretim_zamani": "2027-01-02T06:18Z"
    }
   },
   {
@@ -29935,6 +30124,161 @@
     "varlik": "commons_tarim_makineleri-2027-01-02.tar",
     "zaman": "2027-01-02T06:57:26Z",
     "goruntu": 1130
+   },
+   "set_id": "01a2d57f-7ee3-7992-b2dd-08c9a829e240",
+   "set_slug": "tarim-makineleri-fotograflari-wikimedia-commons",
+   "veri_ozeti": {
+    "tarif": "commons_tarim_makineleri",
+    "siniflar": [
+     "balya_makinesi",
+     "bicerdover",
+     "kultivator",
+     "mibzer",
+     "patates_hasat",
+     "pulluk",
+     "traktor",
+     "yagmurlama_sulama"
+    ],
+    "dusen_siniflar": [
+     "gubre_dagitici"
+    ],
+    "dusen_nedenleri": [
+     [
+      "gubre_dagitici",
+      "yalnız 75 uygun fotoğraf"
+     ]
+    ],
+    "goruntu_bolum": {
+     "train": 807,
+     "test": 126,
+     "val": 197
+    },
+    "goruntu_toplam": 1130,
+    "pencere_bolum": {
+     "train": 807,
+     "test": 126,
+     "val": 197
+    },
+    "pencere_toplam": 1130,
+    "etiket_satiri_bolum_sinif": {
+     "train": {
+      "traktor": 137,
+      "bicerdover": 143,
+      "pulluk": 148,
+      "balya_makinesi": 69,
+      "mibzer": 126,
+      "patates_hasat": 79,
+      "kultivator": 31,
+      "yagmurlama_sulama": 74
+     },
+     "test": {
+      "traktor": 19,
+      "bicerdover": 24,
+      "pulluk": 18,
+      "balya_makinesi": 13,
+      "mibzer": 27,
+      "patates_hasat": 9,
+      "kultivator": 11,
+      "yagmurlama_sulama": 5
+     },
+     "val": {
+      "traktor": 44,
+      "bicerdover": 33,
+      "pulluk": 34,
+      "balya_makinesi": 10,
+      "mibzer": 30,
+      "patates_hasat": 16,
+      "kultivator": 8,
+      "yagmurlama_sulama": 22
+     }
+    },
+    "goruntu_sayisi_sinifi_iceren": {
+     "train": {
+      "traktor": 137,
+      "bicerdover": 143,
+      "pulluk": 148,
+      "balya_makinesi": 69,
+      "mibzer": 126,
+      "patates_hasat": 79,
+      "kultivator": 31,
+      "yagmurlama_sulama": 74
+     },
+     "test": {
+      "traktor": 19,
+      "bicerdover": 24,
+      "pulluk": 18,
+      "balya_makinesi": 13,
+      "mibzer": 27,
+      "patates_hasat": 9,
+      "kultivator": 11,
+      "yagmurlama_sulama": 5
+     },
+     "val": {
+      "traktor": 44,
+      "bicerdover": 33,
+      "pulluk": 34,
+      "balya_makinesi": 10,
+      "mibzer": 30,
+      "patates_hasat": 16,
+      "kultivator": 8,
+      "yagmurlama_sulama": 22
+     }
+    },
+    "valde_ornegi_olmayan": [],
+    "lisans_dagilimi": {
+     "Kamu malı": 75,
+     "CC-BY-3.0": 26,
+     "CC-BY-SA-4.0": 416,
+     "CC-BY-SA-3.0": 244,
+     "CC-BY-2.0": 82,
+     "CC-BY-4.0": 31,
+     "CC-BY-SA-2.0": 202,
+     "CC-BY-2.5": 7,
+     "CC0-1.0": 43,
+     "CC-BY-SA-2.5": 4
+    },
+    "yazar_sayisi": {
+     "traktor": 141,
+     "bicerdover": 118,
+     "pulluk": 132,
+     "balya_makinesi": 46,
+     "mibzer": 96,
+     "patates_hasat": 43,
+     "kultivator": 29,
+     "yagmurlama_sulama": 67
+    },
+    "kaynak_satiri": "Kaynak: Wikimedia Commons fotoğrafları (kategori ağacı, resmî MediaWiki API)",
+    "atlanan_ve_sayaclar": {
+     "kategori": 508,
+     "butce_ya_da_hedef": 3,
+     "aday_dosya": 4062,
+     "bilgi_alinan": 4062,
+     "kategori_yasak": 850,
+     "jpeg_png_degil": 193,
+     "ad_yasak": 175,
+     "kucuk": 72,
+     "kisitli": 25,
+     "lisans_disi": 62,
+     "panorama_orani": 23,
+     "yazar_tavani": 211,
+     "alt_kategori_atlandi": 18,
+     "sinif_cakismasi": 4,
+     "konu_disi": 667,
+     "konu_disi:traktor": 78,
+     "yuz_on_planda": 10,
+     "siyah_beyaz": 43,
+     "sepya_tonlu": 23,
+     "konu_disi:bicerdover": 49,
+     "konu_disi:pulluk": 157,
+     "konu_disi:balya_makinesi": 18,
+     "kopya": 2,
+     "konu_disi:mibzer": 83,
+     "konu_disi:patates_hasat": 60,
+     "konu_disi:kultivator": 36,
+     "konu_disi:yagmurlama_sulama": 186
+    },
+    "api_cagrisi": 1104,
+    "uretim_zamani": "2027-01-02T06:57Z"
    }
   },
   {
@@ -29944,6 +30288,192 @@
     "varlik": "commons_is_makineleri-2027-01-02.tar",
     "zaman": "2027-01-02T08:20:26Z",
     "goruntu": 2105
+   },
+   "set_id": "01a2d57f-8bfb-7ae0-807a-071b8185a766",
+   "set_slug": "is-makineleri-fotograflari-wikimedia-commons",
+   "veri_ozeti": {
+    "tarif": "commons_is_makineleri",
+    "siniflar": [
+     "beton_mikseri",
+     "beton_pompasi",
+     "damperli_kamyon",
+     "dozer",
+     "ekskavator",
+     "forklift",
+     "kazici_yukleyici",
+     "kule_vinc",
+     "mobil_vinc",
+     "sepetli_platform",
+     "yol_silindiri"
+    ],
+    "dusen_siniflar": [
+     "kazik_cakma"
+    ],
+    "dusen_nedenleri": [
+     [
+      "kazik_cakma",
+      "indirme/kopya/yüz süzgecinden sonra yalnız 30"
+     ]
+    ],
+    "goruntu_bolum": {
+     "train": 1414,
+     "test": 210,
+     "val": 481
+    },
+    "goruntu_toplam": 2105,
+    "pencere_bolum": {
+     "train": 1414,
+     "test": 210,
+     "val": 481
+    },
+    "pencere_toplam": 2105,
+    "etiket_satiri_bolum_sinif": {
+     "train": {
+      "ekskavator": 122,
+      "dozer": 132,
+      "forklift": 124,
+      "kule_vinc": 126,
+      "mobil_vinc": 132,
+      "yol_silindiri": 113,
+      "beton_mikseri": 139,
+      "kazici_yukleyici": 144,
+      "damperli_kamyon": 156,
+      "beton_pompasi": 98,
+      "sepetli_platform": 128
+     },
+     "test": {
+      "ekskavator": 19,
+      "dozer": 19,
+      "forklift": 22,
+      "kule_vinc": 25,
+      "mobil_vinc": 7,
+      "yol_silindiri": 28,
+      "beton_mikseri": 27,
+      "kazici_yukleyici": 16,
+      "damperli_kamyon": 13,
+      "beton_pompasi": 8,
+      "sepetli_platform": 26
+     },
+     "val": {
+      "ekskavator": 59,
+      "dozer": 49,
+      "forklift": 54,
+      "kule_vinc": 49,
+      "mobil_vinc": 36,
+      "yol_silindiri": 59,
+      "beton_mikseri": 34,
+      "kazici_yukleyici": 40,
+      "damperli_kamyon": 31,
+      "beton_pompasi": 24,
+      "sepetli_platform": 46
+     }
+    },
+    "goruntu_sayisi_sinifi_iceren": {
+     "train": {
+      "ekskavator": 122,
+      "dozer": 132,
+      "forklift": 124,
+      "kule_vinc": 126,
+      "mobil_vinc": 132,
+      "yol_silindiri": 113,
+      "beton_mikseri": 139,
+      "kazici_yukleyici": 144,
+      "damperli_kamyon": 156,
+      "beton_pompasi": 98,
+      "sepetli_platform": 128
+     },
+     "test": {
+      "ekskavator": 19,
+      "dozer": 19,
+      "forklift": 22,
+      "kule_vinc": 25,
+      "mobil_vinc": 7,
+      "yol_silindiri": 28,
+      "beton_mikseri": 27,
+      "kazici_yukleyici": 16,
+      "damperli_kamyon": 13,
+      "beton_pompasi": 8,
+      "sepetli_platform": 26
+     },
+     "val": {
+      "ekskavator": 59,
+      "dozer": 49,
+      "forklift": 54,
+      "kule_vinc": 49,
+      "mobil_vinc": 36,
+      "yol_silindiri": 59,
+      "beton_mikseri": 34,
+      "kazici_yukleyici": 40,
+      "damperli_kamyon": 31,
+      "beton_pompasi": 24,
+      "sepetli_platform": 46
+     }
+    },
+    "valde_ornegi_olmayan": [],
+    "lisans_dagilimi": {
+     "CC-BY-SA-4.0": 729,
+     "CC-BY-SA-3.0": 438,
+     "CC0-1.0": 197,
+     "Kamu malı": 180,
+     "CC-BY-4.0": 84,
+     "CC-BY-SA-2.0": 222,
+     "CC-BY-2.0": 178,
+     "CC-BY-3.0": 87,
+     "CC-BY-SA-2.5": 10,
+     "CC-BY-2.5": 10
+    },
+    "yazar_sayisi": {
+     "ekskavator": 133,
+     "dozer": 126,
+     "forklift": 118,
+     "kule_vinc": 130,
+     "mobil_vinc": 117,
+     "yol_silindiri": 127,
+     "beton_mikseri": 118,
+     "kazici_yukleyici": 127,
+     "damperli_kamyon": 134,
+     "beton_pompasi": 78,
+     "kazik_cakma": 17,
+     "sepetli_platform": 135
+    },
+    "kaynak_satiri": "Kaynak: Wikimedia Commons fotoğrafları (kategori ağacı, resmî MediaWiki API)",
+    "atlanan_ve_sayaclar": {
+     "kategori": 942,
+     "alt_kategori_atlandi": 53,
+     "butce_ya_da_hedef": 10,
+     "aday_dosya": 9188,
+     "bilgi_alinan": 9188,
+     "kategori_yasak": 1556,
+     "panorama_orani": 26,
+     "kucuk": 107,
+     "ad_yasak": 312,
+     "jpeg_png_degil": 183,
+     "lisans_disi": 124,
+     "yazar_tavani": 711,
+     "kisitli": 58,
+     "sinif_cakismasi": 82,
+     "konu_disi": 2117,
+     "konu_disi:ekskavator": 249,
+     "siyah_beyaz": 91,
+     "sepya_tonlu": 56,
+     "indirilemedi": 4,
+     "beyaz_sayfa": 8,
+     "kopya": 5,
+     "konu_disi:dozer": 162,
+     "yuz_on_planda": 16,
+     "konu_disi:forklift": 127,
+     "konu_disi:kule_vinc": 285,
+     "konu_disi:mobil_vinc": 459,
+     "konu_disi:yol_silindiri": 88,
+     "konu_disi:beton_mikseri": 173,
+     "konu_disi:kazici_yukleyici": 180,
+     "konu_disi:damperli_kamyon": 74,
+     "konu_disi:beton_pompasi": 67,
+     "konu_disi:kazik_cakma": 31,
+     "konu_disi:sepetli_platform": 222
+    },
+    "api_cagrisi": 2077,
+    "uretim_zamani": "2027-01-02T08:20Z"
    }
   },
   {

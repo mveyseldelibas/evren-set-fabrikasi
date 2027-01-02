@@ -1412,14 +1412,11 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2027-01-02T06:13:08Z",
+ "son_calisma": "2027-01-02T06:14:50Z",
  "bu_calismada_yapilanlar": [
   "foto_susleme_kent_bitkileri: kapılar geçildi, yayım penceresini bekliyor",
   "iyileştirme: boş hak yok (bugün 10, çalışan 0)",
-  "karşılaştırma: boş hak yok (bugün 10, çalışan 0)",
-  "foto_yabani_meyveli_calilar: günlük yayım sınırına ulaşıldı, yarına kaldı",
-  "foto_susleme_kent_bitkileri: günlük yayım sınırına ulaşıldı, yarına kaldı",
-  "foto_yirtici_kuslar: günlük model yayım sınırı doldu, başlangıç modeli yarına kaldı"
+  "karşılaştırma: boş hak yok (bugün 10, çalışan 0)"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 117,

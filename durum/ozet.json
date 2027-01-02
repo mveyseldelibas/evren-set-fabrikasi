@@ -1412,25 +1412,21 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2027-01-02T01:52:14Z",
+ "son_calisma": "2027-01-02T01:53:24Z",
  "bu_calismada_yapilanlar": [
-  "kentsel_park: iyileştirme de zayıf (%35.2)",
-  "cop_depolama: iyileştirme de zayıf (%40.2)",
-  "foto_sogan_bitkileri: karşılaştırma bitti (yolo11m-cls %84.6)",
-  "foto_kumul_bitkileri: karşılaştırma bitti (yolo11m-cls %88.6)",
+  "foto_susleme_kent_bitkileri: kapılar geçildi, yayım penceresini bekliyor",
   "iyileştirme: boş hak yok (bugün 10, çalışan 0)",
-  "karşılaştırma: boş hak yok (bugün 10, çalışan 0)",
-  "foto_yabani_meyveli_calilar: set açıldı, model yayım hakkı dolu olduğu için modeli ertesi güne kaldı",
-  "foto_yirtici_kuslar: günlük model yayım sınırı doldu, başlangıç modeli yarına kaldı"
+  "karşılaştırma: boş hak yok (bugün 10, çalışan 0)"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 117,
- "kalan_tarif": 10,
+ "kalan_tarif": 9,
  "durum_sayilari": {
   "zayif": 36,
   "yayimlandi": 62,
   "hata": 9,
-  "bekliyor": 10
+  "egitimde": 1,
+  "bekliyor": 9
  },
  "telegram_gunluk": {
   "2026-11-30": {

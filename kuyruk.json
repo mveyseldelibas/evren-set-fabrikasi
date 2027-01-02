@@ -29669,11 +29669,12 @@
   },
   {
    "id": "commons_ucak_helikopter",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "kurulum": {
     "varlik": "commons_ucak_helikopter-2027-01-02.tar",
     "zaman": "2027-01-02T05:12:12Z",
-    "goruntu": 1907
+    "goruntu": 1907,
+    "silindi": "2027-01-02T06:24:15Z"
    },
    "set_id": "01a2d509-e7d8-76f0-8958-bdee30075c00",
    "set_slug": "sivil-ucak-ve-helikopter-turleri-wikimedia-commons",
@@ -29862,7 +29863,8 @@
     "uretim_zamani": "2027-01-02T05:12Z"
    },
    "zamanlar": {
-    "yuklendi": "2027-01-02T06:23:58Z"
+    "yuklendi": "2027-01-02T06:23:58Z",
+    "egitimde": "2027-01-02T06:24:14Z"
    },
    "surum_id": "01a2d511-b953-75d1-bcfe-2ebc6bceff20",
    "item_sayisi": 1907,
@@ -29871,7 +29873,11 @@
     "val": 531,
     "test": 182,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a2d511-f221-7360-bbe5-23623065bd59",
+   "is_id": "01a2d511-f7cb-70d3-b69c-900f09704be0",
+   "epok": 40,
+   "tahmin_cr": 0.8
   },
   {
    "id": "commons_gemi_turleri",

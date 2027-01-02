@@ -8,6 +8,13 @@
    "mesaj": "Eğitim başladı: Bahar ve Yaz Yabani Çiçekleri (Cins Düzeyi) - Tanıma (iNaturalist) (6132 öğe, ~2 CR)."
   },
   {
+   "id": "2027-01-02T06:24:14Z-basladi-commons_ucak_helikopter",
+   "zaman": "2027-01-02T06:24:14Z",
+   "tur": "basladi",
+   "tarif": "commons_ucak_helikopter",
+   "mesaj": "Eğitim başladı: Sivil Uçak ve Helikopter Türleri (Wikimedia Commons) (1907 öğe, ~2 CR)."
+  },
+  {
    "id": "2027-01-02T01:05:43Z-iyilesti-foto_yabani_meyveli_calilar",
    "zaman": "2027-01-02T01:05:43Z",
    "tur": "iyilesti",
@@ -2145,13 +2152,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-30T01:33:33Z-iyilesti-foto_kir_orman_kuslari",
-   "zaman": "2026-12-30T01:33:33Z",
-   "tur": "iyilesti",
-   "tarif": "foto_kir_orman_kuslari",
-   "mesaj": "İyileştirme kapıyı geçti: Kır, Bozkır ve Orman Kuşları - Tür Tanıma (iNaturalist) (%55.2); yayım penceresini bekliyor."
-  },
-  {
    "id": "2026-12-30T20:25:53Z-yayimlandi-foto_su_bocekleri",
    "zaman": "2026-12-30T20:25:53Z",
    "tur": "yayimlandi",
@@ -2563,6 +2563,13 @@
    "tur": "basladi",
    "tarif": "foto_yabani_cicekler",
    "mesaj": "Eğitim başladı: Bahar ve Yaz Yabani Çiçekleri (Cins Düzeyi) - Tanıma (iNaturalist) (6132 öğe, ~2 CR)."
+  },
+  {
+   "id": "2027-01-02T06:24:14Z-basladi-commons_ucak_helikopter",
+   "zaman": "2027-01-02T06:24:14Z",
+   "tur": "basladi",
+   "tarif": "commons_ucak_helikopter",
+   "mesaj": "Eğitim başladı: Sivil Uçak ve Helikopter Türleri (Wikimedia Commons) (1907 öğe, ~2 CR)."
   }
  ]
 }

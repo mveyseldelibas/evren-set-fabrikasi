@@ -29359,11 +29359,12 @@
   },
   {
    "id": "foto_yabani_cicekler",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "kurulum": {
     "varlik": "foto_yabani_cicekler-2027-01-02.tar",
     "zaman": "2027-01-02T04:03:58Z",
-    "goruntu": 6132
+    "goruntu": 6132,
+    "silindi": "2027-01-02T06:22:01Z"
    },
    "set_id": "01a2d509-e437-7f13-b5a9-d22c0c3b22be",
    "set_slug": "bahar-ve-yaz-yabani-cicekleri-cins-duzeyi-tanima-inaturalist",
@@ -29650,7 +29651,8 @@
     "uretim_zamani": "2027-01-02T04:03Z"
    },
    "zamanlar": {
-    "yuklendi": "2027-01-02T06:21:46Z"
+    "yuklendi": "2027-01-02T06:21:46Z",
+    "egitimde": "2027-01-02T06:22:00Z"
    },
    "surum_id": "01a2d50f-b390-7763-ab09-264d6025ca01",
    "item_sayisi": 6132,
@@ -29659,7 +29661,11 @@
     "val": 1289,
     "test": 615,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a2d50f-decd-7fa3-8263-39c22e0f45ad",
+   "is_id": "01a2d50f-e516-7f51-b4aa-3014ceecb77c",
+   "epok": 40,
+   "tahmin_cr": 0.8
   },
   {
    "id": "commons_ucak_helikopter",

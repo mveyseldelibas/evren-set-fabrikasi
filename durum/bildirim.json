@@ -1,6 +1,13 @@
 {
  "mesajlar": [
   {
+   "id": "2027-01-02T06:22:00Z-basladi-foto_yabani_cicekler",
+   "zaman": "2027-01-02T06:22:00Z",
+   "tur": "basladi",
+   "tarif": "foto_yabani_cicekler",
+   "mesaj": "Eğitim başladı: Bahar ve Yaz Yabani Çiçekleri (Cins Düzeyi) - Tanıma (iNaturalist) (6132 öğe, ~2 CR)."
+  },
+  {
    "id": "2027-01-02T01:05:43Z-iyilesti-foto_yabani_meyveli_calilar",
    "zaman": "2027-01-02T01:05:43Z",
    "tur": "iyilesti",
@@ -2138,13 +2145,6 @@
  ],
  "gecmis": [
   {
-   "id": "2027-01-01T14:26:10Z-hata-foto_egrelti_otlari",
-   "zaman": "2027-01-01T14:26:10Z",
-   "tur": "hata",
-   "tarif": "foto_egrelti_otlari",
-   "mesaj": "Tarif başarısız: foto_egrelti_otlari (RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz)."
-  },
-  {
    "id": "2026-12-30T01:33:33Z-iyilesti-foto_kir_orman_kuslari",
    "zaman": "2026-12-30T01:33:33Z",
    "tur": "iyilesti",
@@ -2556,6 +2556,13 @@
    "tur": "basladi",
    "tarif": "foto_tarla_yabanci_otlari",
    "mesaj": "Eğitim başladı: Tarla Yabancı Otları - Tür Tanıma (iNaturalist) (7811 öğe, ~2 CR)."
+  },
+  {
+   "id": "2027-01-02T06:22:00Z-basladi-foto_yabani_cicekler",
+   "zaman": "2027-01-02T06:22:00Z",
+   "tur": "basladi",
+   "tarif": "foto_yabani_cicekler",
+   "mesaj": "Eğitim başladı: Bahar ve Yaz Yabani Çiçekleri (Cins Düzeyi) - Tanıma (iNaturalist) (6132 öğe, ~2 CR)."
   }
  ]
 }

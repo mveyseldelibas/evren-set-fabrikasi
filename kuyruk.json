@@ -29359,7 +29359,12 @@
   },
   {
    "id": "foto_yabani_cicekler",
-   "durum": "bekliyor"
+   "durum": "bekliyor",
+   "kurulum": {
+    "varlik": "foto_yabani_cicekler-2027-01-02.tar",
+    "zaman": "2027-01-02T04:03:58Z",
+    "goruntu": 6132
+   }
   },
   {
    "id": "commons_ucak_helikopter",

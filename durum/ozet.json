@@ -1412,7 +1412,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2027-01-02T01:04:18Z",
+ "son_calisma": "2027-01-02T01:04:20Z",
  "bu_calismada_yapilanlar": [
   "foto_sogan_bitkileri: kapılar geçildi, yayım penceresini bekliyor",
   "foto_bal_bitkileri: kapılar geçildi, yayım penceresini bekliyor",
@@ -1563,6 +1563,9 @@
   },
   "2027-01-01": {
    "puan_ilk": 35522
+  },
+  "2027-01-02": {
+   "puan_ilk": 36903
   }
  },
  "kuyruk_uyari_kalan": 10,

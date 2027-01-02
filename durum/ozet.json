@@ -1412,7 +1412,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2027-01-02T10:27:50Z",
+ "son_calisma": "2027-01-02T11:32:59Z",
  "bu_calismada_yapilanlar": [
   "foto_susleme_kent_bitkileri: kapılar geçildi, yayım penceresini bekliyor",
   "foto_yabani_cicekler: kapılar geçildi, yayım penceresini bekliyor",
@@ -1421,18 +1421,7 @@
   "commons_tarim_makineleri: kapılar geçildi, yayım penceresini bekliyor",
   "commons_is_makineleri: kapılar geçildi, yayım penceresini bekliyor",
   "iyileştirme: boş hak yok (bugün 17, çalışan 0)",
-  "karşılaştırma: boş hak yok (bugün 17, çalışan 0)",
-  "gündüz koşusu yalnız hazır kurulumları yükler; kurulum ayrı işte sürüyor",
-  "iyileştirme: boş hak yok (bugün 17, çalışan 0)",
-  "karşılaştırma: boş hak yok (bugün 17, çalışan 0)",
-  "foto_yabani_meyveli_calilar: günlük yayım sınırına ulaşıldı, yarına kaldı",
-  "foto_susleme_kent_bitkileri: günlük yayım sınırına ulaşıldı, yarına kaldı",
-  "foto_yabani_cicekler: günlük yayım sınırına ulaşıldı, yarına kaldı",
-  "commons_ucak_helikopter: günlük yayım sınırına ulaşıldı, yarına kaldı",
-  "commons_gemi_turleri: günlük yayım sınırına ulaşıldı, yarına kaldı",
-  "commons_tarim_makineleri: günlük yayım sınırına ulaşıldı, yarına kaldı",
-  "commons_is_makineleri: günlük yayım sınırına ulaşıldı, yarına kaldı",
-  "foto_yirtici_kuslar: günlük model yayım sınırı doldu, başlangıç modeli yarına kaldı"
+  "karşılaştırma: boş hak yok (bugün 17, çalışan 0)"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 117,

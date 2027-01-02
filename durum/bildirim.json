@@ -2138,13 +2138,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-29T21:55:31Z-zayif-foto_kir_orman_kuslari",
-   "zaman": "2026-12-29T21:55:31Z",
-   "tur": "zayif",
-   "tarif": "foto_kir_orman_kuslari",
-   "mesaj": "Zayıf kaldı, gizli tutuldu: Kır, Bozkır ve Orman Kuşları - Tür Tanıma (iNaturalist) (başarı ölçüsü 0.498 < 0.50)."
-  },
-  {
    "id": "2027-01-01T14:26:10Z-hata-foto_egrelti_otlari",
    "zaman": "2027-01-01T14:26:10Z",
    "tur": "hata",
@@ -2556,6 +2549,13 @@
    "tur": "yayimlandi",
    "tarif": "foto_istilaci_bitkiler",
    "mesaj": "Yayımlandı: İstilacı Yabancı Bitkiler - Tür Tanıma (iNaturalist) (ölçü %77.3, 6980 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-istilaci-bitkiler-inat-yolo11s-cls"
+  },
+  {
+   "id": "2026-12-21T20:28:45Z-basladi-foto_tarla_yabanci_otlari",
+   "zaman": "2026-12-21T20:28:45Z",
+   "tur": "basladi",
+   "tarif": "foto_tarla_yabanci_otlari",
+   "mesaj": "Eğitim başladı: Tarla Yabancı Otları - Tür Tanıma (iNaturalist) (7811 öğe, ~2 CR)."
   }
  ]
 }

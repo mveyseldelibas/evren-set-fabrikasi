@@ -1412,17 +1412,13 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2027-01-02T01:53:48Z",
+ "son_calisma": "2027-01-02T02:39:02Z",
  "bu_calismada_yapilanlar": [
   "foto_susleme_kent_bitkileri: kapılar geçildi, yayım penceresini bekliyor",
   "iyileştirme: boş hak yok (bugün 10, çalışan 0)",
   "karşılaştırma: boş hak yok (bugün 10, çalışan 0)",
-  "gündüz koşusu yalnız hazır kurulumları yükler; kurulum ayrı işte sürüyor",
-  "iyileştirme: boş hak yok (bugün 10, çalışan 0)",
-  "karşılaştırma: boş hak yok (bugün 10, çalışan 0)",
   "foto_yabani_meyveli_calilar: günlük yayım sınırına ulaşıldı, yarına kaldı",
-  "kendiliğinden açılan model gizlendi: 01a2d419-9deb-7331-a3f3-df5d558a6e25",
-  "foto_susleme_kent_bitkileri: set açıldı, model yayım hakkı dolu olduğu için modeli ertesi güne kaldı",
+  "foto_susleme_kent_bitkileri: günlük yayım sınırına ulaşıldı, yarına kaldı",
   "foto_yirtici_kuslar: günlük model yayım sınırı doldu, başlangıç modeli yarına kaldı"
  ],
  "bu_calismada_hatalar": [],

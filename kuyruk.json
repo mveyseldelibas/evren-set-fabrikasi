@@ -30317,7 +30317,7 @@
   },
   {
    "id": "commons_is_makineleri",
-   "durum": "bekliyor",
+   "durum": "yuklendi",
    "kurulum": {
     "varlik": "commons_is_makineleri-2027-01-02.tar",
     "zaman": "2027-01-02T08:20:26Z",
@@ -30508,6 +30508,17 @@
     },
     "api_cagrisi": 2077,
     "uretim_zamani": "2027-01-02T08:20Z"
+   },
+   "zamanlar": {
+    "yuklendi": "2027-01-02T08:29:06Z"
+   },
+   "surum_id": "01a2d584-4941-7220-b6b7-2aca4f137bba",
+   "item_sayisi": 2105,
+   "bolum_ayari": {
+    "train": 1414,
+    "val": 481,
+    "test": 210,
+    "unassigned": 0
    }
   },
   {

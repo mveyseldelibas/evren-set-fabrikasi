@@ -29890,7 +29890,12 @@
   },
   {
    "id": "commons_tarim_makineleri",
-   "durum": "bekliyor"
+   "durum": "bekliyor",
+   "kurulum": {
+    "varlik": "commons_tarim_makineleri-2027-01-02.tar",
+    "zaman": "2027-01-02T06:57:26Z",
+    "goruntu": 1130
+   }
   },
   {
    "id": "commons_is_makineleri",

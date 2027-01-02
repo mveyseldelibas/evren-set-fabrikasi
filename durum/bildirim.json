@@ -2152,20 +2152,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-30T20:26:51Z-yayimlandi-foto_kir_orman_kuslari",
-   "zaman": "2026-12-30T20:26:51Z",
-   "tur": "yayimlandi",
-   "tarif": "foto_kir_orman_kuslari",
-   "mesaj": "Yayımlandı: Kır, Bozkır ve Orman Kuşları - Tür Tanıma (iNaturalist) (ölçü %55.2, 13825 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-kir-orman-kuslari-inat-yolo11m-cls"
-  },
-  {
-   "id": "2026-12-30T20:30:18Z-basladi-foto_av_kuslari",
-   "zaman": "2026-12-30T20:30:18Z",
-   "tur": "basladi",
-   "tarif": "foto_av_kuslari",
-   "mesaj": "Eğitim başladı: Av Kuşları ve Karıştırılan Korunan Türler - Tür Tanıma (iNaturalist) (4068 öğe, ~2 CR)."
-  },
-  {
    "id": "2027-01-01T17:07:38Z-hata-foto_yabani_meyveli_calilar",
    "zaman": "2027-01-01T17:07:38Z",
    "tur": "hata",
@@ -2570,6 +2556,20 @@
    "tur": "iyilesti",
    "tarif": "foto_kir_orman_kuslari",
    "mesaj": "İyileştirme kapıyı geçti: Kır, Bozkır ve Orman Kuşları - Tür Tanıma (iNaturalist) (%55.2); yayım penceresini bekliyor."
+  },
+  {
+   "id": "2026-12-30T20:25:53Z-yayimlandi-foto_su_bocekleri",
+   "zaman": "2026-12-30T20:25:53Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_su_bocekleri",
+   "mesaj": "Yayımlandı: Su Böcekleri ve Tatlı Su Omurgasızları - Tür Tanıma (iNaturalist) (ölçü %74.0, 4581 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-su-bocekleri-inat-yolo11s-cls"
+  },
+  {
+   "id": "2026-12-30T20:26:24Z-yayimlandi-foto_kiyi_kuslari",
+   "zaman": "2026-12-30T20:26:24Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_kiyi_kuslari",
+   "mesaj": "Yayımlandı: Kıyı ve Çamur Kuşları (Yağmurcunlar) - Tür Tanıma (iNaturalist) (ölçü %54.0, 6068 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-kiyi-kuslari-inat-yolo11s-cls"
   }
  ]
 }

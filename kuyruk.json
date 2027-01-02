@@ -29899,7 +29899,12 @@
   },
   {
    "id": "commons_is_makineleri",
-   "durum": "bekliyor"
+   "durum": "bekliyor",
+   "kurulum": {
+    "varlik": "commons_is_makineleri-2027-01-02.tar",
+    "zaman": "2027-01-02T08:20:26Z",
+    "goruntu": 2105
+   }
   },
   {
    "id": "commons_elektronik_cihazlar",

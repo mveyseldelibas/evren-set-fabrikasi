@@ -5050,12 +5050,22 @@
    },
    "iyi_tekrar": "2027-01-02T00:59:35Z",
    "iyi": {
-    "durum": "egitimde",
+    "durum": "zayif",
     "is_id": "01a2d3e8-d3a2-70f3-b460-0e9c0e886f6e",
     "mimari": "yolo11m-seg",
     "model_adi": "tr-kentsel-park-seg-sentinel2-yolo11m-seg",
     "onceki_olcu": 0.32053,
-    "zaman": "2027-01-02T00:59:42Z"
+    "zaman": "2027-01-02T00:59:42Z",
+    "model_id": "01a2d40d-6c40-7f82-b2b9-c19da03e8bfe",
+    "metrik": {
+     "mAP50": 0.39276,
+     "mask_mAP50": 0.35209,
+     "mAP50_95": 0.17446,
+     "mask_mAP50_95": 0.11346,
+     "precision": 0.51396,
+     "recall": 0.41121,
+     "kapi_olcusu": 0.35209
+    }
    }
   },
   {
@@ -5799,12 +5809,22 @@
    },
    "iyi_tekrar": "2027-01-02T00:59:35Z",
    "iyi": {
-    "durum": "egitimde",
+    "durum": "zayif",
     "is_id": "01a2d3e8-cd35-7601-b7d9-54ab522aeac1",
     "mimari": "yolo11m-seg",
     "model_adi": "tr-cop-depolama-seg-sentinel2-yolo11m-seg",
     "onceki_olcu": 0.32817,
-    "zaman": "2027-01-02T00:59:39Z"
+    "zaman": "2027-01-02T00:59:39Z",
+    "model_id": "01a2d3fb-1579-7453-81cf-5a4909e32e5b",
+    "metrik": {
+     "mAP50": 0.44123,
+     "mask_mAP50": 0.40157,
+     "mAP50_95": 0.16385,
+     "mask_mAP50_95": 0.11913,
+     "precision": 0.53628,
+     "recall": 0.46492,
+     "kapi_olcusu": 0.40157
+    }
    }
   },
   {
@@ -25795,11 +25815,21 @@
    "proje_acik": "2027-01-02T01:07:20Z",
    "karsilastirma": {
     "yolo11m-cls": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a2d3ef-da1f-7a31-80f6-4c21ecd382a9",
      "model_adi": "tr-sogan-bitkileri-inat-yolo11m-cls",
      "zaman": "2027-01-02T01:07:21Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "model_id": "01a2d3f4-9c35-73e2-abea-99ce497eb5c2",
+     "metrik": {
+      "top1": 0.86249,
+      "top5": 0.9802,
+      "precision": 0.8513,
+      "recall": 0.8459,
+      "kapi_olcusu": 0.8459
+     },
+     "cr": "0.86",
+     "yayina_hazir": true
     }
    }
   },
@@ -26490,17 +26520,7 @@
     "kapi_olcusu": 0.79237
    },
    "cr_gercek": "0.70",
-   "set_acildi": "2027-01-01T20:10:52Z",
-   "proje_acik": "2027-01-02T01:47:55Z",
-   "karsilastirma": {
-    "yolo11m-cls": {
-     "durum": "egitimde",
-     "is_id": "01a2d415-032f-79e0-80fa-afc4bcf49d6e",
-     "model_adi": "tr-maki-bitkileri-inat-yolo11m-cls",
-     "zaman": "2027-01-02T01:47:58Z",
-     "tekrar": 0
-    }
-   }
+   "set_acildi": "2027-01-01T20:10:52Z"
   },
   {
    "id": "foto_cayir_mera_bitkileri",
@@ -27499,11 +27519,21 @@
    "proje_acik": "2027-01-02T01:07:13Z",
    "karsilastirma": {
     "yolo11m-cls": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a2d3ef-c0f3-7223-8638-fd631f7101f7",
      "model_adi": "tr-kumul-bitkileri-inat-yolo11m-cls",
      "zaman": "2027-01-02T01:07:16Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "model_id": "01a2d3f3-ffd8-78f3-9a22-839736257b41",
+     "metrik": {
+      "top1": 0.90849,
+      "top5": 0.98541,
+      "precision": 0.8949,
+      "recall": 0.8864,
+      "kapi_olcusu": 0.8864
+     },
+     "cr": "0.74",
+     "yayina_hazir": true
     }
    }
   },
@@ -28223,17 +28253,7 @@
     "recall": 0.7747,
     "kapi_olcusu": 0.7747
    },
-   "cr_gercek": "0.96",
-   "proje_acik": "2027-01-02T01:47:59Z",
-   "karsilastirma": {
-    "yolo11m-cls": {
-     "durum": "egitimde",
-     "is_id": "01a2d415-1255-7bb0-8803-ee8490a3d463",
-     "model_adi": "tr-egrelti-karayosunu-inat-yolo11m-cls",
-     "zaman": "2027-01-02T01:48:02Z",
-     "tekrar": 0
-    }
-   }
+   "cr_gercek": "0.96"
   },
   {
    "id": "foto_yabani_meyveli_calilar",
@@ -28574,7 +28594,7 @@
     }
    },
    "yayina_hazir": true,
-   "set_acildi": "2027-01-02T01:07:42Z"
+   "set_acildi": "2027-01-02T01:51:40Z"
   },
   {
    "id": "foto_agac_curukluk_mantarlari",

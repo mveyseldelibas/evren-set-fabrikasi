@@ -30580,11 +30580,12 @@
   },
   {
    "id": "commons_elektronik_cihazlar",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "kurulum": {
     "varlik": "commons_elektronik_cihazlar-2027-01-02.tar",
     "zaman": "2027-01-02T13:00:10Z",
-    "goruntu": 1829
+    "goruntu": 1829,
+    "silindi": "2027-01-02T13:42:52Z"
    },
    "set_id": "01a2d6a1-d1f9-7750-ab0f-7422a54e4fc0",
    "set_slug": "elektronik-cihaz-fotograflari-wikimedia-commons",
@@ -30772,7 +30773,8 @@
     "uretim_zamani": "2027-01-02T13:00Z"
    },
    "zamanlar": {
-    "yuklendi": "2027-01-02T13:42:35Z"
+    "yuklendi": "2027-01-02T13:42:35Z",
+    "egitimde": "2027-01-02T13:42:51Z"
    },
    "surum_id": "01a2d6a3-4a34-7531-897e-dd85a75113a9",
    "item_sayisi": 1829,
@@ -30781,7 +30783,11 @@
     "val": 385,
     "test": 179,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a2d6a3-6f8b-7a52-bc30-8ce2c0582309",
+   "is_id": "01a2d6a3-836f-7d50-b108-71d0c28cdf30",
+   "epok": 40,
+   "tahmin_cr": 0.8
   },
   {
    "id": "commons_ozel_gorev_tasitlari",

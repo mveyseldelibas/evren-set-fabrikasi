@@ -30317,11 +30317,12 @@
   },
   {
    "id": "commons_is_makineleri",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "kurulum": {
     "varlik": "commons_is_makineleri-2027-01-02.tar",
     "zaman": "2027-01-02T08:20:26Z",
-    "goruntu": 2105
+    "goruntu": 2105,
+    "silindi": "2027-01-02T08:29:21Z"
    },
    "set_id": "01a2d57f-8bfb-7ae0-807a-071b8185a766",
    "set_slug": "is-makineleri-fotograflari-wikimedia-commons",
@@ -30510,7 +30511,8 @@
     "uretim_zamani": "2027-01-02T08:20Z"
    },
    "zamanlar": {
-    "yuklendi": "2027-01-02T08:29:06Z"
+    "yuklendi": "2027-01-02T08:29:06Z",
+    "egitimde": "2027-01-02T08:29:20Z"
    },
    "surum_id": "01a2d584-4941-7220-b6b7-2aca4f137bba",
    "item_sayisi": 2105,
@@ -30519,7 +30521,11 @@
     "val": 481,
     "test": 210,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a2d584-649f-7f00-aed3-094c89a8b0e6",
+   "is_id": "01a2d584-77e1-7d52-86fd-1dd4c6415263",
+   "epok": 40,
+   "tahmin_cr": 0.8
   },
   {
    "id": "commons_elektronik_cihazlar",

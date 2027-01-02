@@ -1412,7 +1412,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2027-01-02T08:29:06Z",
+ "son_calisma": "2027-01-02T08:29:21Z",
  "bu_calismada_yapilanlar": [
   "foto_susleme_kent_bitkileri: kapılar geçildi, yayım penceresini bekliyor",
   "foto_yabani_cicekler: kapılar geçildi, yayım penceresini bekliyor",
@@ -1451,7 +1451,8 @@
   "foto_yabani_cicekler: günlük yayım sınırına ulaşıldı, yarına kaldı",
   "commons_ucak_helikopter: günlük yayım sınırına ulaşıldı, yarına kaldı",
   "commons_is_makineleri: ZIP yükleme bitti",
-  "yükleme doğrulandı: platform {'train': 1414, 'validation': 481, 'test': 210}, yerel {'train': 1414, 'val': 481, 'test': 210}, etiketsiz 0"
+  "yükleme doğrulandı: platform {'train': 1414, 'validation': 481, 'test': 210}, yerel {'train': 1414, 'val': 481, 'test': 210}, etiketsiz 0",
+  "commons_is_makineleri: kuru koşu epok=40 tahmin=0.80 CR (x2.4=1.9)"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 117,
@@ -1460,8 +1461,7 @@
   "zayif": 36,
   "yayimlandi": 62,
   "hata": 9,
-  "egitimde": 5,
-  "yuklendi": 1,
+  "egitimde": 6,
   "bekliyor": 4
  },
  "telegram_gunluk": {

@@ -26211,11 +26211,21 @@
    "proje_acik": "2027-01-02T08:23:00Z",
    "karsilastirma": {
     "yolo11m-cls": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a2d57e-ba3a-7061-97d5-d656f3b6e378",
      "model_adi": "tr-bal-bitkileri-inat-yolo11m-cls",
      "zaman": "2027-01-02T08:23:03Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "model_id": "01a2d581-e2c5-72f3-88ce-dc969b2acf39",
+     "metrik": {
+      "top1": 0.80267,
+      "top5": 0.95353,
+      "precision": 0.7843,
+      "recall": 0.7884,
+      "kapi_olcusu": 0.7884
+     },
+     "cr": "0.56",
+     "yayina_hazir": true
     }
    }
   },
@@ -28963,11 +28973,21 @@
    "proje_acik": "2027-01-02T08:23:04Z",
    "karsilastirma": {
     "yolo11m-cls": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a2d57e-c8e9-7172-8ef9-c3924225a5df",
      "model_adi": "tr-agac-curukluk-mantarlari-inat-yolo11m-cls",
      "zaman": "2027-01-02T08:23:07Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "model_id": "01a2d583-3d3e-71e2-87d2-3419a17fbdd5",
+     "metrik": {
+      "top1": 0.7844,
+      "top5": 0.9547,
+      "precision": 0.7795,
+      "recall": 0.7786,
+      "kapi_olcusu": 0.7786
+     },
+     "cr": "0.80",
+     "yayina_hazir": true
     }
    }
   },
@@ -30132,7 +30152,18 @@
    "proje_id": "01a2d581-247b-7270-8e3f-63bc6b3dd318",
    "is_id": "01a2d581-3369-7543-827c-865abdda45b4",
    "epok": 40,
-   "tahmin_cr": 0.8
+   "tahmin_cr": 0.8,
+   "model_id": "01a2d582-cd81-7383-b45b-566253a8ec34",
+   "metrik": {
+    "top1": 0.64241,
+    "top5": 0.92722,
+    "precision": 0.6413,
+    "recall": 0.6195,
+    "kapi_olcusu": 0.6195
+   },
+   "cr_gercek": "0.28",
+   "yayina_hazir": true,
+   "set_acildi": "2027-01-02T10:22:17Z"
   },
   {
    "id": "commons_tarim_makineleri",
@@ -30313,7 +30344,17 @@
    "proje_id": "01a2d582-77f7-7212-8f7b-a9fc8215976b",
    "is_id": "01a2d582-7e04-7fe1-93f4-e2ea9cb2deb3",
    "epok": 40,
-   "tahmin_cr": 0.8
+   "tahmin_cr": 0.8,
+   "model_id": "01a2d583-c959-7b80-9ccd-7b3c3bcb128a",
+   "metrik": {
+    "top1": 0.74619,
+    "top5": 0.98985,
+    "precision": 0.742,
+    "recall": 0.6767,
+    "kapi_olcusu": 0.6767
+   },
+   "cr_gercek": "0.22",
+   "yayina_hazir": true
   },
   {
    "id": "commons_is_makineleri",
@@ -30525,7 +30566,17 @@
    "proje_id": "01a2d584-649f-7f00-aed3-094c89a8b0e6",
    "is_id": "01a2d584-77e1-7d52-86fd-1dd4c6415263",
    "epok": 40,
-   "tahmin_cr": 0.8
+   "tahmin_cr": 0.8,
+   "model_id": "01a2d586-6204-7e60-9358-9d93076c903f",
+   "metrik": {
+    "top1": 0.74428,
+    "top5": 0.9605,
+    "precision": 0.7319,
+    "recall": 0.7325,
+    "kapi_olcusu": 0.7325
+   },
+   "cr_gercek": "0.33",
+   "yayina_hazir": true
   },
   {
    "id": "commons_elektronik_cihazlar",

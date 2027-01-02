@@ -30580,7 +30580,12 @@
   },
   {
    "id": "commons_elektronik_cihazlar",
-   "durum": "bekliyor"
+   "durum": "bekliyor",
+   "kurulum": {
+    "varlik": "commons_elektronik_cihazlar-2027-01-02.tar",
+    "zaman": "2027-01-02T13:00:10Z",
+    "goruntu": 1829
+   }
   },
   {
    "id": "commons_ozel_gorev_tasitlari",

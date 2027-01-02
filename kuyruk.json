@@ -29368,7 +29368,12 @@
   },
   {
    "id": "commons_ucak_helikopter",
-   "durum": "bekliyor"
+   "durum": "bekliyor",
+   "kurulum": {
+    "varlik": "commons_ucak_helikopter-2027-01-02.tar",
+    "zaman": "2027-01-02T05:12:12Z",
+    "goruntu": 1907
+   }
   },
   {
    "id": "commons_gemi_turleri",

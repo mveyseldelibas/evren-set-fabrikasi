@@ -30136,11 +30136,12 @@
   },
   {
    "id": "commons_tarim_makineleri",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "kurulum": {
     "varlik": "commons_tarim_makineleri-2027-01-02.tar",
     "zaman": "2027-01-02T06:57:26Z",
-    "goruntu": 1130
+    "goruntu": 1130,
+    "silindi": "2027-01-02T08:27:11Z"
    },
    "set_id": "01a2d57f-7ee3-7992-b2dd-08c9a829e240",
    "set_slug": "tarim-makineleri-fotograflari-wikimedia-commons",
@@ -30298,7 +30299,8 @@
     "uretim_zamani": "2027-01-02T06:57Z"
    },
    "zamanlar": {
-    "yuklendi": "2027-01-02T08:26:59Z"
+    "yuklendi": "2027-01-02T08:26:59Z",
+    "egitimde": "2027-01-02T08:27:10Z"
    },
    "surum_id": "01a2d582-5afc-7cd3-b263-7b817997b501",
    "item_sayisi": 1130,
@@ -30307,7 +30309,11 @@
     "val": 197,
     "test": 126,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a2d582-77f7-7212-8f7b-a9fc8215976b",
+   "is_id": "01a2d582-7e04-7fe1-93f4-e2ea9cb2deb3",
+   "epok": 40,
+   "tahmin_cr": 0.8
   },
   {
    "id": "commons_is_makineleri",

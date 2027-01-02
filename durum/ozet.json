@@ -1412,7 +1412,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2027-01-02T08:29:21Z",
+ "son_calisma": "2027-01-02T08:29:37Z",
  "bu_calismada_yapilanlar": [
   "foto_susleme_kent_bitkileri: kapılar geçildi, yayım penceresini bekliyor",
   "foto_yabani_cicekler: kapılar geçildi, yayım penceresini bekliyor",
@@ -1452,7 +1452,14 @@
   "commons_ucak_helikopter: günlük yayım sınırına ulaşıldı, yarına kaldı",
   "commons_is_makineleri: ZIP yükleme bitti",
   "yükleme doğrulandı: platform {'train': 1414, 'validation': 481, 'test': 210}, yerel {'train': 1414, 'val': 481, 'test': 210}, etiketsiz 0",
-  "commons_is_makineleri: kuru koşu epok=40 tahmin=0.80 CR (x2.4=1.9)"
+  "commons_is_makineleri: kuru koşu epok=40 tahmin=0.80 CR (x2.4=1.9)",
+  "iyileştirme: boş hak yok (bugün 17, çalışan 0)",
+  "karşılaştırma: boş hak yok (bugün 17, çalışan 0)",
+  "foto_yabani_meyveli_calilar: günlük yayım sınırına ulaşıldı, yarına kaldı",
+  "foto_susleme_kent_bitkileri: günlük yayım sınırına ulaşıldı, yarına kaldı",
+  "foto_yabani_cicekler: günlük yayım sınırına ulaşıldı, yarına kaldı",
+  "commons_ucak_helikopter: günlük yayım sınırına ulaşıldı, yarına kaldı",
+  "foto_yirtici_kuslar: günlük model yayım sınırı doldu, başlangıç modeli yarına kaldı"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 117,
@@ -1579,6 +1586,6 @@
    "puan_ilk": 36903
   }
  },
- "kuyruk_uyari_kalan": 7,
+ "kuyruk_uyari_kalan": 4,
  "depo_dolu": false
 }

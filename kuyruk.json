@@ -29669,7 +29669,7 @@
   },
   {
    "id": "commons_ucak_helikopter",
-   "durum": "bekliyor",
+   "durum": "yuklendi",
    "kurulum": {
     "varlik": "commons_ucak_helikopter-2027-01-02.tar",
     "zaman": "2027-01-02T05:12:12Z",
@@ -29860,6 +29860,17 @@
     },
     "api_cagrisi": 2514,
     "uretim_zamani": "2027-01-02T05:12Z"
+   },
+   "zamanlar": {
+    "yuklendi": "2027-01-02T06:23:58Z"
+   },
+   "surum_id": "01a2d511-b953-75d1-bcfe-2ebc6bceff20",
+   "item_sayisi": 1907,
+   "bolum_ayari": {
+    "train": 1194,
+    "val": 531,
+    "test": 182,
+    "unassigned": 0
    }
   },
   {

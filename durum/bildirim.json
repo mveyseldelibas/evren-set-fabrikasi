@@ -1,6 +1,13 @@
 {
  "mesajlar": [
   {
+   "id": "2027-01-02T08:25:46Z-basladi-commons_gemi_turleri",
+   "zaman": "2027-01-02T08:25:46Z",
+   "tur": "basladi",
+   "tarif": "commons_gemi_turleri",
+   "mesaj": "Eğitim başladı: Sivil Gemi ve Tekne Türleri (Wikimedia Commons) (1504 öğe, ~2 CR)."
+  },
+  {
    "id": "2027-01-02T06:22:00Z-basladi-foto_yabani_cicekler",
    "zaman": "2027-01-02T06:22:00Z",
    "tur": "basladi",
@@ -2152,13 +2159,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-30T20:42:22Z-basladi-foto_cekirgeler",
-   "zaman": "2026-12-30T20:42:22Z",
-   "tur": "basladi",
-   "tarif": "foto_cekirgeler",
-   "mesaj": "Eğitim başladı: Çekirgeler, Çalı Çekirgeleri ve Peygamber Develeri - Tür Tanıma (iNaturalist) (5481 öğe, ~2 CR)."
-  },
-  {
    "id": "2026-12-08T04:37:54Z-basladi-naip_ahir",
    "zaman": "2026-12-08T04:37:54Z",
    "tur": "basladi",
@@ -2570,6 +2570,13 @@
    "tur": "basladi",
    "tarif": "foto_av_kuslari",
    "mesaj": "Eğitim başladı: Av Kuşları ve Karıştırılan Korunan Türler - Tür Tanıma (iNaturalist) (4068 öğe, ~2 CR)."
+  },
+  {
+   "id": "2027-01-02T08:25:46Z-basladi-commons_gemi_turleri",
+   "zaman": "2027-01-02T08:25:46Z",
+   "tur": "basladi",
+   "tarif": "commons_gemi_turleri",
+   "mesaj": "Eğitim başladı: Sivil Gemi ve Tekne Türleri (Wikimedia Commons) (1504 öğe, ~2 CR)."
   }
  ]
 }

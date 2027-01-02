@@ -29923,11 +29923,12 @@
   },
   {
    "id": "commons_gemi_turleri",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "kurulum": {
     "varlik": "commons_gemi_turleri-2027-01-02.tar",
     "zaman": "2027-01-02T06:18:48Z",
-    "goruntu": 1504
+    "goruntu": 1504,
+    "silindi": "2027-01-02T08:25:46Z"
    },
    "set_id": "01a2d57f-7c58-71c2-bf97-a566f90ff136",
    "set_slug": "sivil-gemi-ve-tekne-turleri-wikimedia-commons",
@@ -30117,7 +30118,8 @@
     "uretim_zamani": "2027-01-02T06:18Z"
    },
    "zamanlar": {
-    "yuklendi": "2027-01-02T08:25:30Z"
+    "yuklendi": "2027-01-02T08:25:30Z",
+    "egitimde": "2027-01-02T08:25:46Z"
    },
    "surum_id": "01a2d580-ff65-77e3-8675-65875a9b8378",
    "item_sayisi": 1504,
@@ -30126,7 +30128,11 @@
     "val": 316,
     "test": 124,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a2d581-247b-7270-8e3f-63bc6b3dd318",
+   "is_id": "01a2d581-3369-7543-827c-865abdda45b4",
+   "epok": 40,
+   "tahmin_cr": 0.8
   },
   {
    "id": "commons_tarim_makineleri",

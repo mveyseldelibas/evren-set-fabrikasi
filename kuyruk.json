@@ -24916,11 +24916,21 @@
      "yayina_hazir": true
     },
     "yolo11n-cls": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a2d3e9-0cde-73c0-b4fa-d72f636da21e",
      "model_adi": "tr-deniz-omurgasizlari-inat-yolo11n-cls",
      "zaman": "2027-01-02T00:59:57Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "model_id": "01a2d3eb-6238-70a3-9c4a-2232d7c22101",
+     "metrik": {
+      "top1": 0.75982,
+      "top5": 0.93958,
+      "precision": 0.741,
+      "recall": 0.7434,
+      "kapi_olcusu": 0.7434
+     },
+     "cr": "0.41",
+     "yayina_hazir": true
     },
     "yolo26s-cls": {
      "durum": "gecersiz",
@@ -25155,11 +25165,21 @@
      "zaman": "2027-01-01T00:40:46Z"
     },
     "yolo11n-cls": {
-     "durum": "egitimde",
+     "durum": "gecti",
      "is_id": "01a2d3e9-19a6-72f0-a91b-8c5b82173741",
      "model_adi": "tr-deniz-cayir-alg-inat-yolo11n-cls",
      "zaman": "2027-01-02T01:00:00Z",
-     "tekrar": 0
+     "tekrar": 0,
+     "model_id": "01a2d3ea-715f-7682-bcb0-1e68d52ac685",
+     "metrik": {
+      "top1": 0.73308,
+      "top5": 0.96905,
+      "precision": 0.7719,
+      "recall": 0.7444,
+      "kapi_olcusu": 0.73308
+     },
+     "cr": "0.23",
+     "yayina_hazir": true
     },
     "yolo26s-cls": {
      "durum": "gecersiz",
@@ -25771,7 +25791,17 @@
     "kapi_olcusu": 0.8362
    },
    "cr_gercek": "0.70",
-   "set_acildi": "2027-01-01T18:20:41Z"
+   "set_acildi": "2027-01-01T18:20:41Z",
+   "proje_acik": "2027-01-02T01:07:20Z",
+   "karsilastirma": {
+    "yolo11m-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2d3ef-da1f-7a31-80f6-4c21ecd382a9",
+     "model_adi": "tr-sogan-bitkileri-inat-yolo11m-cls",
+     "zaman": "2027-01-02T01:07:21Z",
+     "tekrar": 0
+    }
+   }
   },
   {
    "id": "foto_bal_bitkileri",
@@ -27455,7 +27485,17 @@
     "recall": 0.8663,
     "kapi_olcusu": 0.8663
    },
-   "cr_gercek": "0.48"
+   "cr_gercek": "0.48",
+   "proje_acik": "2027-01-02T01:07:13Z",
+   "karsilastirma": {
+    "yolo11m-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2d3ef-c0f3-7223-8638-fd631f7101f7",
+     "model_adi": "tr-kumul-bitkileri-inat-yolo11m-cls",
+     "zaman": "2027-01-02T01:07:16Z",
+     "tekrar": 0
+    }
+   }
   },
   {
    "id": "foto_likenler",
@@ -28479,23 +28519,31 @@
    "is_id": "01a2d2dc-3f7b-73f3-b18c-ae5c3b081ec4",
    "epok": 40,
    "tahmin_cr": 0.8,
-   "model_id": "01a2d2e0-202c-7753-b5a9-fc3ab42e27bd",
+   "model_id": "01a2d3ec-af18-78c1-9c05-aa3025fe71a2",
    "metrik": {
-    "top1": 0.70103,
-    "top5": 0.91495,
-    "precision": 0.6887,
-    "recall": 0.6937,
-    "kapi_olcusu": 0.6937
+    "top1": 0.75344,
+    "top5": 0.91581,
+    "precision": 0.7315,
+    "recall": 0.7264,
+    "kapi_olcusu": 0.7264
    },
    "cr_gercek": "0.69",
    "neden": "başarı ölçüsü 0.694 < 0.70",
    "iyi": {
-    "durum": "egitimde",
+    "durum": "gecti",
     "is_id": "01a2d3e8-c333-7171-a6f7-6ef5cb3b59da",
     "mimari": "yolo11m-cls",
     "model_adi": "tr-yabani-meyveli-calilar-inat-yolo11m-cls",
     "onceki_olcu": 0.6937,
-    "zaman": "2027-01-02T00:59:38Z"
+    "zaman": "2027-01-02T00:59:38Z",
+    "model_id": "01a2d3ec-af18-78c1-9c05-aa3025fe71a2",
+    "metrik": {
+     "top1": 0.75344,
+     "top5": 0.91581,
+     "precision": 0.7315,
+     "recall": 0.7264,
+     "kapi_olcusu": 0.7264
+    }
    },
    "proje_acik": "2027-01-02T01:00:16Z",
    "karsilastirma": {
@@ -28504,7 +28552,8 @@
      "neden": "['Aynı anda en fazla 5 eğitim işiniz olabilir (şu an 5). Yeni iş için mevcut işlerden birinin bitmesini bekleyin veya birini durdurun.']",
      "zaman": "2027-01-02T01:00:16Z"
     }
-   }
+   },
+   "yayina_hazir": true
   },
   {
    "id": "foto_agac_curukluk_mantarlari",

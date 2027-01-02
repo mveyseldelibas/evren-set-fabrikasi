@@ -1,6 +1,13 @@
 {
  "mesajlar": [
   {
+   "id": "2027-01-02T01:05:43Z-iyilesti-foto_yabani_meyveli_calilar",
+   "zaman": "2027-01-02T01:05:43Z",
+   "tur": "iyilesti",
+   "tarif": "foto_yabani_meyveli_calilar",
+   "mesaj": "İyileştirme kapıyı geçti: Yabani Meyveli Ağaç ve Çalılar - Tür Tanıma (iNaturalist) (%72.6); yayım penceresini bekliyor."
+  },
+  {
    "id": "2027-01-02T01:00:39Z-yayimlandi-foto_sogan_bitkileri",
    "zaman": "2027-01-02T01:00:39Z",
    "tur": "yayimlandi",
@@ -2124,13 +2131,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-21T20:21:26Z-yayimlandi-foto_zehirli_bitkiler",
-   "zaman": "2026-12-21T20:21:26Z",
-   "tur": "yayimlandi",
-   "tarif": "foto_zehirli_bitkiler",
-   "mesaj": "Yayımlandı: Zehirli Bitkiler - Tür Tanıma (iNaturalist) (ölçü %84.2, 8186 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-zehirli-bitkiler-inat-yolo11s-cls"
-  },
-  {
    "id": "2026-12-21T20:21:40Z-yayimlandi-foto_istilaci_bitkiler",
    "zaman": "2026-12-21T20:21:40Z",
    "tur": "yayimlandi",
@@ -2542,6 +2542,13 @@
    "tur": "yayimlandi",
    "tarif": "foto_kertenkeleler",
    "mesaj": "Başlangıç modeli açıldı: Kertenkeleler ve Kertenkele Benzeri Sürüngenler - Tür Tanıma (iNaturalist) (%49.7, yolo26s-cls)."
+  },
+  {
+   "id": "2027-01-02T01:05:43Z-iyilesti-foto_yabani_meyveli_calilar",
+   "zaman": "2027-01-02T01:05:43Z",
+   "tur": "iyilesti",
+   "tarif": "foto_yabani_meyveli_calilar",
+   "mesaj": "İyileştirme kapıyı geçti: Yabani Meyveli Ağaç ve Çalılar - Tür Tanıma (iNaturalist) (%72.6); yayım penceresini bekliyor."
   }
  ]
 }

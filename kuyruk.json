@@ -29923,7 +29923,7 @@
   },
   {
    "id": "commons_gemi_turleri",
-   "durum": "bekliyor",
+   "durum": "yuklendi",
    "kurulum": {
     "varlik": "commons_gemi_turleri-2027-01-02.tar",
     "zaman": "2027-01-02T06:18:48Z",
@@ -30115,6 +30115,17 @@
     },
     "api_cagrisi": 2531,
     "uretim_zamani": "2027-01-02T06:18Z"
+   },
+   "zamanlar": {
+    "yuklendi": "2027-01-02T08:25:30Z"
+   },
+   "surum_id": "01a2d580-ff65-77e3-8675-65875a9b8378",
+   "item_sayisi": 1504,
+   "bolum_ayari": {
+    "train": 1064,
+    "val": 316,
+    "test": 124,
+    "unassigned": 0
    }
   },
   {

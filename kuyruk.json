@@ -30136,7 +30136,7 @@
   },
   {
    "id": "commons_tarim_makineleri",
-   "durum": "bekliyor",
+   "durum": "yuklendi",
    "kurulum": {
     "varlik": "commons_tarim_makineleri-2027-01-02.tar",
     "zaman": "2027-01-02T06:57:26Z",
@@ -30296,6 +30296,17 @@
     },
     "api_cagrisi": 1104,
     "uretim_zamani": "2027-01-02T06:57Z"
+   },
+   "zamanlar": {
+    "yuklendi": "2027-01-02T08:26:59Z"
+   },
+   "surum_id": "01a2d582-5afc-7cd3-b263-7b817997b501",
+   "item_sayisi": 1130,
+   "bolum_ayari": {
+    "train": 807,
+    "val": 197,
+    "test": 126,
+    "unassigned": 0
    }
   },
   {

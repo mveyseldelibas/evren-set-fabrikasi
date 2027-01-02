@@ -1412,7 +1412,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2027-01-02T01:47:13Z",
+ "son_calisma": "2027-01-02T01:47:27Z",
  "bu_calismada_yapilanlar": [
   "foto_deniz_omurgasizlari: karşılaştırma bitti (yolo11n-cls %74.3)",
   "foto_deniz_bitkileri_algler: karşılaştırma bitti (yolo11n-cls %73.3)",
@@ -1426,7 +1426,8 @@
   "foto_susleme_kent_bitkileri: set oluşturuldu (özel)",
   "foto_susleme_kent_bitkileri: ZIP yükleme bitti",
   "train: platform 750 benzer görüntüyü eledi (yerel 5849, platform 5099); kabul edildi",
-  "yükleme doğrulandı: platform {'train': 5099, 'validation': 1598, 'test': 867}, yerel {'train': 5849, 'val': 1598, 'test': 867}, etiketsiz 0"
+  "yükleme doğrulandı: platform {'train': 5099, 'validation': 1598, 'test': 867}, yerel {'train': 5849, 'val': 1598, 'test': 867}, etiketsiz 0",
+  "foto_susleme_kent_bitkileri: kuru koşu epok=40 tahmin=0.80 CR (x2.4=1.9)"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 117,
@@ -1435,7 +1436,7 @@
   "zayif": 36,
   "yayimlandi": 62,
   "hata": 9,
-  "yuklendi": 1,
+  "egitimde": 1,
   "bekliyor": 9
  },
  "telegram_gunluk": {

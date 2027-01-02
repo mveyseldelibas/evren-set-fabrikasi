@@ -28913,11 +28913,12 @@
   },
   {
    "id": "foto_susleme_kent_bitkileri",
-   "durum": "yuklendi",
+   "durum": "egitimde",
    "kurulum": {
     "varlik": "foto_susleme_kent_bitkileri-2027-01-01.tar",
     "zaman": "2027-01-01T14:05:57Z",
-    "goruntu": 8314
+    "goruntu": 8314,
+    "silindi": "2027-01-02T01:47:27Z"
    },
    "set_id": "01a2d3f0-540c-7452-84ef-d309fcd03a4c",
    "set_slug": "kent-sus-bitkileri-tur-tanima-inaturalist",
@@ -29289,7 +29290,8 @@
     "uretim_zamani": "2027-01-01T14:05Z"
    },
    "zamanlar": {
-    "yuklendi": "2027-01-02T01:47:13Z"
+    "yuklendi": "2027-01-02T01:47:13Z",
+    "egitimde": "2027-01-02T01:47:26Z"
    },
    "surum_id": "01a2d414-5a37-7fc3-8141-416e9793c8a6",
    "item_sayisi": 7564,
@@ -29298,7 +29300,11 @@
     "val": 1598,
     "test": 867,
     "unassigned": 0
-   }
+   },
+   "proje_id": "01a2d414-8076-7882-9435-c032505d9038",
+   "is_id": "01a2d414-85b2-7ca0-898e-b139ba42f1e6",
+   "epok": 40,
+   "tahmin_cr": 0.8
   },
   {
    "id": "foto_yabani_cicekler",

@@ -8,6 +8,13 @@
    "mesaj": "Eğitim başladı: Elektronik Cihaz Fotoğrafları (Wikimedia Commons) (1829 öğe, ~2 CR)."
   },
   {
+   "id": "2027-01-02T13:43:13Z-kuyruk-",
+   "zaman": "2027-01-02T13:43:13Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 3 tarif kaldı; yenilerini ekleyin."
+  },
+  {
    "id": "2027-01-02T08:25:46Z-basladi-commons_gemi_turleri",
    "zaman": "2027-01-02T08:25:46Z",
    "tur": "basladi",
@@ -2187,13 +2194,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-27T20:26:28Z-yayimlandi-foto_sert_kabuklu_yumusakca",
-   "zaman": "2026-12-27T20:26:28Z",
-   "tur": "yayimlandi",
-   "tarif": "foto_sert_kabuklu_yumusakca",
-   "mesaj": "Yayımlandı: Kabuklular ve Yumuşakçalar - Tür Tanıma (iNaturalist) (ölçü %74.3, 5894 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-kabuklu-yumusakca-inat-yolo11s-cls"
-  },
-  {
    "id": "2026-12-27T20:27:12Z-yayimlandi-foto_orkideler",
    "zaman": "2026-12-27T20:27:12Z",
    "tur": "yayimlandi",
@@ -2605,6 +2605,13 @@
    "tur": "basladi",
    "tarif": "commons_elektronik_cihazlar",
    "mesaj": "Eğitim başladı: Elektronik Cihaz Fotoğrafları (Wikimedia Commons) (1829 öğe, ~2 CR)."
+  },
+  {
+   "id": "2027-01-02T13:43:13Z-kuyruk-",
+   "zaman": "2027-01-02T13:43:13Z",
+   "tur": "kuyruk",
+   "tarif": "",
+   "mesaj": "Kuyrukta yalnız 3 tarif kaldı; yenilerini ekleyin."
   }
  ]
 }

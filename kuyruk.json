@@ -26207,7 +26207,17 @@
     "kapi_olcusu": 0.7739
    },
    "cr_gercek": "0.82",
-   "set_acildi": "2027-01-01T20:10:28Z"
+   "set_acildi": "2027-01-01T20:10:28Z",
+   "proje_acik": "2027-01-02T08:23:00Z",
+   "karsilastirma": {
+    "yolo11m-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2d57e-ba3a-7061-97d5-d656f3b6e378",
+     "model_adi": "tr-bal-bitkileri-inat-yolo11m-cls",
+     "zaman": "2027-01-02T08:23:03Z",
+     "tekrar": 0
+    }
+   }
   },
   {
    "id": "foto_maki_bitkileri",
@@ -28949,7 +28959,17 @@
     "recall": 0.7606,
     "kapi_olcusu": 0.7606
    },
-   "cr_gercek": "0.76"
+   "cr_gercek": "0.76",
+   "proje_acik": "2027-01-02T08:23:04Z",
+   "karsilastirma": {
+    "yolo11m-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2d57e-c8e9-7172-8ef9-c3924225a5df",
+     "model_adi": "tr-agac-curukluk-mantarlari-inat-yolo11m-cls",
+     "zaman": "2027-01-02T08:23:07Z",
+     "tekrar": 0
+    }
+   }
   },
   {
    "id": "foto_susleme_kent_bitkileri",
@@ -29665,7 +29685,17 @@
    "proje_id": "01a2d50f-decd-7fa3-8263-39c22e0f45ad",
    "is_id": "01a2d50f-e516-7f51-b4aa-3014ceecb77c",
    "epok": 40,
-   "tahmin_cr": 0.8
+   "tahmin_cr": 0.8,
+   "model_id": "01a2d513-76a7-7d92-86ff-479429cfa913",
+   "metrik": {
+    "top1": 0.81614,
+    "top5": 0.95656,
+    "precision": 0.8157,
+    "recall": 0.8125,
+    "kapi_olcusu": 0.8125
+   },
+   "cr_gercek": "0.64",
+   "yayina_hazir": true
   },
   {
    "id": "commons_ucak_helikopter",
@@ -29877,7 +29907,17 @@
    "proje_id": "01a2d511-f221-7360-bbe5-23623065bd59",
    "is_id": "01a2d511-f7cb-70d3-b69c-900f09704be0",
    "epok": 40,
-   "tahmin_cr": 0.8
+   "tahmin_cr": 0.8,
+   "model_id": "01a2d513-2e9f-7fd3-bd99-ff1ecb6ac22e",
+   "metrik": {
+    "top1": 0.68173,
+    "top5": 0.92844,
+    "precision": 0.6804,
+    "recall": 0.6719,
+    "kapi_olcusu": 0.6719
+   },
+   "cr_gercek": "0.21",
+   "yayina_hazir": true
   },
   {
    "id": "commons_gemi_turleri",

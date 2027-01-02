@@ -1412,7 +1412,7 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2027-01-02T01:47:27Z",
+ "son_calisma": "2027-01-02T01:48:05Z",
  "bu_calismada_yapilanlar": [
   "foto_deniz_omurgasizlari: karşılaştırma bitti (yolo11n-cls %74.3)",
   "foto_deniz_bitkileri_algler: karşılaştırma bitti (yolo11n-cls %73.3)",
@@ -1427,7 +1427,11 @@
   "foto_susleme_kent_bitkileri: ZIP yükleme bitti",
   "train: platform 750 benzer görüntüyü eledi (yerel 5849, platform 5099); kabul edildi",
   "yükleme doğrulandı: platform {'train': 5099, 'validation': 1598, 'test': 867}, yerel {'train': 5849, 'val': 1598, 'test': 867}, etiketsiz 0",
-  "foto_susleme_kent_bitkileri: kuru koşu epok=40 tahmin=0.80 CR (x2.4=1.9)"
+  "foto_susleme_kent_bitkileri: kuru koşu epok=40 tahmin=0.80 CR (x2.4=1.9)",
+  "foto_maki_bitkileri: karşılaştırma eğitimi başladı (yolo11m-cls)",
+  "foto_egrelti_otlari: karşılaştırma eğitimi başladı (yolo11m-cls)",
+  "foto_yabani_meyveli_calilar: günlük yayım sınırına ulaşıldı, yarına kaldı",
+  "foto_yirtici_kuslar: günlük model yayım sınırı doldu, başlangıç modeli yarına kaldı"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 117,
@@ -1554,6 +1558,6 @@
    "puan_ilk": 36903
   }
  },
- "kuyruk_uyari_kalan": 10,
+ "kuyruk_uyari_kalan": 9,
  "depo_dolu": false
 }

@@ -26490,7 +26490,17 @@
     "kapi_olcusu": 0.79237
    },
    "cr_gercek": "0.70",
-   "set_acildi": "2027-01-01T20:10:52Z"
+   "set_acildi": "2027-01-01T20:10:52Z",
+   "proje_acik": "2027-01-02T01:47:55Z",
+   "karsilastirma": {
+    "yolo11m-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2d415-032f-79e0-80fa-afc4bcf49d6e",
+     "model_adi": "tr-maki-bitkileri-inat-yolo11m-cls",
+     "zaman": "2027-01-02T01:47:58Z",
+     "tekrar": 0
+    }
+   }
   },
   {
    "id": "foto_cayir_mera_bitkileri",
@@ -28213,7 +28223,17 @@
     "recall": 0.7747,
     "kapi_olcusu": 0.7747
    },
-   "cr_gercek": "0.96"
+   "cr_gercek": "0.96",
+   "proje_acik": "2027-01-02T01:47:59Z",
+   "karsilastirma": {
+    "yolo11m-cls": {
+     "durum": "egitimde",
+     "is_id": "01a2d415-1255-7bb0-8803-ee8490a3d463",
+     "model_adi": "tr-egrelti-karayosunu-inat-yolo11m-cls",
+     "zaman": "2027-01-02T01:48:02Z",
+     "tekrar": 0
+    }
+   }
   },
   {
    "id": "foto_yabani_meyveli_calilar",

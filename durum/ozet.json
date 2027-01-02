@@ -196,7 +196,7 @@
    "model_yayin": 10
   },
   "2027-01-02": {
-   "yeni_yukleme": 1,
+   "yeni_yukleme": 3,
    "set_yayin": 7,
    "model_yayin": 10
   }
@@ -1412,11 +1412,18 @@
   }
  ],
  "hatalar": [],
- "son_calisma": "2027-01-02T06:14:50Z",
+ "son_calisma": "2027-01-02T06:15:26Z",
  "bu_calismada_yapilanlar": [
   "foto_susleme_kent_bitkileri: kapılar geçildi, yayım penceresini bekliyor",
   "iyileştirme: boş hak yok (bugün 10, çalışan 0)",
-  "karşılaştırma: boş hak yok (bugün 10, çalışan 0)"
+  "karşılaştırma: boş hak yok (bugün 10, çalışan 0)",
+  "foto_yabani_cicekler: saklı kurulum indirildi (foto_yabani_cicekler-2027-01-02.tar)",
+  "commons_ucak_helikopter: saklı kurulum indirildi (commons_ucak_helikopter-2027-01-02.tar)",
+  "gündüz koşusu yalnız hazır kurulumları yükler; kurulum ayrı işte sürüyor",
+  "foto_yabani_meyveli_calilar: günlük yayım sınırına ulaşıldı, yarına kaldı",
+  "foto_susleme_kent_bitkileri: günlük yayım sınırına ulaşıldı, yarına kaldı",
+  "foto_yabani_cicekler: set oluşturuldu (özel)",
+  "commons_ucak_helikopter: set oluşturuldu (özel)"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 117,

@@ -1781,8 +1781,8 @@
     },
     "yolov8m-seg": {
      "durum": "gecersiz",
-     "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
-     "zaman": "2026-12-16T09:21:15Z"
+     "neden": "['Aynı anda en fazla 5 eğitim işiniz olabilir (şu an 5). Yeni iş için mevcut işlerden birinin bitmesini bekleyin veya birini durdurun.']",
+     "zaman": "2027-01-02T01:00:02Z"
     }
    }
   },
@@ -2134,8 +2134,8 @@
     },
     "yolov8m-seg": {
      "durum": "gecersiz",
-     "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
-     "zaman": "2026-12-16T09:21:20Z"
+     "neden": "['Aynı anda en fazla 5 eğitim işiniz olabilir (şu an 5). Yeni iş için mevcut işlerden birinin bitmesini bekleyin veya birini durdurun.']",
+     "zaman": "2027-01-02T01:00:04Z"
     }
    }
   },
@@ -2251,8 +2251,8 @@
    "karsilastirma": {
     "yolo11m-seg": {
      "durum": "gecersiz",
-     "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
-     "zaman": "2026-12-16T09:22:21Z"
+     "neden": "['Aynı anda en fazla 5 eğitim işiniz olabilir (şu an 5). Yeni iş için mevcut işlerden birinin bitmesini bekleyin veya birini durdurun.']",
+     "zaman": "2027-01-02T01:00:14Z"
     },
     "yolov8s-seg": {
      "durum": "bitti",
@@ -2419,8 +2419,8 @@
    "karsilastirma": {
     "yolo11m-seg": {
      "durum": "gecersiz",
-     "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
-     "zaman": "2026-12-16T09:22:03Z"
+     "neden": "['Aynı anda en fazla 5 eğitim işiniz olabilir (şu an 5). Yeni iş için mevcut işlerden birinin bitmesini bekleyin veya birini durdurun.']",
+     "zaman": "2027-01-02T01:00:12Z"
     },
     "yolov8s-seg": {
      "durum": "bitti",
@@ -2694,8 +2694,8 @@
     },
     "yolov8m-seg": {
      "durum": "gecersiz",
-     "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
-     "zaman": "2026-12-16T09:21:42Z"
+     "neden": "['Aynı anda en fazla 5 eğitim işiniz olabilir (şu an 5). Yeni iş için mevcut işlerden birinin bitmesini bekleyin veya birini durdurun.']",
+     "zaman": "2027-01-02T01:00:08Z"
     }
    }
   },
@@ -2802,8 +2802,8 @@
    "karsilastirma": {
     "yolo11m-seg": {
      "durum": "gecersiz",
-     "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
-     "zaman": "2026-12-16T09:22:24Z"
+     "neden": "['Aynı anda en fazla 5 eğitim işiniz olabilir (şu an 5). Yeni iş için mevcut işlerden birinin bitmesini bekleyin veya birini durdurun.']",
+     "zaman": "2027-01-02T01:00:15Z"
     },
     "yolov8s-seg": {
      "durum": "bitti",
@@ -3045,8 +3045,8 @@
     },
     "yolov8m-seg": {
      "durum": "gecersiz",
-     "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
-     "zaman": "2026-12-16T09:21:41Z"
+     "neden": "['Aynı anda en fazla 5 eğitim işiniz olabilir (şu an 5). Yeni iş için mevcut işlerden birinin bitmesini bekleyin veya birini durdurun.']",
+     "zaman": "2027-01-02T01:00:08Z"
     }
    },
    "metrik_taban": {
@@ -3239,8 +3239,8 @@
     },
     "yolov8m-seg": {
      "durum": "gecersiz",
-     "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
-     "zaman": "2026-12-16T09:21:40Z"
+     "neden": "['Aynı anda en fazla 5 eğitim işiniz olabilir (şu an 5). Yeni iş için mevcut işlerden birinin bitmesini bekleyin veya birini durdurun.']",
+     "zaman": "2027-01-02T01:00:07Z"
     }
    }
   },
@@ -3367,8 +3367,8 @@
    "karsilastirma": {
     "yolov8s-seg": {
      "durum": "gecersiz",
-     "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
-     "zaman": "2026-12-16T09:22:31Z"
+     "neden": "['Aynı anda en fazla 5 eğitim işiniz olabilir (şu an 5). Yeni iş için mevcut işlerden birinin bitmesini bekleyin veya birini durdurun.']",
+     "zaman": "2027-01-02T01:00:18Z"
     },
     "yolo11n-seg": {
      "durum": "gecersiz",
@@ -3681,8 +3681,8 @@
    "karsilastirma": {
     "yolo11m-seg": {
      "durum": "gecersiz",
-     "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
-     "zaman": "2026-12-16T09:22:10Z"
+     "neden": "['Aynı anda en fazla 5 eğitim işiniz olabilir (şu an 5). Yeni iş için mevcut işlerden birinin bitmesini bekleyin veya birini durdurun.']",
+     "zaman": "2027-01-02T01:00:13Z"
     },
     "yolov8s-seg": {
      "durum": "bitti",
@@ -4080,8 +4080,8 @@
    "karsilastirma": {
     "yolo11m-seg": {
      "durum": "gecersiz",
-     "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
-     "zaman": "2026-12-16T09:21:59Z"
+     "neden": "['Aynı anda en fazla 5 eğitim işiniz olabilir (şu an 5). Yeni iş için mevcut işlerden birinin bitmesini bekleyin veya birini durdurun.']",
+     "zaman": "2027-01-02T01:00:11Z"
     },
     "yolov8s-seg": {
      "durum": "bitti",
@@ -4265,8 +4265,8 @@
    "karsilastirma": {
     "yolov8s-seg": {
      "durum": "gecersiz",
-     "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
-     "zaman": "2026-12-16T09:22:36Z"
+     "neden": "['Aynı anda en fazla 5 eğitim işiniz olabilir (şu an 5). Yeni iş için mevcut işlerden birinin bitmesini bekleyin veya birini durdurun.']",
+     "zaman": "2027-01-02T01:00:20Z"
     },
     "yolo11n-seg": {
      "durum": "gecersiz",
@@ -4705,8 +4705,8 @@
    "karsilastirma": {
     "yolo11m-seg": {
      "durum": "gecersiz",
-     "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
-     "zaman": "2026-12-16T09:22:14Z"
+     "neden": "['Aynı anda en fazla 5 eğitim işiniz olabilir (şu an 5). Yeni iş için mevcut işlerden birinin bitmesini bekleyin veya birini durdurun.']",
+     "zaman": "2027-01-02T01:00:13Z"
     },
     "yolov8s-seg": {
      "durum": "bitti",
@@ -4981,11 +4981,6 @@
     "kapi_olcusu": 0.32053
    },
    "cr_gercek": "2.51",
-   "iyi": {
-    "durum": "atlandi",
-    "neden": "kuru koşu geçersiz ya da pahalı (0.0 CR)",
-    "zaman": "2026-11-29T20:51:02Z"
-   },
    "proje_acik": "2026-12-16T09:21:56Z",
    "karsilastirma": {
     "yolo11m-seg": {
@@ -5013,8 +5008,8 @@
     },
     "yolo11n-seg": {
      "durum": "gecersiz",
-     "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
-     "zaman": "2026-12-17T01:37:01Z"
+     "neden": "['Aynı anda en fazla 5 eğitim işiniz olabilir (şu an 5). Yeni iş için mevcut işlerden birinin bitmesini bekleyin veya birini durdurun.']",
+     "zaman": "2027-01-02T01:00:21Z"
     },
     "yolo26s-seg": {
      "durum": "bitti",
@@ -5052,6 +5047,15 @@
      },
      "cr": "2.56"
     }
+   },
+   "iyi_tekrar": "2027-01-02T00:59:35Z",
+   "iyi": {
+    "durum": "egitimde",
+    "is_id": "01a2d3e8-d3a2-70f3-b460-0e9c0e886f6e",
+    "mimari": "yolo11m-seg",
+    "model_adi": "tr-kentsel-park-seg-sentinel2-yolo11m-seg",
+    "onceki_olcu": 0.32053,
+    "zaman": "2027-01-02T00:59:42Z"
    }
   },
   {
@@ -5184,8 +5188,8 @@
    "karsilastirma": {
     "yolo11m-seg": {
      "durum": "gecersiz",
-     "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
-     "zaman": "2026-12-16T09:21:56Z"
+     "neden": "['Aynı anda en fazla 5 eğitim işiniz olabilir (şu an 5). Yeni iş için mevcut işlerden birinin bitmesini bekleyin veya birini durdurun.']",
+     "zaman": "2027-01-02T01:00:10Z"
     },
     "yolov8s-seg": {
      "durum": "bitti",
@@ -5355,8 +5359,8 @@
    "karsilastirma": {
     "yolo11m-seg": {
      "durum": "gecersiz",
-     "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
-     "zaman": "2026-12-16T09:21:46Z"
+     "neden": "['Aynı anda en fazla 5 eğitim işiniz olabilir (şu an 5). Yeni iş için mevcut işlerden birinin bitmesini bekleyin veya birini durdurun.']",
+     "zaman": "2027-01-02T01:00:09Z"
     },
     "yolov8s-seg": {
      "durum": "bitti",
@@ -5720,11 +5724,6 @@
    },
    "cr_gercek": "2.06",
    "neden": "başarı ölçüsü 0.328 < 0.50",
-   "iyi": {
-    "durum": "atlandi",
-    "neden": "kuru koşu geçersiz ya da pahalı (0.0 CR)",
-    "zaman": "2026-11-29T20:51:02Z"
-   },
    "proje_acik": "2026-12-16T09:21:49Z",
    "karsilastirma": {
     "yolo11m-seg": {
@@ -5752,8 +5751,8 @@
     },
     "yolo11n-seg": {
      "durum": "gecersiz",
-     "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
-     "zaman": "2026-12-17T01:37:00Z"
+     "neden": "['Aynı anda en fazla 5 eğitim işiniz olabilir (şu an 5). Yeni iş için mevcut işlerden birinin bitmesini bekleyin veya birini durdurun.']",
+     "zaman": "2027-01-02T01:00:20Z"
     },
     "yolo26s-seg": {
      "durum": "bitti",
@@ -5797,6 +5796,15 @@
     "olcu": 0.3554,
     "mimari": "yolov8m-seg",
     "zaman": "2026-12-18T17:45:54Z"
+   },
+   "iyi_tekrar": "2027-01-02T00:59:35Z",
+   "iyi": {
+    "durum": "egitimde",
+    "is_id": "01a2d3e8-cd35-7601-b7d9-54ab522aeac1",
+    "mimari": "yolo11m-seg",
+    "model_adi": "tr-cop-depolama-seg-sentinel2-yolo11m-seg",
+    "onceki_olcu": 0.32817,
+    "zaman": "2027-01-02T00:59:39Z"
    }
   },
   {
@@ -5903,8 +5911,8 @@
    "karsilastirma": {
     "yolo11m-seg": {
      "durum": "gecersiz",
-     "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
-     "zaman": "2026-12-16T09:22:00Z"
+     "neden": "['Aynı anda en fazla 5 eğitim işiniz olabilir (şu an 5). Yeni iş için mevcut işlerden birinin bitmesini bekleyin veya birini durdurun.']",
+     "zaman": "2027-01-02T01:00:11Z"
     },
     "yolov8s-seg": {
      "durum": "bitti",
@@ -6146,8 +6154,8 @@
     },
     "yolov8m-seg": {
      "durum": "gecersiz",
-     "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
-     "zaman": "2026-12-16T09:21:22Z"
+     "neden": "['Aynı anda en fazla 5 eğitim işiniz olabilir (şu an 5). Yeni iş için mevcut işlerden birinin bitmesini bekleyin veya birini durdurun.']",
+     "zaman": "2027-01-02T01:00:05Z"
     }
    }
   },
@@ -6279,8 +6287,8 @@
    "karsilastirma": {
     "yolov8s-seg": {
      "durum": "gecersiz",
-     "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
-     "zaman": "2026-12-16T09:22:30Z"
+     "neden": "['Aynı anda en fazla 5 eğitim işiniz olabilir (şu an 5). Yeni iş için mevcut işlerden birinin bitmesini bekleyin veya birini durdurun.']",
+     "zaman": "2027-01-02T01:00:17Z"
     },
     "yolo11n-seg": {
      "durum": "bitti",
@@ -6462,8 +6470,8 @@
    "karsilastirma": {
     "yolov8s-seg": {
      "durum": "gecersiz",
-     "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
-     "zaman": "2026-12-16T09:22:28Z"
+     "neden": "['Aynı anda en fazla 5 eğitim işiniz olabilir (şu an 5). Yeni iş için mevcut işlerden birinin bitmesini bekleyin veya birini durdurun.']",
+     "zaman": "2027-01-02T01:00:17Z"
     },
     "yolo11n-seg": {
      "durum": "bitti",
@@ -6836,8 +6844,8 @@
    "karsilastirma": {
     "yolo11m-seg": {
      "durum": "gecersiz",
-     "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
-     "zaman": "2026-12-16T09:22:23Z"
+     "neden": "['Aynı anda en fazla 5 eğitim işiniz olabilir (şu an 5). Yeni iş için mevcut işlerden birinin bitmesini bekleyin veya birini durdurun.']",
+     "zaman": "2027-01-02T01:00:15Z"
     },
     "yolov8s-seg": {
      "durum": "bitti",
@@ -7135,8 +7143,8 @@
    "karsilastirma": {
     "yolov8s-seg": {
      "durum": "gecersiz",
-     "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
-     "zaman": "2026-12-16T09:22:35Z"
+     "neden": "['Aynı anda en fazla 5 eğitim işiniz olabilir (şu an 5). Yeni iş için mevcut işlerden birinin bitmesini bekleyin veya birini durdurun.']",
+     "zaman": "2027-01-02T01:00:19Z"
     },
     "yolo11n-seg": {
      "durum": "gecersiz",
@@ -7304,8 +7312,8 @@
    "karsilastirma": {
     "yolov8s-seg": {
      "durum": "gecersiz",
-     "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
-     "zaman": "2026-12-16T09:22:34Z"
+     "neden": "['Aynı anda en fazla 5 eğitim işiniz olabilir (şu an 5). Yeni iş için mevcut işlerden birinin bitmesini bekleyin veya birini durdurun.']",
+     "zaman": "2027-01-02T01:00:19Z"
     },
     "yolo11n-seg": {
      "durum": "gecersiz",
@@ -7839,8 +7847,8 @@
    "karsilastirma": {
     "yolov8s-seg": {
      "durum": "gecersiz",
-     "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
-     "zaman": "2026-12-16T09:22:32Z"
+     "neden": "['Aynı anda en fazla 5 eğitim işiniz olabilir (şu an 5). Yeni iş için mevcut işlerden birinin bitmesini bekleyin veya birini durdurun.']",
+     "zaman": "2027-01-02T01:00:18Z"
     },
     "yolo11n-seg": {
      "durum": "gecersiz",
@@ -8060,8 +8068,8 @@
     },
     "yolov8m-seg": {
      "durum": "gecersiz",
-     "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
-     "zaman": "2026-12-16T09:21:14Z"
+     "neden": "['Aynı anda en fazla 5 eğitim işiniz olabilir (şu an 5). Yeni iş için mevcut işlerden birinin bitmesini bekleyin veya birini durdurun.']",
+     "zaman": "2027-01-02T01:00:02Z"
     }
    }
   },
@@ -8433,8 +8441,8 @@
     },
     "yolov8m-seg": {
      "durum": "gecersiz",
-     "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
-     "zaman": "2026-12-16T09:21:16Z"
+     "neden": "['Aynı anda en fazla 5 eğitim işiniz olabilir (şu an 5). Yeni iş için mevcut işlerden birinin bitmesini bekleyin veya birini durdurun.']",
+     "zaman": "2027-01-02T01:00:04Z"
     }
    }
   },
@@ -8808,8 +8816,8 @@
     },
     "yolov8m-seg": {
      "durum": "gecersiz",
-     "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
-     "zaman": "2026-12-16T09:21:30Z"
+     "neden": "['Aynı anda en fazla 5 eğitim işiniz olabilir (şu an 5). Yeni iş için mevcut işlerden birinin bitmesini bekleyin veya birini durdurun.']",
+     "zaman": "2027-01-02T01:00:06Z"
     }
    }
   },
@@ -9202,8 +9210,8 @@
     },
     "yolov8m-seg": {
      "durum": "gecersiz",
-     "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
-     "zaman": "2026-12-16T09:21:33Z"
+     "neden": "['Aynı anda en fazla 5 eğitim işiniz olabilir (şu an 5). Yeni iş için mevcut işlerden birinin bitmesini bekleyin veya birini durdurun.']",
+     "zaman": "2027-01-02T01:00:06Z"
     }
    }
   },
@@ -9388,8 +9396,8 @@
     },
     "yolov8m-seg": {
      "durum": "gecersiz",
-     "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
-     "zaman": "2026-12-16T09:21:27Z"
+     "neden": "['Aynı anda en fazla 5 eğitim işiniz olabilir (şu an 5). Yeni iş için mevcut işlerden birinin bitmesini bekleyin veya birini durdurun.']",
+     "zaman": "2027-01-02T01:00:05Z"
     }
    }
   },
@@ -9567,8 +9575,8 @@
     },
     "yolov8m-seg": {
      "durum": "gecersiz",
-     "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
-     "zaman": "2026-12-16T09:21:42Z"
+     "neden": "['Aynı anda en fazla 5 eğitim işiniz olabilir (şu an 5). Yeni iş için mevcut işlerden birinin bitmesini bekleyin veya birini durdurun.']",
+     "zaman": "2027-01-02T01:00:09Z"
     }
    }
   },
@@ -9739,8 +9747,8 @@
     },
     "yolov8m-seg": {
      "durum": "gecersiz",
-     "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
-     "zaman": "2026-12-16T09:21:16Z"
+     "neden": "['Aynı anda en fazla 5 eğitim işiniz olabilir (şu an 5). Yeni iş için mevcut işlerden birinin bitmesini bekleyin veya birini durdurun.']",
+     "zaman": "2027-01-02T01:00:03Z"
     }
    }
   },
@@ -9919,8 +9927,8 @@
     },
     "yolov8m-seg": {
      "durum": "gecersiz",
-     "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
-     "zaman": "2026-12-16T09:21:36Z"
+     "neden": "['Aynı anda en fazla 5 eğitim işiniz olabilir (şu an 5). Yeni iş için mevcut işlerden birinin bitmesini bekleyin veya birini durdurun.']",
+     "zaman": "2027-01-02T01:00:07Z"
     }
    }
   },
@@ -10092,8 +10100,8 @@
     },
     "yolov8m-seg": {
      "durum": "gecersiz",
-     "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
-     "zaman": "2026-12-16T09:21:14Z"
+     "neden": "['Aynı anda en fazla 5 eğitim işiniz olabilir (şu an 5). Yeni iş için mevcut işlerden birinin bitmesini bekleyin veya birini durdurun.']",
+     "zaman": "2027-01-02T01:00:01Z"
     }
    }
   },
@@ -20849,6 +20857,12 @@
      },
      "cr": "0.38"
     }
+   },
+   "baslangic": {
+    "model_id": "01a2bfce-45f2-7c91-8efd-cd7c053015e1",
+    "olcu": 0.4966,
+    "mimari": "yolo26s-cls",
+    "zaman": "2027-01-02T01:04:17Z"
    }
   },
   {
@@ -24902,9 +24916,11 @@
      "yayina_hazir": true
     },
     "yolo11n-cls": {
-     "durum": "gecersiz",
-     "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
-     "zaman": "2027-01-01T01:40:28Z"
+     "durum": "egitimde",
+     "is_id": "01a2d3e9-0cde-73c0-b4fa-d72f636da21e",
+     "model_adi": "tr-deniz-omurgasizlari-inat-yolo11n-cls",
+     "zaman": "2027-01-02T00:59:57Z",
+     "tekrar": 0
     },
     "yolo26s-cls": {
      "durum": "gecersiz",
@@ -25139,9 +25155,11 @@
      "zaman": "2027-01-01T00:40:46Z"
     },
     "yolo11n-cls": {
-     "durum": "gecersiz",
-     "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
-     "zaman": "2027-01-01T01:40:29Z"
+     "durum": "egitimde",
+     "is_id": "01a2d3e9-19a6-72f0-a91b-8c5b82173741",
+     "model_adi": "tr-deniz-cayir-alg-inat-yolo11n-cls",
+     "zaman": "2027-01-02T01:00:00Z",
+     "tekrar": 0
     },
     "yolo26s-cls": {
      "durum": "gecersiz",
@@ -25421,8 +25439,8 @@
     },
     "yolo11n-cls": {
      "durum": "gecersiz",
-     "neden": "['Son 24 saat içinde en fazla 30 eğitim işi başlatılabilir (şu an 30). Lütfen daha sonra tekrar deneyin.']",
-     "zaman": "2027-01-01T01:40:29Z"
+     "neden": "['Aynı anda en fazla 5 eğitim işiniz olabilir (şu an 5). Yeni iş için mevcut işlerden birinin bitmesini bekleyin veya birini durdurun.']",
+     "zaman": "2027-01-02T01:00:01Z"
     },
     "yolo26s-cls": {
      "durum": "gecersiz",
@@ -25433,7 +25451,7 @@
   },
   {
    "id": "foto_sogan_bitkileri",
-   "durum": "egitimde",
+   "durum": "yayimlandi",
    "kurulum": {
     "varlik": "foto_sogan_bitkileri-2026-12-31.tar",
     "zaman": "2026-12-31T23:27:03Z",
@@ -25729,7 +25747,8 @@
    },
    "zamanlar": {
     "yuklendi": "2027-01-01T00:24:58Z",
-    "egitimde": "2027-01-01T00:25:08Z"
+    "egitimde": "2027-01-01T00:25:08Z",
+    "yayimlandi": "2027-01-02T01:00:39Z"
    },
    "surum_id": "01a2cea2-b11a-7190-b80a-a3d49955a043",
    "item_sayisi": 5305,
@@ -25752,12 +25771,11 @@
     "kapi_olcusu": 0.8362
    },
    "cr_gercek": "0.70",
-   "yayina_hazir": true,
    "set_acildi": "2027-01-01T18:20:41Z"
   },
   {
    "id": "foto_bal_bitkileri",
-   "durum": "egitimde",
+   "durum": "yayimlandi",
    "kurulum": {
     "varlik": "foto_bal_bitkileri-2026-12-31.tar",
     "zaman": "2027-01-01T00:41:56Z",
@@ -26103,7 +26121,8 @@
    "zamanlar": {
     "yuklendi": "2027-01-01T14:27:47Z",
     "hata": "2027-01-01T13:05:55Z",
-    "egitimde": "2027-01-01T19:53:12Z"
+    "egitimde": "2027-01-01T19:53:12Z",
+    "yayimlandi": "2027-01-02T01:01:29Z"
    },
    "surum_id": "01a2d153-d371-74a2-9f52-f6dfc1b0155b",
    "item_sayisi": 7631,
@@ -26128,12 +26147,11 @@
     "kapi_olcusu": 0.7739
    },
    "cr_gercek": "0.82",
-   "yayina_hazir": true,
    "set_acildi": "2027-01-01T20:10:28Z"
   },
   {
    "id": "foto_maki_bitkileri",
-   "durum": "egitimde",
+   "durum": "yayimlandi",
    "kurulum": {
     "varlik": "foto_maki_bitkileri-2026-12-31.tar",
     "zaman": "2027-01-01T00:45:02Z",
@@ -26416,7 +26434,8 @@
    "zamanlar": {
     "yuklendi": "2027-01-01T14:27:47Z",
     "hata": "2027-01-01T13:20:22Z",
-    "egitimde": "2027-01-01T19:53:26Z"
+    "egitimde": "2027-01-01T19:53:26Z",
+    "yayimlandi": "2027-01-02T01:02:08Z"
    },
    "surum_id": "01a2d161-0b79-7f22-a575-6f9f70b1bff0",
    "item_sayisi": 5554,
@@ -26441,12 +26460,11 @@
     "kapi_olcusu": 0.79237
    },
    "cr_gercek": "0.70",
-   "yayina_hazir": true,
    "set_acildi": "2027-01-01T20:10:52Z"
   },
   {
    "id": "foto_cayir_mera_bitkileri",
-   "durum": "egitimde",
+   "durum": "yayimlandi",
    "kurulum": {
     "varlik": "foto_cayir_mera_bitkileri-2026-12-31.tar",
     "zaman": "2027-01-01T01:21:30Z",
@@ -26773,7 +26791,8 @@
    "zamanlar": {
     "yuklendi": "2027-01-01T14:27:47Z",
     "hata": "2027-01-01T13:34:15Z",
-    "egitimde": "2027-01-01T19:53:39Z"
+    "egitimde": "2027-01-01T19:53:39Z",
+    "yayimlandi": "2027-01-02T01:02:30Z"
    },
    "surum_id": "01a2d16d-c702-72e2-b2da-38f6dbfd8653",
    "item_sayisi": 6820,
@@ -26798,12 +26817,11 @@
     "kapi_olcusu": 0.72522
    },
    "cr_gercek": "0.77",
-   "yayina_hazir": true,
    "set_acildi": "2027-01-01T20:11:10Z"
   },
   {
    "id": "foto_sulak_alan_bitkileri",
-   "durum": "egitimde",
+   "durum": "yayimlandi",
    "kurulum": {
     "varlik": "foto_sulak_alan_bitkileri-2026-12-31.tar",
     "zaman": "2027-01-01T02:55:03Z",
@@ -27141,7 +27159,8 @@
    "zamanlar": {
     "yuklendi": "2027-01-01T14:27:47Z",
     "hata": "2027-01-01T13:49:12Z",
-    "egitimde": "2027-01-01T20:05:48Z"
+    "egitimde": "2027-01-01T20:05:48Z",
+    "yayimlandi": "2027-01-02T01:02:50Z"
    },
    "surum_id": "01a2d17b-7b19-70b0-bd65-822c5409fedc",
    "item_sayisi": 7794,
@@ -27166,12 +27185,11 @@
     "kapi_olcusu": 0.73956
    },
    "cr_gercek": "0.86",
-   "yayina_hazir": true,
    "set_acildi": "2027-01-01T21:51:31Z"
   },
   {
    "id": "foto_kumul_bitkileri",
-   "durum": "egitimde",
+   "durum": "yayimlandi",
    "kurulum": {
     "varlik": "foto_kumul_bitkileri-2026-12-31.tar",
     "zaman": "2027-01-01T02:56:53Z",
@@ -27412,7 +27430,8 @@
    "zamanlar": {
     "yuklendi": "2027-01-01T14:27:47Z",
     "hata": "2027-01-01T14:00:00Z",
-    "egitimde": "2027-01-01T20:05:56Z"
+    "egitimde": "2027-01-01T20:05:56Z",
+    "yayimlandi": "2027-01-02T01:03:12Z"
    },
    "surum_id": "01a2d185-65a9-7792-a7ba-8a1cc1ea1696",
    "item_sayisi": 3913,
@@ -27436,12 +27455,11 @@
     "recall": 0.8663,
     "kapi_olcusu": 0.8663
    },
-   "cr_gercek": "0.48",
-   "yayina_hazir": true
+   "cr_gercek": "0.48"
   },
   {
    "id": "foto_likenler",
-   "durum": "egitimde",
+   "durum": "yayimlandi",
    "kurulum": {
     "varlik": "foto_likenler-2026-12-31.tar",
     "zaman": "2027-01-01T03:01:45Z",
@@ -27748,7 +27766,8 @@
    "zamanlar": {
     "yuklendi": "2027-01-01T16:23:59Z",
     "hata": "2027-01-01T14:12:32Z",
-    "egitimde": "2027-01-01T20:06:05Z"
+    "egitimde": "2027-01-01T20:06:05Z",
+    "yayimlandi": "2027-01-02T01:03:28Z"
    },
    "surum_id": "01a2d190-db37-7740-bb39-defc770e8436",
    "item_sayisi": 6516,
@@ -27772,12 +27791,11 @@
     "recall": 0.7547,
     "kapi_olcusu": 0.74787
    },
-   "cr_gercek": "0.76",
-   "yayina_hazir": true
+   "cr_gercek": "0.76"
   },
   {
    "id": "foto_egrelti_otlari",
-   "durum": "egitimde",
+   "durum": "yayimlandi",
    "kurulum": {
     "varlik": "foto_egrelti_otlari-2026-12-31.tar",
     "zaman": "2027-01-01T04:44:15Z",
@@ -28130,7 +28148,8 @@
    "zamanlar": {
     "yuklendi": "2027-01-01T16:23:59Z",
     "hata": "2027-01-01T14:26:10Z",
-    "egitimde": "2027-01-01T20:06:12Z"
+    "egitimde": "2027-01-01T20:06:12Z",
+    "yayimlandi": "2027-01-02T01:03:44Z"
    },
    "surum_id": "01a2d19d-5344-7091-b0e2-9de85d510f44",
    "item_sayisi": 8359,
@@ -28154,8 +28173,7 @@
     "recall": 0.7747,
     "kapi_olcusu": 0.7747
    },
-   "cr_gercek": "0.96",
-   "yayina_hazir": true
+   "cr_gercek": "0.96"
   },
   {
    "id": "foto_yabani_meyveli_calilar",
@@ -28470,11 +28488,27 @@
     "kapi_olcusu": 0.6937
    },
    "cr_gercek": "0.69",
-   "neden": "başarı ölçüsü 0.694 < 0.70"
+   "neden": "başarı ölçüsü 0.694 < 0.70",
+   "iyi": {
+    "durum": "egitimde",
+    "is_id": "01a2d3e8-c333-7171-a6f7-6ef5cb3b59da",
+    "mimari": "yolo11m-cls",
+    "model_adi": "tr-yabani-meyveli-calilar-inat-yolo11m-cls",
+    "onceki_olcu": 0.6937,
+    "zaman": "2027-01-02T00:59:38Z"
+   },
+   "proje_acik": "2027-01-02T01:00:16Z",
+   "karsilastirma": {
+    "yolov8s-cls": {
+     "durum": "gecersiz",
+     "neden": "['Aynı anda en fazla 5 eğitim işiniz olabilir (şu an 5). Yeni iş için mevcut işlerden birinin bitmesini bekleyin veya birini durdurun.']",
+     "zaman": "2027-01-02T01:00:16Z"
+    }
+   }
   },
   {
    "id": "foto_agac_curukluk_mantarlari",
-   "durum": "egitimde",
+   "durum": "yayimlandi",
    "kurulum": {
     "varlik": "foto_agac_curukluk_mantarlari-2027-01-01.tar",
     "zaman": "2027-01-01T12:57:39Z",
@@ -28802,7 +28836,8 @@
    },
    "zamanlar": {
     "yuklendi": "2027-01-01T17:13:59Z",
-    "egitimde": "2027-01-01T20:09:37Z"
+    "egitimde": "2027-01-01T20:09:37Z",
+    "yayimlandi": "2027-01-02T01:04:00Z"
    },
    "surum_id": "01a2d23e-784d-7421-b817-cddc8426c8d9",
    "item_sayisi": 7404,
@@ -28824,8 +28859,7 @@
     "recall": 0.7606,
     "kapi_olcusu": 0.7606
    },
-   "cr_gercek": "0.76",
-   "yayina_hazir": true
+   "cr_gercek": "0.76"
   },
   {
    "id": "foto_susleme_kent_bitkileri",

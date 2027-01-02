@@ -194,6 +194,11 @@
    "yeni_yukleme": 10,
    "set_yayin": 10,
    "model_yayin": 10
+  },
+  "2027-01-02": {
+   "yeni_yukleme": 0,
+   "set_yayin": 5,
+   "model_yayin": 10
   }
  },
  "yayinlananlar": [
@@ -1233,10 +1238,181 @@
    "zaman": "2027-01-01T00:18:56Z",
    "set_url": "https://evren.ssyz.org.tr/datasets/u43bd0650c87e/tatli-su-baliklari-tur-tanima-inaturalist",
    "model_url": "https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-tatli-su-baliklari-inat-yolo11s-cls"
+  },
+  {
+   "tarif": "foto_sogan_bitkileri",
+   "ad": "Soğanlı ve Yumrulu Yabani Bitkiler (Geofitler) - Tür Tanıma (iNaturalist)",
+   "set_id": "01a2ce9e-4520-76e3-8fe0-ca3128012fc5",
+   "set_slug": "soganli-ve-yumrulu-yabani-bitkiler-geofitler-tur-tanima-inaturalist",
+   "model_adi": "tr-sogan-bitkileri-inat-yolo11s-cls",
+   "model_id": "01a2cea7-9542-72e1-9586-91f303ae74fd",
+   "model_slug": "tr-sogan-bitkileri-inat-yolo11s-cls",
+   "metrik": {
+    "top1": 0.85699,
+    "top5": 0.9758,
+    "precision": 0.8414,
+    "recall": 0.8362,
+    "kapi_olcusu": 0.8362
+   },
+   "zaman": "2027-01-02T01:00:39Z",
+   "set_url": "https://evren.ssyz.org.tr/datasets/u43bd0650c87e/soganli-ve-yumrulu-yabani-bitkiler-geofitler-tur-tanima-inaturalist",
+   "model_url": "https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-sogan-bitkileri-inat-yolo11s-cls"
+  },
+  {
+   "tarif": "foto_bal_bitkileri",
+   "ad": "Arıcılık (Bal) Bitkileri - Tür Tanıma (iNaturalist)",
+   "set_id": "01a2d14e-d988-7560-8f69-887c2910b35e",
+   "set_slug": "aricilik-bal-bitkileri-tur-tanima-inaturalist",
+   "model_adi": "tr-bal-bitkileri-inat-yolo11s-cls",
+   "model_id": "01a2d2d4-d4fa-7613-8ec3-b2d9273872fb",
+   "model_slug": "tr-bal-bitkileri-inat-yolo11s-cls",
+   "metrik": {
+    "top1": 0.77785,
+    "top5": 0.93953,
+    "precision": 0.7679,
+    "recall": 0.7739,
+    "kapi_olcusu": 0.7739
+   },
+   "zaman": "2027-01-02T01:01:29Z",
+   "set_url": "https://evren.ssyz.org.tr/datasets/u43bd0650c87e/aricilik-bal-bitkileri-tur-tanima-inaturalist",
+   "model_url": "https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-bal-bitkileri-inat-yolo11s-cls"
+  },
+  {
+   "tarif": "foto_maki_bitkileri",
+   "ad": "Akdeniz Makisi ve Frigana Bitkileri - Tür Tanıma (iNaturalist)",
+   "set_id": "01a2d14e-dca1-7120-a55e-af97de062580",
+   "set_slug": "akdeniz-makisi-ve-frigana-bitkileri-tur-tanima-inaturalist",
+   "model_adi": "tr-maki-bitkileri-inat-yolo11s-cls",
+   "model_id": "01a2d2d4-5cc4-7712-9e5f-f4488d16cbbe",
+   "model_slug": "tr-maki-bitkileri-inat-yolo11s-cls",
+   "metrik": {
+    "top1": 0.79237,
+    "top5": 0.95174,
+    "precision": 0.798,
+    "recall": 0.7963,
+    "kapi_olcusu": 0.79237
+   },
+   "zaman": "2027-01-02T01:02:08Z",
+   "set_url": "https://evren.ssyz.org.tr/datasets/u43bd0650c87e/akdeniz-makisi-ve-frigana-bitkileri-tur-tanima-inaturalist",
+   "model_url": "https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-maki-bitkileri-inat-yolo11s-cls"
+  },
+  {
+   "tarif": "foto_cayir_mera_bitkileri",
+   "ad": "Çayır ve Mera Bitkileri - Tür Tanıma (iNaturalist)",
+   "set_id": "01a2d14e-de83-7a72-a8d7-b11e088aff2e",
+   "set_slug": "cayir-ve-mera-bitkileri-tur-tanima-inaturalist",
+   "model_adi": "tr-cayir-mera-bitkileri-inat-yolo11s-cls",
+   "model_id": "01a2d2d4-f981-75d3-81b6-ff3bd223242e",
+   "model_slug": "tr-cayir-mera-bitkileri-inat-yolo11s-cls",
+   "metrik": {
+    "top1": 0.72522,
+    "top5": 0.93003,
+    "precision": 0.7296,
+    "recall": 0.7294,
+    "kapi_olcusu": 0.72522
+   },
+   "zaman": "2027-01-02T01:02:30Z",
+   "set_url": "https://evren.ssyz.org.tr/datasets/u43bd0650c87e/cayir-ve-mera-bitkileri-tur-tanima-inaturalist",
+   "model_url": "https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-cayir-mera-bitkileri-inat-yolo11s-cls"
+  },
+  {
+   "tarif": "foto_sulak_alan_bitkileri",
+   "ad": "Sulak Alan ve Su Bitkileri - Tür Tanıma (iNaturalist)",
+   "set_id": "01a2d14e-e06e-72d1-a739-ff147e8c6913",
+   "set_slug": "sulak-alan-ve-su-bitkileri-tur-tanima-inaturalist",
+   "model_adi": "tr-sulak-alan-bitkileri-inat-yolo11s-cls",
+   "model_id": "01a2d2e0-9047-7471-ac0d-6664cc583b70",
+   "model_slug": "tr-sulak-alan-bitkileri-inat-yolo11s-cls",
+   "metrik": {
+    "top1": 0.73956,
+    "top5": 0.93307,
+    "precision": 0.735,
+    "recall": 0.7402,
+    "kapi_olcusu": 0.73956
+   },
+   "zaman": "2027-01-02T01:02:50Z",
+   "set_url": "https://evren.ssyz.org.tr/datasets/u43bd0650c87e/sulak-alan-ve-su-bitkileri-tur-tanima-inaturalist",
+   "model_url": "https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-sulak-alan-bitkileri-inat-yolo11s-cls"
+  },
+  {
+   "tarif": "foto_kumul_bitkileri",
+   "ad": "Kıyı Kumulu Bitkileri - Tür Tanıma (iNaturalist)",
+   "set_id": "01a2d14e-e24b-7663-bc6f-6007d230aef5",
+   "set_slug": "kiyi-kumulu-bitkileri-tur-tanima-inaturalist",
+   "model_adi": "tr-kumul-bitkileri-inat-yolo11s-cls",
+   "model_id": "01a2d2de-9852-7682-9957-8d258febebb5",
+   "model_slug": "tr-kumul-bitkileri-inat-yolo11s-cls",
+   "metrik": {
+    "top1": 0.89523,
+    "top5": 0.98276,
+    "precision": 0.8804,
+    "recall": 0.8663,
+    "kapi_olcusu": 0.8663
+   },
+   "zaman": "2027-01-02T01:03:12Z",
+   "set_url": "https://evren.ssyz.org.tr/datasets/u43bd0650c87e/kiyi-kumulu-bitkileri-tur-tanima-inaturalist",
+   "model_url": "https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-kumul-bitkileri-inat-yolo11s-cls"
+  },
+  {
+   "tarif": "foto_likenler",
+   "ad": "Likenler (Hava Kalitesi Göstergesi) - Tür Tanıma (iNaturalist)",
+   "set_id": "01a2d14e-e43b-7661-ab3f-f613385e2fda",
+   "set_slug": "likenler-hava-kalitesi-gostergesi-tur-tanima-inaturalist",
+   "model_adi": "tr-likenler-inat-yolo11s-cls",
+   "model_id": "01a2d2e0-46e7-7030-81ca-f27e2f2e4cca",
+   "model_slug": "tr-likenler-inat-yolo11s-cls",
+   "metrik": {
+    "top1": 0.74787,
+    "top5": 0.95076,
+    "precision": 0.7368,
+    "recall": 0.7547,
+    "kapi_olcusu": 0.74787
+   },
+   "zaman": "2027-01-02T01:03:28Z",
+   "set_url": "https://evren.ssyz.org.tr/datasets/u43bd0650c87e/likenler-hava-kalitesi-gostergesi-tur-tanima-inaturalist",
+   "model_url": "https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-likenler-inat-yolo11s-cls"
+  },
+  {
+   "tarif": "foto_egrelti_otlari",
+   "ad": "Eğrelti Otları ve Karayosunları - Tür Tanıma (iNaturalist)",
+   "set_id": "01a2d14e-e5f9-75a1-b600-221933134616",
+   "set_slug": "egrelti-otlari-ve-karayosunlari-tur-tanima-inaturalist",
+   "model_adi": "tr-egrelti-karayosunu-inat-yolo11s-cls",
+   "model_id": "01a2d2e1-7d53-72c0-affc-941f01bf0c9d",
+   "model_slug": "tr-egrelti-karayosunu-inat-yolo11s-cls",
+   "metrik": {
+    "top1": 0.78017,
+    "top5": 0.94938,
+    "precision": 0.769,
+    "recall": 0.7747,
+    "kapi_olcusu": 0.7747
+   },
+   "zaman": "2027-01-02T01:03:44Z",
+   "set_url": "https://evren.ssyz.org.tr/datasets/u43bd0650c87e/egrelti-otlari-ve-karayosunlari-tur-tanima-inaturalist",
+   "model_url": "https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-egrelti-karayosunu-inat-yolo11s-cls"
+  },
+  {
+   "tarif": "foto_agac_curukluk_mantarlari",
+   "ad": "Ağaç Çürüklük Mantarları (Kent Ağacı Güvenliği) - Tür Tanıma (iNaturalist)",
+   "set_id": "01a2d238-6d58-7e83-b531-736259c899ac",
+   "set_slug": "agac-curukluk-mantarlari-kent-agaci-guvenligi-tur-tanima-inaturalist",
+   "model_adi": "tr-agac-curukluk-mantarlari-inat-yolo11s-cls",
+   "model_id": "01a2d2e3-7aa6-7b52-8144-dac7d320f2b9",
+   "model_slug": "tr-agac-curukluk-mantarlari-inat-yolo11s-cls",
+   "metrik": {
+    "top1": 0.76491,
+    "top5": 0.95528,
+    "precision": 0.7626,
+    "recall": 0.7606,
+    "kapi_olcusu": 0.7606
+   },
+   "zaman": "2027-01-02T01:04:00Z",
+   "set_url": "https://evren.ssyz.org.tr/datasets/u43bd0650c87e/agac-curukluk-mantarlari-kent-agaci-guvenligi-tur-tanima-inaturalist",
+   "model_url": "https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-agac-curukluk-mantarlari-inat-yolo11s-cls"
   }
  ],
  "hatalar": [],
- "son_calisma": "2027-01-01T21:51:40Z",
+ "son_calisma": "2027-01-02T01:04:18Z",
  "bu_calismada_yapilanlar": [
   "foto_sogan_bitkileri: kapılar geçildi, yayım penceresini bekliyor",
   "foto_bal_bitkileri: kapılar geçildi, yayım penceresini bekliyor",
@@ -1247,30 +1423,34 @@
   "foto_likenler: kapılar geçildi, yayım penceresini bekliyor",
   "foto_egrelti_otlari: kapılar geçildi, yayım penceresini bekliyor",
   "foto_agac_curukluk_mantarlari: kapılar geçildi, yayım penceresini bekliyor",
-  "iyileştirme: boş hak yok (bugün 20, çalışan 0)",
-  "karşılaştırma: boş hak yok (bugün 20, çalışan 0)",
-  "iyileştirme: boş hak yok (bugün 20, çalışan 0)",
-  "karşılaştırma: boş hak yok (bugün 20, çalışan 0)",
-  "foto_sogan_bitkileri: günlük yayım sınırına ulaşıldı, yarına kaldı",
-  "foto_bal_bitkileri: günlük yayım sınırına ulaşıldı, yarına kaldı",
-  "foto_maki_bitkileri: günlük yayım sınırına ulaşıldı, yarına kaldı",
-  "foto_cayir_mera_bitkileri: günlük yayım sınırına ulaşıldı, yarına kaldı",
-  "kendiliğinden açılan model gizlendi: 01a2d2e0-9047-7471-ac0d-6664cc583b70",
-  "foto_sulak_alan_bitkileri: set açıldı, model yayım hakkı dolu olduğu için modeli ertesi güne kaldı",
-  "foto_kumul_bitkileri: günlük yayım sınırına ulaşıldı, yarına kaldı",
-  "foto_likenler: günlük yayım sınırına ulaşıldı, yarına kaldı",
-  "foto_egrelti_otlari: günlük yayım sınırına ulaşıldı, yarına kaldı",
-  "foto_agac_curukluk_mantarlari: günlük yayım sınırına ulaşıldı, yarına kaldı",
-  "foto_kertenkeleler: günlük model yayım sınırı doldu, başlangıç modeli yarına kaldı"
+  "foto_yabani_meyveli_calilar: iyileştirme eğitimi başladı (yolo11m-cls, önceki ölçü %69.4)",
+  "cop_depolama: iyileştirme eğitimi başladı (yolo11m-seg, önceki ölçü %32.8)",
+  "kentsel_park: iyileştirme eğitimi başladı (yolo11m-seg, önceki ölçü %32.1)",
+  "foto_deniz_omurgasizlari: karşılaştırma eğitimi başladı (yolo11n-cls)",
+  "foto_deniz_bitkileri_algler: karşılaştırma eğitimi başladı (yolo11n-cls)",
+  "foto_sogan_bitkileri: yayımlandı",
+  "foto_bal_bitkileri: yayımlandı",
+  "foto_maki_bitkileri: yayımlandı",
+  "foto_cayir_mera_bitkileri: yayımlandı",
+  "foto_sulak_alan_bitkileri: yayımlandı",
+  "foto_kumul_bitkileri: yayımlandı",
+  "foto_likenler: yayımlandı",
+  "foto_egrelti_otlari: yayımlandı",
+  "foto_agac_curukluk_mantarlari: yayımlandı",
+  "kendiliğinden açılan model gizlendi: 01a2be5e-0c62-7c22-9371-409612a76f79",
+  "kendiliğinden açılan model gizlendi: 01a2bec8-d313-7240-a59e-6f0787eb2082",
+  "kendiliğinden açılan model gizlendi: 01a2bec8-d89b-7223-8238-f199a0f573d8",
+  "kendiliğinden açılan model gizlendi: 01a2bf2e-0047-7463-bbbb-825cd605382e",
+  "foto_kertenkeleler: başlangıç modeli yayımlandı (01a2bfce-45f2-7c91-8efd-cd7c053015e1)",
+  "foto_yirtici_kuslar: günlük model yayım sınırı doldu, başlangıç modeli yarına kaldı"
  ],
  "bu_calismada_hatalar": [],
  "kuyruk_uzunlugu": 117,
  "kalan_tarif": 10,
  "durum_sayilari": {
   "zayif": 36,
-  "yayimlandi": 53,
+  "yayimlandi": 62,
   "hata": 9,
-  "egitimde": 9,
   "bekliyor": 10
  },
  "telegram_gunluk": {

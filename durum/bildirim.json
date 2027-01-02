@@ -1,6 +1,76 @@
 {
  "mesajlar": [
   {
+   "id": "2027-01-02T01:00:39Z-yayimlandi-foto_sogan_bitkileri",
+   "zaman": "2027-01-02T01:00:39Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_sogan_bitkileri",
+   "mesaj": "Yayımlandı: Soğanlı ve Yumrulu Yabani Bitkiler (Geofitler) - Tür Tanıma (iNaturalist) (ölçü %83.6, 5305 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-sogan-bitkileri-inat-yolo11s-cls"
+  },
+  {
+   "id": "2027-01-02T01:01:29Z-yayimlandi-foto_bal_bitkileri",
+   "zaman": "2027-01-02T01:01:29Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_bal_bitkileri",
+   "mesaj": "Yayımlandı: Arıcılık (Bal) Bitkileri - Tür Tanıma (iNaturalist) (ölçü %77.4, 7631 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-bal-bitkileri-inat-yolo11s-cls"
+  },
+  {
+   "id": "2027-01-02T01:02:08Z-yayimlandi-foto_maki_bitkileri",
+   "zaman": "2027-01-02T01:02:08Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_maki_bitkileri",
+   "mesaj": "Yayımlandı: Akdeniz Makisi ve Frigana Bitkileri - Tür Tanıma (iNaturalist) (ölçü %79.2, 5554 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-maki-bitkileri-inat-yolo11s-cls"
+  },
+  {
+   "id": "2027-01-02T01:02:30Z-yayimlandi-foto_cayir_mera_bitkileri",
+   "zaman": "2027-01-02T01:02:30Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_cayir_mera_bitkileri",
+   "mesaj": "Yayımlandı: Çayır ve Mera Bitkileri - Tür Tanıma (iNaturalist) (ölçü %72.5, 6820 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-cayir-mera-bitkileri-inat-yolo11s-cls"
+  },
+  {
+   "id": "2027-01-02T01:02:50Z-yayimlandi-foto_sulak_alan_bitkileri",
+   "zaman": "2027-01-02T01:02:50Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_sulak_alan_bitkileri",
+   "mesaj": "Yayımlandı: Sulak Alan ve Su Bitkileri - Tür Tanıma (iNaturalist) (ölçü %74.0, 7794 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-sulak-alan-bitkileri-inat-yolo11s-cls"
+  },
+  {
+   "id": "2027-01-02T01:03:12Z-yayimlandi-foto_kumul_bitkileri",
+   "zaman": "2027-01-02T01:03:12Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_kumul_bitkileri",
+   "mesaj": "Yayımlandı: Kıyı Kumulu Bitkileri - Tür Tanıma (iNaturalist) (ölçü %86.6, 3913 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-kumul-bitkileri-inat-yolo11s-cls"
+  },
+  {
+   "id": "2027-01-02T01:03:28Z-yayimlandi-foto_likenler",
+   "zaman": "2027-01-02T01:03:28Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_likenler",
+   "mesaj": "Yayımlandı: Likenler (Hava Kalitesi Göstergesi) - Tür Tanıma (iNaturalist) (ölçü %74.8, 6516 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-likenler-inat-yolo11s-cls"
+  },
+  {
+   "id": "2027-01-02T01:03:44Z-yayimlandi-foto_egrelti_otlari",
+   "zaman": "2027-01-02T01:03:44Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_egrelti_otlari",
+   "mesaj": "Yayımlandı: Eğrelti Otları ve Karayosunları - Tür Tanıma (iNaturalist) (ölçü %77.5, 8359 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-egrelti-karayosunu-inat-yolo11s-cls"
+  },
+  {
+   "id": "2027-01-02T01:04:00Z-yayimlandi-foto_agac_curukluk_mantarlari",
+   "zaman": "2027-01-02T01:04:00Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_agac_curukluk_mantarlari",
+   "mesaj": "Yayımlandı: Ağaç Çürüklük Mantarları (Kent Ağacı Güvenliği) - Tür Tanıma (iNaturalist) (ölçü %76.1, 7404 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-agac-curukluk-mantarlari-inat-yolo11s-cls"
+  },
+  {
+   "id": "2027-01-02T01:04:17Z-yayimlandi-foto_kertenkeleler",
+   "zaman": "2027-01-02T01:04:17Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_kertenkeleler",
+   "mesaj": "Başlangıç modeli açıldı: Kertenkeleler ve Kertenkele Benzeri Sürüngenler - Tür Tanıma (iNaturalist) (%49.7, yolo26s-cls)."
+  },
+  {
    "id": "2027-01-01T21:50:54Z-zayif-foto_yabani_meyveli_calilar",
    "zaman": "2027-01-01T21:50:54Z",
    "tur": "zayif",
@@ -2054,76 +2124,6 @@
  ],
  "gecmis": [
   {
-   "id": "2026-12-29T20:38:12Z-basladi-foto_kiyi_kuslari",
-   "zaman": "2026-12-29T20:38:12Z",
-   "tur": "basladi",
-   "tarif": "foto_kiyi_kuslari",
-   "mesaj": "Eğitim başladı: Kıyı ve Çamur Kuşları (Yağmurcunlar) - Tür Tanıma (iNaturalist) (6068 öğe, ~2 CR)."
-  },
-  {
-   "id": "2027-01-01T14:12:32Z-hata-foto_likenler",
-   "zaman": "2027-01-01T14:12:32Z",
-   "tur": "hata",
-   "tarif": "foto_likenler",
-   "mesaj": "Tarif başarısız: foto_likenler (RuntimeError: eğitim maliyeti 30 CR sınırını aşıyor ya da kuru koşu geçersiz)."
-  },
-  {
-   "id": "2026-12-29T20:55:02Z-basladi-foto_kir_orman_kuslari",
-   "zaman": "2026-12-29T20:55:02Z",
-   "tur": "basladi",
-   "tarif": "foto_kir_orman_kuslari",
-   "mesaj": "Eğitim başladı: Kır, Bozkır ve Orman Kuşları - Tür Tanıma (iNaturalist) (13825 öğe, ~2 CR)."
-  },
-  {
-   "id": "2026-12-24T20:26:27Z-yayimlandi-foto_faydali_bocekler",
-   "zaman": "2026-12-24T20:26:27Z",
-   "tur": "yayimlandi",
-   "tarif": "foto_faydali_bocekler",
-   "mesaj": "Yayımlandı: Faydalı Böcekler ve Doğal Düşmanlar - Tür Tanıma (iNaturalist) (ölçü %81.5, 5035 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-faydali-bocekler-inat-yolo11s-cls"
-  },
-  {
-   "id": "2026-12-26T20:54:08Z-hata-foto_sert_kabuklu_yumusakca",
-   "zaman": "2026-12-26T20:54:08Z",
-   "tur": "hata",
-   "tarif": "foto_sert_kabuklu_yumusakca",
-   "mesaj": "Tarif başarısız: foto_sert_kabuklu_yumusakca (ApiHata: set oluşturma: HTTP 409 {\"success\":false,\"error\":{\"code\":\"CONFLICT\",\"message\":\"'kabuklular-ve-yumusakcalar-tur-tanima-in)."
-  },
-  {
-   "id": "2026-12-24T20:28:48Z-basladi-foto_istilaci_kara_tatlisu",
-   "zaman": "2026-12-24T20:28:48Z",
-   "tur": "basladi",
-   "tarif": "foto_istilaci_kara_tatlisu",
-   "mesaj": "Eğitim başladı: İstilacı Kara ve Tatlı Su Hayvanları - Tür Tanıma (iNaturalist) (2990 öğe, ~2 CR)."
-  },
-  {
-   "id": "2026-12-24T20:36:33Z-basladi-foto_sulak_alan_kuslari",
-   "zaman": "2026-12-24T20:36:33Z",
-   "tur": "basladi",
-   "tarif": "foto_sulak_alan_kuslari",
-   "mesaj": "Eğitim başladı: Sulak Alan Kuşları - Tür Tanıma (iNaturalist) (10940 öğe, ~2 CR)."
-  },
-  {
-   "id": "2026-12-24T20:41:26Z-basladi-foto_yirtici_kuslar",
-   "zaman": "2026-12-24T20:41:26Z",
-   "tur": "basladi",
-   "tarif": "foto_yirtici_kuslar",
-   "mesaj": "Eğitim başladı: Yırtıcı Kuşlar - Tür Tanıma (iNaturalist) (7227 öğe, ~2 CR)."
-  },
-  {
-   "id": "2026-12-21T20:20:58Z-yayimlandi-foto_istilaci_deniz",
-   "zaman": "2026-12-21T20:20:58Z",
-   "tur": "yayimlandi",
-   "tarif": "foto_istilaci_deniz",
-   "mesaj": "Yayımlandı: Akdeniz ve Ege İstilacı Deniz Türleri (Lesepsiyen) - Tür Tanıma (iNaturalist) (ölçü %78.3, 2260 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-istilaci-deniz-inat-yolo11s-cls"
-  },
-  {
-   "id": "2026-12-21T20:21:10Z-yayimlandi-foto_sokan_deniz_canlilari",
-   "zaman": "2026-12-21T20:21:10Z",
-   "tur": "yayimlandi",
-   "tarif": "foto_sokan_deniz_canlilari",
-   "mesaj": "Yayımlandı: Sokan ve Zehirli Deniz Canlıları - Tür Tanıma (iNaturalist) (ölçü %82.4, 3143 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-sokan-deniz-inat-yolo11s-cls"
-  },
-  {
    "id": "2026-12-21T20:21:26Z-yayimlandi-foto_zehirli_bitkiler",
    "zaman": "2026-12-21T20:21:26Z",
    "tur": "yayimlandi",
@@ -2472,6 +2472,76 @@
    "tur": "zayif",
    "tarif": "foto_yabani_meyveli_calilar",
    "mesaj": "Zayıf kaldı, gizli tutuldu: Yabani Meyveli Ağaç ve Çalılar - Tür Tanıma (iNaturalist) (başarı ölçüsü 0.694 < 0.70)."
+  },
+  {
+   "id": "2027-01-02T01:00:39Z-yayimlandi-foto_sogan_bitkileri",
+   "zaman": "2027-01-02T01:00:39Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_sogan_bitkileri",
+   "mesaj": "Yayımlandı: Soğanlı ve Yumrulu Yabani Bitkiler (Geofitler) - Tür Tanıma (iNaturalist) (ölçü %83.6, 5305 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-sogan-bitkileri-inat-yolo11s-cls"
+  },
+  {
+   "id": "2027-01-02T01:01:29Z-yayimlandi-foto_bal_bitkileri",
+   "zaman": "2027-01-02T01:01:29Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_bal_bitkileri",
+   "mesaj": "Yayımlandı: Arıcılık (Bal) Bitkileri - Tür Tanıma (iNaturalist) (ölçü %77.4, 7631 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-bal-bitkileri-inat-yolo11s-cls"
+  },
+  {
+   "id": "2027-01-02T01:02:08Z-yayimlandi-foto_maki_bitkileri",
+   "zaman": "2027-01-02T01:02:08Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_maki_bitkileri",
+   "mesaj": "Yayımlandı: Akdeniz Makisi ve Frigana Bitkileri - Tür Tanıma (iNaturalist) (ölçü %79.2, 5554 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-maki-bitkileri-inat-yolo11s-cls"
+  },
+  {
+   "id": "2027-01-02T01:02:30Z-yayimlandi-foto_cayir_mera_bitkileri",
+   "zaman": "2027-01-02T01:02:30Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_cayir_mera_bitkileri",
+   "mesaj": "Yayımlandı: Çayır ve Mera Bitkileri - Tür Tanıma (iNaturalist) (ölçü %72.5, 6820 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-cayir-mera-bitkileri-inat-yolo11s-cls"
+  },
+  {
+   "id": "2027-01-02T01:02:50Z-yayimlandi-foto_sulak_alan_bitkileri",
+   "zaman": "2027-01-02T01:02:50Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_sulak_alan_bitkileri",
+   "mesaj": "Yayımlandı: Sulak Alan ve Su Bitkileri - Tür Tanıma (iNaturalist) (ölçü %74.0, 7794 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-sulak-alan-bitkileri-inat-yolo11s-cls"
+  },
+  {
+   "id": "2027-01-02T01:03:12Z-yayimlandi-foto_kumul_bitkileri",
+   "zaman": "2027-01-02T01:03:12Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_kumul_bitkileri",
+   "mesaj": "Yayımlandı: Kıyı Kumulu Bitkileri - Tür Tanıma (iNaturalist) (ölçü %86.6, 3913 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-kumul-bitkileri-inat-yolo11s-cls"
+  },
+  {
+   "id": "2027-01-02T01:03:28Z-yayimlandi-foto_likenler",
+   "zaman": "2027-01-02T01:03:28Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_likenler",
+   "mesaj": "Yayımlandı: Likenler (Hava Kalitesi Göstergesi) - Tür Tanıma (iNaturalist) (ölçü %74.8, 6516 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-likenler-inat-yolo11s-cls"
+  },
+  {
+   "id": "2027-01-02T01:03:44Z-yayimlandi-foto_egrelti_otlari",
+   "zaman": "2027-01-02T01:03:44Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_egrelti_otlari",
+   "mesaj": "Yayımlandı: Eğrelti Otları ve Karayosunları - Tür Tanıma (iNaturalist) (ölçü %77.5, 8359 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-egrelti-karayosunu-inat-yolo11s-cls"
+  },
+  {
+   "id": "2027-01-02T01:04:00Z-yayimlandi-foto_agac_curukluk_mantarlari",
+   "zaman": "2027-01-02T01:04:00Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_agac_curukluk_mantarlari",
+   "mesaj": "Yayımlandı: Ağaç Çürüklük Mantarları (Kent Ağacı Güvenliği) - Tür Tanıma (iNaturalist) (ölçü %76.1, 7404 öğe). https://evren.ssyz.org.tr/models/u43bd0650c87e/tr-agac-curukluk-mantarlari-inat-yolo11s-cls"
+  },
+  {
+   "id": "2027-01-02T01:04:17Z-yayimlandi-foto_kertenkeleler",
+   "zaman": "2027-01-02T01:04:17Z",
+   "tur": "yayimlandi",
+   "tarif": "foto_kertenkeleler",
+   "mesaj": "Başlangıç modeli açıldı: Kertenkeleler ve Kertenkele Benzeri Sürüngenler - Tür Tanıma (iNaturalist) (%49.7, yolo26s-cls)."
   }
  ]
 }

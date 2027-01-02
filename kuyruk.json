@@ -30791,7 +30791,12 @@
   },
   {
    "id": "commons_ozel_gorev_tasitlari",
-   "durum": "bekliyor"
+   "durum": "bekliyor",
+   "kurulum": {
+    "varlik": "commons_ozel_gorev_tasitlari-2027-01-02.tar",
+    "zaman": "2027-01-02T14:25:01Z",
+    "goruntu": 2000
+   }
   },
   {
    "id": "commons_bisiklet_motosiklet",
